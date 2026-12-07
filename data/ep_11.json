@@ -309,7 +309,12 @@
       "meaning_de": "ein Reformplan",
       "meaning_zh": "改革计划，改革方案",
       "meaning_en": "reform plan, reform project",
-      "quote_de": "In dieser Folge soll es um ein Reformvorhaben gehen, das verhindern soll, dass der Deutsche Bundestag weiter immer größer wird."
+      "quote_de": "In dieser Folge soll es um ein Reformvorhaben gehen, das verhindern soll, dass der Deutsche Bundestag weiter immer größer wird.",
+      "ipa": "ʀeˈfɔʁmfoːɐ̯haːbn̩",
+      "audio_url": "audio/vocab/das_reformvorhaben_a56a23.m4a",
+      "audio_source": "tts",
+      "context_sec": 12,
+      "context_time": "00:12"
     },
     {
       "word": "Sitz",
@@ -319,7 +324,11 @@
       "meaning_de": "hier: ein Platz im Bundestag mit Stimmrecht",
       "meaning_zh": "（议会中的）席位，议席",
       "meaning_en": "seat (in parliament)",
-      "quote_de": "Der erste Bundestag, der 1949 gewählt wurde, hatte 402 Sitze."
+      "quote_de": "Der erste Bundestag, der 1949 gewählt wurde, hatte 402 Sitze.",
+      "audio_url": "https://www.dwds.de/audio/002/der_Sitz.mp3",
+      "audio_source": "dwds",
+      "context_sec": 12,
+      "context_time": "00:12"
     },
     {
       "word": "Wahlperiode",
@@ -329,7 +338,12 @@
       "meaning_de": "der Zeitraum, für den z. B. der Bundestag gewählt wird. Für den Bundestag sind es vier Jahre.",
       "meaning_zh": "（议会）任期，届期（联邦议院为四年）",
       "meaning_en": "legislative period, electoral term",
-      "quote_de": "Der aktuelle Bundestag der 20. Wahlperiode hingegen zählt ganze 736 Sitze."
+      "quote_de": "Der aktuelle Bundestag der 20. Wahlperiode hingegen zählt ganze 736 Sitze.",
+      "ipa": "ˈvaːlpeˌʁi̯oːdə",
+      "audio_url": "https://www.dwds.de/audio/010/die_Wahlperiode.mp3",
+      "audio_source": "dwds",
+      "context_sec": 12,
+      "context_time": "00:12"
     },
     {
       "word": "Expertenkommission",
@@ -339,7 +353,12 @@
       "meaning_de": "eine Gruppe aus Expert*innen",
       "meaning_zh": "专家委员会",
       "meaning_en": "expert commission",
-      "quote_de": "Deswegen gibt es eine Expertenkommission der Bundesregierung, die sich genau mit diesem Thema beschäftigt."
+      "quote_de": "Deswegen gibt es eine Expertenkommission der Bundesregierung, die sich genau mit diesem Thema beschäftigt.",
+      "ipa": "ɛksˈpɛʁtn̩kɔmɪˌsi̯oːn",
+      "audio_url": "audio/vocab/die_expertenkommission_e38d42.m4a",
+      "audio_source": "tts",
+      "context_sec": 12,
+      "context_time": "00:12"
     },
     {
       "word": "Licht in eine Situation bringen",
@@ -352,7 +371,11 @@
       "quote_de": "Und er bringt heute etwas Licht in die doch teilweise etwas komplizierte Wahlrechtssituation.",
       "example_de": "Die neue Studie soll endlich Licht in die verfahrene Situation auf dem Wohnungsmarkt bringen.",
       "example_zh": "这项新研究旨在最终厘清住房市场陷入僵局的现状。",
-      "example_en": "The new study is meant to finally shed light on the deadlocked situation in the housing market."
+      "example_en": "The new study is meant to finally shed light on the deadlocked situation in the housing market.",
+      "audio_url": "audio/vocab/licht_in_eine_situation_bringen_bc88a1.m4a",
+      "audio_source": "tts",
+      "context_sec": 12,
+      "context_time": "00:12"
     },
     {
       "word": "Abgeordnete",
@@ -362,7 +385,12 @@
       "meaning_de": "vom Volk gewählte*r Vertreter*in",
       "meaning_zh": "议员，民选代表",
       "meaning_en": "member of parliament, elected representative",
-      "quote_de": "Nach § 1 Abs. 1 Satz 1 des Bundeswahlgesetzes sollte die Gesamtzahl der Abgeordneten 598 zählen – derzeit sind es aber 138 Abgeordnete mehr."
+      "quote_de": "Nach § 1 Abs. 1 Satz 1 des Bundeswahlgesetzes sollte die Gesamtzahl der Abgeordneten 598 zählen – derzeit sind es aber 138 Abgeordnete mehr.",
+      "ipa": "ˈapgəˌʔɔʁdnətə",
+      "audio_url": "https://www.dwds.de/audio/002/die_Abgeordnete.mp3",
+      "audio_source": "dwds",
+      "context_sec": 83,
+      "context_time": "01:23"
     },
     {
       "word": "Diskrepanz",
@@ -372,7 +400,11 @@
       "meaning_de": "ein Missverhältnis zwischen zwei Sachen",
       "meaning_zh": "差距，分歧，不一致",
       "meaning_en": "discrepancy, mismatch",
-      "quote_de": "Doch wie kommt diese Diskrepanz zustande?"
+      "quote_de": "Doch wie kommt diese Diskrepanz zustande?",
+      "audio_url": "https://www.dwds.de/audio/008/die_Diskrepanz.mp3",
+      "audio_source": "dwds",
+      "context_sec": 83,
+      "context_time": "01:23"
     },
     {
       "word": "zustande kommen",
@@ -385,7 +417,11 @@
       "quote_de": "Doch wie kommt diese Diskrepanz zustande?",
       "example_de": "Nach langen Verhandlungen kam endlich ein Kompromiss zwischen den Parteien zustande.",
       "example_zh": "经过漫长的谈判，各政党之间终于达成了妥协。",
-      "example_en": "After long negotiations, a compromise finally came about between the parties."
+      "example_en": "After long negotiations, a compromise finally came about between the parties.",
+      "audio_url": "audio/vocab/zustande_kommen_546dd4.m4a",
+      "audio_source": "tts",
+      "context_sec": 83,
+      "context_time": "01:23"
     },
     {
       "word": "Verhältniswahlrecht",
@@ -395,7 +431,12 @@
       "meaning_de": "bei diesem Wahlrecht erfolgt die Vergabe der Mandate auf die verschiedenen Parteien nach dem Verhältnis der abgegebenen Stimmen",
       "meaning_zh": "比例代表选举制",
       "meaning_en": "proportional representation system",
-      "quote_de": "Mitverantwortlich dafür ist das deutsche personalisierte Verhältniswahlrecht, wobei mit der Erststimme eine Person und mit der Zweitstimme die Partei gewählt wird."
+      "quote_de": "Mitverantwortlich dafür ist das deutsche personalisierte Verhältniswahlrecht, wobei mit der Erststimme eine Person und mit der Zweitstimme die Partei gewählt wird.",
+      "ipa": "fɛɐ̯ˈhɛltnɪsˌvaːlʀɛçt",
+      "audio_url": "https://www.dwds.de/audio/154/das_Verhaeltniswahlrecht.mp3",
+      "audio_source": "dwds",
+      "context_sec": 83,
+      "context_time": "01:23"
     },
     {
       "word": "Ungleichgewicht",
@@ -405,7 +446,12 @@
       "meaning_de": "fehlende Stabilität",
       "meaning_zh": "失衡，不平衡",
       "meaning_en": "imbalance",
-      "quote_de": "Gibt es hier ein Ungleichgewicht, soll das mit Überhang- und Ausgleichsmandaten ausbalanciert werden."
+      "quote_de": "Gibt es hier ein Ungleichgewicht, soll das mit Überhang- und Ausgleichsmandaten ausbalanciert werden.",
+      "ipa": "ˈʊnɡlaɪ̯çɡəvɪçt",
+      "audio_url": "audio/vocab/das_ungleichgewicht_96af41.m4a",
+      "audio_source": "tts",
+      "context_sec": 83,
+      "context_time": "01:23"
     },
     {
       "word": "Überhangmandat",
@@ -415,7 +461,12 @@
       "meaning_de": "wenn eine Partei mehr Direktkandidaten in den Bundestag entsenden kann, als ihr nach der Anzahl der Zweitstimmen in einem Bundesland zusteht",
       "meaning_zh": "超额席位（直选赢得的席位超出第二票应得比例时产生的额外席位）",
       "meaning_en": "overhang seat",
-      "quote_de": "Gibt es hier ein Ungleichgewicht, soll das mit Überhang- und Ausgleichsmandaten ausbalanciert werden."
+      "quote_de": "Gibt es hier ein Ungleichgewicht, soll das mit Überhang- und Ausgleichsmandaten ausbalanciert werden.",
+      "ipa": "ˈyːbɐhaŋmanˌdaːt",
+      "audio_url": "https://www.dwds.de/audio/098/das_Ueberhangmandat.mp3",
+      "audio_source": "dwds",
+      "context_sec": 124,
+      "context_time": "02:04"
     },
     {
       "word": "proportional",
@@ -425,7 +476,12 @@
       "meaning_de": "im gleichen Verhältnis zueinander stehend",
       "meaning_zh": "按比例的，成正比的",
       "meaning_en": "proportional",
-      "quote_de": "Das heißt, jede Partei würde an und für sich so viele Sitze bekommen sollen, wie ihr relativ gesehen proportional zu den Zweitstimmen zustehen."
+      "quote_de": "Das heißt, jede Partei würde an und für sich so viele Sitze bekommen sollen, wie ihr relativ gesehen proportional zu den Zweitstimmen zustehen.",
+      "ipa": "ˌpʁopɔʁt͡si̯oˈnaːl",
+      "audio_url": "https://www.dwds.de/audio/012/proportional.mp3",
+      "audio_source": "dwds",
+      "context_sec": 124,
+      "context_time": "02:04"
     },
     {
       "word": "erklecklich",
@@ -435,7 +491,12 @@
       "meaning_de": "beachtlich, ziemlich groß",
       "meaning_zh": "相当可观的，为数不少的",
       "meaning_en": "considerable, substantial",
-      "quote_de": "Da kommt dann durchaus eine erkleckliche Zahl zusammen."
+      "quote_de": "Da kommt dann durchaus eine erkleckliche Zahl zusammen.",
+      "ipa": "ˌɛɐ̯ˈklɛklɪç",
+      "audio_url": "https://www.dwds.de/audio/053/erklecklich.mp3",
+      "audio_source": "dwds",
+      "context_sec": 124,
+      "context_time": "02:04"
     },
     {
       "word": "Proporz",
@@ -445,7 +506,12 @@
       "meaning_de": "die Kurzbezeichnung für Proportionalität; die Verteilung von Sitzen nach dem Zahlenverhältnis der abgegebenen Stimmen",
       "meaning_zh": "比例分配原则（议席按得票比例分配）",
       "meaning_en": "proportionality (in seat allocation)",
-      "quote_de": "So dass am Schluss wieder der Proporz zwischen den Parteien im Verhältnis zu den Zweitstimmen hergestellt worden ist."
+      "quote_de": "So dass am Schluss wieder der Proporz zwischen den Parteien im Verhältnis zu den Zweitstimmen hergestellt worden ist.",
+      "ipa": "pʀoˈpɔʁʦ",
+      "audio_url": "https://www.dwds.de/audio/017/der_Proporz.mp3",
+      "audio_source": "dwds",
+      "context_sec": 124,
+      "context_time": "02:04"
     },
     {
       "word": "Pluralisierung",
@@ -455,7 +521,11 @@
       "meaning_de": "die Machtverteilung innerhalb einer Gesellschaft, bei der Macht möglichst unabhängig voneinander auf verschiedene Gruppen übertragen ist",
       "meaning_zh": "多元化，多极化",
       "meaning_en": "pluralization",
-      "quote_de": "Entscheidend für diese Entwicklung ist die Pluralisierung des Parteiensystems, also dass auch in Deutschland die Volksparteien immer kleinere Gewinne einfahren."
+      "quote_de": "Entscheidend für diese Entwicklung ist die Pluralisierung des Parteiensystems, also dass auch in Deutschland die Volksparteien immer kleinere Gewinne einfahren.",
+      "audio_url": "https://www.dwds.de/audio/101/die_Pluralisierung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 165,
+      "context_time": "02:45"
     },
     {
       "word": "Gewinne einfahren",
@@ -468,7 +538,11 @@
       "quote_de": "Also dass auch in Deutschland die Volksparteien immer kleinere Gewinne einfahren.",
       "example_de": "Bei der Landtagswahl konnten die kleineren Parteien deutliche Stimmengewinne einfahren.",
       "example_zh": "在州议会选举中，较小的政党赢得了显著的选票增长。",
-      "example_en": "In the state election, the smaller parties were able to reap significant vote gains."
+      "example_en": "In the state election, the smaller parties were able to reap significant vote gains.",
+      "audio_url": "audio/vocab/gewinne_einfahren_d60184.m4a",
+      "audio_source": "tts",
+      "context_sec": 165,
+      "context_time": "02:45"
     },
     {
       "word": "Mandat",
@@ -478,7 +552,12 @@
       "meaning_de": "ein Auftrag, den Abgeordnete durch eine Wahl erhalten haben",
       "meaning_zh": "议席，议员委任授权",
       "meaning_en": "mandate, parliamentary seat",
-      "quote_de": "Die Direktmandate machen ja die Hälfte der Mandate aus, die wir vergeben."
+      "quote_de": "Die Direktmandate machen ja die Hälfte der Mandate aus, die wir vergeben.",
+      "ipa": "manˈdaːt",
+      "audio_url": "https://www.dwds.de/audio/004/das_Mandat.mp3",
+      "audio_source": "dwds",
+      "context_sec": 83,
+      "context_time": "01:23"
     },
     {
       "word": "ein Gesetz verabschieden",
@@ -491,7 +570,11 @@
       "quote_de": "Bereits 2020 verabschiedete der Bundestag unter Angela Merkel und der Großen Koalition aus SPD und CDU ein Gesetz.",
       "example_de": "Der Bundestag hat gestern mit großer Mehrheit ein neues Gesetz zum Klimaschutz verabschiedet.",
       "example_zh": "联邦议院昨天以绝对多数通过了一项新的气候保护法。",
-      "example_en": "Yesterday, the Bundestag passed a new climate protection law by a large majority."
+      "example_en": "Yesterday, the Bundestag passed a new climate protection law by a large majority.",
+      "audio_url": "audio/vocab/ein_gesetz_verabschieden_2a7b1d.m4a",
+      "audio_source": "tts",
+      "context_sec": 83,
+      "context_time": "01:23"
     },
     {
       "word": "Wahlkreis",
@@ -501,7 +584,12 @@
       "meaning_de": "ein Teil eines Bundesgebietes, dessen Bewohner*innen bei einer Wahl eine bestimmte Zahl von Abgeordneten wählen. Damit alle Stimmen gleich viel Gewicht haben, müssen die Wahlkreise eine gleich große Bevölkerungszahl haben.",
       "meaning_zh": "选区",
       "meaning_en": "constituency, electoral district",
-      "quote_de": "Es sieht unter anderem vor, die Anzahl der Wahlkreise von 299 auf 280 zu reduzieren."
+      "quote_de": "Es sieht unter anderem vor, die Anzahl der Wahlkreise von 299 auf 280 zu reduzieren.",
+      "ipa": "ˈvaːlkʀaɪ̯s",
+      "audio_url": "https://www.dwds.de/audio/005/der_Wahlkreis.mp3",
+      "audio_source": "dwds",
+      "context_sec": 286,
+      "context_time": "04:46"
     },
     {
       "word": "Ampelkoalition",
@@ -511,7 +599,12 @@
       "meaning_de": "eine Koalition in den Farben einer Ampel: hier eine Koalition aus SPD (rot), FDP (gelb/orange) und Grünen",
       "meaning_zh": "“交通灯”执政联盟（社民党红、自民党黄、绿党绿）",
       "meaning_en": "'traffic light' coalition (SPD, FDP, Greens)",
-      "quote_de": "Auch deswegen gibt es die von der Ampelkoalition eingesetzte Expertenkommission, in der auch Herr Behnke mitgewirkt hat."
+      "quote_de": "Auch deswegen gibt es die von der Ampelkoalition eingesetzte Expertenkommission, in der auch Herr Behnke mitgewirkt hat.",
+      "ipa": "ˈampl̩koaliˌʦi̯oːn",
+      "audio_url": "audio/vocab/die_ampelkoalition_ca5598.m4a",
+      "audio_source": "tts",
+      "context_sec": 286,
+      "context_time": "04:46"
     },
     {
       "word": "schwerwiegend",
@@ -521,7 +614,11 @@
       "meaning_de": "ernst zu nehmend",
       "meaning_zh": "严重的，重大的",
       "meaning_en": "serious, grave, severe",
-      "quote_de": "Und meiner Meinung nach spricht vieles dafür, dass es ein Problem ist, ein schwerwiegendes Problem sogar."
+      "quote_de": "Und meiner Meinung nach spricht vieles dafür, dass es ein Problem ist, ein schwerwiegendes Problem sogar.",
+      "audio_url": "https://www.dwds.de/audio/113/schwerwiegend.mp3",
+      "audio_source": "dwds",
+      "context_sec": 326,
+      "context_time": "05:26"
     },
     {
       "word": "ein Problem runterspielen",
@@ -534,7 +631,11 @@
       "quote_de": "Ich finde, das wird auch immer ein bisschen runtergespielt.",
       "example_de": "Die Politiker dürfen die Risiken des Klimawandels nicht länger runterspielen.",
       "example_zh": "政治家们不能再继续淡化气候变化带来的风险。",
-      "example_en": "Politicians must no longer downplay the risks of climate change."
+      "example_en": "Politicians must no longer downplay the risks of climate change.",
+      "audio_url": "audio/vocab/ein_problem_runterspielen_d992a6.m4a",
+      "audio_source": "tts",
+      "context_sec": 326,
+      "context_time": "05:26"
     },
     {
       "word": "Steuermittel",
@@ -544,7 +645,12 @@
       "meaning_de": "Steuergeld",
       "meaning_zh": "税收资金，纳税人的钱",
       "meaning_en": "tax revenue, taxpayer funds",
-      "quote_de": "Aber wenn wir wesentlich mehr Geld dafür ausgeben, als nötig ist, ohne die Qualität zu verbessern, dann ist das schlichtweg eine Verschwendung von Steuermitteln."
+      "quote_de": "Aber wenn wir wesentlich mehr Geld dafür ausgeben, als nötig ist, ohne die Qualität zu verbessern, dann ist das schlichtweg eine Verschwendung von Steuermitteln.",
+      "ipa": "ˈʃtɔɪ̯ɐˌmɪtl̩",
+      "audio_url": "audio/vocab/die_steuermittel_25fe15.m4a",
+      "audio_source": "tts",
+      "context_sec": 396,
+      "context_time": "06:36"
     },
     {
       "word": "Ausschuss",
@@ -554,7 +660,10 @@
       "meaning_de": "eine Gruppe von ausgewählten Personen, die für besondere Aufgaben zuständig ist",
       "meaning_zh": "（议会）委员会，专门小组",
       "meaning_en": "committee",
-      "quote_de": "Sie brauchen mehr Mitglieder in den Ausschüssen."
+      "quote_de": "Sie brauchen mehr Mitglieder in den Ausschüssen.",
+      "ipa": "ˈaʊ̯sʃʊs",
+      "audio_url": "https://www.dwds.de/audio/111/der_Ausschuss.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Abstimmungsbedarf",
@@ -564,7 +673,11 @@
       "meaning_de": "die Notwendigkeit, sich miteinander abzustimmen",
       "meaning_zh": "协调沟通的需求",
       "meaning_en": "need for coordination",
-      "quote_de": "Der Abstimmungsbedarf wird natürlich viel, viel höher."
+      "quote_de": "Der Abstimmungsbedarf wird natürlich viel, viel höher.",
+      "audio_url": "audio/vocab/der_abstimmungsbedarf_9f66dc.m4a",
+      "audio_source": "tts",
+      "context_sec": 396,
+      "context_time": "06:36"
     },
     {
       "word": "Grabenwahlsystem",
@@ -574,7 +687,11 @@
       "meaning_de": "ein Teil der Abgeordneten wird über Mehrheitswahl und der andere über eine Verhältniswahl gewählt, ohne dass zwischen diesen beiden Teilen eine Verrechnung stattfindet",
       "meaning_zh": "沟渠选举制，并行投票制（直选与名单比例席位互不折算）",
       "meaning_en": "parallel voting system",
-      "quote_de": "Ein Grabenwahlsystem wäre gar kein Verhältniswahlsystem."
+      "quote_de": "Ein Grabenwahlsystem wäre gar kein Verhältniswahlsystem.",
+      "audio_url": "audio/vocab/das_grabenwahlsystem_34aa31.m4a",
+      "audio_source": "tts",
+      "context_sec": 454,
+      "context_time": "07:34"
     },
     {
       "word": "sich gegen etwas sträuben",
@@ -587,7 +704,11 @@
       "quote_de": "So wie Herr Behnke bereits erwähnte, sträuben sich besonders CDU und CSU gegen die Reformvorhaben.",
       "example_de": "Viele Unternehmen sträuben sich zunächst gegen strengere Umweltauflagen.",
       "example_zh": "许多企业起初都抵制更严格的环保规定。",
-      "example_en": "Many companies initially resist stricter environmental regulations."
+      "example_en": "Many companies initially resist stricter environmental regulations.",
+      "audio_url": "audio/vocab/sich_gegen_etwas_straeuben_6a45b4.m4a",
+      "audio_source": "tts",
+      "context_sec": 12,
+      "context_time": "00:12"
     },
     {
       "word": "Verfassung",
@@ -597,7 +718,12 @@
       "meaning_de": "die Gesamtheit der Grundsätze, die die Form eines Staates und die Rechte und Pflichten seiner Bürger festlegen",
       "meaning_zh": "宪法",
       "meaning_en": "constitution",
-      "quote_de": "Das Wahlsystem ist bei uns tatsächlich lediglich im Bundeswahlgesetz festgelegt, das heißt, es steht nicht in der Verfassung."
+      "quote_de": "Das Wahlsystem ist bei uns tatsächlich lediglich im Bundeswahlgesetz festgelegt, das heißt, es steht nicht in der Verfassung.",
+      "ipa": "fɛɐ̯ˈfasʊŋ",
+      "audio_url": "https://www.dwds.de/audio/001/die_Verfassung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 630,
+      "context_time": "10:30"
     },
     {
       "word": "parteiübergreifend",
@@ -607,7 +733,12 @@
       "meaning_de": "über die Grenzen einer Partei hinaus, nicht auf eine Partei beschränkt",
       "meaning_zh": "跨党派的",
       "meaning_en": "cross-party, bipartisan",
-      "quote_de": "Es ist guter Usus, dass man versucht, eine parteiübergreifende Mehrheit herzustellen, also auch die Union zum Beispiel hier mit an Bord zu nehmen."
+      "quote_de": "Es ist guter Usus, dass man versucht, eine parteiübergreifende Mehrheit herzustellen, also auch die Union zum Beispiel hier mit an Bord zu nehmen.",
+      "ipa": "paʁˈtaɪ̯ʔyːbɐˌgʀaɪ̯fn̩t",
+      "audio_url": "https://www.dwds.de/audio/121/parteiuebergreifend.mp3",
+      "audio_source": "dwds",
+      "context_sec": 630,
+      "context_time": "10:30"
     },
     {
       "word": "mit an Bord nehmen",
@@ -620,7 +751,11 @@
       "quote_de": "Es ist guter Usus, dass man versucht, eine parteiübergreifende Mehrheit herzustellen, also auch die Union zum Beispiel hier mit an Bord zu nehmen.",
       "example_de": "Bei diesem großen Reformprojekt sollten wir von Anfang an alle Interessengruppen mit an Bord nehmen.",
       "example_zh": "在这项大型改革项目中，我们应该从一开始就让所有利益相关方共同参与进来。",
-      "example_en": "In this major reform project, we should bring all stakeholders on board right from the start."
+      "example_en": "In this major reform project, we should bring all stakeholders on board right from the start.",
+      "audio_url": "audio/vocab/mit_an_bord_nehmen_0b2db4.m4a",
+      "audio_source": "tts",
+      "context_sec": 630,
+      "context_time": "10:30"
     },
     {
       "word": "Aufklärung",
@@ -630,7 +765,11 @@
       "meaning_de": "die geistige vom Rationalismus beeinflusste Strömung des 17. und 18. Jahrhunderts, die sich gegen Aberglauben und Autoritätsdenken wendet",
       "meaning_zh": "启蒙运动，启蒙精神",
       "meaning_en": "Enlightenment",
-      "quote_de": "Weil ich glaube, dass das das grundlegende Ideal ist, wie sich unsere Gesellschaft entwickelt hat, und dass dieses Ideal eines ist, was wir weiterhin aufrechterhalten sollten – also den Geist der Aufklärung."
+      "quote_de": "Weil ich glaube, dass das das grundlegende Ideal ist, wie sich unsere Gesellschaft entwickelt hat, und dass dieses Ideal eines ist, was wir weiterhin aufrechterhalten sollten – also den Geist der Aufklärung.",
+      "audio_url": "https://www.dwds.de/audio/002/die_Aufklaerung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 720,
+      "context_time": "12:00"
     }
   ],
   "exercises": {

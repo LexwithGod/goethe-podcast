@@ -329,7 +329,12 @@
       "meaning_de": "eine regierende Koalition der Parteien SPD, FDP und Bündnis 90/Die Grünen, da die traditionellen Farben dieser Parteien den Farben einer Ampel (rot-gelb-grün) entsprechen",
       "meaning_zh": "“交通灯”执政联盟（由德国社民党红、自民党黄、绿党绿组成的联合政府）",
       "meaning_en": "traffic-light coalition (governing coalition of SPD, FDP, and Greens in Germany)",
-      "quote_de": "[Z. 34] Was sagen Sie denn zu der Feststellung der Ampelkoalition im Koalitionsvertrag?"
+      "quote_de": "[Z. 34] Was sagen Sie denn zu der Feststellung der Ampelkoalition im Koalitionsvertrag?",
+      "ipa": "ˈampl̩koaliˌʦi̯oːn",
+      "audio_url": "audio/vocab/die_ampelkoalition_ca5598.m4a",
+      "audio_source": "tts",
+      "context_sec": 107,
+      "context_time": "01:47"
     },
     {
       "word": "Paradigmenwechsel",
@@ -339,7 +344,12 @@
       "meaning_de": "Wechsel oder Umschwung von einer Grundauffassung zu einer anderen",
       "meaning_zh": "范式转变；基本观念的根本转向",
       "meaning_en": "paradigm shift",
-      "quote_de": "[Z. 41] Also das ist schon länger anhaltend, diese Problemlage und es gab ja auch einen analytischen Paradigmenwechsel."
+      "quote_de": "[Z. 41] Also das ist schon länger anhaltend, diese Problemlage und es gab ja auch einen analytischen Paradigmenwechsel.",
+      "ipa": "paʀaˈdɪgmənˌvɛksl̩",
+      "audio_url": "https://www.dwds.de/audio/093/der_Paradigmenwechsel.mp3",
+      "audio_source": "dwds",
+      "context_sec": 129,
+      "context_time": "02:09"
     },
     {
       "word": "sich gegenseitig anfeuern",
@@ -352,7 +362,11 @@
       "quote_de": "[Z. 46-47] Also, weil Folgendes passiert, die feuern sich auch gegenseitig an, sodass dann also auch Phänomen übergreifende Reaktionen feststellbar sind (…).",
       "example_de": "Im Finale feuerten sich die Spielerinnen gegenseitig an, um nicht aufzugeben.",
       "example_zh": "在决赛中，女队员们互相鼓劲，绝不轻言放弃。",
-      "example_en": "In the final, the players spurred each other on so as not to give up."
+      "example_en": "In the final, the players spurred each other on so as not to give up.",
+      "audio_url": "audio/vocab/sich_gegenseitig_anfeuern_9b9383.m4a",
+      "audio_source": "tts",
+      "context_sec": 145,
+      "context_time": "02:25"
     },
     {
       "word": "umschlagen",
@@ -365,7 +379,12 @@
       "quote_de": "[Z. 49] Also, weil Folgendes passiert, die feuern sich auch gegenseitig an, sodass dann also auch Phänomen übergreifende Reaktionen feststellbar sind, die auch in schwere Straftaten, politisch motivierte Gewaltkriminalität umschlägt.",
       "example_de": "Die friedliche Demonstration drohte am Abend in Gewalt umzuschlagen.",
       "example_zh": "这场和平示威在傍晚时分险些演变为暴力冲突。",
-      "example_en": "In the evening, the peaceful demonstration threatened to turn into violence."
+      "example_en": "In the evening, the peaceful demonstration threatened to turn into violence.",
+      "ipa": "ˈʊmʃlaːgn̩",
+      "audio_url": "https://www.dwds.de/audio/013/umschlagen_1.mp3",
+      "audio_source": "dwds",
+      "context_sec": 155,
+      "context_time": "02:35"
     },
     {
       "word": "Sammelbegriff",
@@ -375,7 +394,11 @@
       "meaning_de": "Begriff, der die Inhalte mehrerer Begriffe zusammenfasst",
       "meaning_zh": "统称；总称；集合概念",
       "meaning_en": "umbrella term, collective term",
-      "quote_de": "[Z. 65] Rechtsextremismus an sich ist ein Sammelbegriff und wird beispielsweise in der Politikwissenschaft unterschiedlich ausgelegt."
+      "quote_de": "[Z. 65] Rechtsextremismus an sich ist ein Sammelbegriff und wird beispielsweise in der Politikwissenschaft unterschiedlich ausgelegt.",
+      "audio_url": "https://www.dwds.de/audio/021/der_Sammelbegriff.mp3",
+      "audio_source": "dwds",
+      "context_sec": 199,
+      "context_time": "03:19"
     },
     {
       "word": "auslegen",
@@ -388,7 +411,12 @@
       "quote_de": "[Z. 66] Rechtsextremismus an sich ist ein Sammelbegriff und wird beispielsweise in der Politikwissenschaft unterschiedlich ausgelegt.",
       "example_de": "Juristen können diesen Paragrafen sehr unterschiedlich auslegen.",
       "example_zh": "法学家们对这一条款可能会做出截然不同的解读。",
-      "example_en": "Legal scholars can interpret this paragraph in very different ways."
+      "example_en": "Legal scholars can interpret this paragraph in very different ways.",
+      "ipa": "ˈaʊ̯sˌleːɡn̩",
+      "audio_url": "https://www.dwds.de/audio/013/auslegen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 202,
+      "context_time": "03:22"
     },
     {
       "word": "Unding",
@@ -398,7 +426,12 @@
       "meaning_de": "etwas, das unsinnig, völlig unangebracht oder unpassend ist",
       "meaning_zh": "荒唐事；不可理喻的事；荒谬现象",
       "meaning_en": "absurdity, outrageous thing",
-      "quote_de": "[Z. 83] Also es ist ein Unding, wenn Aussteiger berichten, zum Beispiel bei uns, dass die jahrelang auf Strafverfahren gewartet haben."
+      "quote_de": "[Z. 83] Also es ist ein Unding, wenn Aussteiger berichten, zum Beispiel bei uns, dass die jahrelang auf Strafverfahren gewartet haben.",
+      "ipa": "ˈʊnˌdɪŋ",
+      "audio_url": "https://www.dwds.de/audio/013/das_Unding.mp3",
+      "audio_source": "dwds",
+      "context_sec": 252,
+      "context_time": "04:12"
     },
     {
       "word": "Deradikalisierung",
@@ -408,7 +441,11 @@
       "meaning_de": "Umkehrung des Prozesses, durch den eine Person zum (Radikalen und/oder) Extremisten wurde",
       "meaning_zh": "去极端化；去激进化",
       "meaning_en": "deradicalization",
-      "quote_de": "[Z. 90] Die zweite Richtung ist, dass wir stärker betonen sollten den Gedanken der Deradikalisierung (…)."
+      "quote_de": "[Z. 90] Die zweite Richtung ist, dass wir stärker betonen sollten den Gedanken der Deradikalisierung (…).",
+      "audio_url": "audio/vocab/die_deradikalisierung_b1fa09.m4a",
+      "audio_source": "tts",
+      "context_sec": 273,
+      "context_time": "04:33"
     },
     {
       "word": "Gesinnungswandel",
@@ -418,7 +455,11 @@
       "meaning_de": "Wandel der (politischen) Einstellung",
       "meaning_zh": "思想观念的转变；（政治）立场的改变",
       "meaning_en": "change of mindset, change of political conviction",
-      "quote_de": "[Z. 93] Die zweite Richtung ist, dass wir stärker betonen sollten den Gedanken der Deradikalisierung (…), dass bei ihnen zumindest in den Teilen und bei auch prominenten Individuen, die dort agieren, dass dort ein Gesinnungswandel bewirkt werden kann."
+      "quote_de": "[Z. 93] Die zweite Richtung ist, dass wir stärker betonen sollten den Gedanken der Deradikalisierung (…), dass bei ihnen zumindest in den Teilen und bei auch prominenten Individuen, die dort agieren, dass dort ein Gesinnungswandel bewirkt werden kann.",
+      "audio_url": "https://www.dwds.de/audio/026/der_Gesinnungswandel.mp3",
+      "audio_source": "dwds",
+      "context_sec": 281,
+      "context_time": "04:41"
     },
     {
       "word": "einen (höheren) Rang einnehmen",
@@ -431,7 +472,12 @@
       "quote_de": "[Z. 99] Also das muss breit, müsste breiter angelegt werden und gesellschaftsstrategisch einen höheren Rang einnehmen.",
       "example_de": "Klimaschutz sollte in der Wirtschaftspolitik einen deutlich höheren Rang einnehmen.",
       "example_zh": "气候保护应当在经济政策中占据明显更高的地位。",
-      "example_en": "Climate protection should occupy a significantly higher rank in economic policy."
+      "example_en": "Climate protection should occupy a significantly higher rank in economic policy.",
+      "ipa": "ˈaɪ̯nən",
+      "audio_url": "https://www.dwds.de/audio/001/einen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 299,
+      "context_time": "04:59"
     },
     {
       "word": "Abbau",
@@ -441,7 +487,11 @@
       "meaning_de": "hier: Herabsetzung, Senkung, Beseitigung",
       "meaning_zh": "消除；削减；瓦解",
       "meaning_en": "dismantling, reduction, elimination",
-      "quote_de": "[Z. 111] Bei dem zivilgesellschaftlichen Programm EXIT Deutschland steht demzufolge der Abbau der rechtsextremen Ideologie im Mittelpunkt."
+      "quote_de": "[Z. 111] Bei dem zivilgesellschaftlichen Programm EXIT Deutschland steht demzufolge der Abbau der rechtsextremen Ideologie im Mittelpunkt.",
+      "audio_url": "https://www.dwds.de/audio/002/der_Abbau.mp3",
+      "audio_source": "dwds",
+      "context_sec": 335,
+      "context_time": "05:35"
     },
     {
       "word": "flott",
@@ -451,7 +501,12 @@
       "meaning_de": "hier: schnell, zügig",
       "meaning_zh": "迅速的；麻利的；方便的",
       "meaning_en": "quick, brisk, snappy",
-      "quote_de": "[Z. 127] [D]a kann man ja nicht immer flott telefonieren, das klappt nicht so recht."
+      "quote_de": "[Z. 127] [D]a kann man ja nicht immer flott telefonieren, das klappt nicht so recht.",
+      "ipa": "flɔt",
+      "audio_url": "https://www.dwds.de/audio/037/flott.mp3",
+      "audio_source": "dwds",
+      "context_sec": 384,
+      "context_time": "06:24"
     },
     {
       "word": "Beweggrund",
@@ -461,7 +516,12 @@
       "meaning_de": "einen Menschen zu einer Handlung bewegender Grund; Motiv",
       "meaning_zh": "动机；动因",
       "meaning_en": "motive, motivation",
-      "quote_de": "[Z. 131] Also auch Briefe erreichen uns und dann kann die Sache eigentlich so losgehen, dass wir erst mal erörtern, in welcher Gruppe, in welcher Bewegung, in welchem Netzwerk sich die Person befindet und was eigentlich der Beweggrund des Ausstiegs ist."
+      "quote_de": "[Z. 131] Also auch Briefe erreichen uns und dann kann die Sache eigentlich so losgehen, dass wir erst mal erörtern, in welcher Gruppe, in welcher Bewegung, in welchem Netzwerk sich die Person befindet und was eigentlich der Beweggrund des Ausstiegs ist.",
+      "ipa": "bəˈveːkgʀʊnt",
+      "audio_url": "https://www.dwds.de/audio/020/der_Beweggrund.mp3",
+      "audio_source": "dwds",
+      "context_sec": 396,
+      "context_time": "06:36"
     },
     {
       "word": "Ausstieg",
@@ -471,7 +531,11 @@
       "meaning_de": "hier: Abkehr, Abwendung von etwas (z. B. einer Szene oder Ideologie)",
       "meaning_zh": "退出；脱离（某圈子或组织）",
       "meaning_en": "exit, departure, leaving (a scene or movement)",
-      "quote_de": "[Z. 131] Also auch Briefe erreichen uns und dann kann die Sache eigentlich so losgehen, dass wir erst mal erörtern, in welcher Gruppe, in welcher Bewegung, in welchem Netzwerk sich die Person befindet und was eigentlich der Beweggrund des Ausstiegs ist."
+      "quote_de": "[Z. 131] Also auch Briefe erreichen uns und dann kann die Sache eigentlich so losgehen, dass wir erst mal erörtern, in welcher Gruppe, in welcher Bewegung, in welchem Netzwerk sich die Person befindet und was eigentlich der Beweggrund des Ausstiegs ist.",
+      "audio_url": "https://www.dwds.de/audio/004/der_Ausstieg.mp3",
+      "audio_source": "dwds",
+      "context_sec": 396,
+      "context_time": "06:36"
     },
     {
       "word": "etw. erlegen sein",
@@ -484,7 +548,11 @@
       "quote_de": "[Z. 149] Man muss wissen, warum jemand da weggehen will, und vor allen Dingen, in welcher Struktur man sich aufgehalten hat und warum man ursprünglich dem Angebot erlegen ist.",
       "example_de": "Viele Jugendliche sind damals dem falschen Versprechen von Zugehörigkeit erlegen.",
       "example_zh": "当时许多青少年抵挡不住那种虚假归属感的诱惑。",
-      "example_en": "Back then, many young people succumbed to the false promise of belonging."
+      "example_en": "Back then, many young people succumbed to the false promise of belonging.",
+      "audio_url": "audio/vocab/etwas_erlegen_sein_ee1485.m4a",
+      "audio_source": "tts",
+      "context_sec": 457,
+      "context_time": "07:37"
     },
     {
       "word": "ausleuchten",
@@ -497,7 +565,12 @@
       "quote_de": "[Z. 162] Dann muss man – also wenn man das ganze Gefahrenthema ausgeleuchtet hat – auch ausleuchten, wie sieht es denn mit den sozialen Bindungen aus?",
       "example_de": "Die Studie leuchtet die Ursachen von Altersarmut genau aus.",
       "example_zh": "这项研究深入剖析了老年贫困的成因。",
-      "example_en": "The study thoroughly examines the causes of old-age poverty."
+      "example_en": "The study thoroughly examines the causes of old-age poverty.",
+      "ipa": "ˈaʊ̯sˌlɔɪ̯çtn̩",
+      "audio_url": "https://www.dwds.de/audio/026/ausleuchten.mp3",
+      "audio_source": "dwds",
+      "context_sec": 502,
+      "context_time": "08:22"
     },
     {
       "word": "sich ausklinken",
@@ -510,7 +583,12 @@
       "quote_de": "[Z. 164] Also manche haben sich ja über Jahre aus dem normalen Leben ausgeklinkt (…).",
       "example_de": "Nach der langen Diskussion hat er sich einfach aus dem Gespräch ausgeklinkt.",
       "example_zh": "长时间的讨论过后，他干脆退出了这场谈话。",
-      "example_en": "After the long discussion, he simply opted out of the conversation."
+      "example_en": "After the long discussion, he simply opted out of the conversation.",
+      "ipa": "ˈaʊ̯sˌklɪŋkn̩",
+      "audio_url": "https://www.dwds.de/audio/035/ausklinken.mp3",
+      "audio_source": "dwds",
+      "context_sec": 509,
+      "context_time": "08:29"
     },
     {
       "word": "lauern",
@@ -523,7 +601,12 @@
       "quote_de": "[Z. 185] Also da können tausend kleine Probleme und große Probleme lauern.",
       "example_de": "Hinter dem günstigen Vertragsangebot lauern oft versteckte Kosten.",
       "example_zh": "这份看似划算的合同报价背后往往暗藏隐性费用。",
-      "example_en": "Hidden costs often lurk behind the cheap contract offer."
+      "example_en": "Hidden costs often lurk behind the cheap contract offer.",
+      "ipa": "ˈlaʊ̯ɐn",
+      "audio_url": "https://www.dwds.de/audio/009/lauern.mp3",
+      "audio_source": "dwds",
+      "context_sec": 575,
+      "context_time": "09:35"
     },
     {
       "word": "etw. selbst in die Hand nehmen",
@@ -536,7 +619,11 @@
       "quote_de": "[Z. 191] Sie müssen ihr Leben dann selbst in die Hand nehmen.",
       "example_de": "Anstatt auf Hilfe zu warten, nahm sie ihre berufliche Zukunft selbst in die Hand.",
       "example_zh": "她没有坐等帮助，而是亲手掌握了自己的职业未来。",
-      "example_en": "Instead of waiting for help, she took her professional future into her own hands."
+      "example_en": "Instead of waiting for help, she took her professional future into her own hands.",
+      "audio_url": "audio/vocab/etwas_selbst_in_die_hand_nehmen_c361bc.m4a",
+      "audio_source": "tts",
+      "context_sec": 591,
+      "context_time": "09:51"
     },
     {
       "word": "jemanden im Stich lassen",
@@ -549,7 +636,11 @@
       "quote_de": "[Z. 179] Also man darf auf jeden Fall die Auszubildenden nicht im Stich lassen.",
       "example_de": "Gute Freunde lassen einander in schwierigen Zeiten nicht im Stich.",
       "example_zh": "好朋友在困难时期绝不会抛下彼此不管。",
-      "example_en": "Good friends do not leave each other in the lurch in difficult times."
+      "example_en": "Good friends do not leave each other in the lurch in difficult times.",
+      "audio_url": "audio/vocab/jemanden_im_stich_lassen_02da57.m4a",
+      "audio_source": "tts",
+      "context_sec": 558,
+      "context_time": "09:18"
     },
     {
       "word": "Rückfallquote",
@@ -559,7 +650,11 @@
       "meaning_de": "bezeichnet im Bereich der Medizin, der Suchtbehandlung und des Strafrechts den Anteil der Rückfälle im Verhältnis zur Gesamtzahl der betroffenen Personen; sie wird in Prozent angegeben",
       "meaning_zh": "复发率；重犯率；重新堕入旧习的比例",
       "meaning_en": "relapse rate, recidivism rate",
-      "quote_de": "[Z. 196] Die Rückfallquote ist bei EXIT Deutschland sehr gering. Bisher seien nur 17 von fast 900 begleiteten Personen wieder ins rechtsextreme Milieu zurückgekehrt."
+      "quote_de": "[Z. 196] Die Rückfallquote ist bei EXIT Deutschland sehr gering. Bisher seien nur 17 von fast 900 begleiteten Personen wieder ins rechtsextreme Milieu zurückgekehrt.",
+      "audio_url": "audio/vocab/die_rueckfallquote_36c199.m4a",
+      "audio_source": "tts",
+      "context_sec": 605,
+      "context_time": "10:05"
     },
     {
       "word": "an der Oberfläche kratzen",
@@ -572,7 +667,11 @@
       "quote_de": "[Z. 230] Für Dr. Bernd Wagner kratzt das aber nur an der Oberfläche.",
       "example_de": "Diese kurze Reform kratzt bei den strukturellen Problemen leider nur an der Oberfläche.",
       "example_zh": "这项简短的改革对于结构性问题而言，遗憾的是只触及了皮毛。",
-      "example_en": "Unfortunately, this brief reform only scratches the surface of the structural problems."
+      "example_en": "Unfortunately, this brief reform only scratches the surface of the structural problems.",
+      "audio_url": "audio/vocab/an_der_oberflaeche_kratzen_ca38a6.m4a",
+      "audio_source": "tts",
+      "context_sec": 700,
+      "context_time": "11:40"
     },
     {
       "word": "etw. durchforsten",
@@ -585,7 +684,12 @@
       "quote_de": "[Z. 250] Sondern das nochmal durchzuforsten, strategisch zu ordnen und dann die Leistungsträger dabei, die sich dann herausstellen.",
       "example_de": "Die neue Leitung will alle bestehenden Förderprogramme kritisch durchforsten.",
       "example_zh": "新管理层计划对所有现有的资助项目进行彻底梳理。",
-      "example_en": "The new leadership wants to critically comb through all existing funding programs."
+      "example_en": "The new leadership wants to critically comb through all existing funding programs.",
+      "ipa": "ˈdʊʁçfɔʁstn̩",
+      "audio_url": "https://www.dwds.de/audio/156/durchforsten_1.mp3",
+      "audio_source": "dwds",
+      "context_sec": 755,
+      "context_time": "12:35"
     },
     {
       "word": "etw. bündeln",
@@ -598,7 +702,12 @@
       "quote_de": "[Z. 256] Das muss man dann bündeln und qualifizieren.",
       "example_de": "Um stärker aufzutreten, müssen die Initiativen ihre Kräfte bündeln.",
       "example_zh": "为了更有影响力，这些倡议组织必须整合各自的力量。",
-      "example_en": "In order to have a stronger presence, the initiatives must pool their strengths."
+      "example_en": "In order to have a stronger presence, the initiatives must pool their strengths.",
+      "ipa": "ˈbʏndl̩n",
+      "audio_url": "https://www.dwds.de/audio/007/buendeln.mp3",
+      "audio_source": "dwds",
+      "context_sec": 772,
+      "context_time": "12:52"
     }
   ],
   "exercises": {

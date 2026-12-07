@@ -341,7 +341,12 @@
       "meaning_de": "ein planmäßig bewirtschafteter Wald",
       "meaning_zh": "林地，人工经营的森林",
       "meaning_en": "managed forest, woodland",
-      "quote_de": "… denn im Kampf gegen den Klimawandel müssen wir uns auch um den deutschen Forst Gedanken machen."
+      "quote_de": "… denn im Kampf gegen den Klimawandel müssen wir uns auch um den deutschen Forst Gedanken machen.",
+      "ipa": "fɔʁst",
+      "audio_url": "https://www.dwds.de/audio/008/der_Forst.mp3",
+      "audio_source": "dwds",
+      "context_sec": 22,
+      "context_time": "00:22"
     },
     {
       "word": "Bestand",
@@ -351,7 +356,11 @@
       "meaning_de": "die vorhandene Menge an etwas (hier: der vorhandene Wald)",
       "meaning_zh": "存量，现有资源（此处指现有林木）",
       "meaning_en": "stock, existing supply (here: existing forest)",
-      "quote_de": "Zum einen geht es darum, den jetzigen Bestand zu schützen …"
+      "quote_de": "Zum einen geht es darum, den jetzigen Bestand zu schützen …",
+      "audio_url": "https://www.dwds.de/audio/004/der_Bestand.mp3",
+      "audio_source": "dwds",
+      "context_sec": 22,
+      "context_time": "00:22"
     },
     {
       "word": "binden",
@@ -364,7 +373,12 @@
       "quote_de": "… und zum anderen ist die Neubepflanzung einer Fläche mit Bäumen eine der effizientesten Methoden, um CO2 zu binden.",
       "example_de": "Gesunde Wälder und Moore können riesige Mengen Kohlenstoff langfristig binden.",
       "example_zh": "健康的森林和泥炭地能够长期固定大量的碳。",
-      "example_en": "Healthy forests and peatlands can sequester huge amounts of carbon over the long term."
+      "example_en": "Healthy forests and peatlands can sequester huge amounts of carbon over the long term.",
+      "ipa": "ˈbɪndn̩",
+      "audio_url": "https://www.dwds.de/audio/005/binden.mp3",
+      "audio_source": "dwds",
+      "context_sec": 22,
+      "context_time": "00:22"
     },
     {
       "word": "sich etwas vor Augen führen",
@@ -377,7 +391,11 @@
       "quote_de": "… sollten wir erstmal uns ein bisschen vor Augen führen, wie Projekte Ihres Vereins denn aussehen können.",
       "example_de": "Man muss sich vor Augen führen, welche Folgen der Klimawandel für zukünftige Generationen hat.",
       "example_zh": "我们必须清楚地意识到气候变化对子孙后代会带来怎样的后果。",
-      "example_en": "One has to picture clearly what consequences climate change will have for future generations."
+      "example_en": "One has to picture clearly what consequences climate change will have for future generations.",
+      "audio_url": "audio/vocab/sich_etwas_vor_augen_fuehren_e3b9ab.m4a",
+      "audio_source": "tts",
+      "context_sec": 67,
+      "context_time": "01:07"
     },
     {
       "word": "Aufforstung",
@@ -387,7 +405,11 @@
       "meaning_de": "das planmäßige Anpflanzen von Bäumen, um neuen Wald entstehen zu lassen",
       "meaning_zh": "植树造林，重新造林",
       "meaning_en": "reforestation, afforestation",
-      "quote_de": "Mini Forests aber auch nur, weil die Grundstücke relativ klein waren oder wir noch keine Genehmigung für großflächige Aufforstung haben."
+      "quote_de": "Mini Forests aber auch nur, weil die Grundstücke relativ klein waren oder wir noch keine Genehmigung für großflächige Aufforstung haben.",
+      "audio_url": "https://www.dwds.de/audio/021/die_Aufforstung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 98,
+      "context_time": "01:38"
     },
     {
       "word": "Setzling",
@@ -397,7 +419,11 @@
       "meaning_de": "eine junge Pflanze oder ein junger Baum, der zum Einpflanzen bestimmt ist",
       "meaning_zh": "树苗，幼苗",
       "meaning_en": "sapling, seedling",
-      "quote_de": "… die mit uns zusammen viele kleine Löcher in die Erde buddeln, kleine Setzlinge einpflanzen …"
+      "quote_de": "… die mit uns zusammen viele kleine Löcher in die Erde buddeln, kleine Setzlinge einpflanzen …",
+      "audio_url": "https://www.dwds.de/audio/054/der_Setzling.mp3",
+      "audio_source": "dwds",
+      "context_sec": 98,
+      "context_time": "01:38"
     },
     {
       "word": "ausdehnen",
@@ -410,7 +436,12 @@
       "quote_de": "Das muss man sogar noch ein bisschen ausdehnen: Was muss in Deutschland anders gemacht werden?",
       "example_de": "Die Organisation möchte ihr Projekt im nächsten Jahr auf ganz Europa ausdehnen.",
       "example_zh": "该组织希望明年将项目扩展到全欧洲。",
-      "example_en": "The organization wants to expand its project to all of Europe next year."
+      "example_en": "The organization wants to expand its project to all of Europe next year.",
+      "ipa": "ˈaʊ̯sˌdeːnən",
+      "audio_url": "https://www.dwds.de/audio/009/ausdehnen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 223,
+      "context_time": "03:43"
     },
     {
       "word": "entziehen",
@@ -423,7 +454,12 @@
       "quote_de": "… sonst entziehen wir uns hier relativ kurzfristig die Lebensgrundlage.",
       "example_de": "Durch die Verschmutzung der Flüsse entziehen wir vielen Tierarten ihren Lebensraum.",
       "example_zh": "污染河流会剥夺许多动物物种的栖息地。",
-      "example_en": "By polluting rivers, we deprive many animal species of their habitat."
+      "example_en": "By polluting rivers, we deprive many animal species of their habitat.",
+      "ipa": "ɛntˈt͡siːən",
+      "audio_url": "https://www.dwds.de/audio/004/entziehen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 223,
+      "context_time": "03:43"
     },
     {
       "word": "Lebensgrundlage",
@@ -433,7 +469,12 @@
       "meaning_de": "die wesentlichen Voraussetzungen, die für das Leben und Überleben nötig sind",
       "meaning_zh": "生存基础，生计根基",
       "meaning_en": "basis of life, livelihood",
-      "quote_de": "… sonst entziehen wir uns hier relativ kurzfristig die Lebensgrundlage."
+      "quote_de": "… sonst entziehen wir uns hier relativ kurzfristig die Lebensgrundlage.",
+      "ipa": "ˈleːbn̩sˌgʀʊntlaːgə",
+      "audio_url": "audio/vocab/die_lebensgrundlage_00f240.m4a",
+      "audio_source": "tts",
+      "context_sec": 223,
+      "context_time": "03:43"
     },
     {
       "word": "noch und nöcher",
@@ -446,7 +487,11 @@
       "quote_de": "… und es gibt auch kleine Aufforstungsvereine noch und nöcher …",
       "example_de": "Auf dem Flohmarkt gab es alte Bücher und Schallplatten noch und nöcher.",
       "example_zh": "跳蚤市场上的旧书和黑胶唱片多得数不清。",
-      "example_en": "At the flea market, there were old books and vinyl records galore."
+      "example_en": "At the flea market, there were old books and vinyl records galore.",
+      "audio_url": "audio/vocab/noch_und_noecher_388823.m4a",
+      "audio_source": "tts",
+      "context_sec": 40,
+      "context_time": "00:40"
     },
     {
       "word": "sich etwas vormachen",
@@ -459,7 +504,11 @@
       "quote_de": "Damit werden wir den Klimawandel nicht stoppen können. Da müssen wir uns nichts vormachen.",
       "example_de": "Wir dürfen uns nichts vormachen: Die Energiewende erfordert große Anstrengungen.",
       "example_zh": "我们不能自欺欺人：能源转型需要付出巨大努力。",
-      "example_en": "We mustn't kid ourselves: the energy transition requires major efforts."
+      "example_en": "We mustn't kid ourselves: the energy transition requires major efforts.",
+      "audio_url": "audio/vocab/sich_etwas_vormachen_8a2926.m4a",
+      "audio_source": "tts",
+      "context_sec": 350,
+      "context_time": "05:50"
     },
     {
       "word": "Monokulturplantage",
@@ -469,7 +518,11 @@
       "meaning_de": "eine große Anbaufläche, auf der nur eine einzige Pflanzen- oder Baumart angebaut wird",
       "meaning_zh": "单一作物/单一树种种植园",
       "meaning_en": "monoculture plantation",
-      "quote_de": "Das sind Plantagen. Das sind ganz häufig Monokulturplantagen."
+      "quote_de": "Das sind Plantagen. Das sind ganz häufig Monokulturplantagen.",
+      "audio_url": "audio/vocab/die_monokulturplantage_461655.m4a",
+      "audio_source": "tts",
+      "context_sec": 423,
+      "context_time": "07:03"
     },
     {
       "word": "Urwald",
@@ -479,7 +532,12 @@
       "meaning_de": "ein ursprünglicher, vom Menschen unberührter, dicht gewachsener Wald",
       "meaning_zh": "原始森林",
       "meaning_en": "primeval forest, virgin forest",
-      "quote_de": "Richtige Urwälder gibt es nur ganz wenige."
+      "quote_de": "Richtige Urwälder gibt es nur ganz wenige.",
+      "ipa": "ˈuːɐ̯ˌvalt",
+      "audio_url": "https://www.dwds.de/audio/009/der_Urwald.mp3",
+      "audio_source": "dwds",
+      "context_sec": 423,
+      "context_time": "07:03"
     },
     {
       "word": "Unterholz",
@@ -489,7 +547,12 @@
       "meaning_de": "niedrige Büsche, Sträucher und junge Bäume, die unter den hohen Bäumen im Wald wachsen",
       "meaning_zh": "林下灌木丛，林下植被",
       "meaning_en": "undergrowth, underbrush",
-      "quote_de": "Da kommen Sie durchs Unterholz nicht durch, da bleiben Sie nach drei Metern drin stecken und kommen nicht weiter."
+      "quote_de": "Da kommen Sie durchs Unterholz nicht durch, da bleiben Sie nach drei Metern drin stecken und kommen nicht weiter.",
+      "ipa": "ˈʊntɐˌhɔlt͡s",
+      "audio_url": "https://www.dwds.de/audio/015/das_Unterholz.mp3",
+      "audio_source": "dwds",
+      "context_sec": 423,
+      "context_time": "07:03"
     },
     {
       "word": "das hässliche Entlein",
@@ -499,7 +562,11 @@
       "meaning_de": "eine vernachlässigte, unscheinbare Person, Sache oder Fläche (nach dem Märchen von H. C. Andersen)",
       "meaning_zh": "丑小鸭（比喻遭冷落、不起眼但具潜力的人、物或地块）",
       "meaning_en": "the ugly duckling",
-      "quote_de": "Es gibt immer so - ich nenn die immer gerne hässliche Entlein - so eine kleine Ecke, wo sich nur der Müll ansammelt …"
+      "quote_de": "Es gibt immer so - ich nenn die immer gerne hässliche Entlein - so eine kleine Ecke, wo sich nur der Müll ansammelt …",
+      "audio_url": "audio/vocab/das_haessliche_entlein_2e9c73.m4a",
+      "audio_source": "tts",
+      "context_sec": 534,
+      "context_time": "08:54"
     },
     {
       "word": "wachsen und gedeihen",
@@ -512,7 +579,11 @@
       "quote_de": "… den kleinsten Miyawakiwald Deutschlands gepflanzt, der wächst und gedeiht jetzt auch wunderbar.",
       "example_de": "Dank des warmen Regens wachsen und gedeihen die Pflanzen im Garten prächtig.",
       "example_zh": "多亏了温暖的雨水，花园里的植物长得郁郁葱葱。",
-      "example_en": "Thanks to the warm rain, the plants in the garden are growing and thriving splendidly."
+      "example_en": "Thanks to the warm rain, the plants in the garden are growing and thriving splendidly.",
+      "audio_url": "audio/vocab/wachsen_und_gedeihen_80a160.m4a",
+      "audio_source": "tts",
+      "context_sec": 152,
+      "context_time": "02:32"
     },
     {
       "word": "offene Türen einrennen",
@@ -525,7 +596,11 @@
       "quote_de": "Und da rennen wir zurzeit wirklich offene Türen ein.",
       "example_de": "Mit der Idee für mehr Fahrradwege hat sie im Stadtrat offene Türen eingerannt.",
       "example_zh": "她提出增设自行车道的建议，在市议会立刻得到了热烈响应。",
-      "example_en": "With her idea for more bike lanes, she pushed on an open door in the city council."
+      "example_en": "With her idea for more bike lanes, she pushed on an open door in the city council.",
+      "audio_url": "audio/vocab/offene_tueren_einrennen_f254ac.m4a",
+      "audio_source": "tts",
+      "context_sec": 582,
+      "context_time": "09:42"
     },
     {
       "word": "Rahmenbedingungen",
@@ -535,7 +610,11 @@
       "meaning_de": "die allgemeinen rechtlichen, wirtschaftlichen oder politischen Voraussetzungen für etwas",
       "meaning_zh": "框架条件，基本前提环境",
       "meaning_en": "framework conditions, general conditions",
-      "quote_de": "… das andere sind die rechtlichen Rahmenbedingungen, die man in Deutschland hat, um irgendwas aufzuforsten."
+      "quote_de": "… das andere sind die rechtlichen Rahmenbedingungen, die man in Deutschland hat, um irgendwas aufzuforsten.",
+      "audio_url": "https://www.dwds.de/audio/120/die_Rahmenbedingung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 661,
+      "context_time": "11:01"
     },
     {
       "word": "zwischen den Stühlen sitzen / sein",
@@ -548,7 +627,11 @@
       "quote_de": "Das heißt, wir sind immer so ein bisschen zwischen den Stühlen und die Genehmigungsbehörden wissen mit uns manchmal auch nicht so genau, was anzufangen.",
       "example_de": "Weil keine Abteilung sich zuständig fühlte, saß das Projekt monatelang zwischen den Stühlen.",
       "example_zh": "因为没有部门觉得自己该负责，这个项目好几个月都处于两不管的夹缝中。",
-      "example_en": "Because no department felt responsible, the project fell between two stools for months."
+      "example_en": "Because no department felt responsible, the project fell between two stools for months.",
+      "audio_url": "audio/vocab/zwischen_den_stuehlen_sitzen_sein_b7a8c6.m4a",
+      "audio_source": "tts",
+      "context_sec": 98,
+      "context_time": "01:38"
     },
     {
       "word": "flächendeckend",
@@ -558,7 +641,12 @@
       "meaning_de": "das gesamte Gebiet oder Land umfassend, überall verbreitet",
       "meaning_zh": "全面覆盖的，遍及各地的",
       "meaning_en": "nationwide, comprehensive, across the board",
-      "quote_de": "Das ist das große Ziel unseres Vereins, dass wir so etwas flächendeckend in Deutschland und Europa begründen."
+      "quote_de": "Das ist das große Ziel unseres Vereins, dass wir so etwas flächendeckend in Deutschland und Europa begründen.",
+      "ipa": "ˈflɛçn̩ˌdɛkn̩t",
+      "audio_url": "https://www.dwds.de/audio/139/flaechendeckend.mp3",
+      "audio_source": "dwds",
+      "context_sec": 708,
+      "context_time": "11:48"
     },
     {
       "word": "anpacken",
@@ -571,7 +659,10 @@
       "quote_de": "Aber für Boris Kohnke ist auch mit seiner Lieblingsredewendung klar, dass es ihm lieber ist, anzupacken als abzuwarten …",
       "example_de": "Statt nur zu klagen, sollten wir alle gemeinsam anpacken und den Park sauber halten.",
       "example_zh": "与其一味抱怨，我们不如大家一起动手，保持公园整洁。",
-      "example_en": "Instead of just complaining, we should all pitch in together and keep the park clean."
+      "example_en": "Instead of just complaining, we should all pitch in together and keep the park clean.",
+      "ipa": "ˈanˌpakn̩",
+      "audio_url": "https://www.dwds.de/audio/012/anpacken.mp3",
+      "audio_source": "dwds"
     }
   ],
   "exercises": {

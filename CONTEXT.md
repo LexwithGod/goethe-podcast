@@ -43,7 +43,7 @@ Each episode file in `data/ep_XX.json` must follow this schema:
   - Text block: `{ type: "jingle"|"host"|"guest"|"question"|"vocab"|"footnote", speaker?, term?, lines, de, zh, en }`
   - Timestamp divider: `{ type: "timestamp", lines, time: "MM:SS" }`
 - `vocabulary[]`:
-  - `{ word, pos, article, plural, meaning_de, meaning_zh, meaning_en, quote_de, example_de, example_zh, example_en }`
+  - `{ word, pos, article, plural, meaning_de, meaning_zh, meaning_en, quote_de, example_de, example_zh, example_en, ipa?, audio_url, audio_source ("dwds"|"tts"), context_sec?, context_time? }`
 - `exercises`:
   - `{ source_note, sections: [{ title_de, title_zh, type: "mcq"|"cloze"|"matching"|"open", word_bank?, items: [...] }] }`
 
@@ -56,6 +56,8 @@ Each episode file in `data/ep_XX.json` must follow this schema:
 
 ## 5. Changelog
 
+- **2026-12-08**:
+  - Added full vocabulary pronunciation support across all 15 episodes (357/357 entries): 220 DWDS studio German dictionary MP3s, 137 local `audio/vocab/*.m4a` German AAC recordings (2.0 MB total), 177 IPA transcriptions, 329 podcast original-context audio jump buttons (`🎙 听原文`), and per-example-sentence `🔊` playback via `enrich_pronunciation.py` + `build.py`.
 - **2026-12-07**:
   - Initialized full Season 2 archive (Episodes 1–15) with trilingual transcripts, sticky audio player + clickable timestamps, sentence-level selection alignment, 357 vocabulary cards, and 254 exercises.
   - Configured GitHub SSH authentication (`LexwithGod`) and initialized this Git repository with `AGENTS.md` and `CONTEXT.md` for zero-cost cross-device onboarding.

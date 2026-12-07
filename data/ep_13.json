@@ -344,7 +344,10 @@
       "quote_de": "Frau Tesfaiesus flüchtete, als sie 10 Jahre alt war, mit ihrer Familie aus Eritrea nach Deutschland.",
       "example_de": "Viele Menschen mussten wegen des Krieges aus ihrer Heimat flüchten.",
       "example_zh": "许多人因为战争不得不逃离自己的家乡。",
-      "example_en": "Many people had to flee their homeland because of the war."
+      "example_en": "Many people had to flee their homeland because of the war.",
+      "ipa": "ˈflʏçtn̩",
+      "audio_url": "https://www.dwds.de/audio/006/fluechten.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Asylrecht",
@@ -354,7 +357,12 @@
       "meaning_de": "das Recht aus politischen, religiösen oder anderen Gründen Verfolgter auf Aufnahme und Schutz",
       "meaning_zh": "庇护权；庇护法",
       "meaning_en": "right of asylum; asylum law",
-      "quote_de": "Sie studierte Jura, wurde Rechtsanwältin für Asylrecht und entschloss sich, etwas in Deutschland verändern zu wollen."
+      "quote_de": "Sie studierte Jura, wurde Rechtsanwältin für Asylrecht und entschloss sich, etwas in Deutschland verändern zu wollen.",
+      "ipa": "aˈzyːlʀɛçt",
+      "audio_url": "https://www.dwds.de/audio/007/das_Asylrecht.mp3",
+      "audio_source": "dwds",
+      "context_sec": 17,
+      "context_time": "00:17"
     },
     {
       "word": "Bundestagswahl",
@@ -364,7 +372,12 @@
       "meaning_de": "Wahl zum deutschen Bundestag (Parlament der Bundesrepublik Deutschland)",
       "meaning_zh": "德国联邦议院选举",
       "meaning_en": "German federal parliamentary election (Bundestag election)",
-      "quote_de": "2009 trat sie in die Partei Bündnis 90 die Grünen ein, […] und stellte sich 2021 für die Grünen zur Bundestagswahl auf."
+      "quote_de": "2009 trat sie in die Partei Bündnis 90 die Grünen ein, […] und stellte sich 2021 für die Grünen zur Bundestagswahl auf.",
+      "ipa": "ˈbʊndəstaːksˌvaːl",
+      "audio_url": "https://www.dwds.de/audio/112/die_Bundestagswahl.mp3",
+      "audio_source": "dwds",
+      "context_sec": 17,
+      "context_time": "00:17"
     },
     {
       "word": "Handlungsbedarf",
@@ -374,7 +387,11 @@
       "meaning_de": "Notwendigkeit, zu handeln",
       "meaning_zh": "采取行动的必要性；亟需解决的问题",
       "meaning_en": "need for action",
-      "quote_de": "Wir sprechen mit ihr darüber, wo für sie in Deutschland Handlungsbedarf besteht."
+      "quote_de": "Wir sprechen mit ihr darüber, wo für sie in Deutschland Handlungsbedarf besteht.",
+      "audio_url": "https://www.dwds.de/audio/119/der_Handlungsbedarf.mp3",
+      "audio_source": "dwds",
+      "context_sec": 17,
+      "context_time": "00:17"
     },
     {
       "word": "mit etwas rechnen",
@@ -387,7 +404,11 @@
       "quote_de": "Vielleicht rechnen Sie damit schon.",
       "example_de": "Wir müssen damit rechnen, dass der Zug wegen des Sturms Verspätung hat.",
       "example_zh": "我们必须做好心理准备，火车可能会因为暴风雨而晚点。",
-      "example_en": "We have to expect that the train will be delayed because of the storm."
+      "example_en": "We have to expect that the train will be delayed because of the storm.",
+      "audio_url": "audio/vocab/mit_etwas_rechnen_46108e.m4a",
+      "audio_source": "tts",
+      "context_sec": 55,
+      "context_time": "00:55"
     },
     {
       "word": "kognitiv",
@@ -397,7 +418,12 @@
       "meaning_de": "das Denken, Wahrnehmen betreffend",
       "meaning_zh": "认知的；理性认识层面的",
       "meaning_en": "cognitive; relating to thinking and perception",
-      "quote_de": "Kognitiv kann ich sagen, für uns als Schwarze Community ist das schon was Großes, dass diese Tür geöffnet wurde."
+      "quote_de": "Kognitiv kann ich sagen, für uns als Schwarze Community ist das schon was Großes, dass diese Tür geöffnet wurde.",
+      "ipa": "ˈkɔgnitiːf",
+      "audio_url": "https://www.dwds.de/audio/140/kognitiv_1.mp3",
+      "audio_source": "dwds",
+      "context_sec": 85,
+      "context_time": "01:25"
     },
     {
       "word": "Berichterstattung",
@@ -407,7 +433,12 @@
       "meaning_de": "hier: die Berichte in den Medien",
       "meaning_zh": "媒体报道；新闻报道",
       "meaning_en": "media coverage; reporting",
-      "quote_de": "Und natürlich auch aus den vielen Glückwünschen und Berichterstattungen und den vielen Anrufen, die selbst bei meinen Eltern aufgelaufen sind […]."
+      "quote_de": "Und natürlich auch aus den vielen Glückwünschen und Berichterstattungen und den vielen Anrufen, die selbst bei meinen Eltern aufgelaufen sind […].",
+      "ipa": "bəˈʀɪçtʔɛɐ̯ˌʃtatʊŋ",
+      "audio_url": "https://www.dwds.de/audio/004/die_Berichterstattung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 85,
+      "context_time": "01:25"
     },
     {
       "word": "gespalten sein",
@@ -420,7 +451,11 @@
       "quote_de": "Und deshalb finde ich diese Gespräche auch so wichtig, weil dadurch sich ja auch zeigt, wie gespalten wir als Gesellschaft sind.",
       "example_de": "In dieser politischen Frage ist die Bevölkerung tief gespalten.",
       "example_zh": "在这个政治问题上，民众意见严重分裂。",
-      "example_en": "On this political issue, the population is deeply divided."
+      "example_en": "On this political issue, the population is deeply divided.",
+      "audio_url": "audio/vocab/gespalten_sein_c42c59.m4a",
+      "audio_source": "tts",
+      "context_sec": 148,
+      "context_time": "02:28"
     },
     {
       "word": "POC-Community",
@@ -430,7 +465,11 @@
       "meaning_de": "kurz für: Person of Color-Community",
       "meaning_zh": "有色人种群体（Person of Color 社区）",
       "meaning_en": "POC (People of Color) community",
-      "quote_de": "Weil wenn ich die POC-Community frage, die wissen ganz genau, dass wir noch nie eine Schwarze Frau im Parlament hatten."
+      "quote_de": "Weil wenn ich die POC-Community frage, die wissen ganz genau, dass wir noch nie eine Schwarze Frau im Parlament hatten.",
+      "audio_url": "audio/vocab/die_poc_community_413c95.m4a",
+      "audio_source": "tts",
+      "context_sec": 85,
+      "context_time": "01:25"
     },
     {
       "word": "Werdegang",
@@ -440,7 +479,12 @@
       "meaning_de": "die berufliche Entwicklung, der Bildungsweg eines Menschen",
       "meaning_zh": "个人履历；成长与职业发展历程",
       "meaning_en": "career path; personal background and development",
-      "quote_de": "Meine zweite Frage bezieht sich so ein bisschen auf Ihren Werdegang."
+      "quote_de": "Meine zweite Frage bezieht sich so ein bisschen auf Ihren Werdegang.",
+      "ipa": "ˈveːɐ̯dəˌɡaŋ",
+      "audio_url": "https://www.dwds.de/audio/009/der_Werdegang.mp3",
+      "audio_source": "dwds",
+      "context_sec": 193,
+      "context_time": "03:13"
     },
     {
       "word": "prestigeträchtig",
@@ -450,7 +494,12 @@
       "meaning_de": "etwas, das Ansehen bringt",
       "meaning_zh": "有声望的；体面的；令人羡慕的",
       "meaning_en": "prestigious",
-      "quote_de": "Was erst mal sowieso für viele Menschen ein unglaublich interessanter, prestigeträchtiger Job ist."
+      "quote_de": "Was erst mal sowieso für viele Menschen ein unglaublich interessanter, prestigeträchtiger Job ist.",
+      "ipa": "pʀɛsˈtiːʃtʀɛçtɪç",
+      "audio_url": "https://www.dwds.de/audio/093/prestigetraechtig.mp3",
+      "audio_source": "dwds",
+      "context_sec": 193,
+      "context_time": "03:13"
     },
     {
       "word": "Kanzlei",
@@ -460,7 +509,11 @@
       "meaning_de": "Büro eines Rechtsanwalts oder einer Behörde",
       "meaning_zh": "律师事务所；公证处/官署办公处",
       "meaning_en": "law firm; legal practice; chancellery",
-      "quote_de": "Jetzt sind Sie sogar geflüchtet nach Deutschland mit zehn Jahren und haben trotzdem Jura studiert und hatten dann auch eine eigene Kanzlei und haben sich dann trotzdem entschieden: […]"
+      "quote_de": "Jetzt sind Sie sogar geflüchtet nach Deutschland mit zehn Jahren und haben trotzdem Jura studiert und hatten dann auch eine eigene Kanzlei und haben sich dann trotzdem entschieden: […]",
+      "audio_url": "https://www.dwds.de/audio/007/die_Kanzlei.mp3",
+      "audio_source": "dwds",
+      "context_sec": 193,
+      "context_time": "03:13"
     },
     {
       "word": "mit dem Rücken zur Wand stehen",
@@ -473,7 +526,11 @@
       "quote_de": "[…] als ich das entschieden habe …, hatte ich das Gefühl, ich stehe mit dem Rücken zur Wand.",
       "example_de": "Nach dem Verlust seines Hauptkunden stand das kleine Unternehmen mit dem Rücken zur Wand.",
       "example_zh": "失去主要客户后，这家小企业陷入了退无可退的境地。",
-      "example_en": "After losing its main client, the small company had its back against the wall."
+      "example_en": "After losing its main client, the small company had its back against the wall.",
+      "audio_url": "audio/vocab/mit_dem_ruecken_zur_wand_stehen_824ccb.m4a",
+      "audio_source": "tts",
+      "context_sec": 223,
+      "context_time": "03:43"
     },
     {
       "word": "die rote Linie überschreiten",
@@ -486,7 +543,11 @@
       "quote_de": "Jetzt reicht's aber, jetzt ist wirklich die rote Linie überschritten.",
       "example_de": "Mit diesen beleidigenden Aussagen hat der Politiker eindeutig die rote Linie überschritten.",
       "example_zh": "这位政客的侮辱性言论显然已经越过了红线。",
-      "example_en": "With these insulting statements, the politician clearly crossed the red line."
+      "example_en": "With these insulting statements, the politician clearly crossed the red line.",
+      "audio_url": "audio/vocab/die_rote_linie_ueberschreiten_5a954c.m4a",
+      "audio_source": "tts",
+      "context_sec": 287,
+      "context_time": "04:47"
     },
     {
       "word": "Anschlag",
@@ -496,7 +557,12 @@
       "meaning_de": "ein gewalttätiger Angriff auf jemanden oder etwas; ein Attentat",
       "meaning_zh": "袭击；暴力攻击；暗杀事件",
       "meaning_en": "violent attack; terrorist attack; assassination attempt",
-      "quote_de": "Diese Diskussion mit Sarrazin, dann die Anschläge, die es gab."
+      "quote_de": "Diese Diskussion mit Sarrazin, dann die Anschläge, die es gab.",
+      "ipa": "ˈanʃlaːk",
+      "audio_url": "https://www.dwds.de/audio/002/der_Anschlag.mp3",
+      "audio_source": "dwds",
+      "context_sec": 338,
+      "context_time": "05:38"
     },
     {
       "word": "ersticken",
@@ -509,7 +575,10 @@
       "quote_de": "Ich muss so handeln, sonst ersticke ich tatsächlich an dieser Frustration, an dieser Wut.",
       "example_de": "In dem kleinen, überfüllten Raum hatte man das Gefühl, vor Hitze zu ersticken.",
       "example_zh": "在这个狭小拥挤的房间里，热得让人感觉快要窒息了。",
-      "example_en": "In the small, overcrowded room, it felt as if you were suffocating from the heat."
+      "example_en": "In the small, overcrowded room, it felt as if you were suffocating from the heat.",
+      "ipa": "ɛɐ̯ˈʃtɪkn̩",
+      "audio_url": "https://www.dwds.de/audio/007/ersticken.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "rechtsextremistisch",
@@ -519,7 +588,12 @@
       "meaning_de": "extremistisch im Sinne einer politischen Richtung bzw. Ideologie der äußersten Rechten",
       "meaning_zh": "极右翼的；右翼极端主义的",
       "meaning_en": "right-wing extremist",
-      "quote_de": "Bei dem rechtsextremistischen Anschlag tötete der Attentäter neun Menschen mit Migrationshintergrund."
+      "quote_de": "Bei dem rechtsextremistischen Anschlag tötete der Attentäter neun Menschen mit Migrationshintergrund.",
+      "ipa": "ˈʀɛçʦʔɛkstʀeˌmɪstɪʃ",
+      "audio_url": "https://www.dwds.de/audio/120/rechtsextremistisch.mp3",
+      "audio_source": "dwds",
+      "context_sec": 338,
+      "context_time": "05:38"
     },
     {
       "word": "Migrationshintergrund",
@@ -529,7 +603,12 @@
       "meaning_de": "persönlicher oder familiärer Lebenshintergrund, ein Kind bzw. Enkelkind von Migranten zu sein",
       "meaning_zh": "移民背景",
       "meaning_en": "migration background",
-      "quote_de": "Bei dem rechtsextremistischen Anschlag tötete der Attentäter neun Menschen mit Migrationshintergrund."
+      "quote_de": "Bei dem rechtsextremistischen Anschlag tötete der Attentäter neun Menschen mit Migrationshintergrund.",
+      "ipa": "migʀaˈʦi̯oːnshɪntɐgʀʊnt",
+      "audio_url": "https://www.dwds.de/audio/119/der_Migrationshintergrund.mp3",
+      "audio_source": "dwds",
+      "context_sec": 338,
+      "context_time": "05:38"
     },
     {
       "word": "Diversität",
@@ -539,7 +618,12 @@
       "meaning_de": "Vielfalt",
       "meaning_zh": "多样性；多元性",
       "meaning_en": "diversity",
-      "quote_de": "Ja, ich wünsche mir natürlich, dass die Diversität in Deutschland sichtbar wird."
+      "quote_de": "Ja, ich wünsche mir natürlich, dass die Diversität in Deutschland sichtbar wird.",
+      "ipa": "divɛʁziˈtɛːt",
+      "audio_url": "https://www.dwds.de/audio/103/die_Diversitaet.mp3",
+      "audio_source": "dwds",
+      "context_sec": 373,
+      "context_time": "06:13"
     },
     {
       "word": "queer",
@@ -549,7 +633,12 @@
       "meaning_de": "ist ein Sammelbegriff für Menschen, die sich nicht einer bestimmten Geschlechteridentität zuordnen; von der gesellschaftlichen Geschlechternorm oder üblichen sexuellen Orientierung abweichend",
       "meaning_zh": "酷儿的（性少数及非传统性别认同群体的统称）",
       "meaning_en": "queer",
-      "quote_de": "Viele queere Menschen verheimlichen das bis heute."
+      "quote_de": "Viele queere Menschen verheimlichen das bis heute.",
+      "ipa": "kviːɐ̯",
+      "audio_url": "https://www.dwds.de/audio/125/queer_1.mp3",
+      "audio_source": "dwds",
+      "context_sec": 373,
+      "context_time": "06:13"
     },
     {
       "word": "diskriminieren",
@@ -562,7 +651,12 @@
       "quote_de": "Es soll verhindern, dass Menschen aus rassistischen Gründen, wegen ihrer Herkunft, des Geschlechts, der Religion oder Weltanschauung, einer Behinderung, des Alters oder der sexuellen Identität durch private Akteure wie Arbeitgeber oder Vermieter diskriminiert werden.",
       "example_de": "Niemand darf aufgrund seiner Herkunft oder seines Geschlechts am Arbeitsplatz diskriminiert werden.",
       "example_zh": "任何人都不得在职场上因出身或性别而受到歧视。",
-      "example_en": "No one may be discriminated against in the workplace because of their origin or gender."
+      "example_en": "No one may be discriminated against in the workplace because of their origin or gender.",
+      "ipa": "dɪskʁimiˈniːʁən",
+      "audio_url": "https://www.dwds.de/audio/017/diskriminieren.mp3",
+      "audio_source": "dwds",
+      "context_sec": 596,
+      "context_time": "09:56"
     },
     {
       "word": "die Kosten tragen",
@@ -575,7 +669,11 @@
       "quote_de": "Denn wenn ich klage, muss ich die Kosten tragen.",
       "example_de": "Die Krankenkasse trägt die Kosten für die notwendige Behandlung.",
       "example_zh": "医疗保险机构承担必要治疗的费用。",
-      "example_en": "The health insurance provider covers the costs of the necessary treatment."
+      "example_en": "The health insurance provider covers the costs of the necessary treatment.",
+      "audio_url": "audio/vocab/die_kosten_tragen_5ae6e8.m4a",
+      "audio_source": "tts",
+      "context_sec": 526,
+      "context_time": "08:46"
     },
     {
       "word": "Verband",
@@ -585,7 +683,12 @@
       "meaning_de": "ein Zusammenschluss von mehreren Vereinigungen, Vereinen oder Klubs",
       "meaning_zh": "协会；联合会；社团联盟",
       "meaning_en": "association; federation",
-      "quote_de": "Es braucht aber auch Verbände, die klagen können, dass nicht der einzelne Betroffene, […], auch noch diese politische Aufgabe übernimmt […]."
+      "quote_de": "Es braucht aber auch Verbände, die klagen können, dass nicht der einzelne Betroffene, […], auch noch diese politische Aufgabe übernimmt […].",
+      "ipa": "fɛɐ̯ˈbant",
+      "audio_url": "https://www.dwds.de/audio/002/der_Verband.mp3",
+      "audio_source": "dwds",
+      "context_sec": 596,
+      "context_time": "09:56"
     },
     {
       "word": "Randphänomen",
@@ -595,7 +698,11 @@
       "meaning_de": "ein Thema, das nicht von zentralem Interesse ist",
       "meaning_zh": "边缘现象；次要现象",
       "meaning_en": "marginal phenomenon; fringe issue",
-      "quote_de": "Also zum einen passiert das nicht, weil für viele Menschen, die in der Verantwortung sind, das Problem so nicht sichtbar und erkennbar ist, […], weil das in ihrem Umfeld nicht stattfindet und weil sie das, […], auch immer als Randphänomen erleben."
+      "quote_de": "Also zum einen passiert das nicht, weil für viele Menschen, die in der Verantwortung sind, das Problem so nicht sichtbar und erkennbar ist, […], weil das in ihrem Umfeld nicht stattfindet und weil sie das, […], auch immer als Randphänomen erleben.",
+      "audio_url": "https://www.dwds.de/audio/155/das_Randphaenomen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 669,
+      "context_time": "11:09"
     },
     {
       "word": "struktureller Rassismus",
@@ -605,7 +712,11 @@
       "meaning_de": "rassistische Strukturen und Prozesse in der Gesellschaft, die z.B. People of Color benachteiligen und ausgrenzen",
       "meaning_zh": "结构性种族主义",
       "meaning_en": "structural racism",
-      "quote_de": "Es sind strukturelle Probleme, an denen Frau Tesfaiesus etwas ändern möchte: struktureller Rassismus, strukturelle Benachteiligung von queeren Menschen und Menschen mit Behinderungen."
+      "quote_de": "Es sind strukturelle Probleme, an denen Frau Tesfaiesus etwas ändern möchte: struktureller Rassismus, strukturelle Benachteiligung von queeren Menschen und Menschen mit Behinderungen.",
+      "audio_url": "audio/vocab/der_struktureller_rassismus_ae7068.m4a",
+      "audio_source": "tts",
+      "context_sec": 744,
+      "context_time": "12:24"
     },
     {
       "word": "korrumpieren",
@@ -618,7 +729,10 @@
       "quote_de": "Weil man immer sagt, Politik korrumpiert und Macht stört auch den Charakter.",
       "example_de": "Es heißt oft, dass zu viel unkontrollierte Macht Menschen korrumpieren kann.",
       "example_zh": "人们常说，过多不受制约的权力会腐蚀人心。",
-      "example_en": "It is often said that too much unchecked power can corrupt people."
+      "example_en": "It is often said that too much unchecked power can corrupt people.",
+      "ipa": "kɔʁʊmˈpiːʁən",
+      "audio_url": "https://www.dwds.de/audio/025/korrumpieren.mp3",
+      "audio_source": "dwds"
     }
   ],
   "exercises": {

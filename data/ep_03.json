@@ -338,7 +338,12 @@
       "meaning_de": "eine direkte demokratische Abstimmung der wahlberechtigten Bürger*innen über ein Gesetz oder eine politische Frage",
       "meaning_zh": "全民公投，公民表决",
       "meaning_en": "referendum, plebiscite",
-      "quote_de": "Die Initiative strebt einen Volksentscheid an, der Gesetz werden soll."
+      "quote_de": "Die Initiative strebt einen Volksentscheid an, der Gesetz werden soll.",
+      "ipa": "ˈfɔlksʔɛntˌʃaɪ̯t",
+      "audio_url": "https://www.dwds.de/audio/007/der_Volksentscheid.mp3",
+      "audio_source": "dwds",
+      "context_sec": 30,
+      "context_time": "00:30"
     },
     {
       "word": "die Verkehrswende",
@@ -348,7 +353,12 @@
       "meaning_de": "der gesellschaftliche und politische Wandel hin zu klimafreundlicher, nachhaltiger Mobilität",
       "meaning_zh": "交通转型，出行革命",
       "meaning_en": "mobility transition, transport transition",
-      "quote_de": "Es ist klar, dass wir eine Verkehrswende brauchen, um Emissionen zu sparen."
+      "quote_de": "Es ist klar, dass wir eine Verkehrswende brauchen, um Emissionen zu sparen.",
+      "ipa": "fɛɐ̯ˈkeːɐ̯svɛndə",
+      "audio_url": "audio/vocab/die_verkehrswende_ade960.m4a",
+      "audio_source": "tts",
+      "context_sec": 94,
+      "context_time": "01:34"
     },
     {
       "word": "etwas angehen",
@@ -361,7 +371,12 @@
       "quote_de": "Darum spreche ich jetzt mal über die Sachen, die wir mit unserem Volksentscheid auch angehen wollen.",
       "example_de": "Die neue Stadtregierung will den Mangel an Radwegen endlich konsequent angehen.",
       "example_zh": "新一届市政府终于打算切实着手解决自行车道不足的问题。",
-      "example_en": "The new city government finally wants to consistently tackle the lack of bike lanes."
+      "example_en": "The new city government finally wants to consistently tackle the lack of bike lanes.",
+      "ipa": "ˈanˌɡeːən",
+      "audio_url": "https://www.dwds.de/audio/005/angehen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 94,
+      "context_time": "01:34"
     },
     {
       "word": "der Reifenabrieb",
@@ -371,7 +386,11 @@
       "meaning_de": "feine Partikel (Mikroplastik), die durch die Abnutzung von Autoreifen auf der Straße entstehen",
       "meaning_zh": "轮胎磨损微粒（微塑料污染源之一）",
       "meaning_en": "tire abrasion, tire wear particles",
-      "quote_de": "Es ist klar, dass wir eine Verkehrswende brauchen, um Emissionen zu sparen und auch Reifenabrieb und so weiter."
+      "quote_de": "Es ist klar, dass wir eine Verkehrswende brauchen, um Emissionen zu sparen und auch Reifenabrieb und so weiter.",
+      "audio_url": "audio/vocab/der_reifenabrieb_b381fe.m4a",
+      "audio_source": "tts",
+      "context_sec": 94,
+      "context_time": "01:34"
     },
     {
       "word": "lebenswert",
@@ -381,7 +400,12 @@
       "meaning_de": "angenehm zum Leben, mit hoher Lebensqualität",
       "meaning_zh": "宜居的，值得生活的",
       "meaning_en": "livable, worth living in",
-      "quote_de": "Wir stellen uns ein viel lebenswerteres Berlin mit viel weniger Autos vor."
+      "quote_de": "Wir stellen uns ein viel lebenswerteres Berlin mit viel weniger Autos vor.",
+      "ipa": "ˈleːbn̩sˌveːɐ̯t",
+      "audio_url": "https://www.dwds.de/audio/031/lebenswert.mp3",
+      "audio_source": "dwds",
+      "context_sec": 50,
+      "context_time": "00:50"
     },
     {
       "word": "verbannen",
@@ -394,7 +418,11 @@
       "quote_de": "Die Initiative versucht nicht, generell alle Autos aus dem gesamten Berliner Stadtgebiet zu verbannen.",
       "example_de": "Viele europäische Altstädte haben den privaten Autoverkehr aus ihren Zentren verbannt.",
       "example_zh": "许多欧洲历史老城区已将私家车彻底清出市中心。",
-      "example_en": "Many European historic old towns have banned private car traffic from their centers."
+      "example_en": "Many European historic old towns have banned private car traffic from their centers.",
+      "audio_url": "https://www.dwds.de/audio/010/verbannen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 156,
+      "context_time": "02:36"
     },
     {
       "word": "die Errungenschaft",
@@ -404,7 +432,11 @@
       "meaning_de": "ein bedeutender technischer, sozialer oder kultureller Fortschritt",
       "meaning_zh": "成就，成果，重大发明",
       "meaning_en": "achievement, accomplishment",
-      "quote_de": "Wir hassen auch Autos überhaupt nicht. Wir glauben, dass das eine tolle Errungenschaft ist."
+      "quote_de": "Wir hassen auch Autos überhaupt nicht. Wir glauben, dass das eine tolle Errungenschaft ist.",
+      "audio_url": "https://www.dwds.de/audio/009/die_Errungenschaft.mp3",
+      "audio_source": "dwds",
+      "context_sec": 177,
+      "context_time": "02:57"
     },
     {
       "word": "der ÖPNV",
@@ -414,7 +446,12 @@
       "meaning_de": "Abkürzung für „Öffentlicher Personennahverkehr“ (z. B. Bus, U-Bahn, S-Bahn, Straßenbahn)",
       "meaning_zh": "城市公共交通（Öffentlicher Personennahverkehr 缩写）",
       "meaning_en": "local public transport",
-      "quote_de": "Und da ist der ÖPNV ja noch gar nicht barrierefrei."
+      "quote_de": "Und da ist der ÖPNV ja noch gar nicht barrierefrei.",
+      "ipa": "øːpeːʔɛnˈfaʊ̯",
+      "audio_url": "audio/vocab/der_oepnv_464c8e.m4a",
+      "audio_source": "tts",
+      "context_sec": 177,
+      "context_time": "02:57"
     },
     {
       "word": "das Kontingent",
@@ -424,7 +461,11 @@
       "meaning_de": "eine festgelegte, begrenzte Menge oder Anzahl von etwas",
       "meaning_zh": "配额，限额，定量",
       "meaning_en": "quota, allowance",
-      "quote_de": "Für alle anderen sieht die Initiative ein Kontingent von zwölf Fahrten im Jahr vor."
+      "quote_de": "Für alle anderen sieht die Initiative ein Kontingent von zwölf Fahrten im Jahr vor.",
+      "audio_url": "https://www.dwds.de/audio/008/das_Kontingent.mp3",
+      "audio_source": "dwds",
+      "context_sec": 251,
+      "context_time": "04:11"
     },
     {
       "word": "die Übergangsfrist",
@@ -434,7 +475,12 @@
       "meaning_de": "ein festgelegter Zeitraum, in dem man sich an eine neue gesetzliche Regelung anpassen kann",
       "meaning_zh": "过渡期",
       "meaning_en": "transition period, grace period",
-      "quote_de": "Und dann gibt es noch eine vierjährige Übergangsfrist, damit Menschen Zeit haben, sich darauf einzustellen."
+      "quote_de": "Und dann gibt es noch eine vierjährige Übergangsfrist, damit Menschen Zeit haben, sich darauf einzustellen.",
+      "ipa": "ˈyːbɐgaŋsˌfʀɪst",
+      "audio_url": "https://www.dwds.de/audio/098/die_Uebergangsfrist.mp3",
+      "audio_source": "dwds",
+      "context_sec": 290,
+      "context_time": "04:50"
     },
     {
       "word": "umsatteln",
@@ -447,7 +493,11 @@
       "quote_de": "Und genau dann hoffe ich, dass Sie total glücklich Ihr Auto abgeben und umsatteln auf den Umweltverbund.",
       "example_de": "Immer mehr Berufspendler satteln im Sommer vom Auto aufs E-Bike um.",
       "example_zh": "越来越多的上班族在夏天从开车改换为骑电动自行车通勤。",
-      "example_en": "More and more commuters switch from cars to e-bikes in the summer."
+      "example_en": "More and more commuters switch from cars to e-bikes in the summer.",
+      "audio_url": "https://www.dwds.de/audio/042/umsatteln.mp3",
+      "audio_source": "dwds",
+      "context_sec": 290,
+      "context_time": "04:50"
     },
     {
       "word": "der Umweltverbund",
@@ -457,7 +507,12 @@
       "meaning_de": "die Gesamtheit umweltfreundlicher Verkehrsarten: Zu-Fuß-Gehen, Fahrradfahren und öffentlicher Nahverkehr",
       "meaning_zh": "绿色环保出行体系（步行、骑行与公共交通的统称）",
       "meaning_en": "eco-friendly transport network (walking, cycling, and public transit)",
-      "quote_de": "Dass Sie total glücklich Ihr Auto abgeben und umsatteln auf den Umweltverbund."
+      "quote_de": "Dass Sie total glücklich Ihr Auto abgeben und umsatteln auf den Umweltverbund.",
+      "ipa": "ˈʊmvɛltfɛɐ̯ˌbant",
+      "audio_url": "https://www.dwds.de/audio/119/der_Umweltverband.mp3",
+      "audio_source": "dwds",
+      "context_sec": 290,
+      "context_time": "04:50"
     },
     {
       "word": "sich eine Scheibe von etwas/jemandem abschneiden",
@@ -470,7 +525,11 @@
       "quote_de": "Gibt es da denn europäische Vorbilder? Oder jemanden, wo Sie sagen, da könnten wir uns mal eine Scheibe von abschneiden?",
       "example_de": "In Sachen Radinfrastruktur können sich deutsche Großstädte von Kopenhagen eine Scheibe abschneiden.",
       "example_zh": "在自行车基础设施方面，德国各大城市大可向哥本哈根学习取经。",
-      "example_en": "When it comes to cycling infrastructure, major German cities can take a leaf out of Copenhagen's book."
+      "example_en": "When it comes to cycling infrastructure, major German cities can take a leaf out of Copenhagen's book.",
+      "audio_url": "audio/vocab/sich_eine_scheibe_von_etwas_jemandem_f46398.m4a",
+      "audio_source": "tts",
+      "context_sec": 349,
+      "context_time": "05:49"
     },
     {
       "word": "bindend",
@@ -480,7 +539,12 @@
       "meaning_de": "rechtlich verbindlich, verpflichtend einzuhalten",
       "meaning_zh": "有法律约束力的，必须遵守的",
       "meaning_en": "legally binding",
-      "quote_de": "Wenn man ein Gesetz hat, wird es eben bindend, so wie bei uns."
+      "quote_de": "Wenn man ein Gesetz hat, wird es eben bindend, so wie bei uns.",
+      "ipa": "ˈbɪndn̩t",
+      "audio_url": "https://www.dwds.de/audio/005/binden.mp3",
+      "audio_source": "dwds",
+      "context_sec": 372,
+      "context_time": "06:12"
     },
     {
       "word": "gemeinwohlorientiert",
@@ -490,7 +554,12 @@
       "meaning_de": "auf den Nutzen und das Wohl der gesamten Gesellschaft ausgerichtet",
       "meaning_zh": "以公共利益为导向的，公益导向的",
       "meaning_en": "public-interest-oriented, focused on the common good",
-      "quote_de": "Dann hätte eben dieses Gesetz die gemeinwohlorientierte Straßennutzung als Grundlage."
+      "quote_de": "Dann hätte eben dieses Gesetz die gemeinwohlorientierte Straßennutzung als Grundlage.",
+      "ipa": "ɡəˈmaɪ̯nvoːlʔoʁi̯ɛnˌtiːɐ̯t",
+      "audio_url": "audio/vocab/gemeinwohlorientiert_8b21dc.m4a",
+      "audio_source": "tts",
+      "context_sec": 372,
+      "context_time": "06:12"
     },
     {
       "word": "verfassungskonform",
@@ -500,7 +569,11 @@
       "meaning_de": "mit der Verfassung vereinbar, nicht gegen die Verfassung verstoßend",
       "meaning_zh": "符合宪法的，合宪的",
       "meaning_en": "constitutional, in compliance with the constitution",
-      "quote_de": "Und dann, wenn es als verfassungskonform eingeordnet wird, dann gibt es eine zweite Unterschriftenphase."
+      "quote_de": "Und dann, wenn es als verfassungskonform eingeordnet wird, dann gibt es eine zweite Unterschriftenphase.",
+      "audio_url": "audio/vocab/verfassungskonform_6c24a7.m4a",
+      "audio_source": "tts",
+      "context_sec": 462,
+      "context_time": "07:42"
     },
     {
       "word": "die Überzeugungsarbeit",
@@ -510,7 +583,11 @@
       "meaning_de": "das intensive Bemühen, andere Menschen mit Argumenten für eine Idee zu gewinnen",
       "meaning_zh": "说服工作，思想动员工作",
       "meaning_en": "persuasion work, effort to convince others",
-      "quote_de": "Wir müssen zwar viel Überzeugungsarbeit leisten, aber genau das wollen wir ja auch."
+      "quote_de": "Wir müssen zwar viel Überzeugungsarbeit leisten, aber genau das wollen wir ja auch.",
+      "audio_url": "https://www.dwds.de/audio/112/die_Ueberzeugungsarbeit.mp3",
+      "audio_source": "dwds",
+      "context_sec": 547,
+      "context_time": "09:07"
     },
     {
       "word": "jemandem etwas aufdrücken",
@@ -523,7 +600,11 @@
       "quote_de": "Wir wollen ja nicht den Berliner*innen irgendetwas aufdrücken, was sie gar nicht wollen.",
       "example_de": "Eine erfolgreiche Reform gelingt nur im Dialog – man darf den Bürgern nichts einfach aufdrücken.",
       "example_zh": "成功的改革只能通过对话实现——不能把东西硬塞给市民。",
-      "example_en": "A successful reform only works through dialogue—you can't simply force things onto citizens."
+      "example_en": "A successful reform only works through dialogue—you can't simply force things onto citizens.",
+      "audio_url": "audio/vocab/jemandem_etwas_aufdruecken_8efa6c.m4a",
+      "audio_source": "tts",
+      "context_sec": 547,
+      "context_time": "09:07"
     },
     {
       "word": "obsolet",
@@ -533,7 +614,12 @@
       "meaning_de": "veraltet, nicht mehr zeitgemäß oder überflüssig geworden",
       "meaning_zh": "过时的，不再适用的，淘汰的",
       "meaning_en": "obsolete, outdated",
-      "quote_de": "Aber gerade in Städten wird jetzt nach und nach wahrgenommen, dass Autos da doch ziemlich obsolet sind."
+      "quote_de": "Aber gerade in Städten wird jetzt nach und nach wahrgenommen, dass Autos da doch ziemlich obsolet sind.",
+      "ipa": "ɔpzoˈleːt",
+      "audio_url": "https://www.dwds.de/audio/010/obsolet.mp3",
+      "audio_source": "dwds",
+      "context_sec": 637,
+      "context_time": "10:37"
     },
     {
       "word": "die Strahlkraft",
@@ -543,7 +629,12 @@
       "meaning_de": "übertragen: die starke Wirkung und Vorbildfunktion, die von einer Idee oder Entscheidung ausgeht",
       "meaning_zh": "辐射力，示范效应，感召力",
       "meaning_en": "ripple effect, radiating influence, inspiring power",
-      "quote_de": "Was ist denn die Hoffnung auch von einer Strahlkraft, wenn das in Berlin Realität werden sollte?"
+      "quote_de": "Was ist denn die Hoffnung auch von einer Strahlkraft, wenn das in Berlin Realität werden sollte?",
+      "ipa": "ˈʃtʀaːlkʀaft",
+      "audio_url": "https://www.dwds.de/audio/018/die_Strahlkraft.mp3",
+      "audio_source": "dwds",
+      "context_sec": 667,
+      "context_time": "11:07"
     },
     {
       "word": "abwandeln",
@@ -556,7 +647,12 @@
       "quote_de": "Toll wäre es natürlich, wenn gerade andere innerdeutsche Städte einfach das Gesetz ein bisschen abwandeln.",
       "example_de": "Andere Kommunen können das Konzept leicht abwandeln und an ihre eigenen Bedürfnisse anpassen.",
       "example_zh": "其他市镇可以对这一方案稍作调整，使之契合自身需求。",
-      "example_en": "Other municipalities can slightly adapt the concept and tailor it to their own needs."
+      "example_en": "Other municipalities can slightly adapt the concept and tailor it to their own needs.",
+      "ipa": "ˈapˌvandl̩n",
+      "audio_url": "https://www.dwds.de/audio/039/abwandeln.mp3",
+      "audio_source": "dwds",
+      "context_sec": 697,
+      "context_time": "11:37"
     },
     {
       "word": "die Autokorrektur",
@@ -566,7 +662,12 @@
       "meaning_de": "Wortspiel aus „automatische Korrektur“ und „Korrektur des Automobils / des Autobildes in der Gesellschaft“",
       "meaning_zh": "自动纠错 / 汽车纠偏（双关词）",
       "meaning_en": "autocorrect / car-correction (pun)",
-      "quote_de": "Und die schreibt immer von Autokorrektur. Das ist natürlich ein sehr schönes Wort."
+      "quote_de": "Und die schreibt immer von Autokorrektur. Das ist natürlich ein sehr schönes Wort.",
+      "ipa": "ˈaʊ̯tokɔʀɛkˌtuːɐ̯",
+      "audio_url": "audio/vocab/die_autokorrektur_43d15f.m4a",
+      "audio_source": "tts",
+      "context_sec": 770,
+      "context_time": "12:50"
     }
   ],
   "exercises": {

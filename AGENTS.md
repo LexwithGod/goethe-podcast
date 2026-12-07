@@ -36,6 +36,7 @@ All code, episode data, PDFs, HTML builds, and context changes MUST be tracked a
   - Placed at the end of each episode.
   - Every **noun** must include its article/gender (`der` / `die` / `das`) and plural form.
   - Every **important verb / verbal idiom** must include a practical **DE + ZH + EN example sentence** in addition to the podcast quote.
+  - Every entry must include **pronunciation**: run `python3 enrich_pronunciation.py` to populate DWDS studio German dictionary MP3 (`audio_source: "dwds"`), IPA (`ipa`), local AAC `.m4a` fallback (`audio/vocab/*.m4a`, `audio_source: "tts"`) for idioms/compounds not in DWDS, and interpolated podcast context jump timestamps (`context_sec`, `context_time`).
   - Note: Watch out for Season 1 vocabulary PDFs (`folge_0X_vokabelliste_09022024.pdf`) on `goethe.de` — always verify the vocabulary matches Season 2's actual transcript!
 - **Exercises & Answer Keys (`exercises`)**:
   - Every episode must include exercises (prefer official `Arbeits- und Lösungsblatt` when available; otherwise craft matching B2/C1 MCQ + Cloze Lückentext + Matching exercises) with toggleable answer keys and Chinese explanations.
@@ -51,6 +52,6 @@ All code, episode data, PDFs, HTML builds, and context changes MUST be tracked a
 ## 4. Build & Verify Command
 
 ```bash
-python3 build.py
+python3 enrich_pronunciation.py   # Populate DWDS MP3, IPA, fallback .m4a, and podcast context timestamps
+python3 build.py                  # Merge data/ep_*.json -> episodes.json & rebuild standalone index.html
 ```
-This automatically merges `data/ep_*.json` in ascending episode order into `episodes.json` and regenerates the standalone `index.html`.

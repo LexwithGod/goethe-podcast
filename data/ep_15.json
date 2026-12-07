@@ -264,7 +264,12 @@
       "meaning_de": "ohne Wohnung / Zuhause sein",
       "meaning_zh": "无家可归；流离失所",
       "meaning_en": "homelessness",
-      "quote_de": "In dieser Folge wollen wir uns dem Thema Obdachlosigkeit widmen."
+      "quote_de": "In dieser Folge wollen wir uns dem Thema Obdachlosigkeit widmen.",
+      "ipa": "ˈɔpdaχloːzɪçkaɪ̯t",
+      "audio_url": "https://www.dwds.de/audio/011/die_Obdachlosigkeit.mp3",
+      "audio_source": "dwds",
+      "context_sec": 9,
+      "context_time": "00:09"
     },
     {
       "word": "Wohnsitz",
@@ -274,7 +279,12 @@
       "meaning_de": "Wohnort; Ort, an dem jemand ständig wohnt",
       "meaning_zh": "住所；居住地；固定住址",
       "meaning_en": "place of residence; domicile",
-      "quote_de": "In Deutschland gelten […] 40.000 Menschen als obdachlos, die also z.B. über keinen festen Wohnsitz verfügen und im öffentlichen Raum, im Freien oder in Notunterkünften übernachten."
+      "quote_de": "In Deutschland gelten […] 40.000 Menschen als obdachlos, die also z.B. über keinen festen Wohnsitz verfügen und im öffentlichen Raum, im Freien oder in Notunterkünften übernachten.",
+      "ipa": "ˈvoːnˌzɪt͡s",
+      "audio_url": "https://www.dwds.de/audio/005/der_Wohnsitz.mp3",
+      "audio_source": "dwds",
+      "context_sec": 9,
+      "context_time": "00:09"
     },
     {
       "word": "Erhebung",
@@ -284,7 +294,12 @@
       "meaning_de": "eine Untersuchung/Befragung, die Material z.B. für Statistiken sammelt",
       "meaning_zh": "调查；统计普查；数据采集",
       "meaning_en": "survey; statistical data collection",
-      "quote_de": "Die Bundesarbeitsgemeinschaft Wohnungslosenhilfe spricht nach einer Erhebung aus dem Jahr 2018 von 237.000 Menschen ohne Obdach."
+      "quote_de": "Die Bundesarbeitsgemeinschaft Wohnungslosenhilfe spricht nach einer Erhebung aus dem Jahr 2018 von 237.000 Menschen ohne Obdach.",
+      "ipa": "ɛɐ̯ˈheːbʊŋ",
+      "audio_url": "https://www.dwds.de/audio/003/die_Erhebung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 9,
+      "context_time": "00:09"
     },
     {
       "word": "Scham",
@@ -294,7 +309,12 @@
       "meaning_de": "unangenehmes Gefühl der Verlegenheit",
       "meaning_zh": "羞耻感；羞愧；难为情",
       "meaning_en": "shame; embarrassment",
-      "quote_de": "Es gibt ganz viele Menschen, die aus unterschiedlichsten Gründen, sicherlich auch aus Scham, sich nicht registrieren lassen würden."
+      "quote_de": "Es gibt ganz viele Menschen, die aus unterschiedlichsten Gründen, sicherlich auch aus Scham, sich nicht registrieren lassen würden.",
+      "ipa": "ʃaːm",
+      "audio_url": "https://www.dwds.de/audio/006/die_Scham.mp3",
+      "audio_source": "dwds",
+      "context_sec": 41,
+      "context_time": "00:41"
     },
     {
       "word": "dulden",
@@ -307,7 +327,10 @@
       "quote_de": "Die leben dann vielleicht bei Freunden auf dem Sofa oder werden irgendwo geduldet.",
       "example_de": "In unserer Schule wird Mobbing unter keinen Umständen geduldet.",
       "example_zh": "我们学校绝不容忍任何形式的校园霸凌。",
-      "example_en": "Bullying is not tolerated under any circumstances at our school."
+      "example_en": "Bullying is not tolerated under any circumstances at our school.",
+      "ipa": "ˈdʊldn̩",
+      "audio_url": "https://www.dwds.de/audio/005/dulden.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Parameter",
@@ -317,7 +340,12 @@
       "meaning_de": "eine veränderbare Größe",
       "meaning_zh": "参数；衡量标准；指标",
       "meaning_en": "parameter; criterion",
-      "quote_de": "Und auch wenn Frau Müncho Recht hat und es verschiedene Parameter dafür gibt, ab wann jemand wirklich als obdachlos gilt, ist klar, dass wir in Deutschland von einer Zahl ausgehen können, die mindestens in den Zehntausendern liegt."
+      "quote_de": "Und auch wenn Frau Müncho Recht hat und es verschiedene Parameter dafür gibt, ab wann jemand wirklich als obdachlos gilt, ist klar, dass wir in Deutschland von einer Zahl ausgehen können, die mindestens in den Zehntausendern liegt.",
+      "ipa": "paˈʀaːmetɐ",
+      "audio_url": "https://www.dwds.de/audio/011/der_Parameter.mp3",
+      "audio_source": "dwds",
+      "context_sec": 79,
+      "context_time": "01:19"
     },
     {
       "word": "Leitmotiv",
@@ -327,7 +355,12 @@
       "meaning_de": "ein Leitgedanke; der wichtigste Grundsatz / Gedanke",
       "meaning_zh": "主导思想；核心理念；主旋律",
       "meaning_en": "guiding principle; leitmotif",
-      "quote_de": "Unser Leitmotiv ist „Wohnen ist ein Menschenrecht“."
+      "quote_de": "Unser Leitmotiv ist „Wohnen ist ein Menschenrecht“.",
+      "ipa": "ˈlaɪ̯tmoˌtiːf",
+      "audio_url": "https://www.dwds.de/audio/009/das_Leitmotiv.mp3",
+      "audio_source": "dwds",
+      "context_sec": 142,
+      "context_time": "02:22"
     },
     {
       "word": "umfangreich",
@@ -337,7 +370,11 @@
       "meaning_de": "groß, umfassend",
       "meaning_zh": "广泛的；全面的；内容丰富的",
       "meaning_en": "extensive; comprehensive",
-      "quote_de": "Es ist ein ganz umfangreiches Hilfeangebot, aber die Wohnung steht am Anfang […]."
+      "quote_de": "Es ist ein ganz umfangreiches Hilfeangebot, aber die Wohnung steht am Anfang […].",
+      "audio_url": "https://www.dwds.de/audio/010/umfangreich.mp3",
+      "audio_source": "dwds",
+      "context_sec": 142,
+      "context_time": "02:22"
     },
     {
       "word": "herkömmlich",
@@ -347,7 +384,12 @@
       "meaning_de": "bisher üblich",
       "meaning_zh": "传统的；惯常的；常规的",
       "meaning_en": "conventional; traditional",
-      "quote_de": "Es ist ein ganz umfangreiches Hilfeangebot, aber die Wohnung steht am Anfang und nicht wie in vielen herkömmlichen Wohnungslosenhilfe-Konzepten, dass man sich eben erst das Wohnen in einer Wohnung erarbeiten muss […]."
+      "quote_de": "Es ist ein ganz umfangreiches Hilfeangebot, aber die Wohnung steht am Anfang und nicht wie in vielen herkömmlichen Wohnungslosenhilfe-Konzepten, dass man sich eben erst das Wohnen in einer Wohnung erarbeiten muss […].",
+      "ipa": "ˈheːɐ̯ˌkœmlɪç",
+      "audio_url": "https://www.dwds.de/audio/023/herkoemmlich.mp3",
+      "audio_source": "dwds",
+      "context_sec": 142,
+      "context_time": "02:22"
     },
     {
       "word": "sich etwas erarbeiten",
@@ -360,7 +402,11 @@
       "quote_de": "Es ist ein ganz umfangreiches Hilfeangebot, aber die Wohnung steht am Anfang und nicht wie in vielen herkömmlichen Wohnungslosenhilfe-Konzepten, dass man sich eben erst das Wohnen in einer Wohnung erarbeiten muss, indem man ganz viele Teilschritte gegangen ist.",
       "example_de": "Durch jahrelanges Training hat sie sich einen Platz in der Nationalmannschaft erarbeitet.",
       "example_zh": "经过多年的刻苦训练，她为自己赢得了国家队的一席之地。",
-      "example_en": "Through years of training, she earned herself a spot on the national team."
+      "example_en": "Through years of training, she earned herself a spot on the national team.",
+      "audio_url": "audio/vocab/sich_etwas_erarbeiten_6e5d3c.m4a",
+      "audio_source": "tts",
+      "context_sec": 142,
+      "context_time": "02:22"
     },
     {
       "word": "Schulden",
@@ -370,7 +416,11 @@
       "meaning_de": "Geldbetrag, den man von einer Person geliehen hat und noch nicht zurückgezahlt hat",
       "meaning_zh": "债务；欠款",
       "meaning_en": "debts",
-      "quote_de": "Man hat erst eine Therapie absolviert, man hat sich um seine Schulden gekümmert, man hat versucht, wieder einen Job zu finden und dann irgendwann, wie auf so einer Karriereleiter, steht dann ganz oben der Erhalt der Wohnung."
+      "quote_de": "Man hat erst eine Therapie absolviert, man hat sich um seine Schulden gekümmert, man hat versucht, wieder einen Job zu finden und dann irgendwann, wie auf so einer Karriereleiter, steht dann ganz oben der Erhalt der Wohnung.",
+      "audio_url": "audio/vocab/die_schulden_56312c.m4a",
+      "audio_source": "tts",
+      "context_sec": 142,
+      "context_time": "02:22"
     },
     {
       "word": "Karriereleiter",
@@ -380,7 +430,12 @@
       "meaning_de": "der Weg des beruflichen Aufstiegs",
       "meaning_zh": "职业晋升阶梯",
       "meaning_en": "career ladder",
-      "quote_de": "Man hat erst eine Therapie absolviert, man hat sich um seine Schulden gekümmert, man hat versucht, wieder einen Job zu finden und dann irgendwann, wie auf so einer Karriereleiter, steht dann ganz oben der Erhalt der Wohnung."
+      "quote_de": "Man hat erst eine Therapie absolviert, man hat sich um seine Schulden gekümmert, man hat versucht, wieder einen Job zu finden und dann irgendwann, wie auf so einer Karriereleiter, steht dann ganz oben der Erhalt der Wohnung.",
+      "ipa": "kaˈʀi̯eːʀəˌlaɪ̯tɐ",
+      "audio_url": "audio/vocab/die_karriereleiter_b0ef9c.m4a",
+      "audio_source": "tts",
+      "context_sec": 142,
+      "context_time": "02:22"
     },
     {
       "word": "den Spieß umdrehen",
@@ -393,7 +448,11 @@
       "quote_de": "Und für die, für die dieses Modell nicht funktioniert, haben wir den Spieß umgedreht und sagen: Die Wohnung braucht es erstmal […].",
       "example_de": "Statt sich nur zu verteidigen, drehte der Journalist den Spieß um und stellte dem Politiker kritische Gegenfragen.",
       "example_zh": "这位记者没有一味辩解，而是反客为主，向政客提出了犀利的反问。",
-      "example_en": "Instead of merely defending himself, the journalist turned the tables and asked the politician critical counter-questions."
+      "example_en": "Instead of merely defending himself, the journalist turned the tables and asked the politician critical counter-questions.",
+      "audio_url": "audio/vocab/den_spiess_umdrehen_c4131c.m4a",
+      "audio_source": "tts",
+      "context_sec": 142,
+      "context_time": "02:22"
     },
     {
       "word": "knüpfen",
@@ -406,7 +465,10 @@
       "quote_de": "Wenn jemand Hilfe über „Housing First“ bekommt, bekommt er einen eigenständigen Hauptmietvertrag, an den keine Bedingungen geknüpft sind.",
       "example_de": "Das Stipendium ist an bestimmte akademische Leistungen geknüpft.",
       "example_zh": "这项奖学金与特定的学业成绩挂钩。",
-      "example_en": "The scholarship is tied to specific academic achievements."
+      "example_en": "The scholarship is tied to specific academic achievements.",
+      "ipa": "ˈknʏp͡fn̩",
+      "audio_url": "https://www.dwds.de/audio/006/knuepfen.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Reflexion",
@@ -416,7 +478,11 @@
       "meaning_de": "vertieftes, prüfendes Nachdenken",
       "meaning_zh": "反思；深入思考",
       "meaning_en": "reflection; deep contemplation",
-      "quote_de": "Vieles ist eben auch alleine in schweren Zeiten dabei zu sein, Gespräche anzubieten, die eine Reflexion ermöglichen, Zeit zu geben, sich mit sich selbst auseinanderzusetzen, […]."
+      "quote_de": "Vieles ist eben auch alleine in schweren Zeiten dabei zu sein, Gespräche anzubieten, die eine Reflexion ermöglichen, Zeit zu geben, sich mit sich selbst auseinanderzusetzen, […].",
+      "audio_url": "https://www.dwds.de/audio/005/die_Reflexion.mp3",
+      "audio_source": "dwds",
+      "context_sec": 266,
+      "context_time": "04:26"
     },
     {
       "word": "flächendeckend",
@@ -426,7 +492,12 @@
       "meaning_de": "ein bestimmtes Gebiet vollständig erfassend",
       "meaning_zh": "全覆盖的；全面普及的；遍及全境的",
       "meaning_en": "nationwide; comprehensive; area-wide",
-      "quote_de": "Wenn wir eine flächendeckende Versorgung aller Menschen mit Wohnraum haben wollen, müssen wir den Wohnraum haben."
+      "quote_de": "Wenn wir eine flächendeckende Versorgung aller Menschen mit Wohnraum haben wollen, müssen wir den Wohnraum haben.",
+      "ipa": "ˈflɛçn̩ˌdɛkn̩t",
+      "audio_url": "https://www.dwds.de/audio/139/flaechendeckend.mp3",
+      "audio_source": "dwds",
+      "context_sec": 319,
+      "context_time": "05:19"
     },
     {
       "word": "etwas greift (nicht)",
@@ -439,7 +510,10 @@
       "quote_de": "Und da sehen wir, dass „Housing First“ ein großes Potenzial hat, eben auch Menschen, die jetzt viele, viele Jahre ohne Hilfe waren oder wo die Hilfen nicht gegriffen haben, dass man diesen Menschen eine Perspektive geben kann.",
       "example_de": "Die neuen Maßnahmen zur Energieeinsparung greifen langsam und senken die Kosten.",
       "example_zh": "新的节能措施正在逐渐奏效，降低了开支。",
-      "example_en": "The new energy-saving measures are slowly taking effect and reducing costs."
+      "example_en": "The new energy-saving measures are slowly taking effect and reducing costs.",
+      "ipa": "ˈgʀaɪ̯fn̩",
+      "audio_url": "https://www.dwds.de/audio/002/greifen.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Rückhalt",
@@ -449,7 +523,11 @@
       "meaning_de": "Unterstützung; Stütze, Hilfe",
       "meaning_zh": "支持；后盾；靠山",
       "meaning_en": "backing; support",
-      "quote_de": "Und was ich auch finde, was ganz, ganz wichtig ist, es braucht den gesellschaftlichen Rückhalt."
+      "quote_de": "Und was ich auch finde, was ganz, ganz wichtig ist, es braucht den gesellschaftlichen Rückhalt.",
+      "audio_url": "https://www.dwds.de/audio/006/der_Rueckhalt.mp3",
+      "audio_source": "dwds",
+      "context_sec": 319,
+      "context_time": "05:19"
     },
     {
       "word": "Mindeststandard",
@@ -459,7 +537,11 @@
       "meaning_de": "der unterste Wert, der mindestens eingehalten oder erfüllt werden muss",
       "meaning_zh": "最低标准；基本底线",
       "meaning_en": "minimum standard",
-      "quote_de": "Das sollte ein Mindeststandard sein, dass in unserem Land niemand auf der Straße leben muss."
+      "quote_de": "Das sollte ein Mindeststandard sein, dass in unserem Land niemand auf der Straße leben muss.",
+      "audio_url": "audio/vocab/der_mindeststandard_bf5c4d.m4a",
+      "audio_source": "tts",
+      "context_sec": 319,
+      "context_time": "05:19"
     },
     {
       "word": "Ampel",
@@ -469,7 +551,12 @@
       "meaning_de": "hier: die Ampelkoalition in Deutschland; die Zusammenarbeit der drei politischen Parteien SPD (rot), FDP (gelb) und Bündnis 90/Die Grünen (grün)",
       "meaning_zh": "（此处指）德国“红绿灯”执政联盟（社民党红、自民党黄、绿党绿）",
       "meaning_en": "here: Germany's 'traffic-light' governing coalition (SPD, FDP, Greens)",
-      "quote_de": "Und ich habe es tatsächlich gefunden, dass die Ampel sich vorgenommen hat, die Obdachlosigkeit bis 2030 komplett abzuschaffen."
+      "quote_de": "Und ich habe es tatsächlich gefunden, dass die Ampel sich vorgenommen hat, die Obdachlosigkeit bis 2030 komplett abzuschaffen.",
+      "ipa": "ˈampl̩",
+      "audio_url": "https://www.dwds.de/audio/005/die_Ampel.mp3",
+      "audio_source": "dwds",
+      "context_sec": 413,
+      "context_time": "06:53"
     },
     {
       "word": "ins Stutzen geraten",
@@ -482,7 +569,11 @@
       "quote_de": "Und da gerate ich ins Stutzen, weil [ich] dachte: „Puh, okay, direkt abschaffen?“ Ich weiß gar nicht, ob das so realistisch ist.",
       "example_de": "Als er den ungewöhnlich niedrigen Preis sah, geriet er kurz ins Stutzen.",
       "example_zh": "看到这个低得反常的价格，他不由得愣了一下。",
-      "example_en": "When he saw the unusually low price, he paused in doubt for a moment."
+      "example_en": "When he saw the unusually low price, he paused in doubt for a moment.",
+      "audio_url": "audio/vocab/ins_stutzen_geraten_649369.m4a",
+      "audio_source": "tts",
+      "context_sec": 413,
+      "context_time": "06:53"
     },
     {
       "word": "die Weichen stellen",
@@ -495,7 +586,11 @@
       "quote_de": "Und wenn man 2030 feststellt, wir haben es nicht geschafft, aber wir haben schon die richtigen Weichen gestellt, dann wäre das für mich auch schon ein Erfolg.",
       "example_de": "Mit diesem Reformpaket hat die Regierung die Weichen für eine nachhaltige Verkehrspolitik gestellt.",
       "example_zh": "凭借这一揽子改革方案，政府为可持续交通政策指明了方向。",
-      "example_en": "With this reform package, the government has set the course for a sustainable transport policy."
+      "example_en": "With this reform package, the government has set the course for a sustainable transport policy.",
+      "audio_url": "audio/vocab/die_weichen_stellen_405bbf.m4a",
+      "audio_source": "tts",
+      "context_sec": 440,
+      "context_time": "07:20"
     },
     {
       "word": "Zusammenwirken",
@@ -505,7 +600,12 @@
       "meaning_de": "das gemeinsame Arbeiten",
       "meaning_zh": "协同作用；通力合作",
       "meaning_en": "cooperation; interplay; joint effort",
-      "quote_de": "Das ist ein Zusammenwirken von ganz, ganz vielen Kräften."
+      "quote_de": "Das ist ein Zusammenwirken von ganz, ganz vielen Kräften.",
+      "ipa": "ʦuˈzamənˌvɪʁkn̩",
+      "audio_url": "https://www.dwds.de/audio/119/das_Zusammenwirken.mp3",
+      "audio_source": "dwds",
+      "context_sec": 482,
+      "context_time": "08:02"
     },
     {
       "word": "starr",
@@ -515,7 +615,11 @@
       "meaning_de": "unbeweglich",
       "meaning_zh": "僵化的；死板的；一成不变的",
       "meaning_en": "rigid; inflexible",
-      "quote_de": "Denn Verwaltung ist etwas, was oftmals sehr, sehr starr ist."
+      "quote_de": "Denn Verwaltung ist etwas, was oftmals sehr, sehr starr ist.",
+      "audio_url": "https://www.dwds.de/audio/007/starr.mp3",
+      "audio_source": "dwds",
+      "context_sec": 549,
+      "context_time": "09:09"
     },
     {
       "word": "Bereitschaft",
@@ -525,7 +629,12 @@
       "meaning_de": "das Bereitsein; das Einverständnis",
       "meaning_zh": "意愿；准备就绪；乐意",
       "meaning_en": "willingness; readiness",
-      "quote_de": "Und das andere ist die Bereitschaft umzudenken, die Bereitschaft, Dinge anders zu machen, Dinge auszuprobieren."
+      "quote_de": "Und das andere ist die Bereitschaft umzudenken, die Bereitschaft, Dinge anders zu machen, Dinge auszuprobieren.",
+      "ipa": "bəˈʀaɪ̯tʃaft",
+      "audio_url": "https://www.dwds.de/audio/002/die_Bereitschaft.mp3",
+      "audio_source": "dwds",
+      "context_sec": 605,
+      "context_time": "10:05"
     },
     {
       "word": "die Ärmel hochkrempeln",
@@ -538,7 +647,11 @@
       "quote_de": "Also ich würde mir wünschen, dass es mehr Mut gibt, mehr Engagement einfach zu sagen, wir müssen es anders machen, weil so wie es ist, funktioniert es nicht gut und lasst uns alle die Ärmel hochkrempeln und die Sache angehen.",
       "example_de": "Jetzt müssen wir alle die Ärmel hochkrempeln, damit das Projekt pünktlich fertig wird.",
       "example_zh": "现在我们所有人都得卷起袖子加油干，好让项目按时完工。",
-      "example_en": "Now we all have to roll up our sleeves so that the project gets finished on time."
+      "example_en": "Now we all have to roll up our sleeves so that the project gets finished on time.",
+      "audio_url": "audio/vocab/die_aermel_hochkrempeln_f739cd.m4a",
+      "audio_source": "tts",
+      "context_sec": 605,
+      "context_time": "10:05"
     },
     {
       "word": "niedrigschwellig",
@@ -548,7 +661,12 @@
       "meaning_de": "mit geringem Aufwand verbunden",
       "meaning_zh": "低门槛的；易于接触和获取的",
       "meaning_en": "low-threshold; easily accessible",
-      "quote_de": "Habe da also ganz viele Bereiche in Berlin kennengelernt, von ganz niedrigschwelligen Einrichtungen, Notunterkünften, bis eben auch die hochschwelligen Hilfen, die dazu da sind, Menschen auch wieder in eigenen Wohnraum zu integrieren."
+      "quote_de": "Habe da also ganz viele Bereiche in Berlin kennengelernt, von ganz niedrigschwelligen Einrichtungen, Notunterkünften, bis eben auch die hochschwelligen Hilfen, die dazu da sind, Menschen auch wieder in eigenen Wohnraum zu integrieren.",
+      "ipa": "ˈniːdʁɪçˌʃvɛlɪç",
+      "audio_url": "https://www.dwds.de/audio/093/niedrigschwellig.mp3",
+      "audio_source": "dwds",
+      "context_sec": 699,
+      "context_time": "11:39"
     },
     {
       "word": "Träger",
@@ -558,7 +676,12 @@
       "meaning_de": "eine Einrichtung, die für etwas verantwortlich ist und dafür aufkommen muss",
       "meaning_zh": "主办机构；运营方；负责单位（如公益/社会机构）",
       "meaning_en": "sponsoring organization; provider; operating body",
-      "quote_de": "Und die Träger, die das in Berlin machen, und auch die Kolleginnen und Kollegen, die das machen, die sind da sehr, sehr engagiert bei der Sache."
+      "quote_de": "Und die Träger, die das in Berlin machen, und auch die Kolleginnen und Kollegen, die das machen, die sind da sehr, sehr engagiert bei der Sache.",
+      "ipa": "ˈtʀɛːgɐ",
+      "audio_url": "https://www.dwds.de/audio/002/der_Traeger.mp3",
+      "audio_source": "dwds",
+      "context_sec": 699,
+      "context_time": "11:39"
     },
     {
       "word": "Sucht",
@@ -568,7 +691,12 @@
       "meaning_de": "krankhafte Abhängigkeit von etwas wie z.B. Alkohol",
       "meaning_zh": "成瘾；癖好；病态依赖（如酒瘾、毒瘾）",
       "meaning_en": "addiction; dependency",
-      "quote_de": "Und es scheint eine Personengruppe zu geben und das sind die Menschen, […], wo Sucht eine Rolle spielt, wo psychische Erkrankungen eine Rolle spielen […]."
+      "quote_de": "Und es scheint eine Personengruppe zu geben und das sind die Menschen, […], wo Sucht eine Rolle spielt, wo psychische Erkrankungen eine Rolle spielen […].",
+      "ipa": "zʊxt",
+      "audio_url": "https://www.dwds.de/audio/005/die_Sucht.mp3",
+      "audio_source": "dwds",
+      "context_sec": 142,
+      "context_time": "02:22"
     }
   ],
   "exercises": {

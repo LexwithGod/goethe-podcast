@@ -370,7 +370,11 @@
       "meaning_de": "Verpflegung großer Personengruppen in Einrichtungen wie Kantinen, Schulen, Kitas oder Krankenhäusern",
       "meaning_zh": "集体餐饮业；团体供餐（如食堂、学校、医院供餐）",
       "meaning_en": "institutional catering, communal catering",
-      "quote_de": "[Z. 12] Beide wollen sie mit dem Projekt Kantine Zukunft die deutsche Gemeinschaftsgastronomie umkrempeln."
+      "quote_de": "[Z. 12] Beide wollen sie mit dem Projekt Kantine Zukunft die deutsche Gemeinschaftsgastronomie umkrempeln.",
+      "audio_url": "audio/vocab/die_gemeinschaftsgastronomie_abfcc9.m4a",
+      "audio_source": "tts",
+      "context_sec": 28,
+      "context_time": "00:28"
     },
     {
       "word": "etw. umkrempeln",
@@ -383,7 +387,11 @@
       "quote_de": "[Z. 12] Beide wollen sie mit dem Projekt Kantine Zukunft die deutsche Gemeinschaftsgastronomie umkrempeln.",
       "example_de": "Die neue Geschäftsführung will die gesamte Unternehmenskultur umkrempeln.",
       "example_zh": "新管理层打算彻底革新整个企业文化。",
-      "example_en": "The new management wants to overhaul the entire corporate culture."
+      "example_en": "The new management wants to overhaul the entire corporate culture.",
+      "audio_url": "https://www.dwds.de/audio/020/umkrempeln.mp3",
+      "audio_source": "dwds",
+      "context_sec": 28,
+      "context_time": "00:28"
     },
     {
       "word": "ran an die Wurst gehen / wollen",
@@ -396,7 +404,11 @@
       "quote_de": "[Z. 10] Und meine heutigen Gäste wollen im buchstäblichen Sinne ran an die Wurst und genau das ändern.",
       "example_de": "Nach der langen Planungsphase geht es nächste Woche endlich ran an die Wurst.",
       "example_zh": "经过漫长的筹备阶段，下周终于要动真格开始干了。",
-      "example_en": "After the long planning phase, next week it's finally time to get down to business."
+      "example_en": "After the long planning phase, next week it's finally time to get down to business.",
+      "audio_url": "audio/vocab/ran_an_die_wurst_gehen_wollen_eb26e2.m4a",
+      "audio_source": "tts",
+      "context_sec": 23,
+      "context_time": "00:23"
     },
     {
       "word": "zum Eingemachten kommen",
@@ -409,7 +421,11 @@
       "quote_de": "[Z. 64] Dann lassen Sie uns mal zum Eingemachten kommen und damit auch zu unserer ersten Frage:",
       "example_de": "Nach der kurzen Begrüßung kamen die Verhandlungspartner sofort zum Eingemachten.",
       "example_zh": "简短寒暄之后，谈判双方立刻直奔核心议题。",
-      "example_en": "After the brief welcome, the negotiating partners immediately got down to the nitty-gritty."
+      "example_en": "After the brief welcome, the negotiating partners immediately got down to the nitty-gritty.",
+      "audio_url": "audio/vocab/zum_eingemachten_kommen_dd6e59.m4a",
+      "audio_source": "tts",
+      "context_sec": 166,
+      "context_time": "02:46"
     },
     {
       "word": "Leitfaden",
@@ -419,7 +435,12 @@
       "meaning_de": "schriftliche Anleitung oder Orientierungshilfe für ein bestimmtes Vorgehen",
       "meaning_zh": "指南；手册；指导纲要",
       "meaning_en": "guideline, handbook, manual",
-      "quote_de": "[Z. 61] (...) wissenschaftliche Mitarbeiter*innen, die Beratungsleitfäden und Leitlinien erarbeiten, um die Kantinen Berlins (...) umzugestalten."
+      "quote_de": "[Z. 61] (...) wissenschaftliche Mitarbeiter*innen, die Beratungsleitfäden und Leitlinien erarbeiten, um die Kantinen Berlins (...) umzugestalten.",
+      "ipa": "ˈlaɪ̯tfaːdn̩",
+      "audio_url": "https://www.dwds.de/audio/009/der_Leitfaden.mp3",
+      "audio_source": "dwds",
+      "context_sec": 157,
+      "context_time": "02:37"
     },
     {
       "word": "Warenwirtschaftssystem",
@@ -429,7 +450,12 @@
       "meaning_de": "digitales System zur Verwaltung von Einkauf, Lagerbestand, Kalkulation und Warenfluss in einem Betrieb",
       "meaning_zh": "商品管理系统；进销存管理系统",
       "meaning_en": "inventory management system, merchandise management system",
-      "quote_de": "[Z. 87] (...) man versucht – um betriebswirtschaftlich auch in großen Strukturen [den] Überblick zu behalten –, alles in Warenwirtschaftssystemen zu hinterlegen."
+      "quote_de": "[Z. 87] (...) man versucht – um betriebswirtschaftlich auch in großen Strukturen [den] Überblick zu behalten –, alles in Warenwirtschaftssystemen zu hinterlegen.",
+      "ipa": "ˈvaːʀənvɪʁtʃafʦzʏsˌteːm",
+      "audio_url": "https://www.dwds.de/audio/095/das_Warenwirtschaftssystem.mp3",
+      "audio_source": "dwds",
+      "context_sec": 231,
+      "context_time": "03:51"
     },
     {
       "word": "Wertschätzung",
@@ -439,7 +465,12 @@
       "meaning_de": "Anerkennung, Achtung und Hochschätzung gegenüber Menschen, Arbeit oder Produkten",
       "meaning_zh": "重视；尊重；认可；珍视",
       "meaning_en": "appreciation, esteem, recognition",
-      "quote_de": "[Z. 114] Da muss mittelfristig eine neue Wertschätzung her, die auch mit mehr Geld zu tun hat."
+      "quote_de": "[Z. 114] Da muss mittelfristig eine neue Wertschätzung her, die auch mit mehr Geld zu tun hat.",
+      "ipa": "ˈveːɐ̯tˌʃɛt͡sʊŋ",
+      "audio_url": "https://www.dwds.de/audio/007/die_Wertschaetzung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 302,
+      "context_time": "05:02"
     },
     {
       "word": "Transformationsprozess",
@@ -449,7 +480,11 @@
       "meaning_de": "tiefgreifender, meist längerfristiger Wandlungs- und Umgestaltungsprozess",
       "meaning_zh": "转型过程；变革进程",
       "meaning_en": "transformation process",
-      "quote_de": "[Z. 125] Wir sind ja keine Kantine, wir sind ein Beratungsprogramm und wir erarbeiten zusammen mit Kantinen in einem Transformationsprozess ein neues Angebot."
+      "quote_de": "[Z. 125] Wir sind ja keine Kantine, wir sind ein Beratungsprogramm und wir erarbeiten zusammen mit Kantinen in einem Transformationsprozess ein neues Angebot.",
+      "audio_url": "https://www.dwds.de/audio/094/der_Transformationsprozess.mp3",
+      "audio_source": "dwds",
+      "context_sec": 331,
+      "context_time": "05:31"
     },
     {
       "word": "Rahmenbedingungen",
@@ -459,7 +494,11 @@
       "meaning_de": "grundlegende äußere Voraussetzungen (z. B. Budget, Personal, Gesetze), innerhalb derer gehandelt wird",
       "meaning_zh": "框架条件；基本外部环境（如预算、编制、法规等）",
       "meaning_en": "framework conditions, general parameters",
-      "quote_de": "[Z. 162] (...) wenn ich diesen hohen Bio-Anteil innerhalb der gegebenen Rahmenbedingungen erreichen möchte – also Budgets und Stellenpläne, etc."
+      "quote_de": "[Z. 162] (...) wenn ich diesen hohen Bio-Anteil innerhalb der gegebenen Rahmenbedingungen erreichen möchte – also Budgets und Stellenpläne, etc.",
+      "audio_url": "https://www.dwds.de/audio/120/die_Rahmenbedingung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 439,
+      "context_time": "07:19"
     },
     {
       "word": "Massentierhaltung",
@@ -469,7 +508,12 @@
       "meaning_de": "industrielle Haltung sehr vieler Nutztiere auf engem Raum zur kostengünstigen Fleischproduktion",
       "meaning_zh": "集约化养殖；工厂化大规模畜牧养殖",
       "meaning_en": "factory farming, intensive livestock farming",
-      "quote_de": "[Z. 156] (...) wenn das erstmal aus einer konventionellen Massentierhaltung kommt, danach durchläuft es verschiedene Prozesse (...)."
+      "quote_de": "[Z. 156] (...) wenn das erstmal aus einer konventionellen Massentierhaltung kommt, danach durchläuft es verschiedene Prozesse (...).",
+      "ipa": "ˈmasn̩ˌtiːɐ̯haltʊŋ",
+      "audio_url": "audio/vocab/die_massentierhaltung_755afd.m4a",
+      "audio_source": "tts",
+      "context_sec": 422,
+      "context_time": "07:02"
     },
     {
       "word": "in die Fritte feuern",
@@ -482,7 +526,11 @@
       "quote_de": "[Z. 159] (...) schlussendlich wird dieses Schnitzel vorgefertigt und paniert in diese Kantine angeliefert und dort wird es nur noch in die Fritte gefeuert.",
       "example_de": "Statt Tiefkühlpommes einfach in die Fritte zu feuern, bereitet das Team die Beilagen frisch zu.",
       "example_zh": "团队没有直接把冷冻薯条往油炸锅里一扔了事，而是新鲜制作配菜。",
-      "example_en": "Instead of simply tossing frozen fries into the fryer, the team prepares the side dishes fresh."
+      "example_en": "Instead of simply tossing frozen fries into the fryer, the team prepares the side dishes fresh.",
+      "audio_url": "audio/vocab/in_die_fritte_feuern_55767a.m4a",
+      "audio_source": "tts",
+      "context_sec": 430,
+      "context_time": "07:10"
     },
     {
       "word": "öffentliche Hand",
@@ -492,7 +540,11 @@
       "meaning_de": "Staat, Bundesländer und Kommunen als Träger öffentlicher Aufgaben und Auftraggeber",
       "meaning_zh": "公共部门；政府财政/公营机构",
       "meaning_en": "the public sector, public authorities",
-      "quote_de": "[Z. 183] Die öffentliche Hand ist bei der Gemeinschaftsverpflegung irgendwie selber Verbraucher und kauft Lebensmittel ein."
+      "quote_de": "[Z. 183] Die öffentliche Hand ist bei der Gemeinschaftsverpflegung irgendwie selber Verbraucher und kauft Lebensmittel ein.",
+      "audio_url": "audio/vocab/die_oeffentliche_hand_68236a.m4a",
+      "audio_source": "tts",
+      "context_sec": 503,
+      "context_time": "08:23"
     },
     {
       "word": "etw. auf die Beine stellen",
@@ -505,7 +557,11 @@
       "quote_de": "[Z. 203] (...) innerhalb dieser Rahmenbedingungen ein deutlich besseres Angebot auf die Beine zu stellen mit einem deutlich höheren Bio-Anteil.",
       "example_de": "Die Studierenden haben in nur zwei Wochen ein beeindruckendes Kulturfestival auf die Beine gestellt.",
       "example_zh": "大学生们仅用两周时间就成功筹办了一场令人印象深刻的文化节。",
-      "example_en": "In just two weeks, the students got an impressive cultural festival off the ground."
+      "example_en": "In just two weeks, the students got an impressive cultural festival off the ground.",
+      "audio_url": "audio/vocab/etwas_auf_die_beine_stellen_9b6c53.m4a",
+      "audio_source": "tts",
+      "context_sec": 569,
+      "context_time": "09:29"
     },
     {
       "word": "Akquise",
@@ -515,7 +571,12 @@
       "meaning_de": "Gewinnung neuer Kunden, Partner oder teilnehmender Betriebe",
       "meaning_zh": "客户开拓；招揽合作方",
       "meaning_en": "acquisition (of clients or partners)",
-      "quote_de": "[Z. 205] Das Projekt Kantine Zukunft startete im Jahr 2019 und die Akquise von Kantinen ging schnell von alleine."
+      "quote_de": "[Z. 205] Das Projekt Kantine Zukunft startete im Jahr 2019 und die Akquise von Kantinen ging schnell von alleine.",
+      "ipa": "aˈkviːzə",
+      "audio_url": "https://www.dwds.de/audio/101/die_Akquise.mp3",
+      "audio_source": "dwds",
+      "context_sec": 575,
+      "context_time": "09:35"
     },
     {
       "word": "von etw. angetan sein",
@@ -528,7 +589,11 @@
       "quote_de": "[Z. 211] Und nicht nur die Kantinen sind von der Umstellung angetan, auch bei den Gästen scheint es gutes Feedback zu geben.",
       "example_de": "Die Jury war von der kreativen Präsentation der jungen Architektin sehr angetan.",
       "example_zh": "评委会对这位年轻女建筑师富有创意的展示赞不绝口。",
-      "example_en": "The jury was very impressed by the young architect's creative presentation."
+      "example_en": "The jury was very impressed by the young architect's creative presentation.",
+      "audio_url": "audio/vocab/von_etwas_angetan_sein_f7ff36.m4a",
+      "audio_source": "tts",
+      "context_sec": 594,
+      "context_time": "09:54"
     },
     {
       "word": "Knackpunkt",
@@ -538,7 +603,11 @@
       "meaning_de": "entscheidende Schwierigkeit; heikelster und wichtigster Punkt eines Problems",
       "meaning_zh": "关键难点；核心痛点；症结所在",
       "meaning_en": "crux, sticking point, key hurdle",
-      "quote_de": "[Z. 239] Ist das der größte Knackpunkt oder liege ich da falsch?"
+      "quote_de": "[Z. 239] Ist das der größte Knackpunkt oder liege ich da falsch?",
+      "audio_url": "audio/vocab/der_knackpunkt_e6fcef.m4a",
+      "audio_source": "tts",
+      "context_sec": 675,
+      "context_time": "11:15"
     },
     {
       "word": "sich zu Tode arbeiten",
@@ -551,7 +620,11 @@
       "quote_de": "[Z. 249] Und da wurde auch niemand neu eingestellt und da arbeitet sich jetzt auch niemand zu Tode und wird vollkommen überlastet.",
       "example_de": "Durch kluge Arbeitsabläufe muss sich im Team niemand zu Tode arbeiten.",
       "example_zh": "通过合理优化工作流程，团队里谁都不必累死累活。",
-      "example_en": "Thanks to smart workflows, nobody on the team has to work themselves to death."
+      "example_en": "Thanks to smart workflows, nobody on the team has to work themselves to death.",
+      "audio_url": "audio/vocab/sich_zu_tode_arbeiten_4c021c.m4a",
+      "audio_source": "tts",
+      "context_sec": 704,
+      "context_time": "11:44"
     },
     {
       "word": "durchrationalisiert",
@@ -561,7 +634,11 @@
       "meaning_de": "bis ins letzte Detail auf maximale Effizienz und niedrigste Kosten optimiert",
       "meaning_zh": "彻底合理化/高度精简压榨成本的",
       "meaning_en": "thoroughly rationalized (streamlined to the extreme for cost-cutting)",
-      "quote_de": "[Z. 270] Und andere Systeme sind so durchrationalisiert, dass es auch für uns (…) keine Möglichkeiten gibt."
+      "quote_de": "[Z. 270] Und andere Systeme sind so durchrationalisiert, dass es auch für uns (…) keine Möglichkeiten gibt.",
+      "audio_url": "https://www.dwds.de/audio/123/durchrationalisieren.mp3",
+      "audio_source": "dwds",
+      "context_sec": 765,
+      "context_time": "12:45"
     },
     {
       "word": "den letzten Cent rauspressen",
@@ -574,7 +651,11 @@
       "quote_de": "[Z. 272] (...) weil da vorher schon 15 BWLer sich Gedanken darüber gemacht haben, wie sie da den letzten Cent rauspressen.",
       "example_de": "Wenn man überall nur den letzten Cent rauspressen will, leidet am Ende die Qualität.",
       "example_zh": "如果处处只想把最后一分钱都榨干，最终受损的一定是品质。",
-      "example_en": "If you only try to squeeze out the very last cent everywhere, quality suffers in the end."
+      "example_en": "If you only try to squeeze out the very last cent everywhere, quality suffers in the end.",
+      "audio_url": "audio/vocab/den_letzten_cent_rauspressen_7e2623.m4a",
+      "audio_source": "tts",
+      "context_sec": 772,
+      "context_time": "12:52"
     },
     {
       "word": "etw. hinkriegen",
@@ -587,7 +668,12 @@
       "quote_de": "[Z. 279] (...) mehr Geld zur Verfügung zu stellen und mehr Leute, um da ein vernünftiges Essen hinzukriegen.",
       "example_de": "Mit guter Vorbereitung werden wir die Umstellung der Kantine bestimmt hinkriegen.",
       "example_zh": "只要准备充分，我们一定能把食堂转型这件事搞定。",
-      "example_en": "With good preparation, we will definitely pull off the canteen transition."
+      "example_en": "With good preparation, we will definitely pull off the canteen transition.",
+      "ipa": "ˈhɪnˌkʁiːɡn̩",
+      "audio_url": "https://www.dwds.de/audio/020/hinkriegen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 793,
+      "context_time": "13:13"
     }
   ],
   "exercises": {

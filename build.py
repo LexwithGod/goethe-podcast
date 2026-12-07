@@ -638,6 +638,67 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       color: var(--text);
     }
 
+    .vocab-pron {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 2px 0 4px;
+    }
+
+    .vocab-ipa {
+      font-family: "Charis SIL", "Doulos SIL", "Lucida Grande", "Segoe UI", ui-monospace, monospace;
+      font-size: 13px;
+      color: var(--text-muted);
+      background: var(--surface-alt);
+      padding: 1px 7px;
+      border-radius: 6px;
+    }
+
+    .pron-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .pron-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent-dark);
+      background: var(--accent-soft);
+    }
+    .pron-btn.playing {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .pron-btn.ctx-btn {
+      color: var(--host-text);
+      background: var(--host-bg);
+      border-color: transparent;
+    }
+    .pron-btn.ctx-btn:hover {
+      border-color: var(--match-border);
+    }
+
+    .ex-speak-btn {
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      font-size: 13px;
+      padding: 0 4px;
+      vertical-align: middle;
+      opacity: 0.75;
+    }
+    .ex-speak-btn:hover { opacity: 1; }
+
     .pos-badge {
       font-size: 11px;
       font-weight: 700;
@@ -1051,6 +1112,75 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       audio.play().catch(() => {});
     }
 
+    let currentVocabAudio = null;
+    let currentVocabBtn = null;
+
+    function stopVocabAudio() {
+      if (currentVocabAudio) {
+        currentVocabAudio.pause();
+        currentVocabAudio = null;
+      }
+      if (window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+      }
+      if (currentVocabBtn) {
+        currentVocabBtn.classList.remove("playing");
+        currentVocabBtn = null;
+      }
+    }
+
+    function speakGerman(text, btn) {
+      if (!text || !window.speechSynthesis) return;
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "de-DE";
+      u.rate = 0.92;
+      const voices = window.speechSynthesis.getVoices();
+      const deVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith("de-de"))
+        || voices.find(v => v.lang && v.lang.toLowerCase().startsWith("de"));
+      if (deVoice) u.voice = deVoice;
+      if (btn) {
+        btn.classList.add("playing");
+        currentVocabBtn = btn;
+      }
+      u.onend = u.onerror = () => {
+        if (btn) btn.classList.remove("playing");
+        if (currentVocabBtn === btn) currentVocabBtn = null;
+      };
+      window.speechSynthesis.speak(u);
+    }
+
+    function playVocabAudio(btn, url, fallbackText) {
+      const wasSame = currentVocabBtn === btn;
+      stopVocabAudio();
+      if (wasSame) return;
+
+      const mainAudio = document.getElementById("ep-audio");
+      if (mainAudio && !mainAudio.paused) mainAudio.pause();
+
+      if (!url) {
+        speakGerman(fallbackText, btn);
+        return;
+      }
+      const a = new Audio(url);
+      currentVocabAudio = a;
+      currentVocabBtn = btn;
+      btn.classList.add("playing");
+      const cleanup = () => {
+        btn.classList.remove("playing");
+        if (currentVocabAudio === a) currentVocabAudio = null;
+        if (currentVocabBtn === btn) currentVocabBtn = null;
+      };
+      a.addEventListener("ended", cleanup);
+      a.addEventListener("error", () => {
+        cleanup();
+        speakGerman(fallbackText, btn);
+      });
+      a.play().catch(() => {
+        cleanup();
+        speakGerman(fallbackText, btn);
+      });
+    }
+
     function renderSidebar() {
       document.getElementById("podcast-title").textContent = DATA.podcast.title;
       document.getElementById("podcast-sub").textContent =
@@ -1264,11 +1394,29 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
               const displayWord = v.word && v.article && !v.word.toLowerCase().startsWith(v.article.toLowerCase() + " ")
                 ? `${nounMeta}${v.word}${pluralStr}`
                 : `${v.word || ""}${pluralStr}`;
+              const cleanSpeakWord = `${v.article && !String(v.word || "").toLowerCase().startsWith(String(v.article).toLowerCase() + " ") ? v.article.replace(/\\([^)]*\\)/g, "").trim() + " " : ""}${String(v.word || "").replace(/;.*$/, "").replace(/\\([^)]*\\)/g, "").trim()}`;
+              const isDwds = v.audio_source === "dwds";
               return `
                 <div class="vocab-item">
                   <div class="vocab-top">
                     <span class="vocab-word">${idx + 1}. ${highlight(displayWord, rawQ)}</span>
                     ${v.pos ? `<span class="pos-badge ${posBadgeClass(v)}">${escapeHtml(v.pos)}</span>` : ""}
+                  </div>
+                  <div class="vocab-pron">
+                    ${v.ipa ? `<span class="vocab-ipa" title="国际音标 IPA">[${escapeHtml(v.ipa)}]</span>` : ""}
+                    <button class="pron-btn vocab-play-btn"
+                      data-audio-url="${escapeHtml(v.audio_url || "")}"
+                      data-speak-text="${escapeHtml(cleanSpeakWord)}"
+                      title="${isDwds ? "DWDS 德国国家词典真人发音（离线时自动切换德语朗读）" : "德语标准发音"}">
+                      🔊 ${isDwds ? "词典真人" : "标准发音"}
+                    </button>
+                    ${v.context_sec != null ? `
+                      <button class="pron-btn ctx-btn vocab-ctx-btn"
+                        data-jump-sec="${escapeHtml(v.context_sec)}"
+                        title="跳转至播客原音频中出现该词的语境位置">
+                        🎙 听原文 (${escapeHtml(v.context_time || "")})
+                      </button>
+                    ` : ""}
                   </div>
                   <div class="vocab-meaning-zh">${highlight(v.meaning_zh || "", rawQ)}</div>
                   ${v.meaning_en ? `<div class="vocab-meaning-en">${highlight(v.meaning_en, rawQ)}</div>` : ""}
@@ -1276,7 +1424,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
                   ${v.quote_de ? `<div class="vocab-quote">🎙 原文：${highlight(v.quote_de, rawQ)}</div>` : ""}
                   ${v.example_de ? `
                     <div class="vocab-example">
-                      <div class="ex-de">✍️ 例句：${highlight(v.example_de, rawQ)}</div>
+                      <div class="ex-de">✍️ 例句：${highlight(v.example_de, rawQ)}
+                        <button class="ex-speak-btn" data-speak-text="${escapeHtml(v.example_de)}" title="朗读德语例句">🔊</button>
+                      </div>
                       ${v.example_zh ? `<div class="ex-tr">${highlight(v.example_zh, rawQ)}</div>` : ""}
                       ${v.example_en ? `<div class="ex-tr">${highlight(v.example_en, rawQ)}</div>` : ""}
                     </div>
@@ -1397,10 +1547,26 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         });
       }
 
-      // Bind timestamp jumps
-      document.querySelectorAll(".ts-jump").forEach(btn => {
+      // Bind timestamp jumps & vocab context jumps
+      document.querySelectorAll(".ts-jump, .vocab-ctx-btn").forEach(btn => {
         btn.addEventListener("click", () => {
+          stopVocabAudio();
           jumpAudio(parseFloat(btn.dataset.jumpSec || "0"));
+        });
+      });
+
+      // Bind vocabulary pronunciation buttons
+      document.querySelectorAll(".vocab-play-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          playVocabAudio(btn, btn.dataset.audioUrl, btn.dataset.speakText);
+        });
+      });
+
+      // Bind example sentence TTS buttons
+      document.querySelectorAll(".ex-speak-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          stopVocabAudio();
+          speakGerman(btn.dataset.speakText || "", btn);
         });
       });
 

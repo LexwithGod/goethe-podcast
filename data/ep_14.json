@@ -362,7 +362,11 @@
       "meaning_de": "sumpfähnliches Gelände mit charakteristischer Vegetation",
       "meaning_zh": "泥炭沼泽；湿地沼泽",
       "meaning_en": "peatland; bog; moor",
-      "quote_de": "1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar."
+      "quote_de": "1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar.",
+      "audio_url": "https://www.dwds.de/audio/009/das_Moor.mp3",
+      "audio_source": "dwds",
+      "context_sec": 11,
+      "context_time": "00:11"
     },
     {
       "word": "Landmasse",
@@ -372,7 +376,11 @@
       "meaning_de": "das Festland",
       "meaning_zh": "陆地面积；大陆板块",
       "meaning_en": "landmass",
-      "quote_de": "1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar."
+      "quote_de": "1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar.",
+      "audio_url": "https://www.dwds.de/audio/030/die_Landmasse.mp3",
+      "audio_source": "dwds",
+      "context_sec": 11,
+      "context_time": "00:11"
     },
     {
       "word": "Hektar",
@@ -382,7 +390,12 @@
       "meaning_de": "ein Flächenmaß; 1 Hektar = 10.000 Quadratmeter",
       "meaning_zh": "公顷（1公顷 = 10,000平方米）",
       "meaning_en": "hectare (10,000 square meters)",
-      "quote_de": "1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar."
+      "quote_de": "1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar.",
+      "ipa": "ˈhɛktaːɐ̯",
+      "audio_url": "https://www.dwds.de/audio/002/das_Hektar.mp3",
+      "audio_source": "dwds",
+      "context_sec": 11,
+      "context_time": "00:11"
     },
     {
       "word": "stillgelegt",
@@ -392,7 +405,11 @@
       "meaning_de": "ungenutzt",
       "meaning_zh": "停用的；废弃闲置的",
       "meaning_en": "decommissioned; disused; shut down",
-      "quote_de": "95% der deutschen Moore sind inzwischen laut dem Naturschutzbund Deutschland trocken gelegt und das ist ein Problem, denn stillgelegte Moore gehören zu den größten Emittenten von CO2."
+      "quote_de": "95% der deutschen Moore sind inzwischen laut dem Naturschutzbund Deutschland trocken gelegt und das ist ein Problem, denn stillgelegte Moore gehören zu den größten Emittenten von CO2.",
+      "audio_url": "https://www.dwds.de/audio/120/stilllegen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 11,
+      "context_time": "00:11"
     },
     {
       "word": "Austritt",
@@ -402,7 +419,11 @@
       "meaning_de": "das Austreten z.B. von Gas",
       "meaning_zh": "逸出；泄漏（如气体）",
       "meaning_en": "escape; emission; discharge (e.g., of gas)",
-      "quote_de": "Emittenten von CO2 ist ein Begriff, der ausdrückt, dass jemand oder etwas den Austritt von CO2 verursacht."
+      "quote_de": "Emittenten von CO2 ist ein Begriff, der ausdrückt, dass jemand oder etwas den Austritt von CO2 verursacht.",
+      "audio_url": "https://www.dwds.de/audio/112/der_Austritt.mp3",
+      "audio_source": "dwds",
+      "context_sec": 48,
+      "context_time": "00:48"
     },
     {
       "word": "verursachen",
@@ -415,7 +436,11 @@
       "quote_de": "Emittenten von CO2 ist ein Begriff, der ausdrückt, dass jemand oder etwas den Austritt von CO2 verursacht.",
       "example_de": "Der starke Sturm hat in der gesamten Region große Schäden verursacht.",
       "example_zh": "强风暴在整个地区造成了严重破坏。",
-      "example_en": "The strong storm caused major damage throughout the entire region."
+      "example_en": "The strong storm caused major damage throughout the entire region.",
+      "audio_url": "https://www.dwds.de/audio/005/verursachen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 48,
+      "context_time": "00:48"
     },
     {
       "word": "freisetzen",
@@ -428,7 +453,10 @@
       "quote_de": "Dieser Begriff wurde gewählt, da CO2 nicht produziert wird, sondern freigesetzt wird.",
       "example_de": "Beim Verbrennen von Kohle werden große Mengen Kohlenstoffdioxid freigesetzt.",
       "example_zh": "燃烧煤炭会释放出大量二氧化碳。",
-      "example_en": "Burning coal releases large amounts of carbon dioxide."
+      "example_en": "Burning coal releases large amounts of carbon dioxide.",
+      "ipa": "ˈfʁaɪ̯ˌzɛt͡sn̩",
+      "audio_url": "https://www.dwds.de/audio/016/freisetzen.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Trockenlegung",
@@ -438,7 +466,12 @@
       "meaning_de": "etwas Nasses trocknen",
       "meaning_zh": "排水；排干（湿地、沼泽等）",
       "meaning_en": "drainage; draining (of wetlands)",
-      "quote_de": "Die Trockenlegung von Mooren setzt CO2 frei, da es vorher bereits gebunden wurde."
+      "quote_de": "Die Trockenlegung von Mooren setzt CO2 frei, da es vorher bereits gebunden wurde.",
+      "ipa": "ˈtʀɔkn̩ˌleːgʊŋ",
+      "audio_url": "audio/vocab/die_trockenlegung_abaaef.m4a",
+      "audio_source": "tts",
+      "context_sec": 48,
+      "context_time": "00:48"
     },
     {
       "word": "vernässt",
@@ -448,7 +481,11 @@
       "meaning_de": "nass sein",
       "meaning_zh": "积水的；湿润的；饱和含水的",
       "meaning_en": "waterlogged; wet",
-      "quote_de": "Moore sind vernässte Feuchtgebiete mit einer charakteristischen, niedrigen Vegetation."
+      "quote_de": "Moore sind vernässte Feuchtgebiete mit einer charakteristischen, niedrigen Vegetation.",
+      "audio_url": "audio/vocab/vernaesst_8cf8fd.m4a",
+      "audio_source": "tts",
+      "context_sec": 71,
+      "context_time": "01:11"
     },
     {
       "word": "Vegetation",
@@ -458,7 +495,12 @@
       "meaning_de": "alle Pflanzen, die in einem Gebiet vorkommen",
       "meaning_zh": "植被；植物群落",
       "meaning_en": "vegetation",
-      "quote_de": "Moore sind vernässte Feuchtgebiete mit einer charakteristischen, niedrigen Vegetation."
+      "quote_de": "Moore sind vernässte Feuchtgebiete mit einer charakteristischen, niedrigen Vegetation.",
+      "ipa": "veɡetaˈt͡si̯oːn",
+      "audio_url": "https://www.dwds.de/audio/010/die_Vegetation.mp3",
+      "audio_source": "dwds",
+      "context_sec": 71,
+      "context_time": "01:11"
     },
     {
       "word": "Wasserüberschuss",
@@ -468,7 +510,11 @@
       "meaning_de": "mehr Menge, als benötigt",
       "meaning_zh": "水分过剩；水量盈余",
       "meaning_en": "excess of water; water surplus",
-      "quote_de": "Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden."
+      "quote_de": "Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden.",
+      "audio_url": "audio/vocab/der_wasserueberschuss_9a5f54.m4a",
+      "audio_source": "tts",
+      "context_sec": 71,
+      "context_time": "01:11"
     },
     {
       "word": "sauerstoffarm",
@@ -478,7 +524,12 @@
       "meaning_de": "wenig Sauerstoff",
       "meaning_zh": "缺氧的；低氧的",
       "meaning_en": "oxygen-poor; low in oxygen",
-      "quote_de": "Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden."
+      "quote_de": "Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden.",
+      "ipa": "ˈzaʊ̯ɐʃtɔfˌʔaʁm",
+      "audio_url": "https://www.dwds.de/audio/069/sauerstoffarm.mp3",
+      "audio_source": "dwds",
+      "context_sec": 71,
+      "context_time": "01:11"
     },
     {
       "word": "Torf",
@@ -488,7 +539,12 @@
       "meaning_de": "abgelagerter, toter Boden, der in Mooren entsteht",
       "meaning_zh": "泥炭；泥煤",
       "meaning_en": "peat",
-      "quote_de": "Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden."
+      "quote_de": "Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden.",
+      "ipa": "tɔʁf",
+      "audio_url": "https://www.dwds.de/audio/019/der_Torf.mp3",
+      "audio_source": "dwds",
+      "context_sec": 71,
+      "context_time": "01:11"
     },
     {
       "word": "Beschaffenheit",
@@ -498,7 +554,11 @@
       "meaning_de": "die Eigenschaft; der Zustand",
       "meaning_zh": "质地；性状；特性",
       "meaning_en": "nature; composition; texture; condition",
-      "quote_de": "Denn Torf kann durch seine spezielle Beschaffenheit große Mengen von Wasser speichern, weshalb er gerne Erde beigemischt wird."
+      "quote_de": "Denn Torf kann durch seine spezielle Beschaffenheit große Mengen von Wasser speichern, weshalb er gerne Erde beigemischt wird.",
+      "audio_url": "https://www.dwds.de/audio/007/die_Beschaffenheit.mp3",
+      "audio_source": "dwds",
+      "context_sec": 71,
+      "context_time": "01:11"
     },
     {
       "word": "umfunktionieren",
@@ -511,7 +571,10 @@
       "quote_de": "Der Rest – also 85% – wurde zu Wald oder Weiden umfunktioniert.",
       "example_de": "Die alte Fabrikhalle wurde zu einem modernen Kulturzentrum umfunktioniert.",
       "example_zh": "这座旧厂房被改造成了一座现代文化中心。",
-      "example_en": "The old factory hall was converted into a modern cultural center."
+      "example_en": "The old factory hall was converted into a modern cultural center.",
+      "ipa": "ˈʊmfʊŋkʦi̯oˌniːʀən",
+      "audio_url": "https://www.dwds.de/audio/027/umfunktionieren.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Paläoökologie",
@@ -521,7 +584,11 @@
       "meaning_de": "die Lehre von der Lebensweise fossiler Organismen und den Beziehungen zur Umwelt",
       "meaning_zh": "古生态学",
       "meaning_en": "palaeoecology",
-      "quote_de": "Unser heutiger Gast, Professor Dr. Hans Joosten, ist Biologe und emeritierter Professor für Moorkunde und Paläoökologie an der Universität Greifswald."
+      "quote_de": "Unser heutiger Gast, Professor Dr. Hans Joosten, ist Biologe und emeritierter Professor für Moorkunde und Paläoökologie an der Universität Greifswald.",
+      "audio_url": "audio/vocab/die_palaeooekologie_b4b05b.m4a",
+      "audio_source": "tts",
+      "context_sec": 71,
+      "context_time": "01:11"
     },
     {
       "word": "Ökosystem",
@@ -531,7 +598,12 @@
       "meaning_de": "ein natürlicher Lebensraum und die Lebewesen darin",
       "meaning_zh": "生态系统",
       "meaning_en": "ecosystem",
-      "quote_de": "Moore sind Ökosysteme, die sehr viel Kohlenstoff enthalten."
+      "quote_de": "Moore sind Ökosysteme, die sehr viel Kohlenstoff enthalten.",
+      "ipa": "ˈøːkozʏsˌteːm",
+      "audio_url": "https://www.dwds.de/audio/094/das_Oekosystem.mp3",
+      "audio_source": "dwds",
+      "context_sec": 163,
+      "context_time": "02:43"
     },
     {
       "word": "Kohlenstoff",
@@ -541,7 +613,12 @@
       "meaning_de": "ein chemisches Element: C",
       "meaning_zh": "碳（化学元素 C）",
       "meaning_en": "carbon",
-      "quote_de": "Moore sind Ökosysteme, die sehr viel Kohlenstoff enthalten."
+      "quote_de": "Moore sind Ökosysteme, die sehr viel Kohlenstoff enthalten.",
+      "ipa": "ˈkoːlənˌʃtɔf",
+      "audio_url": "https://www.dwds.de/audio/014/der_Kohlenstoff.mp3",
+      "audio_source": "dwds",
+      "context_sec": 163,
+      "context_time": "02:43"
     },
     {
       "word": "verrotten",
@@ -554,7 +631,10 @@
       "quote_de": "In normalen Ökosystemen – wie in Wäldern oder in Wiesen und so weiter –, da verrottet das tote Pflanzenmaterial vollständig nach einer Weile und man lagert eigentlich nichts ab.",
       "example_de": "Im Herbst fallen die Blätter zu Boden und verrotten im Laufe des Winters zu Humus.",
       "example_zh": "秋天树叶落到地上，在冬天逐渐腐烂变成腐殖质。",
-      "example_en": "In autumn, the leaves fall to the ground and rot into humus over the course of the winter."
+      "example_en": "In autumn, the leaves fall to the ground and rot into humus over the course of the winter.",
+      "ipa": "fɛɐ̯ˈʀɔtn̩",
+      "audio_url": "https://www.dwds.de/audio/020/verrotten.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Wassersättigung",
@@ -564,7 +644,11 @@
       "meaning_de": "der Zustand, wenn z.B. der Boden genug Wasser hat",
       "meaning_zh": "水分饱和；含水饱和度",
       "meaning_en": "water saturation",
-      "quote_de": "Bei Mooren ist das so, dass durch Wassersättigung des Bodens das abgestorbene Pflanzenmaterial nicht vollständig wegrottet, aber sich aufhäuft, akkumuliert."
+      "quote_de": "Bei Mooren ist das so, dass durch Wassersättigung des Bodens das abgestorbene Pflanzenmaterial nicht vollständig wegrottet, aber sich aufhäuft, akkumuliert.",
+      "audio_url": "audio/vocab/die_wassersaettigung_545340.m4a",
+      "audio_source": "tts",
+      "context_sec": 163,
+      "context_time": "02:43"
     },
     {
       "word": "kohlenstoffhaltig",
@@ -574,7 +658,12 @@
       "meaning_de": "Kohlenstoff enthaltend",
       "meaning_zh": "含碳的",
       "meaning_en": "carbon-containing; carbonaceous",
-      "quote_de": "Das hat eine positive Wirkung, wenn Moore noch leben, wenn sie nass sind. Dann speichern sie neues kohlenstoffhaltiges Material durch CO2-Abzug aus der Atmosphäre."
+      "quote_de": "Das hat eine positive Wirkung, wenn Moore noch leben, wenn sie nass sind. Dann speichern sie neues kohlenstoffhaltiges Material durch CO2-Abzug aus der Atmosphäre.",
+      "ipa": "ˈkoːlənʃtɔfˌhaltɪç",
+      "audio_url": "https://www.dwds.de/audio/105/kohlenstoffhaltig.mp3",
+      "audio_source": "dwds",
+      "context_sec": 214,
+      "context_time": "03:34"
     },
     {
       "word": "BUND",
@@ -584,7 +673,12 @@
       "meaning_de": "Abkürzung für: Bund für Umwelt und Naturschutz Deutschland",
       "meaning_zh": "德国环境与自然保护联盟（缩写）",
       "meaning_en": "Friends of the Earth Germany (Bund für Umwelt und Naturschutz Deutschland)",
-      "quote_de": "Jetzt, ganz kurz vor unserer Aufnahme, hat die Heinrich Böll Stiftung – ich glaube, zusammen mit dem BUND – den Mooratlas veröffentlicht und da stand drin, dass Moore weltweit mehr CO2 emittieren als der Flugverkehr."
+      "quote_de": "Jetzt, ganz kurz vor unserer Aufnahme, hat die Heinrich Böll Stiftung – ich glaube, zusammen mit dem BUND – den Mooratlas veröffentlicht und da stand drin, dass Moore weltweit mehr CO2 emittieren als der Flugverkehr.",
+      "ipa": "bʊnt",
+      "audio_url": "https://www.dwds.de/audio/001/der_Bund.mp3",
+      "audio_source": "dwds",
+      "context_sec": 11,
+      "context_time": "00:11"
     },
     {
       "word": "emittieren",
@@ -597,7 +691,12 @@
       "quote_de": "Jetzt, ganz kurz vor unserer Aufnahme, hat die Heinrich Böll Stiftung – ich glaube, zusammen mit dem BUND – den Mooratlas veröffentlicht und da stand drin, dass Moore weltweit mehr CO2 emittieren als der Flugverkehr.",
       "example_de": "Alte Kohlekraftwerke emittieren deutlich mehr Treibhausgase als moderne Anlagen.",
       "example_zh": "老旧燃煤电厂排放的温室气体远多于现代化设施。",
-      "example_en": "Old coal-fired power plants emit significantly more greenhouse gases than modern facilities."
+      "example_en": "Old coal-fired power plants emit significantly more greenhouse gases than modern facilities.",
+      "ipa": "emɪˈtiːʀən",
+      "audio_url": "audio/vocab/emittieren_66046e.m4a",
+      "audio_source": "tts",
+      "context_sec": 261,
+      "context_time": "04:21"
     },
     {
       "word": "weiden",
@@ -610,7 +709,12 @@
       "quote_de": "Das hat als Konsequenz, dass die Kühe, die dann auf diesen Moorwiesen weiden, essen, die Produkte machen, die unglaublich klimabelastend sind.",
       "example_de": "Im Sommer weiden zahlreiche Kühe und Schafe auf den grünen Almwiesen.",
       "example_zh": "夏天，许多牛羊在绿色的山地牧场上吃草。",
-      "example_en": "In summer, numerous cows and sheep graze on the green alpine meadows."
+      "example_en": "In summer, numerous cows and sheep graze on the green alpine meadows.",
+      "ipa": "ˈvaɪ̯dn̩",
+      "audio_url": "https://www.dwds.de/audio/016/weiden.mp3",
+      "audio_source": "dwds",
+      "context_sec": 71,
+      "context_time": "01:11"
     },
     {
       "word": "Treibhausgasemission",
@@ -620,7 +724,12 @@
       "meaning_de": "der Ausstoß von Treibhausgasen",
       "meaning_zh": "温室气体排放",
       "meaning_en": "greenhouse gas emission",
-      "quote_de": "[…] in Deutschland sind Moore, entwässerte Moore, verantwortlich für fast 7 % von allen Treibhausgasemissionen."
+      "quote_de": "[…] in Deutschland sind Moore, entwässerte Moore, verantwortlich für fast 7 % von allen Treibhausgasemissionen.",
+      "ipa": "ˈtʁaɪ̯phaʊ̯sɡaːsʔemɪˌsi̯oːn",
+      "audio_url": "audio/vocab/die_treibhausgasemission_992810.m4a",
+      "audio_source": "tts",
+      "context_sec": 354,
+      "context_time": "05:54"
     },
     {
       "word": "(he)rauspumpen",
@@ -633,7 +742,9 @@
       "quote_de": "In vielen Flächen in Deutschland wird einfach Wasser aktiv rausgepumpt, um die Moore trockenzulegen.",
       "example_de": "Nach dem starken Regen musste die Feuerwehr das Wasser aus dem Keller herauspumpen.",
       "example_zh": "大雨过后，消防队不得不把地下室里的积水抽出来。",
-      "example_en": "After the heavy rain, the fire brigade had to pump the water out of the basement."
+      "example_en": "After the heavy rain, the fire brigade had to pump the water out of the basement.",
+      "audio_url": "audio/vocab/rauspumpen_b3cfe3.m4a",
+      "audio_source": "tts"
     },
     {
       "word": "vorsehen",
@@ -646,7 +757,9 @@
       "quote_de": "Und darin sind auch 2 Milliarden Euro vorgesehen für die Vernässung von Mooren.",
       "example_de": "Der Haushaltsplan sieht zusätzliche Mittel für den Ausbau erneuerbarer Energien vor.",
       "example_zh": "预算案计划为可再生能源的扩建安排额外资金。",
-      "example_en": "The budget provides for additional funds for expanding renewable energies."
+      "example_en": "The budget provides for additional funds for expanding renewable energies.",
+      "audio_url": "https://www.dwds.de/audio/008/vorsehen.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Produktionsverfahren",
@@ -656,7 +769,12 @@
       "meaning_de": "die Art und Weise, wie man etwas produziert",
       "meaning_zh": "生产工艺；生产方法",
       "meaning_en": "production process; manufacturing method",
-      "quote_de": "Es geht darum, neue Produktionsverfahren zu entwickeln von Gewächsen, die auf nassen Böden wachsen können."
+      "quote_de": "Es geht darum, neue Produktionsverfahren zu entwickeln von Gewächsen, die auf nassen Böden wachsen können.",
+      "ipa": "pʀodʊkˈʦi̯oːnsfɛɐ̯ˌfaːʀən",
+      "audio_url": "https://www.dwds.de/audio/018/das_Produktionsverfahren.mp3",
+      "audio_source": "dwds",
+      "context_sec": 571,
+      "context_time": "09:31"
     },
     {
       "word": "Mentalität",
@@ -666,7 +784,11 @@
       "meaning_de": "Denkweise und Verhaltensweise einer einzelnen Person oder eines Volkes",
       "meaning_zh": "心态；思维方式；观念",
       "meaning_en": "mentality; mindset",
-      "quote_de": "Und wir müssen die ganze Mentalität ändern, die Ausbildung usw."
+      "quote_de": "Und wir müssen die ganze Mentalität ändern, die Ausbildung usw.",
+      "audio_url": "https://www.dwds.de/audio/005/die_Mentalitaet.mp3",
+      "audio_source": "dwds",
+      "context_sec": 571,
+      "context_time": "09:31"
     },
     {
       "word": "Unternehmen",
@@ -676,7 +798,12 @@
       "meaning_de": "eine Aktion; ein Vorhaben",
       "meaning_zh": "（此处指）庞大的工程；事业；举措",
       "meaning_en": "undertaking; endeavor; enterprise",
-      "quote_de": "Das ist ein unglaublich großes Unternehmen und deshalb müssen wir möglichst schnell damit anfangen."
+      "quote_de": "Das ist ein unglaublich großes Unternehmen und deshalb müssen wir möglichst schnell damit anfangen.",
+      "ipa": "ʊntɐˈneːmən",
+      "audio_url": "https://www.dwds.de/audio/001/das_Unternehmen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 571,
+      "context_time": "09:31"
     },
     {
       "word": "Zielsetzung von Paris",
@@ -686,7 +813,11 @@
       "meaning_de": "hier: die Ziele des Klimaabkommens von Paris (2016): Beschränkung des Anstiegs der weltweiten Durchschnittstemperatur, Senkung der Emissionen und Anpassung an den Klimawandel, Lenkung von Finanzmitteln im Einklang mit den Klimaschutzzielen",
       "meaning_zh": "《巴黎协定》目标（控制全球升温、减少排放等气候目标）",
       "meaning_en": "goals of the Paris Climate Agreement",
-      "quote_de": "Wir haben, sag mal, noch 30 Jahre Zeit, um das Problem zu lösen, um sozusagen …, wenn wir die Zielsetzungen von Paris schaffen möchten."
+      "quote_de": "Wir haben, sag mal, noch 30 Jahre Zeit, um das Problem zu lösen, um sozusagen …, wenn wir die Zielsetzungen von Paris schaffen möchten.",
+      "audio_url": "audio/vocab/die_zielsetzung_von_paris_143df5.m4a",
+      "audio_source": "tts",
+      "context_sec": 571,
+      "context_time": "09:31"
     },
     {
       "word": "Subvention",
@@ -696,7 +827,12 @@
       "meaning_de": "Fördergelder aus staatlichen Mitteln, die zweckgebunden sind",
       "meaning_zh": "财政补贴；政府津贴",
       "meaning_en": "subsidy; government grant",
-      "quote_de": "Demgegenüber die Pioniere, die anfangen mit einer nassen Landwirtschaft, denen werden die Subventionen gestrichen, einfach weil Schilf und diese Gewächse, die man dort anbauen kann, nicht auf der richtigen Liste stehen."
+      "quote_de": "Demgegenüber die Pioniere, die anfangen mit einer nassen Landwirtschaft, denen werden die Subventionen gestrichen, einfach weil Schilf und diese Gewächse, die man dort anbauen kann, nicht auf der richtigen Liste stehen.",
+      "ipa": "zʊpvɛnˈt͡si̯oːn",
+      "audio_url": "https://www.dwds.de/audio/010/die_Subvention.mp3",
+      "audio_source": "dwds",
+      "context_sec": 713,
+      "context_time": "11:53"
     }
   ],
   "exercises": {

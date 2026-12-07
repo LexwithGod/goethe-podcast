@@ -355,7 +355,11 @@
       "meaning_de": "das freiwillige Abgeben von Blut für medizinische Zwecke",
       "meaning_zh": "献血，血液捐献",
       "meaning_en": "blood donation",
-      "quote_de": "Wir behandeln in dieser Folge ein recht spezielles Thema, nämlich das Thema Blutspende."
+      "quote_de": "Wir behandeln in dieser Folge ein recht spezielles Thema, nämlich das Thema Blutspende.",
+      "audio_url": "https://www.dwds.de/audio/031/die_Blutspende.mp3",
+      "audio_source": "dwds",
+      "context_sec": 26,
+      "context_time": "00:26"
     },
     {
       "word": "unter besonderen Umständen",
@@ -368,7 +372,11 @@
       "quote_de": "Regelungen, die Menschen mit einer bestimmten sexuellen Orientierung oder Identität nur unter besonderen Umständen erlauben, Blut zu spenden.",
       "example_de": "Unter besonderen Umständen kann die Frist um zwei Wochen verlängert werden.",
       "example_zh": "在特殊情况下，该期限可以延长两周。",
-      "example_en": "Under special circumstances, the deadline can be extended by two weeks."
+      "example_en": "Under special circumstances, the deadline can be extended by two weeks.",
+      "audio_url": "audio/vocab/unter_besonderen_umstaenden_dd9227.m4a",
+      "audio_source": "tts",
+      "context_sec": 26,
+      "context_time": "00:26"
     },
     {
       "word": "das Transfusionsgesetz",
@@ -378,7 +386,11 @@
       "meaning_de": "das Gesetz zur Regelung der Blutspende und der Anwendung von Blutprodukten in Deutschland",
       "meaning_zh": "《输血法》",
       "meaning_en": "Transfusion Act",
-      "quote_de": "1998 wurde ja das erste Transfusionsgesetz in Deutschland eingeführt."
+      "quote_de": "1998 wurde ja das erste Transfusionsgesetz in Deutschland eingeführt.",
+      "audio_url": "audio/vocab/das_transfusionsgesetz_2bfe00.m4a",
+      "audio_source": "tts",
+      "context_sec": 26,
+      "context_time": "00:26"
     },
     {
       "word": "übertragen",
@@ -391,7 +403,12 @@
       "quote_de": "Und die Menschen wussten nicht ganz genau, was ist der Ursprung, wie wird das übertragen?",
       "example_de": "Das Virus wird hauptsächlich über Tröpfchen beim Husten oder Niesen übertragen.",
       "example_zh": "这种病毒主要通过咳嗽或打喷嚏时的飞沫传播。",
-      "example_en": "The virus is mainly transmitted via droplets when coughing or sneezing."
+      "example_en": "The virus is mainly transmitted via droplets when coughing or sneezing.",
+      "ipa": "ˌyːbɐˈtʀaːgn̩",
+      "audio_url": "https://www.dwds.de/audio/002/uebertragen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 90,
+      "context_time": "01:30"
     },
     {
       "word": "datieren",
@@ -404,7 +421,12 @@
       "quote_de": "Und man konnte damals datieren, dass die Zahlen unter homosexuellen und bisexuellen Männern deutlich höher war.",
       "example_de": "Bitte unterschreiben und datieren Sie das Formular vor der Abgabe.",
       "example_zh": "请在提交前在表格上签名并注明日期。",
-      "example_en": "Please sign and date the form before submitting it."
+      "example_en": "Please sign and date the form before submitting it.",
+      "ipa": "daˈtiːʀən",
+      "audio_url": "https://www.dwds.de/audio/015/datieren.mp3",
+      "audio_source": "dwds",
+      "context_sec": 90,
+      "context_time": "01:30"
     },
     {
       "word": "die Vorsichtsmaßnahme",
@@ -414,7 +436,12 @@
       "meaning_de": "eine Maßnahme, die vorsorglich getroffen wird, um eine mögliche Gefahr abzuwenden",
       "meaning_zh": "预防措施，防范举措",
       "meaning_en": "precautionary measure",
-      "quote_de": "Und das wurde quasi als Vorsichtsmaßnahme damals eingeführt."
+      "quote_de": "Und das wurde quasi als Vorsichtsmaßnahme damals eingeführt.",
+      "ipa": "ˈfoːɐ̯zɪçtsˌmaːsnaːmə",
+      "audio_url": "https://www.dwds.de/audio/021/die_Vorsichtsmassnahme.mp3",
+      "audio_source": "dwds",
+      "context_sec": 90,
+      "context_time": "01:30"
     },
     {
       "word": "auf etwas verzichten",
@@ -427,7 +454,11 @@
       "quote_de": "Das heißt, in diesen zwölf Monaten auf Sex verzichten, um Blut spenden zu dürfen.",
       "example_de": "Aus gesundheitlichen Gründen verzichtet er seit einem Jahr komplett auf Alkohol.",
       "example_zh": "出于健康原因，他已经整整一年完全戒酒了。",
-      "example_en": "For health reasons, he has completely abstained from alcohol for a year."
+      "example_en": "For health reasons, he has completely abstained from alcohol for a year.",
+      "audio_url": "audio/vocab/auf_etwas_verzichten_f1fad6.m4a",
+      "audio_source": "tts",
+      "context_sec": 122,
+      "context_time": "02:02"
     },
     {
       "word": "einen Meineid begehen",
@@ -440,7 +471,11 @@
       "quote_de": "Oder man hat damit auch eine Art Meineid begangen, indem man eine Falschaussage gemacht hat.",
       "example_de": "Wer vor Gericht bewusst die Unwahrheit schwört, begeht einen Meineid und macht sich strafbar.",
       "example_zh": "在法庭上故意宣誓作虚假陈述即构成伪证罪，将承担刑事责任。",
-      "example_en": "Anyone who knowingly swears falsely in court commits perjury and is liable to prosecution."
+      "example_en": "Anyone who knowingly swears falsely in court commits perjury and is liable to prosecution.",
+      "audio_url": "audio/vocab/einen_meineid_begehen_7f11c4.m4a",
+      "audio_source": "tts",
+      "context_sec": 174,
+      "context_time": "02:54"
     },
     {
       "word": "novellieren",
@@ -453,7 +488,10 @@
       "quote_de": "Doch im September 2021 wurde das Transfusionsgesetz erneut novelliert.",
       "example_de": "Das Parlament hat das Klimaschutzgesetz im vergangenen Sommer umfassend novelliert.",
       "example_zh": "议会去年夏天对《气候保护法》进行了全面修订。",
-      "example_en": "Parliament extensively amended the Climate Protection Act last summer."
+      "example_en": "Parliament extensively amended the Climate Protection Act last summer.",
+      "ipa": "novɛˈliːʁən",
+      "audio_url": "https://www.dwds.de/audio/103/novellieren.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "zurückstellen",
@@ -466,7 +504,9 @@
       "quote_de": "Alle anderen, also Menschen, die transsexuell sind und oder ein riskantes Sexualverhalten aufweisen, werden für vier Monate zurückgestellt.",
       "example_de": "Nach einer Auslandsreise in ein Risikogebiet werden Blutspender oft für einige Wochen zurückgestellt.",
       "example_zh": "前往高风险地区出境旅行后，献血者通常会被暂缓献血数周。",
-      "example_en": "After traveling abroad to a risk area, blood donors are often deferred for several weeks."
+      "example_en": "After traveling abroad to a risk area, blood donors are often deferred for several weeks.",
+      "audio_url": "https://www.dwds.de/audio/018/zurueckstellen.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "die Abstinenz",
@@ -476,7 +516,11 @@
       "meaning_de": "die völlige Enthaltsamkeit, z. B. von Alkohol oder sexuellen Kontakten",
       "meaning_zh": "禁欲，戒除，节制",
       "meaning_en": "abstinence",
-      "quote_de": "Das heißt, sie dürfen jetzt nach viermonatiger Abstinenz und nicht wie vorher nach einer zwölfmonatigen Abstinenz Blut spenden."
+      "quote_de": "Das heißt, sie dürfen jetzt nach viermonatiger Abstinenz und nicht wie vorher nach einer zwölfmonatigen Abstinenz Blut spenden.",
+      "audio_url": "https://www.dwds.de/audio/010/die_Abstinenz.mp3",
+      "audio_source": "dwds",
+      "context_sec": 197,
+      "context_time": "03:17"
     },
     {
       "word": "die Promiskuität",
@@ -486,7 +530,12 @@
       "meaning_de": "sexuelle Kontakte mit häufig wechselnden oder mehreren parallelen Partnern",
       "meaning_zh": "性滥交，多性伴关系",
       "meaning_en": "promiscuity",
-      "quote_de": "Sie werden weiterhin als Risiko dargestellt und diesen Gruppen wird generell Promiskuität vorgeworfen."
+      "quote_de": "Sie werden weiterhin als Risiko dargestellt und diesen Gruppen wird generell Promiskuität vorgeworfen.",
+      "ipa": "pʀomɪskuiˈtɛːt",
+      "audio_url": "https://www.dwds.de/audio/022/die_Promiskuitaet.mp3",
+      "audio_source": "dwds",
+      "context_sec": 222,
+      "context_time": "03:42"
     },
     {
       "word": "die Diskriminierung",
@@ -496,7 +545,11 @@
       "meaning_de": "ungerechte Benachteiligung von Menschen aufgrund bestimmter Merkmale wie Herkunft, Geschlecht oder sexueller Orientierung",
       "meaning_zh": "歧视，不公正待遇",
       "meaning_en": "discrimination",
-      "quote_de": "Natürlich ist es ein großer Schritt, aber immer noch die Diskriminierung nicht beseitigt."
+      "quote_de": "Natürlich ist es ein großer Schritt, aber immer noch die Diskriminierung nicht beseitigt.",
+      "audio_url": "https://www.dwds.de/audio/003/die_Diskriminierung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 222,
+      "context_time": "03:42"
     },
     {
       "word": "rückläufig",
@@ -506,7 +559,12 @@
       "meaning_de": "abnehmend, sinkend, kleiner werdend",
       "meaning_zh": "呈下降趋势的，回落的",
       "meaning_en": "declining, decreasing",
-      "quote_de": "Interessant ist aber, dass die Zahl der HIV-Neuinfektionen bei homosexuellen Männern in den letzten Jahren rückläufig ist."
+      "quote_de": "Interessant ist aber, dass die Zahl der HIV-Neuinfektionen bei homosexuellen Männern in den letzten Jahren rückläufig ist.",
+      "ipa": "ˈʀʏklɔɪ̯fɪç",
+      "audio_url": "https://www.dwds.de/audio/006/ruecklaeufig.mp3",
+      "audio_source": "dwds",
+      "context_sec": 373,
+      "context_time": "06:13"
     },
     {
       "word": "mit gutem Beispiel vorangehen",
@@ -519,7 +577,11 @@
       "quote_de": "Und damit sollten wir mit sehr gutem Beispiel vorangehen und diese Diskriminierung beseitigen.",
       "example_de": "Beim Klimaschutz sollten die Industrieländer mit gutem Beispiel vorangehen.",
       "example_zh": "在气候保护方面，工业国家应当以身作则。",
-      "example_en": "When it comes to climate protection, industrialized countries should lead by example."
+      "example_en": "When it comes to climate protection, industrialized countries should lead by example.",
+      "audio_url": "audio/vocab/mit_gutem_beispiel_vorangehen_171701.m4a",
+      "audio_source": "tts",
+      "context_sec": 398,
+      "context_time": "06:38"
     },
     {
       "word": "der Bremsklotz",
@@ -529,7 +591,11 @@
       "meaning_de": "übertragen: eine Person oder Institution, die Fortschritte oder Reformen behindert",
       "meaning_zh": "绊脚石，阻力，拖后腿者（本义：刹车片/制动块）",
       "meaning_en": "stumbling block, drag, brake (figurative)",
-      "quote_de": "Dass sie da oftmals der Bremsklotz sind, noch sehr ideologisch herangehen."
+      "quote_de": "Dass sie da oftmals der Bremsklotz sind, noch sehr ideologisch herangehen.",
+      "audio_url": "https://www.dwds.de/audio/030/der_Bremsklotz.mp3",
+      "audio_source": "dwds",
+      "context_sec": 438,
+      "context_time": "07:18"
     },
     {
       "word": "etwas auf die Agenda bringen",
@@ -542,7 +608,11 @@
       "quote_de": "Oder man macht es so wie Sie als Aktivist, startet eine Petition und bringt damit diese Themen auf die politische Agenda, oder?",
       "example_de": "Mit ihrer Kampagne brachten die Studierenden das Thema bezahlbaren Wohnraum auf die politische Agenda.",
       "example_zh": "通过这场宣传活动，大学生们把可负担住房议题推上了政治议程。",
-      "example_en": "With their campaign, the students put the issue of affordable housing on the political agenda."
+      "example_en": "With their campaign, the students put the issue of affordable housing on the political agenda.",
+      "audio_url": "audio/vocab/etwas_auf_die_agenda_bringen_d1e88e.m4a",
+      "audio_source": "tts",
+      "context_sec": 507,
+      "context_time": "08:27"
     },
     {
       "word": "sperrig",
@@ -552,7 +622,12 @@
       "meaning_de": "unhandlich, schwerfällig, kompliziert in der Handhabung",
       "meaning_zh": "笨重的，繁琐的，不便操作的",
       "meaning_en": "cumbersome, unwieldy",
-      "quote_de": "Das System des Bundestages ist relativ sperrig, relativ kompliziert."
+      "quote_de": "Das System des Bundestages ist relativ sperrig, relativ kompliziert.",
+      "ipa": "ˈʃpɛʀɪç",
+      "audio_url": "https://www.dwds.de/audio/019/sperrig.mp3",
+      "audio_source": "dwds",
+      "context_sec": 547,
+      "context_time": "09:07"
     },
     {
       "word": "der Stolperstein",
@@ -562,7 +637,12 @@
       "meaning_de": "ein unerwartetes oder hartnäckiges Hindernis, an dem ein Vorhaben scheitern kann",
       "meaning_zh": "绊脚石，障碍",
       "meaning_en": "stumbling block, obstacle",
-      "quote_de": "Und das ist wirklich, glaube ich, für mich aktuell, meiner Erkenntnis nach, der größte Stolperstein."
+      "quote_de": "Und das ist wirklich, glaube ich, für mich aktuell, meiner Erkenntnis nach, der größte Stolperstein.",
+      "ipa": "ˈʃtɔlpɐˌʃtaɪ̯n",
+      "audio_url": "https://www.dwds.de/audio/119/der_Stolperstein.mp3",
+      "audio_source": "dwds",
+      "context_sec": 627,
+      "context_time": "10:27"
     },
     {
       "word": "im Endeffekt",
@@ -575,7 +655,11 @@
       "quote_de": "Also im Endeffekt sind wir alle gleich und gehen alle durch irgendwas durch.",
       "example_de": "Im Endeffekt müssen alle Beteiligten gemeinsam eine faire Lösung finden.",
       "example_zh": "归根结底，所有相关方必须共同找到一个公平的解决方案。",
-      "example_en": "In the end, all parties involved have to find a fair solution together."
+      "example_en": "In the end, all parties involved have to find a fair solution together.",
+      "audio_url": "audio/vocab/im_endeffekt_becf80.m4a",
+      "audio_source": "tts",
+      "context_sec": 690,
+      "context_time": "11:30"
     },
     {
       "word": "sein Päckchen zu tragen haben",
@@ -588,7 +672,11 @@
       "quote_de": "Aber eigentlich hat jeder irgendwie sein Päckchen zu tragen.",
       "example_de": "Man sieht es ihr nicht an, aber auch sie hat privat ihr Päckchen zu tragen.",
       "example_zh": "外表虽看不出来，但她在私生活中也背负着自己的难处。",
-      "example_en": "You wouldn't know it to look at her, but she has her own burdens to bear in private."
+      "example_en": "You wouldn't know it to look at her, but she has her own burdens to bear in private.",
+      "audio_url": "audio/vocab/sein_paeckchen_zu_tragen_haben_c38f3d.m4a",
+      "audio_source": "tts",
+      "context_sec": 690,
+      "context_time": "11:30"
     },
     {
       "word": "Es geht den Menschen wie den Leuten.",
@@ -601,7 +689,11 @@
       "quote_de": "„Es geht den Menschen wie den Leuten.“ Also im Endeffekt sind wir alle gleich.",
       "example_de": "Mach dir keine Sorgen über den kleinen Fehler – es geht den Menschen wie den Leuten.",
       "example_zh": "别为那个小失误耿耿于怀——谁都一样，人之常情嘛。",
-      "example_en": "Don't worry about the small mistake—we're all only human."
+      "example_en": "Don't worry about the small mistake—we're all only human.",
+      "audio_url": "audio/vocab/es_geht_den_menschen_wie_den_leuten_c6a097.m4a",
+      "audio_source": "tts",
+      "context_sec": 534,
+      "context_time": "08:54"
     }
   ],
   "exercises": {

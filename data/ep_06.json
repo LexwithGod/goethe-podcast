@@ -391,7 +391,10 @@
       "quote_de": "Skript zur 6. Folge: Pflegenot lindern",
       "example_de": "Die neue Reform soll den Personalmangel in den Krankenhäusern spürbar lindern.",
       "example_zh": "新改革旨在显著缓解医院的人手短缺问题。",
-      "example_en": "The new reform is meant to noticeably alleviate the staff shortage in hospitals."
+      "example_en": "The new reform is meant to noticeably alleviate the staff shortage in hospitals.",
+      "ipa": "ˈlɪndɐn",
+      "audio_url": "https://www.dwds.de/audio/008/lindern.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Belastungsgrenze",
@@ -401,7 +404,11 @@
       "meaning_de": "der Punkt, bis zu dem ein Mensch oder System Druck und Stress gerade noch aushalten kann",
       "meaning_zh": "承受极限，负荷上限",
       "meaning_en": "breaking point, limit of endurance",
-      "quote_de": "… und nicht nur das medizinische Personal deutscher Kliniken arbeitet an der Belastungsgrenze und darüber hinaus, wieder einmal."
+      "quote_de": "… und nicht nur das medizinische Personal deutscher Kliniken arbeitet an der Belastungsgrenze und darüber hinaus, wieder einmal.",
+      "audio_url": "audio/vocab/die_belastungsgrenze_d2e85a.m4a",
+      "audio_source": "tts",
+      "context_sec": 23,
+      "context_time": "00:23"
     },
     {
       "word": "seinem Ärger Luft machen",
@@ -414,7 +421,9 @@
       "quote_de": "Die 29-jährige Krankenpflegerin machte ihrem Ärger in einem Facebook-Post im März 2020 Luft …",
       "example_de": "Nach dem ständigen Stress machte er in einem Brief an die Leitung seinem Ärger Luft.",
       "example_zh": "在持续的压力之后，他给管理层写信宣泄了自己的不满。",
-      "example_en": "After the constant stress, he vented his anger in a letter to management."
+      "example_en": "After the constant stress, he vented his anger in a letter to management.",
+      "audio_url": "audio/vocab/seinem_aerger_luft_machen_84045b.m4a",
+      "audio_source": "tts"
     },
     {
       "word": "zig",
@@ -424,7 +433,12 @@
       "meaning_de": "eine unbestimmt große Anzahl, Dutzende",
       "meaning_zh": "几十个，数不清的，好些个",
       "meaning_en": "umpteen, dozens of",
-      "quote_de": "Was darauf folgte, waren zig Talkshow-Auftritte, ein Besuch im Gesundheitsministerium und ein Buch …"
+      "quote_de": "Was darauf folgte, waren zig Talkshow-Auftritte, ein Besuch im Gesundheitsministerium und ein Buch …",
+      "ipa": "ʦɪç",
+      "audio_url": "https://www.dwds.de/audio/146/zig.mp3",
+      "audio_source": "dwds",
+      "context_sec": 39,
+      "context_time": "00:39"
     },
     {
       "word": "etwas in- und auswendig kennen",
@@ -437,7 +451,11 @@
       "quote_de": "Sie sind gelernte Krankenpflegerin und kennen den Klinikalltag in Berlin, man könnte sagen, in- und auswendig.",
       "example_de": "Sie arbeitet seit zwanzig Jahren in dieser Abteilung und kennt alle Abläufe in- und auswendig.",
       "example_zh": "她在这个部门工作了二十年，对所有流程了如指掌。",
-      "example_en": "She has worked in this department for twenty years and knows all the procedures inside and out."
+      "example_en": "She has worked in this department for twenty years and knows all the procedures inside and out.",
+      "audio_url": "audio/vocab/etwas_in_und_auswendig_kennen_8d16fe.m4a",
+      "audio_source": "tts",
+      "context_sec": 102,
+      "context_time": "01:42"
     },
     {
       "word": "jemandem / einer Sache gerecht werden",
@@ -450,7 +468,12 @@
       "quote_de": "Man wird den Patienten nicht gerecht, man macht so husch, husch, schnell alles …",
       "example_de": "Mit so wenig Zeit kann eine Lehrkraft nicht allen Schülerinnen und Schülern gerecht werden.",
       "example_zh": "时间这么少，老师无法顾及到每一位学生的需求。",
-      "example_en": "With so little time, a teacher cannot do justice to all students."
+      "example_en": "With so little time, a teacher cannot do justice to all students.",
+      "ipa": "ˈjeːmant",
+      "audio_url": "https://www.dwds.de/audio/001/jemand.mp3",
+      "audio_source": "dwds",
+      "context_sec": 200,
+      "context_time": "03:20"
     },
     {
       "word": "Pflegenotstand",
@@ -460,7 +483,12 @@
       "meaning_de": "ein gravierender Mangel an Pflegekräften und Pflegeplätzen im Gesundheitswesen",
       "meaning_zh": "护理危机，护理人员严重短缺状况",
       "meaning_en": "nursing crisis, acute shortage of nursing care",
-      "quote_de": "In unserer alternden Gesellschaft steigt der Bedarf an Pflegekräften, was zu einem sogenannten Pflegenotstand führt."
+      "quote_de": "In unserer alternden Gesellschaft steigt der Bedarf an Pflegekräften, was zu einem sogenannten Pflegenotstand führt.",
+      "ipa": "ˈpfleːgəˌnoːtʃtant",
+      "audio_url": "audio/vocab/der_pflegenotstand_5bc17a.m4a",
+      "audio_source": "tts",
+      "context_sec": 156,
+      "context_time": "02:36"
     },
     {
       "word": "ins Schaukeln / Schwimmen kommen",
@@ -473,7 +501,11 @@
       "quote_de": "Wenn es jemandem plötzlich doch wieder schlechter geht und dann ja, kommt man schon ins Schaukeln.",
       "example_de": "Wenn zwei Kollegen gleichzeitig krank werden, kommt unser ganzes Team sofort ins Schaukeln.",
       "example_zh": "如果两位同事同时请病假，我们整个团队立刻就会手忙脚乱。",
-      "example_en": "If two colleagues call in sick at the same time, our whole team immediately loses its footing."
+      "example_en": "If two colleagues call in sick at the same time, our whole team immediately loses its footing.",
+      "audio_url": "audio/vocab/ins_schaukeln_schwimmen_kommen_cd17f6.m4a",
+      "audio_source": "tts",
+      "context_sec": 200,
+      "context_time": "03:20"
     },
     {
       "word": "Fallpauschale",
@@ -483,7 +515,12 @@
       "meaning_de": "ein festgelegter Pauschalbetrag, den Krankenhäuser pro Behandlungsfall von den Krankenkassen erhalten",
       "meaning_zh": "（医保）按病种定额付费标准（DRG）",
       "meaning_en": "flat rate per case, diagnosis-related group (DRG) payment",
-      "quote_de": "Seit einer gesetzlichen Änderung 2004 werden medizinische Behandlungen in deutschen Krankenhäusern nach festgelegten Fallpauschalen abgerechnet …"
+      "quote_de": "Seit einer gesetzlichen Änderung 2004 werden medizinische Behandlungen in deutschen Krankenhäusern nach festgelegten Fallpauschalen abgerechnet …",
+      "ipa": "ˈfalpaʊ̯ˌʃaːlə",
+      "audio_url": "https://www.dwds.de/audio/156/die_Fallpauschale.mp3",
+      "audio_source": "dwds",
+      "context_sec": 252,
+      "context_time": "04:12"
     },
     {
       "word": "Gewinne abwerfen",
@@ -496,7 +533,11 @@
       "quote_de": "38 Prozent aller Krankenhäuser in Deutschland sind mittlerweile privatisiert, und müssen durch Einsparungen Gewinne abwerfen.",
       "example_de": "Kritiker betonen, dass Krankenhäuser der Gesundheit dienen und keine hohen Gewinne abwerfen sollten.",
       "example_zh": "批评者强调，医院应当服务于健康，而不是用来赚取高额利润。",
-      "example_en": "Critics emphasize that hospitals should serve health rather than generate high profits."
+      "example_en": "Critics emphasize that hospitals should serve health rather than generate high profits.",
+      "audio_url": "audio/vocab/gewinne_abwerfen_fa3733.m4a",
+      "audio_source": "tts",
+      "context_sec": 284,
+      "context_time": "04:44"
     },
     {
       "word": "Personalschlüssel",
@@ -506,7 +547,12 @@
       "meaning_de": "das festgelegte Verhältnis zwischen der Anzahl der Mitarbeitenden und der zu betreuenden Personen (z. B. Patienten)",
       "meaning_zh": "人员配置比例，护患比",
       "meaning_en": "staffing ratio, nurse-to-patient ratio",
-      "quote_de": "… und natürlich muss der Personalschlüssel angehoben werden und das wird wahrscheinlich ziemlich viel Geld kosten."
+      "quote_de": "… und natürlich muss der Personalschlüssel angehoben werden und das wird wahrscheinlich ziemlich viel Geld kosten.",
+      "ipa": "pɛʁzoˈnaːlʃlʏsl̩",
+      "audio_url": "audio/vocab/der_personalschluessel_306788.m4a",
+      "audio_source": "tts",
+      "context_sec": 369,
+      "context_time": "06:09"
     },
     {
       "word": "einen Beruf einschlagen",
@@ -519,7 +565,11 @@
       "quote_de": "Sie selbst haben diesen Beruf bereits mit 16 Jahren eingeschlagen, und das tun leider immer weniger Menschen in Deutschland.",
       "example_de": "Nach dem Abitur hat er eine handwerkliche Laufbahn eingeschlagen.",
       "example_zh": "高中毕业后，他选择了手工业职业道路。",
-      "example_en": "After graduating from high school, he pursued a career in the skilled trades."
+      "example_en": "After graduating from high school, he pursued a career in the skilled trades.",
+      "audio_url": "audio/vocab/einen_beruf_einschlagen_9324d5.m4a",
+      "audio_source": "tts",
+      "context_sec": 156,
+      "context_time": "02:36"
     },
     {
       "word": "ins kalte Wasser geworfen / geschmissen werden",
@@ -532,7 +582,11 @@
       "quote_de": "Oft ist es aber auch so, dass sie dann so ins kalte Wasser geschmissen werden …",
       "example_de": "An meinem ersten Arbeitstag wurde ich direkt ins kalte Wasser geworfen und musste die Präsentation allein halten.",
       "example_zh": "上班第一天我就被直接推上前线，不得不独自做报告。",
-      "example_en": "On my very first day at work, I was thrown straight in at the deep end and had to give the presentation alone."
+      "example_en": "On my very first day at work, I was thrown straight in at the deep end and had to give the presentation alone.",
+      "audio_url": "audio/vocab/ins_kalte_wasser_geworfen_geschmisse_74521f.m4a",
+      "audio_source": "tts",
+      "context_sec": 440,
+      "context_time": "07:20"
     },
     {
       "word": "abschrecken",
@@ -545,7 +599,10 @@
       "quote_de": "… und müssen schon oft Sachen machen, die sie vielleicht noch gar nicht theoretisch gelernt haben und die werden dann abgeschreckt.",
       "example_de": "Schlechte Arbeitsbedingungen und niedrige Löhne schrecken viele junge Bewerberinnen ab.",
       "example_zh": "恶劣的工作条件和低薪吓退了许多年轻求职者。",
-      "example_en": "Poor working conditions and low wages deter many young applicants."
+      "example_en": "Poor working conditions and low wages deter many young applicants.",
+      "ipa": "ˈapˌʃʁɛkn̩",
+      "audio_url": "https://www.dwds.de/audio/009/abschrecken.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "jemanden im Stich lassen",
@@ -558,7 +615,11 @@
       "quote_de": "Also man darf auf jeden Fall die Auszubildenden nicht im Stich lassen.",
       "example_de": "Gute Freunde lassen einander in Krisenzeiten niemals im Stich.",
       "example_zh": "好朋友在危难时刻绝不会丢下彼此不管。",
-      "example_en": "Good friends never leave each other in the lurch in times of crisis."
+      "example_en": "Good friends never leave each other in the lurch in times of crisis.",
+      "audio_url": "audio/vocab/jemanden_im_stich_lassen_02da57.m4a",
+      "audio_source": "tts",
+      "context_sec": 440,
+      "context_time": "07:20"
     },
     {
       "word": "einer Aufgabe gewachsen sein",
@@ -571,7 +632,11 @@
       "quote_de": "Viele Pflegeschüler arbeiten in den Kliniken wie ausgebildetes Personal und werden dort mit Aufgaben konfrontiert, denen sie noch nicht gewachsen sind.",
       "example_de": "Nach der intensiven Fortbildung fühlt sie sich den neuen Herausforderungen vollkommen gewachsen.",
       "example_zh": "经过强化进修后，她觉得自己完全能够胜任新的挑战。",
-      "example_en": "After the intensive training course, she feels completely up to the new challenges."
+      "example_en": "After the intensive training course, she feels completely up to the new challenges.",
+      "audio_url": "audio/vocab/einer_aufgabe_gewachsen_sein_0c663a.m4a",
+      "audio_source": "tts",
+      "context_sec": 490,
+      "context_time": "08:10"
     },
     {
       "word": "Abbruchquote",
@@ -581,7 +646,11 @@
       "meaning_de": "der prozentuale Anteil der Personen, die eine Ausbildung oder ein Studium vorzeitig beenden",
       "meaning_zh": "辍学率，中途退出率",
       "meaning_en": "dropout rate",
-      "quote_de": "Dementsprechend hoch ist auch die Abbruchquote, die seit Beginn der Pandemie nochmals gestiegen ist: 28 Prozent aller Pflegeazubis beenden ihre Ausbildung nicht."
+      "quote_de": "Dementsprechend hoch ist auch die Abbruchquote, die seit Beginn der Pandemie nochmals gestiegen ist: 28 Prozent aller Pflegeazubis beenden ihre Ausbildung nicht.",
+      "audio_url": "audio/vocab/die_abbruchquote_f99dc4.m4a",
+      "audio_source": "tts",
+      "context_sec": 490,
+      "context_time": "08:10"
     },
     {
       "word": "schnelllebig",
@@ -591,7 +660,12 @@
       "meaning_de": "sich rasch verändernd, nur von kurzer Dauer",
       "meaning_zh": "快节奏的，转瞬即逝的，变化飞快的",
       "meaning_en": "fast-paced, short-lived, fleeting",
-      "quote_de": "Die Solidarität und das Interesse sind anscheinend ziemlich schnelllebig …"
+      "quote_de": "Die Solidarität und das Interesse sind anscheinend ziemlich schnelllebig …",
+      "ipa": "ˈʃnɛlleːbɪç",
+      "audio_url": "https://www.dwds.de/audio/106/schnelllebig.mp3",
+      "audio_source": "dwds",
+      "context_sec": 549,
+      "context_time": "09:09"
     },
     {
       "word": "jemandem den Rücken stärken",
@@ -604,7 +678,11 @@
       "quote_de": "… aber auch die Politik, finde ich, sollte uns Respekt entgegenbringen und uns auch den Rücken stärken …",
       "example_de": "In schwierigen Verhandlungen ist es wichtig, dass die Kolleginnen einem den Rücken stärken.",
       "example_zh": "在艰难的谈判中，同事们为自己撑腰非常重要。",
-      "example_en": "In difficult negotiations, it is important that your colleagues have your back."
+      "example_en": "In difficult negotiations, it is important that your colleagues have your back.",
+      "audio_url": "audio/vocab/jemandem_den_ruecken_staerken_0ab5fe.m4a",
+      "audio_source": "tts",
+      "context_sec": 560,
+      "context_time": "09:20"
     },
     {
       "word": "anprangern",
@@ -617,7 +695,10 @@
       "quote_de": "Nina Böhmer ist nicht die einzige Krankenpflegerin und Aktivistin, die die Zustände im Kranken- und Pflegebetrieb anprangert …",
       "example_de": "Menschenrechtsorganisationen prangern seit Jahren die schlechten Arbeitsbedingungen in der Textilindustrie an.",
       "example_zh": "人权组织多年来一直公开抨击纺织行业恶劣的劳动条件。",
-      "example_en": "Human rights organizations have been denouncing poor working conditions in the textile industry for years."
+      "example_en": "Human rights organizations have been denouncing poor working conditions in the textile industry for years.",
+      "ipa": "ˈanˌpʁaŋɐn",
+      "audio_url": "https://www.dwds.de/audio/018/anprangern.mp3",
+      "audio_source": "dwds"
     },
     {
       "word": "Aufschub",
@@ -627,7 +708,12 @@
       "meaning_de": "das Verschieben einer Handlung oder Entscheidung auf einen späteren Zeitpunkt",
       "meaning_zh": "推迟，拖延，延期",
       "meaning_en": "postponement, delay, procrastination",
-      "quote_de": "… und ist bereit, für bessere Bedingungen einzustehen und zwar jetzt, denn von Aufschub hält sie nichts …"
+      "quote_de": "… und ist bereit, für bessere Bedingungen einzustehen und zwar jetzt, denn von Aufschub hält sie nichts …",
+      "ipa": "ˈaʊ̯fʃuːp",
+      "audio_url": "https://www.dwds.de/audio/008/der_Aufschub.mp3",
+      "audio_source": "dwds",
+      "context_sec": 687,
+      "context_time": "11:27"
     }
   ],
   "exercises": {

@@ -307,7 +307,11 @@
       "meaning_de": "eine kurze Abschweifung oder ergänzende Erläuterung zu einem bestimmten Thema",
       "meaning_zh": "附论；插叙；简短的专题回顾",
       "meaning_en": "excursus, brief digression or background overview",
-      "quote_de": "[Z. 7] Doch bevor wir zu unserem heutigen Gast, Stefan Seidler kommen, machen wir einen kleinen geschichtlichen Exkurs."
+      "quote_de": "[Z. 7] Doch bevor wir zu unserem heutigen Gast, Stefan Seidler kommen, machen wir einen kleinen geschichtlichen Exkurs.",
+      "audio_url": "https://www.dwds.de/audio/014/der_Exkurs.mp3",
+      "audio_source": "dwds",
+      "context_sec": 18,
+      "context_time": "00:18"
     },
     {
       "word": "Fünf-Prozent-Hürde",
@@ -317,7 +321,12 @@
       "meaning_de": "Wahlrechtsklausel in Deutschland, nach der eine Partei mindestens fünf Prozent der Zweitstimmen benötigt, um ins Parlament einzuziehen",
       "meaning_zh": "5%得票率门槛（德国选举法规定政党进入议会的最低得票比例）",
       "meaning_en": "five-percent electoral threshold",
-      "quote_de": "[Z. 34] Wir haben ja in Deutschland die Fünf-Prozent-Hürde und dort hat man 1955 zwischen Dänemark und Deutschland ein Abkommen geschlossen, in dem die Partei der dänischen Minderheit von dieser Fünf-Prozent-Hürde befreit ist."
+      "quote_de": "[Z. 34] Wir haben ja in Deutschland die Fünf-Prozent-Hürde und dort hat man 1955 zwischen Dänemark und Deutschland ein Abkommen geschlossen, in dem die Partei der dänischen Minderheit von dieser Fünf-Prozent-Hürde befreit ist.",
+      "ipa": "fʏnfpʀoˈʦɛnthʏʁdə",
+      "audio_url": "https://www.dwds.de/audio/156/die_Fuenfprozenthuerde.mp3",
+      "audio_source": "dwds",
+      "context_sec": 97,
+      "context_time": "01:37"
     },
     {
       "word": "zweigleisig fahren",
@@ -330,7 +339,11 @@
       "quote_de": "[Z. 45] Politisch fährt der SSW als Minderheiten- und Regionalpartei zweigleisig.",
       "example_de": "Das Unternehmen fährt zweigleisig und investiert sowohl in den Onlinehandel als auch in klassische Filialen.",
       "example_zh": "这家企业采取双轨并行策略，同时投资线上电商和传统实体门店。",
-      "example_en": "The company is pursuing a two-track strategy, investing in both online retail and traditional brick-and-mortar stores."
+      "example_en": "The company is pursuing a two-track strategy, investing in both online retail and traditional brick-and-mortar stores.",
+      "audio_url": "audio/vocab/zweigleisig_fahren_e448bc.m4a",
+      "audio_source": "tts",
+      "context_sec": 129,
+      "context_time": "02:09"
     },
     {
       "word": "sich uneins sein",
@@ -343,7 +356,11 @@
       "quote_de": "[Z. 56] Im SSW war man sich uneins, ob man eine Aufstellung für den Bundestag wagen sollte.",
       "example_de": "Die Koalitionspartner waren sich lange uneins über die Finanzierung der Reform.",
       "example_zh": "执政联盟各伙伴在改革的资金来源问题上长期存在分歧。",
-      "example_en": "The coalition partners were divided for a long time over how to finance the reform."
+      "example_en": "The coalition partners were divided for a long time over how to finance the reform.",
+      "audio_url": "audio/vocab/sich_uneins_sein_b3f2f8.m4a",
+      "audio_source": "tts",
+      "context_sec": 162,
+      "context_time": "02:42"
     },
     {
       "word": "zäh",
@@ -353,7 +370,12 @@
       "meaning_de": "hier: langwierig, mühsam, nur schwer vorankommend",
       "meaning_zh": "艰难漫长的；进展缓慢的；顽强的",
       "meaning_en": "tough, protracted, arduous",
-      "quote_de": "[Z. 59] Ja, das stimmt, das war ein zäher Prozess bei uns in der Partei."
+      "quote_de": "[Z. 59] Ja, das stimmt, das war ein zäher Prozess bei uns in der Partei.",
+      "ipa": "ˈʦɛː",
+      "audio_url": "https://www.dwds.de/audio/008/zaeh.mp3",
+      "audio_source": "dwds",
+      "context_sec": 171,
+      "context_time": "02:51"
     },
     {
       "word": "verlocken",
@@ -366,7 +388,11 @@
       "quote_de": "[Z. 64] Das hat uns natürlich auch verlockt, aber ausschlaggebend war letztendlich, dass wir in den letzten Jahren gesehen haben, dass die Minderheiten (…) in Berlin des Öfteren vergessen wurde.",
       "example_de": "Das sonnige Frühlingswetter verlockte viele Menschen zu einem spontanen Ausflug ans Meer.",
       "example_zh": "阳光明媚的春日天气吸引着许多人临时起意去海边郊游。",
-      "example_en": "The sunny spring weather tempted many people into taking a spontaneous trip to the sea."
+      "example_en": "The sunny spring weather tempted many people into taking a spontaneous trip to the sea.",
+      "audio_url": "https://www.dwds.de/audio/021/verlocken.mp3",
+      "audio_source": "dwds",
+      "context_sec": 187,
+      "context_time": "03:07"
     },
     {
       "word": "ausschlaggebend",
@@ -376,7 +402,12 @@
       "meaning_de": "für eine Entscheidung oder ein Ergebnis entscheidend, maßgeblich",
       "meaning_zh": "起决定性作用的；关键的",
       "meaning_en": "decisive, crucial",
-      "quote_de": "[Z. 64] Das hat uns natürlich auch verlockt, aber ausschlaggebend war letztendlich, dass wir in den letzten Jahren gesehen haben, dass die Minderheiten (…) in Berlin des Öfteren vergessen wurde."
+      "quote_de": "[Z. 64] Das hat uns natürlich auch verlockt, aber ausschlaggebend war letztendlich, dass wir in den letzten Jahren gesehen haben, dass die Minderheiten (…) in Berlin des Öfteren vergessen wurde.",
+      "ipa": "ˈaʊ̯sʃlaːkˌɡeːbn̩t",
+      "audio_url": "https://www.dwds.de/audio/007/ausschlaggebend.mp3",
+      "audio_source": "dwds",
+      "context_sec": 187,
+      "context_time": "03:07"
     },
     {
       "word": "Hochrechnung",
@@ -386,7 +417,12 @@
       "meaning_de": "statistische Berechnung des voraussichtlichen Gesamtergebnisses einer Wahl anhand erster ausgezählter Stimmbezirke",
       "meaning_zh": "（选举）初步统计推算；实时票数预测",
       "meaning_en": "election projection, extrapolation",
-      "quote_de": "[Z. 87] Ich kann mich erinnern, am Wahlabend da saßen wir und haben die Hochrechnungen im Fernsehen gesehen."
+      "quote_de": "[Z. 87] Ich kann mich erinnern, am Wahlabend da saßen wir und haben die Hochrechnungen im Fernsehen gesehen.",
+      "ipa": "ˈhoːχʀɛçnʊŋ",
+      "audio_url": "https://www.dwds.de/audio/014/die_Hochrechnung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 255,
+      "context_time": "04:15"
     },
     {
       "word": "sich für jdn./etw. starkmachen",
@@ -399,7 +435,11 @@
       "quote_de": "[Z. 116] Stefan Seidler will sich im Bundestag für Minderheiten starkmachen.",
       "example_de": "Die Gewerkschaft macht sich seit Jahren für kürzere Arbeitszeiten stark.",
       "example_zh": "工会多年来一直大力呼吁缩短工作时间。",
-      "example_en": "The union has been advocating strongly for shorter working hours for years."
+      "example_en": "The union has been advocating strongly for shorter working hours for years.",
+      "audio_url": "audio/vocab/sich_fuer_jemanden_etwas_starkmachen_713cae.m4a",
+      "audio_source": "tts",
+      "context_sec": 336,
+      "context_time": "05:36"
     },
     {
       "word": "zu kurz kommen",
@@ -412,7 +452,11 @@
       "quote_de": "[Z. 122] Also wir haben in den letzten Jahren ja erlebt, dass der Norden generell zu kurz kommt in ganz vielen Dingen.",
       "example_de": "Bei der engen Zeitplanung kam die Diskussion am Ende leider etwas zu kurz.",
       "example_zh": "由于时间安排紧凑，最后的讨论环节遗憾地有些仓促不足。",
-      "example_en": "Due to the tight schedule, the discussion at the end unfortunately got cut a bit short."
+      "example_en": "Due to the tight schedule, the discussion at the end unfortunately got cut a bit short.",
+      "audio_url": "audio/vocab/zu_kurz_kommen_f3a60a.m4a",
+      "audio_source": "tts",
+      "context_sec": 352,
+      "context_time": "05:52"
     },
     {
       "word": "ein Stück vom Kuchen abhaben wollen",
@@ -425,7 +469,11 @@
       "quote_de": "[Z. 128] Aber wir wollen ein gerechteres Stück vom Kuchen abhaben.",
       "example_de": "Alle Bundesländer wollen bei der Verteilung der Fördergelder ein möglichst großes Stück vom Kuchen abhaben.",
       "example_zh": "在分配补贴资金时，所有联邦州都想分得尽可能大的一块蛋糕。",
-      "example_en": "All federal states want as large a slice of the pie as possible when funding is distributed."
+      "example_en": "All federal states want as large a slice of the pie as possible when funding is distributed.",
+      "audio_url": "audio/vocab/ein_stueck_vom_kuchen_abhaben_wollen_9a8b9a.m4a",
+      "audio_source": "tts",
+      "context_sec": 369,
+      "context_time": "06:09"
     },
     {
       "word": "Ausgleich",
@@ -435,7 +483,12 @@
       "meaning_de": "Maßnahme, die Unterschiede ausbalanciert oder eine Benachteiligung kompensiert",
       "meaning_zh": "补偿；平衡；调剂",
       "meaning_en": "compensation, balance, equalization",
-      "quote_de": "[Z. 137] Weil wir alles modernisiert haben und umgestellt haben, haben wir gesagt, da muss es einen Ausgleich geben."
+      "quote_de": "[Z. 137] Weil wir alles modernisiert haben und umgestellt haben, haben wir gesagt, da muss es einen Ausgleich geben.",
+      "ipa": "ˈaʊ̯sglaɪ̯ç",
+      "audio_url": "https://www.dwds.de/audio/002/der_Ausgleich.mp3",
+      "audio_source": "dwds",
+      "context_sec": 394,
+      "context_time": "06:34"
     },
     {
       "word": "verstetigen",
@@ -448,7 +501,11 @@
       "quote_de": "[Z. 142] Wir möchten auch, dass die Zuschüsse selbstverständlich für unsere Kultur und für unsere Bildung konsolidiert werden, also verstetigt werden.",
       "example_de": "Die Stadt möchte die erfolgreiche Projektförderung für Jugendzentren dauerhaft verstetigen.",
       "example_zh": "市政府希望将针对青少年中心的成功项目资助常规化、长期化。",
-      "example_en": "The city wants to make the successful project funding for youth centers permanent."
+      "example_en": "The city wants to make the successful project funding for youth centers permanent.",
+      "audio_url": "https://www.dwds.de/audio/093/verstetigen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 408,
+      "context_time": "06:48"
     },
     {
       "word": "das Rad neu erfinden",
@@ -461,7 +518,11 @@
       "quote_de": "[Z. 154] Man muss nicht immer das Rad neu erfinden. Schauen wir uns an, wie man es in Dänemark gemacht hat.",
       "example_de": "Für die neue App müssen wir nicht das Rad neu erfinden, sondern können bewährte Module nutzen.",
       "example_zh": "开发这款新应用时，我们不必重新发明轮子，可以直接采用经过验证的成熟模块。",
-      "example_en": "For the new app, we don't need to reinvent the wheel; we can use proven modules."
+      "example_en": "For the new app, we don't need to reinvent the wheel; we can use proven modules.",
+      "audio_url": "audio/vocab/das_rad_neu_erfinden_06ff6d.m4a",
+      "audio_source": "tts",
+      "context_sec": 442,
+      "context_time": "07:22"
     },
     {
       "word": "Brücken bauen",
@@ -474,7 +535,11 @@
       "quote_de": "[Z. 169] Also wir bauen auch Brücken über die politischen Gräben hinweg und so muss das geschehen.",
       "example_de": "Kulturprojekte können zwischen verschiedenen Generationen wichtige Brücken bauen.",
       "example_zh": "文化项目能够在不同代际之间架起重要的沟通桥梁。",
-      "example_en": "Cultural projects can build important bridges between different generations."
+      "example_en": "Cultural projects can build important bridges between different generations.",
+      "audio_url": "audio/vocab/bruecken_bauen_ced94d.m4a",
+      "audio_source": "tts",
+      "context_sec": 483,
+      "context_time": "08:03"
     },
     {
       "word": "ein hartes Pflaster sein",
@@ -487,7 +552,11 @@
       "quote_de": "[Z. 177] Man sagt immer, Berlin ist ein hartes Pflaster und Ellenbogen …, ich muss sagen, habe es noch nicht erlebt.",
       "example_de": "Die internationale Modebranche gilt für junge Designer als besonders hartes Pflaster.",
       "example_zh": "国际时尚界对年轻设计师来说向来是个竞争极其残酷的领域。",
-      "example_en": "The international fashion industry is considered a particularly tough place for young designers."
+      "example_en": "The international fashion industry is considered a particularly tough place for young designers.",
+      "audio_url": "audio/vocab/ein_hartes_pflaster_sein_2335a7.m4a",
+      "audio_source": "tts",
+      "context_sec": 502,
+      "context_time": "08:22"
     },
     {
       "word": "einen guten Riecher für etw. haben",
@@ -500,7 +569,11 @@
       "quote_de": "[Z. 180] Da habe ich eigentlich einen ziemlich guten Riecher für.",
       "example_de": "Unsere Redakteurin hat immer einen guten Riecher für gesellschaftliche Trends.",
       "example_zh": "我们的女编辑对社会趋势总有着敏锐的嗅觉。",
-      "example_en": "Our editor always has a good nose for social trends."
+      "example_en": "Our editor always has a good nose for social trends.",
+      "audio_url": "audio/vocab/einen_guten_riecher_fuer_etwas_haben_a21439.m4a",
+      "audio_source": "tts",
+      "context_sec": 510,
+      "context_time": "08:30"
     },
     {
       "word": "etw. durchboxen",
@@ -513,7 +586,12 @@
       "quote_de": "[Z. 201] Da bin ich mir jetzt auch nicht zu fein, für meine Ideen weiterzugeben, wenn ich sehe, dass die letztendlich dann auch durchgeboxt werden.",
       "example_de": "Nach monatelangen Verhandlungen konnte die Ministerin den Gesetzentwurf schließlich durchboxen.",
       "example_zh": "经过数月的谈判，这位女部长最终成功推动该法案获得通过。",
-      "example_en": "After months of negotiations, the minister was finally able to push the bill through."
+      "example_en": "After months of negotiations, the minister was finally able to push the bill through.",
+      "ipa": "ˈdʊʁçˌbɔksn̩",
+      "audio_url": "https://www.dwds.de/audio/114/durchboxen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 560,
+      "context_time": "09:20"
     },
     {
       "word": "Fraktionszwang",
@@ -523,7 +601,11 @@
       "meaning_de": "Druck innerhalb einer Parlamentsfraktion, bei Abstimmungen einheitlich nach der Fraktionslinie zu stimmen",
       "meaning_zh": "党团强制；党团投票纪律约束",
       "meaning_en": "party whip, parliamentary group discipline",
-      "quote_de": "[Z. 217] Ich habe keinen Fraktionszwang, keine Fraktionsdisziplin und keine Zentrale hier in Berlin, die mir sagt, was ich sagen darf und wie ich [es] sagen soll."
+      "quote_de": "[Z. 217] Ich habe keinen Fraktionszwang, keine Fraktionsdisziplin und keine Zentrale hier in Berlin, die mir sagt, was ich sagen darf und wie ich [es] sagen soll.",
+      "audio_url": "https://www.dwds.de/audio/021/der_Fraktionszwang.mp3",
+      "audio_source": "dwds",
+      "context_sec": 599,
+      "context_time": "09:59"
     },
     {
       "word": "auf den Tisch hauen",
@@ -536,7 +618,11 @@
       "quote_de": "[Z. 228] Ich möchte hier auf den Tisch hauen, wenn ich sehe, dass Minderheitenrechte zu kurz kommen und dass unser Norden zu kurz kommt.",
       "example_de": "Wenn berechtigte Beschwerden ignoriert werden, muss man manchmal einfach auf den Tisch hauen.",
       "example_zh": "当正当的投诉遭到无视时，有时就必须强硬发声、拍案而起。",
-      "example_en": "When legitimate complaints are ignored, sometimes you simply have to bang your fist on the table."
+      "example_en": "When legitimate complaints are ignored, sometimes you simply have to bang your fist on the table.",
+      "audio_url": "audio/vocab/auf_den_tisch_hauen_d31a2d.m4a",
+      "audio_source": "tts",
+      "context_sec": 630,
+      "context_time": "10:30"
     }
   ],
   "exercises": {
