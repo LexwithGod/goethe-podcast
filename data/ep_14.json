@@ -1,0 +1,872 @@
+{
+  "id": "folge-14",
+  "number": 14,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 14: Moore retten",
+  "title_zh": "第 14 期：拯救泥炭沼泽",
+  "title_en": "Episode 14: Saving Peatlands",
+  "host": "Linda Achtermann",
+  "guest": "Prof. Dr. Hans Joosten (Moorkunde und Paläoökologie, Universität Greifswald)",
+  "duration": "00:14:36",
+  "pub_date": "2023-09-13",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/83/64536ee2954bb710a10ba483/93d0c326fd4f8ba6bdce07cf591d4391.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/moore-retten_64536e452b31b4946906cdd5",
+  "source_pdf": "kub_14_moore_skript_final-v1.pdf",
+  "vocab_source": "official",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "本期节目聚焦德国的泥炭沼泽保护与气候变化，采访了格赖夫斯瓦尔德大学泥炭地学与古生态学荣休教授汉斯·约斯滕（Prof. Dr. Hans Joosten）。德国原本有150万公顷泥炭沼泽，如今已有95%被排干，导致原本封存的大量二氧化碳重新释放到大气中，占德国温室气体总排放量的近7%。约斯滕教授深入浅出地解释了泥炭地的固碳机制，分享了印度尼西亚的泥炭地恢复经验，介绍了“湿地农业”（Paludifarming，如种植芦苇、泥炭藓及放牧水牛）的可行性，并犀利批评了当前欧盟和德国农业补贴政策“奖错罚对”的现状。",
+  "summary_en": "This episode focuses on peatland conservation and climate protection in Germany, featuring Prof. Dr. Hans Joosten, Professor Emeritus of Peatland Studies and Palaeoecology at the University of Greifswald. While 1.5 million hectares of Germany were originally covered by peatlands, 95% have been drained—turning them into major CO2 emitters responsible for nearly 7% of Germany's greenhouse gas emissions. Prof. Joosten explains how peatlands store carbon, highlights rewetting progress in Indonesia, presents 'paludifarming' (wet agriculture with reeds, mosses, and water buffalo), and criticizes perverse agricultural subsidies that reward drainage while penalizing pioneers of wet farming.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig – Sie verändern Deutschland]",
+      "zh": "[片头音乐：简明扼要——他们正在改变德国]",
+      "en": "[Jingle kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–14",
+      "de": "Willkommen zu einer neuen Ausgabe kurz & bündig. Mein Name ist Linda Achtermann und ich freue mich, dass Sie auch in dieser Folge mit dabei sind. Heute haben wir ein Thema für Sie vorbereitet, womit ich mich zugegebenermaßen das erste Mal beschäftigt habe, denn wir sprechen über Moore. 1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar. 95% der deutschen Moore sind inzwischen laut dem Naturschutzbund Deutschland trocken gelegt und das ist ein Problem, denn stillgelegte Moore gehören zu den größten Emittenten von CO2.",
+      "zh": "欢迎收听新一期的《简明扼要》（kurz & bündig）。我是琳达·阿赫特曼，很高兴您继续收听本期节目。今天我们为大家准备了一个坦白说连我自己也是头一回深入了解的话题——我们要聊聊泥炭沼泽（Moore）。德国原本有150万公顷的陆地面积被泥炭沼泽覆盖，而整个欧洲大约有6000万公顷。根据德国自然保护联盟（NABU）的数据，如今德国已有95%的泥炭沼泽被排干了，而这是一个严重的问题，因为被排干闲置的泥炭沼泽是最大的二氧化碳排放源之一。",
+      "en": "Welcome to a new edition of kurz & bündig. My name is Linda Achtermann, and I am glad you are joining us for this episode as well. Today we have prepared a topic that I admittedly explored for the very first time myself, because we are talking about peatlands. Originally, 1.5 million hectares of Germany's landmass were covered by peatlands—across all of Europe it is around 60 million hectares. According to the Nature and Biodiversity Conservation Union (NABU), 95% of German peatlands have now been drained, and that is a problem, because drained peatlands are among the largest emitters of CO2."
+    },
+    {
+      "type": "vocab",
+      "term": "Emittenten",
+      "lines": "15–21",
+      "de": "Emittenten: Emittenten von CO2 ist ein Begriff, der ausdrückt, dass jemand oder etwas den Austritt von CO2 verursacht. Dieser Begriff wurde gewählt, da CO2 nicht produziert wird, sondern freigesetzt wird. Zu sagen, trockene Moore würden CO2 verursachen, ist somit nicht ganz richtig. Die Trockenlegung von Mooren setzt CO2 frei, da es vorher bereits gebunden wurde.",
+      "zh": "词汇解析——Emittenten（排放源 / 排放者）：CO2排放源（Emittenten von CO2）指的是导致二氧化碳逸出的人或事物。之所以选用这个词，是因为二氧化碳并非被“凭空生产”出来，而是被“释放”出来的。因此，说干燥的泥炭沼泽“制造”二氧化碳并不完全准确；实际上是排干泥炭沼泽的行为将原先已封存的二氧化碳重新释放了出来。",
+      "en": "Word explanation – Emittenten: 'Emittenten von CO2' (CO2 emitters) is a term expressing that someone or something causes the release of CO2. This term was chosen because CO2 is not produced, but released. Saying that dry peatlands 'cause' CO2 is therefore not quite accurate. Draining peatlands releases CO2 because it had already been bound there previously."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "22–43",
+      "de": "Moore sind vernässte Feuchtgebiete mit einer charakteristischen, niedrigen Vegetation. Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden. Und das ist schon der erste Grund, der Moore für die Landwirtschaft so interessant macht: Denn Torf kann durch seine spezielle Beschaffenheit große Mengen von Wasser speichern, weshalb er gerne Erde beigemischt wird. Zierpflanzen, Salat, Gemüse – nahezu jeder Setzling im professionellen Gartenbau wächst heute auf Torferde heran. Doch es gibt noch einen zweiten Grund, warum sich die Landwirtschaft für Moore interessiert: Die großen Flächen. Nur 10% aller entwässerten Moore wurden für den Torfabbau stillgelegt. Der Rest – also 85% – wurde zu Wald oder Weiden umfunktioniert. Unser heutiger Gast, Professor Dr. Hans Joosten, ist Biologe und emeritierter Professor für Moorkunde und Paläoökologie an der Universität Greifswald. Seit Jahren wirbt er für mehr Aufmerksamkeit, kritisiert den problematischen Umgang mit Mooren und sucht nach Lösungen, Moore wiederzubeleben und zu schützen.",
+      "zh": "泥炭沼泽是常年积水的湿地，生长着特有的低矮植被。持续的水分过剩使土壤处于缺氧状态，阻止了植物残骸的完全分解，这些残骸转而沉积形成了泥炭（Torf）。这正是泥炭沼泽如此吸引农业界的第一个原因：由于泥炭的特殊质地，它能储存大量水分，因此人们喜欢将其混入土壤中。观赏植物、生菜、蔬菜——如今专业园艺中几乎每一株幼苗都是在泥炭土中培育长大的。但农业界青睐泥炭沼泽还有第二个原因：广阔的土地面积。在所有被排干的泥炭沼泽中，只有10%是用于泥炭开采的，其余的85%都被改造成了林地或牧场。我们今天的嘉宾汉斯·约斯滕教授是一名生物学家，也是格赖夫斯瓦尔德大学泥炭地学与古生态学荣休教授。多年来，他一直呼吁社会给予更多关注，批评当前对待泥炭沼泽的错误方式，并致力于寻找恢复和保护泥炭沼泽的解决方案。",
+      "en": "Peatlands are waterlogged wetlands with a characteristic low vegetation. A constant excess of water keeps the soil poor in oxygen and prevents the complete decomposition of plant remains, which instead accumulate as peat. And that is already the first reason why peatlands are so attractive to agriculture: due to its special structure, peat can store large amounts of water, which is why it is gladly mixed into soil. Ornamental plants, lettuce, vegetables—almost every seedling in professional horticulture today grows in peat soil. Yet there is a second reason why agriculture is interested in peatlands: the vast areas of land. Only 10% of all drained peatlands were drained for peat extraction. The rest—that is, 85%—were converted into forests or pastures. Our guest today, Professor Dr. Hans Joosten, is a biologist and professor emeritus of peatland studies and palaeoecology at the University of Greifswald. For years he has been campaigning for greater attention, criticizing the problematic treatment of peatlands, and looking for solutions to revive and protect them."
+    },
+    {
+      "type": "timestamp",
+      "lines": "44",
+      "time": "02:26"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "45–46",
+      "de": "Guten Tag.",
+      "zh": "您好。",
+      "en": "Good day."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "47–50",
+      "de": "Moore sind wichtig für den Klimaschutz. Das ist eine Aussage, der können Sie wahrscheinlich direkt zustimmen. Manche Menschen fragen sich aber, warum? Was haben denn Moore mit dem Klimaschutz zu tun?",
+      "zh": "泥炭沼泽对气候保护至关重要——这句话您肯定会立刻赞同。但有些人会问，为什么呢？泥炭沼泽到底和气候保护有什么关系？",
+      "en": "Peatlands are important for climate protection. That is a statement you can probably immediately agree with. Some people wonder, however, why? What do peatlands have to do with climate protection?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "51–63",
+      "de": "Moore sind Ökosysteme, die sehr viel Kohlenstoff enthalten. Moore sind grundsätzlich Ökosysteme, in denen die Produktion von Pflanzenmaterial größer ist als der Abbau. In normalen Ökosystemen – wie in Wäldern oder in Wiesen und so weiter –, da verrottet das tote Pflanzenmaterial vollständig nach einer Weile und man lagert eigentlich nichts ab. Bei Mooren ist das so, dass durch Wassersättigung des Bodens das abgestorbene Pflanzenmaterial nicht vollständig wegrottet, aber sich aufhäuft, akkumuliert.",
+      "zh": "泥炭沼泽是富含大量碳元素的生态系统。从根本上说，泥炭沼泽是一种植物物质的生成速度大于分解速度的生态系统。在普通的生态系统里——比如森林、草地等等——枯死的植物过一段时间就会完全腐烂分解，实际上不会沉积下来。但在泥炭沼泽中，由于土壤水分饱和，枯死的植物残骸不会完全腐烂消失，而是不断堆积、累积（akkumulieren）。",
+      "en": "Peatlands are ecosystems that contain a great deal of carbon. Fundamentally, peatlands are ecosystems in which the production of plant material is greater than its decomposition. In normal ecosystems—such as forests or meadows and so on—dead plant material rots away completely after a while and nothing is really deposited. In peatlands, due to water saturation of the soil, dead plant material does not rot away completely, but piles up, accumulates."
+    },
+    {
+      "type": "vocab",
+      "term": "akkumuliert",
+      "lines": "64–68",
+      "de": "akkumuliert: Akkumuliert ist ein Verb, das ausdrückt, dass sich etwas anhäuft. Hier spricht Joosten von Pflanzenmaterial, das im Moor nicht komplett verrottet, sich auftürmt und anhäuft und damit akkumuliert.",
+      "zh": "词汇解析——akkumuliert（累积 / 堆积）：akkumulieren 是一个动词，表示某物不断堆积、积聚。在这里，约斯滕教授指的是泥炭沼泽中的植物残骸不会完全腐烂，而是层层堆积起来，从而不断累积。",
+      "en": "Word explanation – akkumuliert: 'Akkumulieren' is a verb expressing that something piles up or builds up. Here Joosten is speaking of plant material that does not completely rot in the peatland, instead piling up and thus accumulating."
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "69–84",
+      "de": "Und weil Pflanzenmaterial für mehr als die Hälfte aus Kohlenstoff besteht und die Pflanzen diesen Kohlenstoff als CO2 aus der Atmosphäre geholt haben, mittels Photosynthese Pflanzenmasse gemacht haben, sind Moore wegen ihrer sogenannten Torfschicht, die sie ablagern, so kohlenstoffreich und deshalb so bedeutsam für das Klima. Das hat eine positive Wirkung, wenn Moore noch leben, wenn sie nass sind. Dann speichern sie neues kohlenstoffhaltiges Material durch CO2-Abzug aus der Atmosphäre. Wenn Moore aber entwässert sind, wird dieses organische Material nicht mehr konserviert und oxidiert, rottet neu weg und kommt als CO2, als Kohlenstoffdioxid, ein wichtiges Klimagas, wieder zurück in die Atmosphäre. Und das sind eigentlich die zwei Seiten von Mooren, die Moore wichtig machen fürs Klima.",
+      "zh": "因为植物物质一半以上由碳构成，而植物是通过光合作用从大气中吸收二氧化碳、将其转化为植物生物质的，所以泥炭沼泽凭借其沉积形成的“泥炭层”蕴含了极高的碳含量，因而对气候至关重要。当泥炭沼泽还活着、保持湿润时，它能发挥积极作用：通过从大气中吸收二氧化碳，不断封存新的含碳物质。但一旦泥炭沼泽被排干，这些有机物质就不再得到保存，而是发生氧化、重新腐烂分解，最终以二氧化碳这种重要温室气体的形式重返大气。这就是泥炭沼泽对气候至关重要的两面性。",
+      "en": "And because plant material consists of more than half carbon, and the plants drew this carbon out of the atmosphere as CO2 and turned it into plant biomass via photosynthesis, peatlands are so rich in carbon because of the so-called peat layer they deposit, and therefore so significant for the climate. This has a positive effect when peatlands are still alive, when they are wet. Then they store new carbon-containing material by drawing CO2 out of the atmosphere. When peatlands are drained, however, this organic material is no longer preserved and oxidizes, rots away again, and returns to the atmosphere as CO2, carbon dioxide, a major greenhouse gas. And those are really the two sides of peatlands that make them so important for the climate."
+    },
+    {
+      "type": "timestamp",
+      "lines": "85",
+      "time": "04:20"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "86–90",
+      "de": "Jetzt, ganz kurz vor unserer Aufnahme, hat die Heinrich Böll Stiftung – ich glaube, zusammen mit dem BUND – den Mooratlas veröffentlicht und da stand drin, dass Moore weltweit mehr CO2 emittieren als der Flugverkehr. Ist das so?",
+      "zh": "就在我们录节目之前不久，海因里希·伯尔基金会——我想是联合德国环境与自然保护联盟（BUND）一起——发布了《泥炭地地图集》（Mooratlas），里面提到全球被破坏的泥炭沼泽排放的二氧化碳甚至超过了航空业。真的如此吗？",
+      "en": "Just shortly before our recording, the Heinrich Böll Foundation—together with BUND, I believe—published the Peatland Atlas (Mooratlas), and it stated that worldwide, peatlands emit more CO2 than air traffic. Is that true?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "91–92",
+      "de": "Ja, das ist so.",
+      "zh": "是的，确实如此。",
+      "en": "Yes, that is true."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "93",
+      "de": "Wahnsinn!",
+      "zh": "太惊人了！",
+      "en": "Incredible!"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "95–112",
+      "de": "Moore sind so dicht an Kohlenstoff. Man muss sich vorstellen, wenn man ein Hektar Grasland hat, auf Moor, auf entwässertem Moor – ein Hektar, das sind 100 mal 100 Meter –, da kommt jedes Jahr die gleiche Menge CO2 raus, als dass ein Auto, ein PKW, ein Benzin-PKW ausstößt, wenn er 135.000 Kilometer weit fahren würde. So ein Hektar Wiese auf Moor emittiert pro Jahr genau die gleiche Menge, als dass man drei-, vier-, fünfmal um die Welt fährt. Das hat als Konsequenz, dass die Kühe, die dann auf diesen Moorwiesen weiden, essen, die Produkte machen, die unglaublich klimabelastend sind. Das kann man sich kaum vorstellen. Aber ein Kilogramm Käse von Milch von Kühen auf Moor entspricht 45 Kilogramm CO2. Ein Liter Milch entspricht der gleichen CO2-Menge wie zwei Liter Benzin. So, wenn man morgens gern ein Glas Milch trinkt, kann man genauso gut einen Liter Benzin trinken statt einem halben Liter Milch.",
+      "zh": "泥炭沼泽的碳密度实在太高了。大家想象一下：如果你有一公顷长在排干泥炭地上的草地——一公顷就是100米乘100米——它每年释放的二氧化碳量，相当于一辆汽油小轿车行驶13.5万公里所排放的量！也就是说，这样一公顷泥炭草地每年的碳排放，相当于开车绕地球三、四、五圈。这带来的后果是，在这些泥炭草地上放牧吃草的奶牛所产出的乳制品，对气候造成的负担大得惊人，简直难以想象：用泥炭地奶牛的牛奶制作的一公斤奶酪，相当于排放45公斤二氧化碳；一升牛奶对应的二氧化碳排放量，相当于两升汽油。所以，如果你早上喜欢喝半升牛奶，从碳排放角度来说，简直跟喝了一升汽油没什么两样。",
+      "en": "Peatlands are so dense in carbon. You have to imagine: if you have one hectare of grassland on peatland, on drained peatland—one hectare is 100 by 100 meters—the same amount of CO2 comes out of it every year as a car, a gasoline passenger car, emits if it drove 135,000 kilometers. One hectare of meadow on peatland emits the exact same amount per year as driving around the world three, four, or five times. The consequence is that the cows grazing and eating on these peatland meadows produce products that are unbelievably burdensome for the climate. You can hardly imagine it. One kilogram of cheese made from milk of cows on peatland corresponds to 45 kilograms of CO2. One liter of milk corresponds to the same amount of CO2 as two liters of gasoline. So if you like drinking a glass of milk in the morning, you might as well drink a liter of gasoline instead of half a liter of milk."
+    },
+    {
+      "type": "question",
+      "lines": "113",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题一：德国必须在哪些方面做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "114",
+      "time": "05:53"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "115–128",
+      "de": "Naja, wir spüren jetzt, dass diese Trockenlegung von Mooren große Konsequenzen hat. Sag mal, in Deutschland sind Moore, entwässerte Moore, verantwortlich für fast 7 % von allen Treibhausgasemissionen. Weltweit sind das 4 %. In Mecklenburg-Vorpommern sind das 40 %. Das ist nicht nichts! Aber wenn wir tatsächlich Klimaänderung beschränken wollen auf 2 Grad oder 1,5 Grad, müssen wir alle CO2-Emissionen anhalten. Und das bedeutet schlechthin, dass wir es nicht mehr erlauben können, dass es noch trockene Moore gibt, die CO2 ausstoßen. Wir müssen alle entwässerten Moore wieder vernässen und dann hört diese Emission auf. Und wenn wir diese Moore nutzen möchten, müssen wir sie nass nutzen.",
+      "zh": "嗯，我们现在切身感受到了排干泥炭沼泽带来的严重后果。在德国，被排干的泥炭沼泽占全部温室气体排放量的近7%；全球范围内是4%；而在梅克伦堡-前波美拉尼亚州，这一比例高达40%。这绝不是小数目！如果我们真的想把气候升温控制在2度或1.5度以内，就必须停止所有二氧化碳排放。这归根结底意味着，我们不能再允许干涸的泥炭沼泽继续排放二氧化碳。我们必须让所有被排干的泥炭沼泽重新蓄水回湿（wieder vernässen），这样排放就会停止。如果我们还想利用这些泥炭地，就必须在湿润的状态下加以利用。",
+      "en": "Well, we are now feeling that this drainage of peatlands has major consequences. In Germany, drained peatlands are responsible for almost 7% of all greenhouse gas emissions. Worldwide it is 4%. In Mecklenburg-Western Pomerania it is 40%. That is not nothing! Yet if we truly want to limit climate change to 2 degrees or 1.5 degrees, we have to halt all CO2 emissions. And that simply means we can no longer allow there to be dry peatlands emitting CO2. We must rewet all drained peatlands, and then these emissions stop. And if we want to use these peatlands, we have to use them wet."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "129–131",
+      "de": "Wie funktioniert denn das? Ein Moor zu vernässen? Ich stelle mir das vor, Rasensprenger hingestellt und dann wird das beregnet und dann ist es wieder nass. Aber so funktioniert es wahrscheinlich nicht, oder?",
+      "zh": "那给泥炭沼泽回湿到底是怎么操作的呢？我想象的是摆上草坪洒水器一直喷水，然后它就又湿了。不过大概不是这样运作的吧？",
+      "en": "How does that work, rewetting a peatland? I imagine setting up lawn sprinklers and watering it until it's wet again. But it probably doesn't work like that, does it?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "132–144",
+      "de": "Nein, man muss nicht vergessen, dass die Entwässerung die Tätigkeit ist … man muss etwas tun, um ein Moor trocken zu kriegen. Moore sind nur entstanden auf Stellen, die nass waren. Man hat die trockengelegt. Man muss aufhören, sie zu entwässern. In vielen Flächen in Deutschland wird einfach Wasser aktiv rausgepumpt, um die Moore trockenzulegen. Man muss dort einfach die Pumpe abstellen. Man muss den Graben nicht mehr pflegen. Das Tun ist das Entwässern, das Wiedervernässen ist das Lassen. Wir müssen lassen und nicht tun. Und natürlich auch gezielt tun, um das zu beschleunigen.",
+      "zh": "不是的，大家别忘了，“排水”才是一种人为操作……人们是费了劲才把泥炭沼泽弄干的。泥炭沼泽本来就是在潮湿的地方形成的，是人类把它们排干的。所以我们只需停止排水就行了。在德国的许多区域，人们一直在主动往外抽水以保持泥炭地干燥。在那里，只需要关掉水泵、不再清理排水沟就行了。排水是“作为”，而回湿其实是“不作为”（放手）。我们要做的是停止干预，而不是盲目折腾——当然，有时也可以有针对性地采取一些措施来加快这一进程。",
+      "en": "No, you must not forget that drainage is the active deed… you have to do something to get a peatland dry. Peatlands only formed in places that were wet. People drained them. You have to stop draining them. On many areas in Germany, water is simply actively pumped out to keep the peatlands dry. There you simply have to turn off the pump. You don't have to maintain the drainage ditch anymore. Doing is draining; rewetting is letting be. We have to refrain rather than act—and of course also take targeted steps to speed it up."
+    },
+    {
+      "type": "vocab",
+      "term": "[etw.] beschleunigen",
+      "lines": "145–150",
+      "de": "[etw.] beschleunigen: beschleunigen ist ein Verb, das sagt, dass man etwas oder einen Prozess schneller werden lässt. Hier spricht Joosten davon, dass vom gezielten Entwässern von Mooren abgesehen werden muss. Das würde das Nässen der Moore beschleunigen.",
+      "zh": "词汇解析——[etw.] beschleunigen（加速 / 加快某事）：beschleunigen 是一个动词，表示使某物或某个过程变得更快。在这里，约斯滕指的是必须放弃有针对性的泥炭地排水，并采取措施加快泥炭沼泽的回湿进程。",
+      "en": "Word explanation – [etw.] beschleunigen: 'beschleunigen' is a verb meaning to make something or a process faster. Here Joosten is speaking of refraining from targeted drainage of peatlands and taking steps that would accelerate the rewetting of peatlands."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "151–156",
+      "de": "Im März des letzten Jahres 2022 hat das Bundesumweltministerium das Aktionsprogramm „Natürlicher Umweltschutz“ ausgerufen, bei dem Ökosysteme gestärkt werden sollten, die zum Klimaschutz beitragen. Und darin sind auch 2 Milliarden Euro vorgesehen für die Vernässung von Mooren. Reicht das denn aus?",
+      "zh": "去年也就是2022年3月，德国联邦环境部推出了“自然环境保护”行动计划，旨在强化有助于气候保护的生态系统，其中还专门安排了20亿欧元用于泥炭沼泽回湿。这些资金够用吗？",
+      "en": "In March of last year, 2022, the Federal Ministry for the Environment launched the 'Natural Climate Action' program to strengthen ecosystems that contribute to climate protection. It also earmarks 2 billion euros for rewetting peatlands. Is that enough?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "157",
+      "time": "08:04"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "158–159",
+      "de": "Nee.",
+      "zh": "不够。",
+      "en": "Nope."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "160",
+      "de": "Oder einfache Antwort, okay.",
+      "zh": "好吧，真是干脆利落的回答。",
+      "en": "A simple answer, okay."
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "164–170",
+      "de": "Der Umfang der Emissionen aus Mooren ist ähnlich wie der Umfang der Emissionen aus Braunkohle. Wir haben einen Kohleausstiegsplan gemacht, wo Zehner von Milliarden investiert werden. Auf ähnliche Weise müssen wir, sag mal, einen Ausstiegsplan machen, um auszusteigen aus der entwässerungsbasierten Moornutzung.",
+      "zh": "泥炭沼泽的碳排放规模与褐煤发电的排放规模不相上下。我们制定了“退煤计划”，投入了数百亿欧元。以同样的方式，我们也必须制定一项“退出计划”，彻底退出以排水为基础的泥炭地利用模式。",
+      "en": "The scale of emissions from peatlands is similar to the scale of emissions from lignite (brown coal). We made a coal phase-out plan in which tens of billions are being invested. In a similar way, we need to make a phase-out plan to exit drainage-based peatland use."
+    },
+    {
+      "type": "question",
+      "lines": "171–172",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题二：这些改变应当如何推动和落实？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "173–175",
+      "de": "Gibt es denn internationale Vorbilder? Wird es irgendwo auf der Welt besser gemacht als hier in Deutschland?",
+      "zh": "国际上有没有可供借鉴的榜样？世界上有哪个地方比德国做得更好吗？",
+      "en": "Are there international role models? Is it being done better somewhere else in the world than here in Germany?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "176–189",
+      "de": "Ja, ich bin ziemlich beeindruckt über [das], was in Indonesien geschieht. Indonesien hat Riesenprobleme. Indonesien ist das wichtigste mooremittierende Land der Welt. Die Hälfte aller Treibhausgasemissionen aus entwässerten Mooren kommt aus Indonesien. Aber die haben in 2015 [eine] derartige Katastrophe gehabt – die haben regelmäßig diese große Feuerkatastrophe, dass entwässerte Moore brennen –, aber 2015 war richtig schrecklich. Und seitdem haben die Indonesier auf Millionen von Hektar die Wasserstände angehoben. Das ist beeindruckend. Die haben richtig auf großen Flächen die Emissionen reduziert.",
+      "zh": "有的，印度尼西亚正在做的事情让我印象非常深刻。印尼面临着巨大的问题，它是全球泥炭地碳排放量最大的国家，全世界被排干泥炭地的温室气体排放有一半都来自印尼。他们在2015年遭遇了一场极其惨重的灾难——他们经常发生排干泥炭地起火的特大火灾，而2015年那次格外可怕。从那以后，印尼人在数百万公顷的土地上提高了地下水位，这非常令人钦佩，他们真正在大面积土地上削减了碳排放。",
+      "en": "Yes, I am quite impressed by what is happening in Indonesia. Indonesia has huge problems. Indonesia is the most significant peatland-emitting country in the world. Half of all greenhouse gas emissions from drained peatlands come from Indonesia. But in 2015 they had such a catastrophe—they regularly have these huge fire disasters where drained peatlands burn—and 2015 was truly terrible. Since then, the Indonesians have raised water levels across millions of hectares. That is impressive. They have genuinely reduced emissions over vast areas."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "190–194",
+      "de": "Und wenn wir diese Frage jetzt noch mal auf Deutschland bezogen beantworten wollen, wie können diese Veränderungen auf den Weg gebracht werden? Dann ist die Antwort: das Entwässern lassen. Es einfach seinlassen.",
+      "zh": "如果我们现在回到德国本身来回答这个问题——如何推动这些改变？那么答案就是：停止排水，干脆别再排了。",
+      "en": "And if we want to answer this question again specifically for Germany—how can these changes be set in motion? Then the answer is: stop draining. Simply leave it alone."
+    },
+    {
+      "type": "timestamp",
+      "lines": "199",
+      "time": "09:30"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "200–216",
+      "de": "Seit Jahrtausenden – kann man sagen – ist die Landschaft eingerichtet, um Sachen zu entwässern. Jeder Landwirt und jede Landwirtin hat gelernt zu entwässern. Das ist tatsächlich ein großer Schritt. Es geht darum, neue Produktionsverfahren zu entwickeln von Gewächsen, die auf nassen Böden wachsen können. Es geht darum, neue Geräte zu entwickeln, die da überhaupt fahren können, neue Logistik, neue Produktionsketten usw. usw. Und wir müssen die ganze Mentalität ändern, die Ausbildung usw. Das ist ein unglaublich großes Unternehmen und deshalb müssen wir möglichst schnell damit anfangen. Wir haben, sag mal, noch 30 Jahre Zeit, um das Problem zu lösen, um sozusagen …, wenn wir die Zielsetzungen von Paris schaffen möchten. Und das sollten wir schaffen, weil die Katastrophen, die wir sonst kriegen, sind richtig groß. Und wir müssen möglichst schnell anfangen, um diese enorme Herausforderung anzugehen.",
+      "zh": "可以说，几千年来，这片土地的改造方式都是为了排水。每一位农民从小学的就是如何排水。因此这确实是一大步跨越。我们需要为能在湿地土壤上生长的作物开发新的生产工艺，需要研发能在湿地上行驶的新型农机具，建立新的物流体系和产业链等等。我们还必须彻底改变整个观念和农业教育体系。这是一项极其庞大的工程，所以我们必须尽快着手。如果我们想实现《巴黎协定》的目标，大概还剩下30年时间来解决这个问题。而且我们必须做到，否则我们将面临极其严重的灾难。我们必须尽早行动，迎接这一巨大挑战。",
+      "en": "For millennia, one could say, the landscape has been set up to drain things. Every farmer has learned how to drain land. So that is indeed a big step. It is about developing new production methods for crops that can grow on wet soils. It is about developing new machinery that can even drive there, new logistics, new production chains, and so on. And we have to change the entire mentality, training, etc. That is an unbelievably huge undertaking, and therefore we must start as quickly as possible. We have, say, 30 years left to solve the problem if we want to achieve the goals of the Paris Agreement. And we ought to achieve them, because the catastrophes we will face otherwise are truly massive. We must start as soon as possible to tackle this enormous challenge."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "217–220",
+      "de": "Eine Herausforderung, derer sich Herr Joosten in seiner Forschung angenommen hat. An der Universität Greifswald hat er das Konzept des Paludifarmings, also einer nassen Landwirtschaft entwickelt. Doch natürlich steht auch die Entwicklung dieses Konzeptes vor Hindernissen.",
+      "zh": "约斯滕教授在自己的研究中已经迎难而上。在格赖夫斯瓦尔德大学，他提出了“湿地农业”（Paludifarming）的概念，也就是在湿润土地上进行农业生产。当然，这一理念的发展也面临着诸多障碍。",
+      "en": "A challenge that Mr. Joosten has taken on in his research. At the University of Greifswald he developed the concept of paludifarming, that is, wet agriculture. Yet naturally, developing this concept also faces obstacles."
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "221–234",
+      "de": "Und jetzt ist die Herausforderung, die Gewächse zu wählen, weil Kartoffeln und Karotten, die wachsen nicht unter Wasser. Das ist einfach so. Man braucht natürlich angepasste Pflanzen und das ist eine Frage von Suchen. Viele davon kennen wir, die nutzen wir schon. Das beste Beispiel ist Schilf. Schon Jahrtausende wird Schilf als Baumaterial verwendet. 80–85 % von allem Schilf, der hier bei uns auf den Dächern liegt, wird aus [der] Türkei, Rumänien und China importiert, obwohl wir das selbst unter nassen Bedingungen anbauen könnten – hier! Wir könnten hier tatsächlich eine lokale Produktion haben, die so gut ist fürs Klima, dass man weinen könnte.",
+      "zh": "现在的挑战在于挑选合适的作物，因为土豆和胡萝卜显然没法在水里生长，这是事实。我们自然需要适应湿地环境的植物，这需要去探索和发掘。其中很多植物我们其实早就认识并在使用了。最好的例子就是芦苇。几千年来芦苇一直被用作建筑材料。我们德国屋顶上铺的芦苇有80%到85%是从土耳其、罗马尼亚和中国进口的，尽管我们完全可以在本地的湿润条件下自己种植！我们完全可以在本土建立起对气候如此有益的本地生产，好得让人感动落泪。",
+      "en": "And now the challenge is choosing the crops, because potatoes and carrots simply don't grow underwater. That's just how it is. Naturally, you need adapted plants, and that is a matter of searching. Many of them we already know and already use. The best example is reed. For millennia reed has been used as a building material. 80–85% of all the reed on our roofs here is imported from Turkey, Romania, and China, even though we could grow it ourselves under wet conditions—right here! We could actually have a local production here that is so good for the climate it could make you cry."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "235–240",
+      "de": "Und das ist nur eine Idee. Joosten hat mit seinem Team auch besondere Moosarten identifiziert, die sich auf Moor anbauen lassen und als Torfersatz dienen könnten. Auch bei Tieren, die auf einem nassen Moor stehen können, ist Joosten weiter: Die dauerhafte Nässe im Moor macht Wasserbüffeln beispielsweise dank ihrer besonderen Hufe nichts aus.",
+      "zh": "而这还只是其中一个构想。约斯滕和他的团队还筛选出了可以在泥炭地上种植的特殊苔藓品种，未来有望作为泥炭替代品。在适合湿地生活的牲畜方面，约斯滕也取得了进展：例如，水牛凭借其特殊的蹄子，在常年潮湿的泥炭地上生活完全不受影响。",
+      "en": "And that is just one idea. Joosten and his team have also identified special moss species that can be cultivated on peatlands and could serve as a substitute for peat. Joosten has also made progress regarding animals that can live on wet peatlands: water buffalo, for example, are unfazed by the permanent wetness of peatlands thanks to their special hooves."
+    },
+    {
+      "type": "timestamp",
+      "lines": "241",
+      "time": "11:44"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "242–243",
+      "de": "Sogar Energie lässt sich mit Biomaterial herstellen, das in Mooren wächst – ohne den Torf abzubauen.",
+      "zh": "甚至连能源都可以利用泥炭地上生长的生物质材料来生产——完全无需开采泥炭。",
+      "en": "Even energy can be produced using biomass that grows in peatlands—without extracting the peat."
+    },
+    {
+      "type": "question",
+      "lines": "244",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题三：推动这一改变最大的障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "245–265",
+      "de": "Letztendlich Geld. Es ist jetzt so, dass entwässerungsbasierte Landwirtschaft, die jährlich einen Klimaschaden bringt von 8,5 Milliarden Euro in Deutschland, entwässerungsbasierte Moorlandwirtschaft – 8,5 Milliarden Euro Klimaschaden pro Jahr! Die wird gefördert mit 400 Millionen Euro pro Jahr. So, wir bezahlen, um Klimaschaden anzurichten. Das ist krank! Demgegenüber die Pioniere, die anfangen mit einer nassen Landwirtschaft, denen werden die Subventionen gestrichen, einfach weil Schilf und diese Gewächse, die man dort anbauen kann, nicht auf der richtigen Liste stehen. Das ist EU-Politik! Das fängt an sich zu ändern, aber das dauert noch einige Jahre, bevor das alles umgesetzt ist. So, wir bestrafen die Leute, die es gut [machen] wollen und wir belohnen die Leute, die es schlecht machen. Wenn wir das umdrehen würden, würde [sich] die ganze Welt sofort ändern.",
+      "zh": "归根结底还是钱的问题。现在的状况是，以排水为基础的泥炭地农业每年在德国造成85亿欧元的气候损失——每年85亿欧元的气候损失！可它每年却还能拿到4亿欧元的补贴。也就是说，我们在花钱制造气候破坏，这太荒唐了！反观那些率先尝试湿地农业的先行者，他们的农业补贴反而被取消了，仅仅因为芦苇和这些湿地作物不在欧盟规定的补贴名录上。这就是欧盟的政策！虽然现在开始有所松动，但要真正落到实处还需要好几年。所以我们是在惩罚想做好事的人，奖励做坏事的人。只要我们把这套机制扭转过来，整个世界立刻就会改变。",
+      "en": "Ultimately, money. Right now, drainage-based agriculture—drainage-based peatland farming—causes climate damage of 8.5 billion euros a year in Germany: 8.5 billion euros in climate damage per year! And it is subsidized with 400 million euros a year. So we are paying to cause climate damage. That is insane! On the other hand, the pioneers who start practicing wet agriculture have their subsidies cut simply because reed and the crops you can grow there are not on the right list. That is EU policy! It is beginning to change, but it will take several more years before all of that is implemented. So we punish the people who want to do it right and reward the people who do it wrong. If we flipped that around, the whole world would change immediately."
+    },
+    {
+      "type": "timestamp",
+      "lines": "269",
+      "time": "12:58"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "270–274",
+      "de": "Dass die Wichtigkeit von Mooren für den Klimaschutz bei der Politik ankommt – dafür forscht und kämpft Joosten. Ob er sein Ziel erreichen wird, bleibt offen. Dass der gebürtige Niederländer aber alles daran setzen wird, ist auch bei seinem deutschen Lieblingssatz zu erkennen.",
+      "zh": "为了让政界真正认识到泥炭沼泽对气候保护的重要性，约斯滕一直在潜心研究并奔走疾呼。他能否实现目标尚是未知数，但从这位生于荷兰的教授最喜欢的一句德语中，就能看出他必将全力以赴。",
+      "en": "Ensuring that the importance of peatlands for climate protection gets through to politicians—that is what Joosten researches and fights for. Whether he will reach his goal remains to be seen. That the Dutch-born professor will do everything in his power, however, is also evident from his favorite German sentence."
+    },
+    {
+      "type": "guest",
+      "speaker": "Hans Joosten",
+      "lines": "275–281",
+      "de": "Ich bin kein Deutscher, wie man schon gespürt hat. Und ich habe selbst, sag mal, eine Art von Sprichwort erfunden und das versucht in die Welt zu setzen. Und da sagt man auch immer darüber, das ist falsches Deutsch. Aber es ist unglaublich effektiv gewesen. Und diese Aussage ist: Moor muss nass!",
+      "zh": "大家大概听出来了，我不是德国人。我自己编了一句类似谚语的口号，并努力把它传播出去。人们总说这句德语语法不对，但它却无比管用。这句话就是：“Moor muss nass!”（泥炭地必须湿！）",
+      "en": "I am not German, as you could probably tell. And I myself invented a kind of proverb, so to speak, and tried to put it out into the world. People always say about it that it's incorrect German. Yet it has been incredibly effective. And that statement is: 'Moor muss nass!' (Peatland must be wet!)"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "282–285",
+      "de": "Perfekt. Ich glaube, das kann man genau so stehen lassen. Das fasst eigentlich das gesamte Gespräch sehr gut zusammen. Vielen Dank für Ihre Zeit.",
+      "zh": "太完美了。我觉得这句话完全可以原封不动地留作结语，它非常精准地概括了我们整场访谈的核心。非常感谢您抽出时间。",
+      "en": "Perfect. I think we can leave it right there. That really sums up our entire conversation very well. Thank you very much for your time."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "286–295",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Informieren Sie sich weiter zu dem Thema und schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig. Wenn Sie mögen, können Sie auch in der nächsten Folge wieder eine spannende Person kennenlernen. Ich würde mich freuen, wenn wir uns wiederhören. Tschüss.",
+      "zh": "我是琳达·阿赫特曼，现在轮到您来思考和行动了。欢迎进一步了解这一话题，并访问歌德学院网站。和往常一样，本期节目的文稿、词汇表以及练习与答案均可在 www.goethe.de/kurzundbuendig 获取。如果您有兴趣，下一期节目还可以继续认识一位精彩的人物。期待下次再会，再见！",
+      "en": "I am Linda Achtermann, and now it's over to you. Learn more about this topic and take a look at the website of the Goethe-Institut. The script, a vocabulary list, and a worksheet with answer key for this episode are available as always at www.goethe.de/kurzundbuendig. If you like, you can get to know another fascinating person in the next episode as well. I would be happy to hear from you again. Bye."
+    },
+    {
+      "type": "footnote",
+      "lines": "296–297",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文稿基于口语录音整理，因此可能包含口语语法误差。",
+      "en": "* This transcript is based on spoken language and may therefore contain linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Moor",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e",
+      "meaning_de": "sumpfähnliches Gelände mit charakteristischer Vegetation",
+      "meaning_zh": "泥炭沼泽；湿地沼泽",
+      "meaning_en": "peatland; bog; moor",
+      "quote_de": "1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar."
+    },
+    {
+      "word": "Landmasse",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "das Festland",
+      "meaning_zh": "陆地面积；大陆板块",
+      "meaning_en": "landmass",
+      "quote_de": "1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar."
+    },
+    {
+      "word": "Hektar",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e (bei Zahlenangaben: Hektar)",
+      "meaning_de": "ein Flächenmaß; 1 Hektar = 10.000 Quadratmeter",
+      "meaning_zh": "公顷（1公顷 = 10,000平方米）",
+      "meaning_en": "hectare (10,000 square meters)",
+      "quote_de": "1,5 Millionen Hektar der Landmasse Deutschlands war ursprünglich von Mooren bedeckt – in ganz Europa sind es ungefähr 60 Millionen Hektar."
+    },
+    {
+      "word": "stillgelegt",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ungenutzt",
+      "meaning_zh": "停用的；废弃闲置的",
+      "meaning_en": "decommissioned; disused; shut down",
+      "quote_de": "95% der deutschen Moore sind inzwischen laut dem Naturschutzbund Deutschland trocken gelegt und das ist ein Problem, denn stillgelegte Moore gehören zu den größten Emittenten von CO2."
+    },
+    {
+      "word": "Austritt",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -e",
+      "meaning_de": "das Austreten z.B. von Gas",
+      "meaning_zh": "逸出；泄漏（如气体）",
+      "meaning_en": "escape; emission; discharge (e.g., of gas)",
+      "quote_de": "Emittenten von CO2 ist ein Begriff, der ausdrückt, dass jemand oder etwas den Austritt von CO2 verursacht."
+    },
+    {
+      "word": "verursachen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "die Ursache sein; bewirken",
+      "meaning_zh": "引起；导致；造成",
+      "meaning_en": "to cause; to bring about",
+      "quote_de": "Emittenten von CO2 ist ein Begriff, der ausdrückt, dass jemand oder etwas den Austritt von CO2 verursacht.",
+      "example_de": "Der starke Sturm hat in der gesamten Region große Schäden verursacht.",
+      "example_zh": "强风暴在整个地区造成了严重破坏。",
+      "example_en": "The strong storm caused major damage throughout the entire region."
+    },
+    {
+      "word": "freisetzen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "aus einer Bindung lösen",
+      "meaning_zh": "释放；放出（如气体、能量）",
+      "meaning_en": "to release; to set free",
+      "quote_de": "Dieser Begriff wurde gewählt, da CO2 nicht produziert wird, sondern freigesetzt wird.",
+      "example_de": "Beim Verbrennen von Kohle werden große Mengen Kohlenstoffdioxid freigesetzt.",
+      "example_zh": "燃烧煤炭会释放出大量二氧化碳。",
+      "example_en": "Burning coal releases large amounts of carbon dioxide."
+    },
+    {
+      "word": "Trockenlegung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "etwas Nasses trocknen",
+      "meaning_zh": "排水；排干（湿地、沼泽等）",
+      "meaning_en": "drainage; draining (of wetlands)",
+      "quote_de": "Die Trockenlegung von Mooren setzt CO2 frei, da es vorher bereits gebunden wurde."
+    },
+    {
+      "word": "vernässt",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "nass sein",
+      "meaning_zh": "积水的；湿润的；饱和含水的",
+      "meaning_en": "waterlogged; wet",
+      "quote_de": "Moore sind vernässte Feuchtgebiete mit einer charakteristischen, niedrigen Vegetation."
+    },
+    {
+      "word": "Vegetation",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "alle Pflanzen, die in einem Gebiet vorkommen",
+      "meaning_zh": "植被；植物群落",
+      "meaning_en": "vegetation",
+      "quote_de": "Moore sind vernässte Feuchtgebiete mit einer charakteristischen, niedrigen Vegetation."
+    },
+    {
+      "word": "Wasserüberschuss",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, Wasserüberschüsse",
+      "meaning_de": "mehr Menge, als benötigt",
+      "meaning_zh": "水分过剩；水量盈余",
+      "meaning_en": "excess of water; water surplus",
+      "quote_de": "Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden."
+    },
+    {
+      "word": "sauerstoffarm",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "wenig Sauerstoff",
+      "meaning_zh": "缺氧的；低氧的",
+      "meaning_en": "oxygen-poor; low in oxygen",
+      "quote_de": "Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden."
+    },
+    {
+      "word": "Torf",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-(e)s, ohne Plural (fachspr. Torfe)",
+      "meaning_de": "abgelagerter, toter Boden, der in Mooren entsteht",
+      "meaning_zh": "泥炭；泥煤",
+      "meaning_en": "peat",
+      "quote_de": "Ein ständiger Wasserüberschuss hält den Boden sauerstoffarm und verhindert den vollständigen Abbau von pflanzlichen Resten, die stattdessen als Torf abgelagert werden."
+    },
+    {
+      "word": "Beschaffenheit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "die Eigenschaft; der Zustand",
+      "meaning_zh": "质地；性状；特性",
+      "meaning_en": "nature; composition; texture; condition",
+      "quote_de": "Denn Torf kann durch seine spezielle Beschaffenheit große Mengen von Wasser speichern, weshalb er gerne Erde beigemischt wird."
+    },
+    {
+      "word": "umfunktionieren",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "die Funktion ändern",
+      "meaning_zh": "改作他用；改变用途",
+      "meaning_en": "to repurpose; to convert for another use",
+      "quote_de": "Der Rest – also 85% – wurde zu Wald oder Weiden umfunktioniert.",
+      "example_de": "Die alte Fabrikhalle wurde zu einem modernen Kulturzentrum umfunktioniert.",
+      "example_zh": "这座旧厂房被改造成了一座现代文化中心。",
+      "example_en": "The old factory hall was converted into a modern cultural center."
+    },
+    {
+      "word": "Paläoökologie",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "die Lehre von der Lebensweise fossiler Organismen und den Beziehungen zur Umwelt",
+      "meaning_zh": "古生态学",
+      "meaning_en": "palaeoecology",
+      "quote_de": "Unser heutiger Gast, Professor Dr. Hans Joosten, ist Biologe und emeritierter Professor für Moorkunde und Paläoökologie an der Universität Greifswald."
+    },
+    {
+      "word": "Ökosystem",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e",
+      "meaning_de": "ein natürlicher Lebensraum und die Lebewesen darin",
+      "meaning_zh": "生态系统",
+      "meaning_en": "ecosystem",
+      "quote_de": "Moore sind Ökosysteme, die sehr viel Kohlenstoff enthalten."
+    },
+    {
+      "word": "Kohlenstoff",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -e (meist Singular)",
+      "meaning_de": "ein chemisches Element: C",
+      "meaning_zh": "碳（化学元素 C）",
+      "meaning_en": "carbon",
+      "quote_de": "Moore sind Ökosysteme, die sehr viel Kohlenstoff enthalten."
+    },
+    {
+      "word": "verrotten",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich zersetzen, verfaulen",
+      "meaning_zh": "腐烂；腐朽；分解",
+      "meaning_en": "to rot; to decompose",
+      "quote_de": "In normalen Ökosystemen – wie in Wäldern oder in Wiesen und so weiter –, da verrottet das tote Pflanzenmaterial vollständig nach einer Weile und man lagert eigentlich nichts ab.",
+      "example_de": "Im Herbst fallen die Blätter zu Boden und verrotten im Laufe des Winters zu Humus.",
+      "example_zh": "秋天树叶落到地上，在冬天逐渐腐烂变成腐殖质。",
+      "example_en": "In autumn, the leaves fall to the ground and rot into humus over the course of the winter."
+    },
+    {
+      "word": "Wassersättigung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en (Plural selten)",
+      "meaning_de": "der Zustand, wenn z.B. der Boden genug Wasser hat",
+      "meaning_zh": "水分饱和；含水饱和度",
+      "meaning_en": "water saturation",
+      "quote_de": "Bei Mooren ist das so, dass durch Wassersättigung des Bodens das abgestorbene Pflanzenmaterial nicht vollständig wegrottet, aber sich aufhäuft, akkumuliert."
+    },
+    {
+      "word": "kohlenstoffhaltig",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Kohlenstoff enthaltend",
+      "meaning_zh": "含碳的",
+      "meaning_en": "carbon-containing; carbonaceous",
+      "quote_de": "Das hat eine positive Wirkung, wenn Moore noch leben, wenn sie nass sind. Dann speichern sie neues kohlenstoffhaltiges Material durch CO2-Abzug aus der Atmosphäre."
+    },
+    {
+      "word": "BUND",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "ohne Plural",
+      "meaning_de": "Abkürzung für: Bund für Umwelt und Naturschutz Deutschland",
+      "meaning_zh": "德国环境与自然保护联盟（缩写）",
+      "meaning_en": "Friends of the Earth Germany (Bund für Umwelt und Naturschutz Deutschland)",
+      "quote_de": "Jetzt, ganz kurz vor unserer Aufnahme, hat die Heinrich Böll Stiftung – ich glaube, zusammen mit dem BUND – den Mooratlas veröffentlicht und da stand drin, dass Moore weltweit mehr CO2 emittieren als der Flugverkehr."
+    },
+    {
+      "word": "emittieren",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "in die Luft ablassen",
+      "meaning_zh": "排放（气体、污染物等）",
+      "meaning_en": "to emit",
+      "quote_de": "Jetzt, ganz kurz vor unserer Aufnahme, hat die Heinrich Böll Stiftung – ich glaube, zusammen mit dem BUND – den Mooratlas veröffentlicht und da stand drin, dass Moore weltweit mehr CO2 emittieren als der Flugverkehr.",
+      "example_de": "Alte Kohlekraftwerke emittieren deutlich mehr Treibhausgase als moderne Anlagen.",
+      "example_zh": "老旧燃煤电厂排放的温室气体远多于现代化设施。",
+      "example_en": "Old coal-fired power plants emit significantly more greenhouse gases than modern facilities."
+    },
+    {
+      "word": "weiden",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "auf einer Weide (Wiese) Gras fressen",
+      "meaning_zh": "吃草；放牧",
+      "meaning_en": "to graze",
+      "quote_de": "Das hat als Konsequenz, dass die Kühe, die dann auf diesen Moorwiesen weiden, essen, die Produkte machen, die unglaublich klimabelastend sind.",
+      "example_de": "Im Sommer weiden zahlreiche Kühe und Schafe auf den grünen Almwiesen.",
+      "example_zh": "夏天，许多牛羊在绿色的山地牧场上吃草。",
+      "example_en": "In summer, numerous cows and sheep graze on the green alpine meadows."
+    },
+    {
+      "word": "Treibhausgasemission",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "der Ausstoß von Treibhausgasen",
+      "meaning_zh": "温室气体排放",
+      "meaning_en": "greenhouse gas emission",
+      "quote_de": "[…] in Deutschland sind Moore, entwässerte Moore, verantwortlich für fast 7 % von allen Treibhausgasemissionen."
+    },
+    {
+      "word": "(he)rauspumpen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etw. durch Pumpen entfernen / leeren",
+      "meaning_zh": "抽出；用泵排空",
+      "meaning_en": "to pump out",
+      "quote_de": "In vielen Flächen in Deutschland wird einfach Wasser aktiv rausgepumpt, um die Moore trockenzulegen.",
+      "example_de": "Nach dem starken Regen musste die Feuerwehr das Wasser aus dem Keller herauspumpen.",
+      "example_zh": "大雨过后，消防队不得不把地下室里的积水抽出来。",
+      "example_en": "After the heavy rain, the fire brigade had to pump the water out of the basement."
+    },
+    {
+      "word": "vorsehen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "zu einem bestimmten Zweck verwenden wollen; etwas planen",
+      "meaning_zh": "计划；安排；拨作特定用途",
+      "meaning_en": "to earmark; to plan; to provide for",
+      "quote_de": "Und darin sind auch 2 Milliarden Euro vorgesehen für die Vernässung von Mooren.",
+      "example_de": "Der Haushaltsplan sieht zusätzliche Mittel für den Ausbau erneuerbarer Energien vor.",
+      "example_zh": "预算案计划为可再生能源的扩建安排额外资金。",
+      "example_en": "The budget provides for additional funds for expanding renewable energies."
+    },
+    {
+      "word": "Produktionsverfahren",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -",
+      "meaning_de": "die Art und Weise, wie man etwas produziert",
+      "meaning_zh": "生产工艺；生产方法",
+      "meaning_en": "production process; manufacturing method",
+      "quote_de": "Es geht darum, neue Produktionsverfahren zu entwickeln von Gewächsen, die auf nassen Böden wachsen können."
+    },
+    {
+      "word": "Mentalität",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "Denkweise und Verhaltensweise einer einzelnen Person oder eines Volkes",
+      "meaning_zh": "心态；思维方式；观念",
+      "meaning_en": "mentality; mindset",
+      "quote_de": "Und wir müssen die ganze Mentalität ändern, die Ausbildung usw."
+    },
+    {
+      "word": "Unternehmen",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -",
+      "meaning_de": "eine Aktion; ein Vorhaben",
+      "meaning_zh": "（此处指）庞大的工程；事业；举措",
+      "meaning_en": "undertaking; endeavor; enterprise",
+      "quote_de": "Das ist ein unglaublich großes Unternehmen und deshalb müssen wir möglichst schnell damit anfangen."
+    },
+    {
+      "word": "Zielsetzung von Paris",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "hier: die Ziele des Klimaabkommens von Paris (2016): Beschränkung des Anstiegs der weltweiten Durchschnittstemperatur, Senkung der Emissionen und Anpassung an den Klimawandel, Lenkung von Finanzmitteln im Einklang mit den Klimaschutzzielen",
+      "meaning_zh": "《巴黎协定》目标（控制全球升温、减少排放等气候目标）",
+      "meaning_en": "goals of the Paris Climate Agreement",
+      "quote_de": "Wir haben, sag mal, noch 30 Jahre Zeit, um das Problem zu lösen, um sozusagen …, wenn wir die Zielsetzungen von Paris schaffen möchten."
+    },
+    {
+      "word": "Subvention",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "Fördergelder aus staatlichen Mitteln, die zweckgebunden sind",
+      "meaning_zh": "财政补贴；政府津贴",
+      "meaning_en": "subsidy; government grant",
+      "quote_de": "Demgegenüber die Pioniere, die anfangen mit einer nassen Landwirtschaft, denen werden die Subventionen gestrichen, einfach weil Schilf und diese Gewächse, die man dort anbauen kann, nicht auf der richtigen Liste stehen."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum speichern nasse Moore besonders viel Kohlenstoff?",
+            "prompt_zh": "为什么湿润的泥炭沼泽能够储存大量碳元素？",
+            "options": [
+              "A. Weil durch die Wassersättigung im sauerstoffarmen Boden tote Pflanzen nicht vollständig verrotten, sondern als Torf abgelagert werden.",
+              "B. Weil in Mooren besonders hohe Bäume wachsen, die viel CO2 verbrauchen.",
+              "C. Weil das Wasser im Moor CO2 direkt in Sauerstoff umwandelt."
+            ],
+            "answer": "A",
+            "explanation_zh": "由于土壤水分饱和且缺氧，枯死的植物残骸不会完全腐烂分解，而是不断沉积形成富含碳的泥炭层。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wofür wurde der größte Teil (85 %) der entwässerten deutschen Moore genutzt?",
+            "prompt_zh": "德国被排干的泥炭沼泽中绝大部分（85%）被用于什么用途？",
+            "options": [
+              "A. Für den Abbau von Torf für Gartenerde.",
+              "B. Sie wurden zu Wald oder Weiden umfunktioniert.",
+              "C. Sie wurden mit Städten und Autobahnen bebaut."
+            ],
+            "answer": "B",
+            "explanation_zh": "文稿明确指出，只有10%的排干泥炭地用于泥炭开采，其余85%被改造成了林地或牧场。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Wie bewertet Prof. Joosten die 2 Milliarden Euro aus dem Aktionsprogramm „Natürlicher Umweltschutz“?",
+            "prompt_zh": "约斯滕教授如何评价“自然环境保护”行动计划中拨给泥炭地回湿的20亿欧元？",
+            "options": [
+              "A. Er hält den Betrag für völlig ausreichend.",
+              "B. Er meint, das reiche nicht aus, da man ähnlich wie beim Kohleausstieg einen großen Ausstiegsplan mit deutlich mehr Mitteln brauche.",
+              "C. Er lehnt staatliche Investitionen in den Moorschutz grundsätzlich ab."
+            ],
+            "answer": "B",
+            "explanation_zh": "他干脆地回答“不够”（Nee），并指出泥炭地排放量堪比褐煤，需要像退煤计划那样投入数百亿欧元制定系统性的退出计划。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Was versteht man unter „Paludifarming“?",
+            "prompt_zh": "什么是“湿地农业”（Paludifarming）？",
+            "options": [
+              "A. Den Anbau von Kartoffeln und Karotten auf trocken gelegten Mooren.",
+              "B. Eine nasse Landwirtschaft auf wiedervernässten Mooren, z.B. mit Schilf, speziellen Moosen oder Wasserbüffeln.",
+              "C. Den Import von Baustoffen aus der Türkei, Rumänien und China."
+            ],
+            "answer": "B",
+            "explanation_zh": "Paludifarming 是约斯滕教授在格赖夫斯瓦尔德大学提出的“湿地农业”概念，即在湿润泥炭地上种植芦苇、特殊苔藓或放牧水牛等。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Welches Problem kritisiert Prof. Joosten besonders stark an der aktuellen EU-Subventionspolitik?",
+            "prompt_zh": "约斯滕教授对当前欧盟农业补贴政策最强烈的批评是什么？",
+            "options": [
+              "A. Dass klimaschädliche entwässerungsbasierte Landwirtschaft gefördert wird, während Pionieren der nassen Landwirtschaft die Subventionen gestrichen werden.",
+              "B. Dass Landwirte überhaupt keine Subventionen mehr erhalten.",
+              "C. Dass Indonesien mehr EU-Subventionen bekommt als Deutschland."
+            ],
+            "answer": "A",
+            "explanation_zh": "他指出，每年造成85亿欧元气候损失的排水泥炭地农业能获得4亿欧元补贴，而尝试湿地农业的先行者却因作物不在补贴名录上而被取消补贴，等于“奖错罚对”。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "Trockenlegung",
+          "freigesetzt",
+          "verrottet",
+          "umfunktioniert",
+          "emittieren",
+          "Subventionen"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Durch die _______ von Mooren gelangt Sauerstoff an den Torf, sodass das gebundene CO2 wieder entweicht.",
+            "answer": "Trockenlegung",
+            "explanation_zh": "die Trockenlegung 意为“排水、排干”，指将湿地排干的行为。"
+          },
+          {
+            "number": 2,
+            "text_de": "Wenn Moore entwässert werden, wird der gespeicherte Kohlenstoff als CO2 wieder _______.",
+            "answer": "freigesetzt",
+            "explanation_zh": "freisetzen 的第二分词 freigesetzt 与 werden 构成被动语态，意为“被释放出来”。"
+          },
+          {
+            "number": 3,
+            "text_de": "In normalen Wäldern _______ totes Pflanzenmaterial vollständig, während es sich in nassen Mooren als Torf ansammelt.",
+            "answer": "verrottet",
+            "explanation_zh": "verrotten 意为“腐烂、分解”，主语为单数不可数名词 totes Pflanzenmaterial，故填 verrottet。"
+          },
+          {
+            "number": 4,
+            "text_de": "Rund 85 % der entwässerten Moore in Deutschland wurden zu Wald oder landwirtschaftlichen Weiden _______.",
+            "answer": "umfunktioniert",
+            "explanation_zh": "umfunktionieren 的第二分词 umfunktioniert，意为“被改作他用”。"
+          },
+          {
+            "number": 5,
+            "text_de": "Laut dem Mooratlas _______ entwässerte Moore weltweit sogar mehr CO2 als der gesamte Flugverkehr.",
+            "answer": "emittieren",
+            "explanation_zh": "emittieren 意为“排放”，主语 entwässerte Moore 为复数。"
+          },
+          {
+            "number": 6,
+            "text_de": "Pioniere, die auf nassen Flächen Schilf anbauen, verlieren oft ihre staatlichen _______.",
+            "answer": "Subventionen",
+            "explanation_zh": "die Subvention（复数 Subventionen）指“政府补贴、财政津贴”。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Begriffe & Bedeutungen zuordnen",
+        "title_zh": "第三部分：核心词汇与释义配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "akkumulieren",
+            "match": "sich anhäufen und auftürmen",
+            "meaning_zh": "累积；堆积",
+            "answer": "sich anhäufen und auftürmen",
+            "explanation_zh": "指植物残骸在泥炭地中不断堆积、累积。"
+          },
+          {
+            "number": 2,
+            "term": "etwas beschleunigen",
+            "match": "einen Prozess schneller werden lassen",
+            "meaning_zh": "加速；加快某进程",
+            "answer": "einen Prozess schneller werden lassen",
+            "explanation_zh": "表示推动某个过程以更快速度进行。"
+          },
+          {
+            "number": 3,
+            "term": "etwas vorsehen",
+            "match": "Mittel oder Maßnahmen zu einem bestimmten Zweck planen",
+            "meaning_zh": "计划；安排（资金等）用于某目的",
+            "answer": "Mittel oder Maßnahmen zu einem bestimmten Zweck planen",
+            "explanation_zh": "在政策与预算语境中常指“拨作、安排某项用途”。"
+          },
+          {
+            "number": 4,
+            "term": "die Beschaffenheit",
+            "match": "die spezielle Eigenschaft oder der Zustand eines Materials",
+            "meaning_zh": "质地；性状",
+            "answer": "die spezielle Eigenschaft oder der Zustand eines Materials",
+            "explanation_zh": "指泥炭等物质特有的物理或化学属性。"
+          },
+          {
+            "number": 5,
+            "term": "sauerstoffarm",
+            "match": "nur sehr wenig Sauerstoff enthaltend",
+            "meaning_zh": "缺氧的；低氧的",
+            "answer": "nur sehr wenig Sauerstoff enthaltend",
+            "explanation_zh": "构词法：-arm 后缀表示“缺乏……的、含量低的”。"
+          }
+        ]
+      }
+    ]
+  }
+}

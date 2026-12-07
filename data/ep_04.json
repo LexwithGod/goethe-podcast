@@ -1,0 +1,753 @@
+{
+  "id": "folge-4",
+  "number": 4,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 4: Mehr Diversität zeigen",
+  "title_zh": "第 4 期：展现更多元化的面貌",
+  "title_en": "Episode 4: Showing More Diversity",
+  "host": "Linda Achtermann",
+  "guest": "Hassan Akkouch",
+  "duration": "00:15:12",
+  "pub_date": "2022-05-23",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/2d/6421efe214d492479d063f2d/ffe2fada0d8a972a67d888a640d61a41.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/mehr-diversitaet-zeigen_6421efdede04bee02d0e9032",
+  "source_pdf": "skript-diversitaet_folge4.pdf",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "在德国电视节目中，具有移民背景的人士仅占11%的代表比例，明显代表性不足。演员哈桑·阿库什（Hassan Akkouch）希望通过自己的努力推动一种能够公正呈现德国多元与丰富社会的影视媒体生态，打破刻板印象、拒绝迎合陈词滥调。在本期访谈中，他分享了自己从“总是演边缘人物或罪犯”到在《WaPo Berlin》中饰演水警高级探长的经历，并探讨了影视行业如何实现持久变革。",
+  "summary_en": "People with a migration background remain underrepresented at just 11 percent in German TV programming. Actor Hassan Akkouch wants his work to foster a media landscape that fairly reflects Germany's diverse and multifaceted society in film and television, breaking clichés and refusing to perpetuate stereotypes. In this interview, he shares his journey from being typecast as outsiders or criminals to playing Detective Chief Inspector Farid Çelik in 'WaPo Berlin', and discusses how lasting change can be achieved in the industry.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐：《简明德语》——他们在改变德国]",
+      "en": "[Jingle: kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–8",
+      "de": "Herzlich willkommen zu einer neuen Folge kurz & bündig. Mein Name ist Linda Achtermann und ich freue mich, dass Sie auch heute wieder dabei sind. „Sie verändern Deutschland“, das ist der Titel dieser Staffel und wir lernen Initiativen und Menschen kennen, die in Deutschland etwas bewegen wollen.",
+      "zh": "热烈欢迎收听新一期《简明德语》。我是琳达·阿赫特曼，很高兴今天您再次陪伴我们。“他们在改变德国”是本季的主题，我们将一起认识那些希望在德国推动变革的倡议组织和个人。",
+      "en": "Welcome to a new episode of kurz & bündig. My name is Linda Achtermann, and I'm glad you're joining us again today. 'They Are Changing Germany' is the title of this season, and we are getting to know initiatives and people who want to make a difference in Germany."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "9–13",
+      "de": "Unser heutiger Gast ist der Schauspieler Hassan Akkouch. Er möchte mit seiner Arbeit eine Medienlandschaft fördern, die die diverse und vielfältige Gesellschaft Deutschlands auch in Film und Fernsehen abbildet. Hassan Akkouch ist als kleines Kind mit seinen Eltern aus dem Libanon nach Deutschland geflohen und in Berlin-Neukölln aufgewachsen.",
+      "zh": "我们今天的嘉宾是演员哈桑·阿库什。他希望通过自己的工作推动一种能够在电影和电视中如实呈现德国多元化、丰富多彩社会的媒体生态。哈桑·阿库什幼年时随父母从黎巴嫩逃难到德国，并在柏林新克尔恩区长大。",
+      "en": "Our guest today is actor Hassan Akkouch. Through his work, he wants to promote a media landscape that reflects Germany's diverse and multifaceted society in film and television. As a small child, Hassan Akkouch fled Lebanon to Germany with his parents and grew up in Berlin-Neukölln."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "14–21",
+      "de": "Er hat Schauspiel studiert und war in unterschiedlichen Filmen, Serien und Theaterstücken zu sehen. Sie kennen ihn vielleicht als Rapper Ma'rouf aus der Serie 4 Blocks. Jetzt gehört er als Kriminaloberkommissar Farid Çelik zur Besetzung des Ermittlerteams der ARD-Vorabendserie WaPo Berlin. In dieser Sendung ist er ein fester Bestandteil eines Ermittlerteams der Wasserpolizei Berlin und er selbst sagte darüber einmal in einem Interview: Früher spielte er Rollen, in denen er der war, der wegrannte, und jetzt ist er derjenige, der hinterher rennt.",
+      "zh": "他曾学习表演，并参演过多部电影、电视剧和舞台剧。您或许因剧集《四个街区》（4 Blocks）中的说唱歌手马鲁夫一角而认识他。如今，他在德国电视一台（ARD）傍晚档剧集《柏林水警》（WaPo Berlin）中饰演高级刑事探长法里德·切利克，成为调查小组的一员。在这部剧中，他是柏林水上警察调查队的固定成员。他本人曾在一次采访中这样形容：以前他演的总是逃跑的那个人，而现在他成了追赶别人的那个人。",
+      "en": "He studied acting and has appeared in various films, TV series, and theater productions. You may know him as the rapper Ma'rouf from the series '4 Blocks'. Now, as Detective Chief Inspector Farid Çelik, he is part of the investigative team in the ARD early-evening series 'WaPo Berlin'. In this show, he is a permanent member of a Berlin water police investigative team, and he once said in an interview: previously, he played roles where he was the one running away, and now he is the one chasing after them."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "22–26",
+      "de": "Rollen wie diese hat er nicht immer bekommen. Auch deshalb hat er sich im Frühjahr 2021 an der MTV-Kampagne #MeineRolleimdeutschenFilm beteiligt. Mit dieser Kampagne sollte auf die fehlende Diversität und den Rassismus in der deutschen Film- und Medienbranche aufmerksam gemacht werden.",
+      "zh": "像这样的角色，他并非一直都能拿到。也正因如此，他在2021年春季参与了MTV发起的“#我在德国电影中的角色”（#MeineRolleimdeutschenFilm）宣传活动。该活动旨在呼吁人们关注德国电影和媒体行业中缺乏多元性以及存在种族主义的问题。",
+      "en": "He didn't always get roles like this. That is also why he participated in the MTV campaign #MeineRolleimdeutschenFilm in spring 2021. This campaign aimed to draw attention to the lack of diversity and racism in the German film and media industry."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "31–34",
+      "de": "Für Hassan Akkouch eine Herzensangelegenheit. Mit seiner Arbeit möchte er die Medienlandschaft nachhaltig verändern und zeigen: Er kann jede Rolle spielen! Und ich freue mich sehr, dass er heute hier bei mir im Interview ist. Schönen guten Tag, Hassan Akkouch.",
+      "zh": "这对哈桑·阿库什来说是一件倾注心血的要事。他希望用自己的作品持久地改变媒体生态，并向大家证明：他能驾驭任何角色！我非常高兴今天能在这里采访他。您好，哈桑·阿库什。",
+      "en": "For Hassan Akkouch, this is a matter close to his heart. Through his work, he wants to bring about lasting change in the media landscape and show: he can play any role! And I am very pleased that he is here with me for an interview today. Good day, Hassan Akkouch."
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "35–36",
+      "de": "Guten Tag, ich freue mich auch.",
+      "zh": "您好，我也很高兴。",
+      "en": "Good day, I'm pleased to be here too."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "37–38",
+      "de": "Wir können direkt zur ersten Frage starten, die wir all unseren Interviewpartnerinnen stellen:",
+      "zh": "我们可以直接进入第一个问题，这也是我们向所有受访嘉宾提出的问题：",
+      "en": "We can jump straight into the first question, which we ask all our interviewees:"
+    },
+    {
+      "type": "question",
+      "lines": "39",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：德国有哪些地方必须做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "40",
+      "time": "02:02"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "41–48",
+      "de": "Wenn wir jetzt über Medien sprechen, dann brauchen wir mehr Menschen mit … naja, früher haben wir gesagt, Migrationshintergrund, also mehr Menschen die BPOC sind, weil unsere Gesellschaft ist ja längst bunt und gemischt und wir haben überall Menschen von überall und deswegen sollte das sich auch in den Medien, in den Filmen, in den Tagesthemen und überall widerspiegeln, auch auf den Bühnen.",
+      "zh": "如果我们现在谈论媒体，那么我们需要更多……呃，以前我们说有移民背景的人，也就是更多BPOC（黑人及有色人种）群体的人，因为我们的社会早就丰富多彩、多元融合了，各地都有来自五湖四海的人，因此这种面貌也应该在媒体、电影、《每日新闻专题》（Tagesthemen）以及所有地方、包括戏剧舞台上得到体现。",
+      "en": "When we talk about media right now, we need more people with... well, in the past we used to say a migration background, so more people who are BPOC, because our society has long been colorful and mixed, and we have people from everywhere all around us, and therefore that should also be reflected in the media, in films, in the news broadcasts like Tagesthemen, and everywhere else, including on stage."
+    },
+    {
+      "type": "vocab",
+      "term": "BPOC",
+      "lines": "49–53",
+      "de": "BPOC oder B P O C bedeutet ausgeschrieben „Black and People of Colour“ und wird im englischen und deutschsprachigem Raum als antidiskriminierende Bezeichnung für bestimmte Gruppen von Menschen benutzt.",
+      "zh": "BPOC 是英文“Black and People of Colour”（黑人及有色人种）的缩写，在英语和德语地区被用作特定人群的反歧视称谓。",
+      "en": "BPOC stands for 'Black and People of Colour' and is used in English- and German-speaking regions as an anti-discriminatory term for certain groups of people."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "54–56",
+      "de": "Wie haben Sie denn in Ihrer Berufserfahrung Diversität vor und hinter der Kamera auch bei Filmen und auch bei Bühnenproduktionen wahrgenommen? Wie sieht das da aus?",
+      "zh": "在您的职业经历中，您是如何看待电影和舞台剧制作中镜头前后的多元性的？实际情况是怎样的？",
+      "en": "In your professional experience, how have you perceived diversity in front of and behind the camera in films and stage productions? What does it look like there?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "57–83",
+      "de": "Also ich habe ungefähr 2011 angefangen mit Schauspiel und da wurde ich gleich mal gefragt, wo ich mich denn sehe oder was ich glaube, was ich spielen könnte und damals wusste ich, was diese Menschen hören wollten. Und ich habe dann natürlich gesagt: „Ja klar, ich werde auf jeden Fall Menschen spielen, die nicht deutsch sind und bestimmt auch ganz oft im Fernsehen Kriminelle.“ Das war damals noch ganz klar, das war damals eine andere Zeit, obwohl das nur 10 Jahre her ist. Im Theater ist das genauso gewesen für mich. Im Theater habe ich teilweise Imam gespielt oder auch, … auch, ich habe auch Juden gespielt, aber da war immer dieser bittere Beigeschmack und zwar habe ich immer jemanden gespielt, der fremd war. Das bedeutet, wenn ich einen Imam gespielt habe, habe ich dann einen Imam gespielt, der nur Arabisch gesprochen hat und sozusagen dann für die Zuschauer fremd war. Wenn ich einen Juden gespielt habe, dann habe ich einen Juden gespielt, also historisch, in einer Zeit, wo Kommunismus in Deutschland noch ein bisschen stärker war vielleicht. Also war er für die Mehrheitsgesellschaft trotzdem fremd.",
+      "zh": "我大概是在2011年开始从事表演的，当时马上就有人问我如何定位自己，或者觉得自己能演什么角色，而那时我心里很清楚他们想听什么答案。于是我自然就说：“那当然，我肯定会演非德国人的角色，而且在电视里肯定还会经常演罪犯。”这在当时是再明显不过的事，那还是另一个时代，尽管不过是十年前的事。在剧院里对我来说也是一样。我在舞台上有时演伊玛目，或者……也演过犹太人，但总带着一种苦涩的余味，因为我演的永远是一个“外人”。也就是说，当我演伊玛目时，演的是一个只会说阿拉伯语的伊玛目，对观众来说是个陌生人；当我演犹太人时，演的是历史背景下的犹太人，比如德国共产主义可能还比较强盛的那个时期。所以对主流社会而言，他依然是个格格不入的外来者。",
+      "en": "Well, I started acting around 2011, and right away I was asked where I saw myself or what I thought I could play, and back then I knew what those people wanted to hear. So of course I said: 'Yeah sure, I will definitely play people who aren't German, and certainly criminals on TV quite often.' That was totally obvious back then; it was a different time, even though it was only 10 years ago. In theater, it was the exact same thing for me. In theater, I sometimes played an imam or... I also played Jewish characters, but there was always this bitter aftertaste, namely that I always played someone who was foreign. That means when I played an imam, I played an imam who only spoke Arabic and was therefore foreign to the audience, so to speak. When I played a Jewish person, I played a historical Jewish character, in a time when communism in Germany was perhaps a bit stronger. So he was still foreign to the majority society."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "84–88",
+      "de": "Man kennt Sie aus der Serie 4 Blocks und jetzt gehören Sie aber auch zu der Stammbesetzung von WaPo Berlin, also der Wasserpolizei Berlin und das seit 2020. Sie spielen dort den Oberkommissar Farid Çelik. Und fühlen Sie sich denn jetzt bei der WaPo Berlin als angekommen, also als jemand, der zur Mehrheitsgesellschaft dazugehört?",
+      "zh": "观众通过《四个街区》认识了您，而从2020年起，您也成为了《柏林水警》（WaPo Berlin）的常驻演员，在剧中饰演高级探长法里德·切利克。那么现在在《柏林水警》剧组里，您觉得自己已经真正融入其中、成为主流社会的一员了吗？",
+      "en": "People know you from the series '4 Blocks', and now you are also part of the main cast of 'WaPo Berlin', the Berlin water police series, since 2020. You play Chief Inspector Farid Çelik there. Do you now feel like you've arrived at 'WaPo Berlin', as someone who belongs to the majority society?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "89–107",
+      "de": "Am Anfang gab es dann immer noch so Attribute oder Nuancen, wo man sagt, okay, warum macht das die Rolle? Und das muss man dann natürlich mit Produktion und Regie und so weiter besprechen und dafür sorgen, dass es hier nicht nur um Erfüllung von Klischees geht. Also ich arbeite natürlich auch mit Klischees, wenn sie denn von Nutzen sind. Ja, also wenn wir damit etwas erzählen können, dann kann man die auch benutzen. Mittlerweile ist es so als Fahri Çelik und bei WaPo Berlin, diese Figur, die anfangs ein sehr lustiger und irgendwie jugendlicher Charakter war, obwohl Fahri Çelik ein Oberkriminalkommissar ist, hat sich jetzt dazu entwickelt, dass er mehr Verantwortung in der Gruppe übernimmt und erwachsener wurde und das ist auch, … das ist auch ein Teil meiner Arbeit. Meine Figur-Verantwortung … Mit meiner Figur verantwortungsbewusst umgehen und irgendwie einen neuen Grundstein legen zusammen natürlich mit den anderen Menschen aus der Produktion und von der Regie und den Kollegen, um anderen Menschen, die nach mir kommen, eine Basis zu liefern, mit der sie dann arbeiten können, ohne dass sie nach Hause gehen und Bauchschmerzen haben.",
+      "zh": "一开始还是会有一些角色特征或细节，让你不禁想：好吧，这个角色为什么要这么做？那当然就得和制片方、导演等人沟通，确保这不只是为了迎合刻板印象。当然，如果刻板印象本身有叙事价值，我也会加以运用——也就是说，如果我们能借此讲出些什么，那也可以用。而现在在《柏林水警》里饰演法里·切利克，这个角色起初是个非常风趣、带着几分少年气的性格，尽管他是一名高级刑事探长，但如今已经成长为一个在团队中承担更多责任、更加成熟的角色，这也……这也是我工作的一部分。对角色的责任感……就是负责任地对待自己的角色，当然也要和制片、导演以及同事们一起打下新的基石，为后来者提供一个良好的基础，让他们在工作时不必带着心里的疙瘩和难受回家。",
+      "en": "In the beginning, there were still certain attributes or nuances where you'd say, okay, why is the character doing that? And of course you have to discuss that with production, directing, and so on, and make sure it's not just about fulfilling clichés. I mean, of course I also work with clichés if they serve a purpose. Yes, if we can tell a story with them, then you can use them. By now, as Fahri Çelik on WaPo Berlin, this character—who initially was a very funny and somewhat youthful character, even though Fahri Çelik is a Detective Chief Inspector—has now developed to take on more responsibility in the group and has become more mature, and that is also... that is also part of my work. My character responsibility... handling my character responsibly and somehow laying a new cornerstone together, of course, with the others from production, directing, and my colleagues, in order to provide people who come after me with a foundation they can work with without going home with a stomachache."
+    },
+    {
+      "type": "timestamp",
+      "lines": "108",
+      "time": "05:26"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "113–115",
+      "de": "Woran liegt es denn? Was denken Sie, dass Sie jetzt andere Rollen wie eben den Fahri Çelik bei WaPo Berlin spielen können und dürfen? Ist das einfach so ein Umschwung in der Gesellschaft?",
+      "zh": "那原因是什么呢？您觉得为什么现在您能够并且有机会饰演像《柏林水警》里的法里·切利克这样不一样的角色？这仅仅是因为社会风气的转变吗？",
+      "en": "What is the reason for that? Why do you think you are now able and allowed to play different roles like Fahri Çelik on WaPo Berlin? Is it simply a shift in society?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "116–133",
+      "de": "Einerseits ja, das gibt es auf jeden Fall, es gibt einen Wandel in der Gesellschaft, aber nicht nur hier, sondern weltweit. Wenn wir uns die Oscars ansehen, da gibt es jetzt mittlerweile Regeln, Kriterien, wer sozusagen den Oscar für den besten Film kriegen kann. Und dann muss, … muss dieser Cast und das ganze Team - wir reden jetzt vor und hinter der Kamera - muss divers sein. Auch Big Player, wie zum Beispiel Netflix, Amazon, HBO und andere Produktionsfirmen und Sender zählen darauf oder … oder haben dieses … diese Kriterien, dass Diversität weltweit ein … ein Gut ist und dass das auch gefordert und gefördert wird in ihren Produktionen. Und auch die Deutsche Filmakademie hat sich jetzt verändert, hat viele Menschen, BPOC-Menschen aufgenommen. Mehr als 200 waren es im letzten Jahr. Jetzt kamen wieder welche dazu, um zu zeigen: „Ey, wir sind offen.“ Also wir gehören nicht mehr zur alten Generation. Und ja, es ist … es ist nun mal erforderlich, um auch auf dem Markt bestehen zu können. Wir brauchen einfach auch andere Vorbilder und die junge Generation möchte auch andere Vorbilder haben.",
+      "zh": "一方面是的，这肯定存在，社会确实在发生转变，而且不仅是在这里，在全球范围内都是如此。如果我们看看奥斯卡，现在已经有了明确的规定和标准，来决定什么样的影片有资格获得最佳影片奖——演员阵容和整个团队（我们说的是镜头前后）都必须具备多元性。像网飞（Netflix）、亚马逊、HBO等行业巨头以及其他制作公司和电视台也非常看重这一点，或者制定了这样的标准：多元化在全球都是一项宝贵的价值，在他们的作品中既被要求也被大力推动。德国电影学院现在也做出了改变，吸纳了许多BPOC成员，去年就超过了200人，今年又有新人加入，以此表明：“嘿，我们是开放的，我们不再属于守旧的那一代。”是的，这也是在市场上立足的必然要求。我们确实需要不一样的新榜样，年轻一代也渴望看到不一样的榜样。",
+      "en": "On the one hand, yes, that definitely exists—there is a shift in society, and not just here, but worldwide. If we look at the Oscars, there are now rules and criteria for who can win the Oscar for Best Picture, so to speak. And this cast and the entire team—we're talking in front of and behind the camera—must be diverse. Big players too, such as Netflix, Amazon, HBO, and other production companies and broadcasters rely on this or have these criteria that diversity is a global asset and that it is both demanded and promoted in their productions. The German Film Academy has also changed now, admitting many BPOC people—there were more than 200 last year, and more have joined again now to show: 'Hey, we are open.' So we no longer belong to the old generation. And yes, it is simply necessary in order to survive in the market. We simply need different role models, and the young generation wants different role models too."
+    },
+    {
+      "type": "question",
+      "lines": "134–135",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：如何推动这些变革落地？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "136–137",
+      "de": "Da haben Sie jetzt schon einige wichtige Punkte angesprochen, wollen Sie da noch was ergänzen?",
+      "zh": "您刚才已经提到了一些很重要的方面，还有什么想补充的吗？",
+      "en": "You've already touched on some important points there; would you like to add anything?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "138–148",
+      "de": "Auf jeden Fall. Also jeder ist selbst dafür verantwortlich, diese Veränderung voranzutreiben. Das bedeutet für mich selber, wenn ich jetzt eine Rolle angeboten bekomme und diese Rolle ist voller Klischees und diese Rolle ist so alt, sag' „altbacken“ geschrieben, sag ich mal, dann liegt es in meiner politischen und sozialen Verantwortung, diese Rolle erstens … zu versuchen, diese Rolle zu verändern, also mit dem Regisseur und mit dem Produzenten oder wem auch immer sprechen und sagen: „Leute, das geht so nicht.“ Und zweitens, wenn es dann gar nicht anders geht, diese Rolle auch abzulehnen.",
+      "zh": "当然。每个人自己都有责任推动这种改变。对我自己而言，这意味着如果我现在接到一个充满刻板印象、写得非常老套陈旧（altbacken）的角色邀约，那么出于我的政治和社会责任感，第一，我要尝试去改变这个角色，也就是和导演、制片人或相关人员沟通并指出：“各位，这样写不行。”第二，如果实在行不通，就要果断拒绝这个角色。",
+      "en": "Definitely. Everyone is personally responsible for driving this change forward. For me personally, that means if I am offered a role now and this role is full of clichés and written in such an old, let's say 'stale' ('altbacken') way, then it is my political and social responsibility, first of all, to try to change this role—to talk to the director and the producer or whoever and say: 'Guys, this doesn't work.' And secondly, if there's really no other way, to turn down the role."
+    },
+    {
+      "type": "vocab",
+      "term": "altbacken",
+      "lines": "154–159",
+      "de": "Als altbacken bezeichnet man den Zustand nicht mehr frischer, aber noch genießbarer Backwaren. Man kann diesen Ausdruck aber auch wie Herr Akkouch nutzen, um im übertragenen Sinne auszudrücken, dass etwas wirkt, als stamme es aus einer vergangenen Zeit, wie in diesem Fall die Rollen, die ihm nicht mehr zeitgemäß erscheinen.",
+      "zh": "“altbacken”原指不再新鲜但尚可食用的烘焙食品（陈面包）。不过也可以像阿库什先生这样用于引申义，形容某事物显得仿佛来自过去、陈旧过时——在这里指那些在他看来已经不合时宜的角色。",
+      "en": "'Altbacken' refers to the state of baked goods that are no longer fresh, though still edible. However, one can also use this expression figuratively, as Mr. Akkouch does, to express that something seems as if it comes from a bygone era—in this case, roles that no longer seem contemporary to him."
+    },
+    {
+      "type": "timestamp",
+      "lines": "160",
+      "time": "07:56"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "161–177",
+      "de": "Und dann geht es auch darum, wenn wir eine Veränderung wollen, müssen wir auch aktiv an ihr mitarbeiten. Das heißt, ich muss, wenn ich jetzt andere Rollen spielen möchte, auch andere Rollen schreiben oder anbieten. Ja, vielleicht ist das nicht für jeden was, das ist schon ganz okay, das ist … das ist klar, aber ich persönlich schreibe jetzt mittlerweile mit verschiedenen Produzenten und Regisseuren Rollen, die ich spannend finde, die ich mal spielen möchte, die ganz was anderes sind und die auch eine andere Realität darstellen aus einer anderen Perspektive. Und … und versuche in meine Zukunft zu investieren, um zu zeigen: „Ey, in zwei Jahren kann ich auch das und das spielen.“ Und das habe ich mir selbst erarbeitet. Also aktiv mitmachen, aktiv Rollen anbieten, vielleicht Kurzfilme schreiben, Filme schreiben, Produktionsfirmen gründen, an Debatten teilnehmen und das machen, was ich auch hier mache und auf meinem Instagram-Account. Ich versuche so viele, ja, so viele … so viele Informationen wie möglich zu verbreiten, die uns sagen, was und wie die Zukunft bringt und was wir selber auch tun können.",
+      "zh": "而且这也关乎一点：如果我们想要变革，就必须积极参与其中。也就是说，如果我想演不一样的角色，我也要去创作或提出不一样的角色。当然，也许这并不适合每个人，这完全没关系，这很正常；但我个人现在已经在和不同的制片人、导演合作编写我觉得精彩、想要尝试的角色，它们截然不同，能从另一个视角展现另一种现实。我也在努力为自己的未来投资，以此证明：“嘿，两年后我也能演这个、演那个。”而这是靠我自己争取来的。所以要积极参与、主动提供角色构想，或许写短片、写电影、创办制作公司、参与公共讨论，就像我现在在这里以及在我的Instagram账号上所做的那样。我努力传播尽可能多的信息，告诉大家未来可能会带来什么，以及我们自己能够做些什么。",
+      "en": "And then it's also about the fact that if we want change, we have to actively contribute to it. That means if I want to play different roles now, I also have to write or pitch different roles. Yes, maybe that's not for everyone, that's totally fine, that's clear, but personally I am now writing roles together with various producers and directors that I find exciting, that I'd like to play someday, that are completely different and depict another reality from another perspective. And I try to invest in my future to show: 'Hey, in two years I can play this and that too.' And I worked for that myself. So actively participating, actively offering roles, maybe writing short films, writing films, founding production companies, taking part in debates, and doing what I'm doing right here and on my Instagram account. I try to spread as much information as possible that tells us what the future might bring and what we ourselves can do."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "178–185",
+      "de": "Was ich mich dabei frage - weil das hört sich aus meiner Perspektive großartig an und sehr inspirierend, das kann man gar nicht von der Hand weisen -, aber es ist bestimmt auch nicht einfach, oder? Wenn man eine Rolle angeboten bekommt, die „altbacken“ geschrieben ist, voller Klischees steckt, die man wirklich nicht produzieren möchte, vielleicht können Sie da noch mal aus Ihrer persönlichen Erfahrung berichten. Wie läuft dann so ein Gespräch ab oder wie schwer ist es dann, so eine Rolle umzugestalten?",
+      "zh": "对此我有个疑问——从我的角度来看，这听起来非常棒、非常鼓舞人心，这一点无可否认——但实际做起来肯定也不容易吧？当您接到一个写得“陈旧老套”、充满刻板印象、您实在不想拍的角色时，您能否结合亲身经历再讲讲？那样的沟通通常会怎么进行，或者要重新塑造这样的角色有多难？",
+      "en": "What I wonder about that—because from my perspective it sounds great and very inspiring, there's no denying that—is that it certainly isn't easy either, right? When you are offered a role that is written in a 'stale' way, full of clichés that you really don't want to produce, maybe you can share from your personal experience again. How does such a conversation go, or how hard is it to reshape such a role?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "186–205",
+      "de": "Es kommt immer auf das Gegenüber an. Ich hatte mal ein Angebot bekommen für eine Rolle, da sollte ich jemanden spielen, der im Flüchtlingsheim gelebt hat und Frauen mit einem Messer bedroht hat, weil sie mit den Securities rumgeschäkert haben … also Frauen mit Kopftüchern, die mit Securities rumgeschäkert haben und dem Mann hat es gar nicht gepasst und der hat die dann mit dem Messer bedroht, gesagt, wenn ihr das weiterhin macht, dann steche ich euch ab oder was. Und das hat mir gar nicht gefallen, weil ich einfach nicht begriffen habe … es wurde einfach nicht erzählt, warum macht er das? Was ist sein Hintergrund? Was ist seine Geschichte? Was motiviert ihn, was irgendwie verletzt ihn? Und dann habe ich mit dem Regisseur gesprochen und der hat dann das eingesehen. Der hat gesagt: „Ey, du hast völlig recht, das … das geht ja gar nicht“. Und dann hat er die Rolle geändert.",
+      "zh": "这总是取决于对话的对象是谁。我曾经接到过一个角色邀约，让我演一个住在难民营里的男人，因为戴头巾的女性和保安人员调情打趣，这个男人看不惯，就拿刀威胁她们，说如果她们继续这样就要捅死她们之类的。我非常不喜欢这个设定，因为我根本无法理解……剧本压根没交代他为什么要这么做。他的背景是什么？他的故事是什么？是什么促使他这样，又是什么伤害了他？后来我和导演谈了，导演也意识到了问题。他说：“嘿，你完全说得对，这确实不行。”然后他就修改了这个角色。",
+      "en": "It always depends on who you're dealing with. I once got an offer for a role where I was supposed to play someone who lived in a refugee shelter and threatened women with a knife because they were flirting with the security guards... women wearing headscarves who were flirting with security guards, and the man didn't like it at all and threatened them with a knife, saying if you keep doing that, I'll stab you or whatever. And I didn't like that at all, because I simply didn't understand... it wasn't told at all why he's doing that. What is his background? What is his story? What motivates him, what hurts him? And then I spoke with the director, and he saw the point. He said: 'Hey, you're completely right, that really doesn't work.' And then he changed the role."
+    },
+    {
+      "type": "vocab",
+      "term": "rumschäkern",
+      "lines": "206–208",
+      "de": "Rumschäkern oder schäkern ist ein deutsches Synonym für flirten und das vor allem mit Späßen und kleinen Scherzen.",
+      "zh": "“rumschäkern”或“schäkern”是德语中“调情”（flirten）的同义词，尤其指通过开玩笑、打趣的方式调情打闹。",
+      "en": "'Rumschäkern' or 'schäkern' is a German synonym for flirting, especially through joking and playful banter."
+    },
+    {
+      "type": "timestamp",
+      "lines": "209",
+      "time": "10:34"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "210–226",
+      "de": "Auf der anderen Seite hatte ich mal ein Gespräch - gar nicht mal so lange her -, da sollte ich auch in Hamburg für einen Film einen Imam spielen, der ziemlich … ziemlich radikal war und wirklich schlimme Grenzen überschritten hatte und da habe ich versucht, mit dem Regisseur zu sprechen und der war gar nicht zugänglich. Der hat dann gesagt: „Also wenn (wir) jetzt … wenn jetzt jeder kommt und mit mir über diese Rollen sprechen will, also jetzt sollen wir überall fair sein und überall die Klischees ausmerzen, also rausstreichen und so …“ Das hat ihn … - also Diversität und Gleichberechtigung im deutschen Fernsehen - das hat ihn genervt. Und da hab ich die Rolle dann auch abgesagt. Also es ist sehr, sehr unterschiedlich. Ich merke aber, größtenteils gibt es da auf jeden Fall Zuspruch und es gibt mehr Leute auf - sag ich mal - meiner Seite, die mit mir an einem Strang ziehen als auf der anderen, die dann gegenhalten.",
+      "zh": "另一方面，不久前我也有过一次沟通，那是在汉堡拍一部电影，要我演一个非常激进、而且严重越界的伊玛目。我试图和导演沟通，但他完全听不进去。他说：“要是现在每个人都跑来跟我讨论这些角色，那我们现在处处都要讲公平、处处都要根除刻板印象、全删掉之类的……”这件事——也就是德国电视中的多元化和性别/群体平等——让他觉得很烦。于是我就推掉了那个角色。所以情况差别非常大。不过我也感受到，大多数时候还是能得到支持的，站在我这边、和我齐心协力的人，比站在对立面唱反调的人要多。",
+      "en": "On the other hand, I once had a conversation—not even that long ago—where I was supposed to play an imam in a film in Hamburg who was quite... quite radical and had crossed really terrible lines, and I tried to talk to the director, and he wasn't receptive at all. He said: 'Well, if everyone comes to me now wanting to talk about these roles, so now we're supposed to be fair everywhere and eradicate clichés everywhere, cross them out and so on...' That annoyed him—diversity and equality on German television annoyed him. And so I turned down the role. So it varies very, very much. However, I notice that for the most part there is definitely encouragement, and there are more people on—let's say—my side pulling in the same direction with me than on the other side pushing back."
+    },
+    {
+      "type": "question",
+      "lines": "227",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：推动这一变革的最大障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "228–237",
+      "de": "Und da hatte ich mich in der Vorbereitung auf das Gespräch gefragt, besteht denn für Sie die Gefahr oder so eine latente Angst, dass das, was wir jetzt erleben - so einen leichten Umschwung, immer mehr Repräsentanz in den deutschen Medien -, dass das so was wie ein Trend ist und vielleicht auch wieder verschwinden kann?",
+      "zh": "在准备这次访谈时我也一直在想：对您来说，是否存在一种担忧或潜在的恐惧，觉得我们现在所经历的这种小幅转变、德国媒体中越来越多的多元代表性，只是一股短暂的风潮，日后可能又会消退？",
+      "en": "And in preparing for this conversation, I wondered: is there a danger or a latent fear for you that what we are experiencing right now—this slight shift, more and more representation in German media—is just a kind of trend and might disappear again?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "238–248",
+      "de": "Das war auch meine größte Angst. Aber wenn wir uns die Lage mal anschauen, wenn wir uns sozusagen seit der Flüchtlingskrise 2015 und den Flüchtlingsströmungen die Welt anschauen, da gab es einen großen Rechtsruck, wenn wir jetzt nach Ungarn, Frankreich, aber auch Amerika schauen, so auch Polen. Dieser Rechtsruck war immer da. Dieser Rechtsruck hat uns immer sozusagen das Leben schwer gemacht und trotzdem oder gerade deswegen sind wir vielleicht noch engagierter gewesen, dieses Thema voranzutreiben und Kampagnen zu organisieren und Vereine zu gründen trotz dieses Rechtsrucks, den wir die ganze Zeit sehen weltweit.",
+      "zh": "这曾经也是我最大的担忧。但如果我们看看现状，看看自2015年难民危机和难民潮以来的世界局势，其实出现了一股巨大的右倾浪潮——看看匈牙利、法国、美国以及波兰。这股右倾浪潮一直存在，一直让我们的处境变得艰难，但尽管如此、甚至正因如此，我们反而可能更加积极地推动这个议题、组织宣传活动、成立协会，无惧我们在全球持续看到的这股右倾趋势。",
+      "en": "That was also my biggest fear. But if we look at the situation, if we look at the world since the 2015 refugee crisis and the refugee movements, there has been a major shift to the right—looking at Hungary, France, as well as America and Poland. This shift to the right has always been there. This shift to the right has always made life hard for us, so to speak, and nevertheless—or precisely because of it—we have perhaps been even more committed to pushing this topic forward, organizing campaigns, and founding associations despite this shift to the right that we constantly see worldwide."
+    },
+    {
+      "type": "vocab",
+      "term": "Rechtsruck",
+      "lines": "249–251",
+      "de": "Der Rechtsruck meint hier die Entstehung einer größeren Akzeptanz von rechtsorientierten Ideen und Vorstellungen in der Gesellschaft.",
+      "zh": "“Rechtsruck”（社会/政治右倾）在这里指社会中对右翼思想和观念的接受度显著提高的现象。",
+      "en": "'Rechtsruck' (shift to the right) here refers to the emergence of greater acceptance of right-wing ideas and views in society."
+    },
+    {
+      "type": "timestamp",
+      "lines": "252",
+      "time": "12:44"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "253–263",
+      "de": "Und große Institutionen haben jetzt Quoten eingeführt, Theater haben ihre Ensembles umstrukturiert. Also das sind ja auch Veränderungen, die nicht nur auf einer Ebene stattfinden, wo Menschen oberflächliche Berufe haben - beziehungsweise nicht oberflächlich, aber oberflächliche Sachen machen dürfen -, sondern sie sind ja auch in Machtpositionen. Ich glaube, das Schwierigste ist, diesen großen Atem zu haben, geduldig zu sein, und es ist ein Marathon. Und ich glaube, wir haben noch nicht mal die Hälfte geschafft. Wir müssen uns unsere Kräfte einteilen und wir müssen uns gegenseitig unterstützen.",
+      "zh": "而且大型机构现在引入了配额制度，剧院也重组了演员班底。所以这些变化不仅仅停留在表面层面——并不是说那些工作本身肤浅，而是不再只让人做表面功夫——人们现在也进入了拥有决策权的职位。我认为最困难的是要有持久的耐力、保持耐心，这是一场马拉松。我觉得我们甚至还没跑到一半。我们必须合理分配体力，并且彼此支持。",
+      "en": "And major institutions have now introduced quotas, and theaters have restructured their ensembles. So these are changes that are not just happening on a level where people have superficial jobs—or rather, not superficial jobs, but only allowed to do superficial things—they are also in positions of power now. I think the hardest part is having that staying power, being patient, because it's a marathon. And I believe we haven't even made it halfway yet. We have to pace ourselves and support one another."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "264–267",
+      "de": "Eine Studie aus dem Herbst 2021 des Instituts für Medienforschung der Universität Rostock ergab, dass Menschen mit Migrationshintergrund mit 11 Prozent und Schwarze und People of Colour mit 5 Prozent in deutschen TV-Programmen weiterhin unterrepräsentiert sind.",
+      "zh": "罗斯托克大学媒体研究所2021年秋季的一项研究表明，在德国电视节目中，具有移民背景的人士占比仅为11%，而黑人及有色人种仅占5%，依然严重代表性不足。",
+      "en": "A study from autumn 2021 by the Institute for Media Research at the University of Rostock found that people with a migration background at 11 percent, and Black people and People of Colour at 5 percent, remain underrepresented in German TV programs."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "268–278",
+      "de": "Hassan Akkouch ist zuversichtlich, dass sich das ändern wird, wenn alle in der Film- und Unterhaltungsindustrie mit anpacken und vielleicht ab und zu Schauspieler und Schauspielerinnen auf große Gagen verzichten, anstatt alte Stereotype zu reproduzieren. Dazu passt auch seine Lieblingsredewendung:",
+      "zh": "哈桑·阿库什充满信心，只要影视娱乐行业的每一个人都齐心协力，演员们或许偶尔也能放弃高额片酬而不去重复陈旧的刻板印象，现状就一定会改变。他最喜欢的谚语也正契合这一点：",
+      "en": "Hassan Akkouch is confident that this will change if everyone in the film and entertainment industry pitches in and if actors occasionally forgo large paychecks instead of reproducing old stereotypes. His favorite saying fits this well:"
+    },
+    {
+      "type": "guest",
+      "speaker": "Hassan Akkouch",
+      "lines": "279–282",
+      "de": "Es ist nicht alles Gold, was glänzt. Also die Werte liegen ganz woanders und erkenne den Wert in allem, was du machst, und auch in allem, was du in den Händen hältst.",
+      "zh": "“闪光的不一定都是金子。”真正的价值往往在别处，要认清你所做的每一件事以及你手中拥有的一切的真正价值。",
+      "en": "'All that glitters is not gold.' So true values lie somewhere else entirely, and recognize the value in everything you do, as well as in everything you hold in your hands."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "283–287",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie doch einmal auf die Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig.",
+      "zh": "我是琳达·阿赫特曼，现在轮到您参与了。欢迎访问歌德学院和欧洲德语网络的网站。与往常一样，您可以在 www.goethe.de/kurzundbuendig 获取本期节目的文稿、词汇表以及练习与答案。",
+      "en": "I am Linda Achtermann, and now it's your turn. Take a look at the website of the Goethe-Institut and the Europanetzwerk Deutsch. As always, the script, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "288–290",
+      "de": "Ich hoffe, dass Ihnen unser neues Format gefallen hat und dass Sie Lust haben, auch in der nächsten Folge wieder eine spannende Person kennenzulernen. Bis dahin! Tschüss!",
+      "zh": "希望您喜欢我们的新栏目形式，并期待在下一期节目中再次认识一位精彩的人物。下期见！再见！",
+      "en": "I hope you enjoyed our new format and that you are looking forward to getting to know another fascinating person in the next episode. Until then! Bye!"
+    },
+    {
+      "type": "footnote",
+      "lines": "291–292",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文字稿基于口语录音整理，因此可能包含口语表达或语法上的不规范之处。",
+      "en": "* The script is based on spoken language and may therefore contain linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Diversität",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "Vielfalt, Verschiedenartigkeit (insbesondere in Bezug auf Herkunft, Kultur, Geschlecht usw.)",
+      "meaning_zh": "多样性，多元化",
+      "meaning_en": "diversity",
+      "quote_de": "Mit dieser Kampagne sollte auf die fehlende Diversität und den Rassismus in der deutschen Film- und Medienbranche aufmerksam gemacht werden."
+    },
+    {
+      "word": "abbilden",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas realistisch darstellen oder widerspiegeln",
+      "meaning_zh": "反映，呈现，描绘",
+      "meaning_en": "to depict, to reflect, to portray",
+      "quote_de": "Er möchte mit seiner Arbeit eine Medienlandschaft fördern, die die diverse und vielfältige Gesellschaft Deutschlands auch in Film und Fernsehen abbildet.",
+      "example_de": "Moderne Lehrbücher sollten die soziale Realität des Landes genau abbilden.",
+      "example_zh": "现代教科书应当准确反映这个国家的社会现实。",
+      "example_en": "Modern textbooks should accurately reflect the social reality of the country."
+    },
+    {
+      "word": "Herzensangelegenheit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "etwas, das jemandem persönlich sehr wichtig ist",
+      "meaning_zh": "倾注心血的事，非常在乎的心头大事",
+      "meaning_en": "matter close to one's heart",
+      "quote_de": "Für Hassan Akkouch eine Herzensangelegenheit."
+    },
+    {
+      "word": "sich widerspiegeln",
+      "pos": "Verb (reflexiv)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "in etwas deutlich zum Ausdruck kommen, sichtbar werden",
+      "meaning_zh": "反映出来，体现出来",
+      "meaning_en": "to be reflected in",
+      "quote_de": "… und deswegen sollte das sich auch in den Medien, in den Filmen, in den Tagesthemen und überall widerspiegeln, auch auf den Bühnen.",
+      "example_de": "Die gesellschaftlichen Veränderungen spiegeln sich deutlich in der Sprache wider.",
+      "example_zh": "社会变革在语言中得到了清晰的体现。",
+      "example_en": "Social changes are clearly reflected in the language."
+    },
+    {
+      "word": "Beigeschmack",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "Beigeschmäcke (meist Sg.)",
+      "meaning_de": "ein unangenehmes Nebengefühl; etwas, das einen negativen Eindruck hinterlässt",
+      "meaning_zh": "（令人不快的）余味，隐隐的不快感",
+      "meaning_en": "aftertaste, unpleasant undertone",
+      "quote_de": "… aber da war immer dieser bittere Beigeschmack und zwar habe ich immer jemanden gespielt, der fremd war."
+    },
+    {
+      "word": "Mehrheitsgesellschaft",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "der größte, dominierende Teil der Bevölkerung eines Landes",
+      "meaning_zh": "主流社会，多数群体社会",
+      "meaning_en": "majority society, mainstream society",
+      "quote_de": "Also war er für die Mehrheitsgesellschaft trotzdem fremd."
+    },
+    {
+      "word": "Stammbesetzung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "die festen, regelmäßig mitwirkenden Schauspieler*innen einer Serie oder eines Ensembles",
+      "meaning_zh": "固定演员阵容，常驻卡司",
+      "meaning_en": "regular cast, main cast",
+      "quote_de": "… und jetzt gehören Sie aber auch zu der Stammbesetzung von WaPo Berlin …"
+    },
+    {
+      "word": "Klischee",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s",
+      "meaning_de": "eine vereinfachte, oft überholte und verallgemeinernde Vorstellung von Menschen oder Dingen",
+      "meaning_zh": "刻板印象，陈词滥调",
+      "meaning_en": "cliché, stereotype",
+      "quote_de": "… und dafür sorgen, dass es hier nicht nur um Erfüllung von Klischees geht."
+    },
+    {
+      "word": "einen Grundstein legen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "die Basis für eine zukünftige Entwicklung schaffen",
+      "meaning_zh": "奠定基石，打下基础",
+      "meaning_en": "to lay a cornerstone / foundation",
+      "quote_de": "Mit meiner Figur verantwortungsbewusst umgehen und irgendwie einen neuen Grundstein legen …",
+      "example_de": "Mit diesem Projekt haben wir den Grundstein für eine langfristige Zusammenarbeit gelegt.",
+      "example_zh": "通过这个项目，我们为长期合作奠定了基础。",
+      "example_en": "With this project, we have laid the foundation for long-term cooperation."
+    },
+    {
+      "word": "Umschwung",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "Umschwünge",
+      "meaning_de": "eine deutliche Veränderung, eine Wende in der Entwicklung",
+      "meaning_zh": "转变，转折，风气之变",
+      "meaning_en": "turnaround, shift, swing",
+      "quote_de": "Ist das einfach so ein Umschwung in der Gesellschaft?"
+    },
+    {
+      "word": "auf dem Markt bestehen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "im wirtschaftlichen Wettbewerb erfolgreich bleiben und sich behaupten",
+      "meaning_zh": "在市场上立足，经受住市场竞争",
+      "meaning_en": "to hold one's own / survive in the market",
+      "quote_de": "Und ja, es ist nun mal erforderlich, um auch auf dem Markt bestehen zu können.",
+      "example_de": "Ohne Innovationen können kleine Unternehmen heute kaum noch auf dem Markt bestehen.",
+      "example_zh": "如果没有创新，小企业如今很难在市场上立足。",
+      "example_en": "Without innovation, small businesses can hardly survive in the market today."
+    },
+    {
+      "word": "vorantreiben",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine Entwicklung oder ein Projekt aktiv beschleunigen und fördern",
+      "meaning_zh": "积极推进，推动……前进",
+      "meaning_en": "to drive forward, to push ahead",
+      "quote_de": "Also jeder ist selbst dafür verantwortlich, diese Veränderung voranzutreiben.",
+      "example_de": "Die Stadt will die Digitalisierung der Verwaltung in den nächsten Jahren schneller vorantreiben.",
+      "example_zh": "市政府希望在未来几年加快推进政务数字化。",
+      "example_en": "The city wants to push ahead more quickly with the digitalization of its administration in the coming years."
+    },
+    {
+      "word": "altbacken",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ursprünglich für nicht mehr frische Backwaren; im übertragenen Sinne: veraltet, nicht mehr zeitgemäß",
+      "meaning_zh": "（面包）陈的，不新鲜的；（引申）老套的，过时的",
+      "meaning_en": "stale; figuratively: outdated, old-fashioned",
+      "quote_de": "… und diese Rolle ist voller Klischees und diese Rolle ist so alt, sag' „altbacken“ geschrieben …"
+    },
+    {
+      "word": "etwas von der Hand weisen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas sofort ablehnen oder bestreiten (oft verneint: nicht von der Hand zu weisen)",
+      "meaning_zh": "断然否认，一口回绝（常用于否定：无可否认）",
+      "meaning_en": "to dismiss out of hand (often negated: undeniable)",
+      "quote_de": "… weil das hört sich aus meiner Perspektive großartig an und sehr inspirierend, das kann man gar nicht von der Hand weisen …",
+      "example_de": "Dass der Klimawandel die Landwirtschaft bedroht, lässt sich nicht von der Hand weisen.",
+      "example_zh": "气候变化威胁农业发展，这一点是无可否认的。",
+      "example_en": "It cannot be denied that climate change threatens agriculture."
+    },
+    {
+      "word": "rumschäkern",
+      "pos": "Verb (umgangssprachlich)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "scherzhaft flirten, spielerisch miteinander albern",
+      "meaning_zh": "打情骂俏，开玩笑地调情",
+      "meaning_en": "to flirt playfully, to banter",
+      "quote_de": "… also Frauen mit Kopftüchern, die mit Securities rumgeschäkert haben …",
+      "example_de": "Auf der Feier haben die beiden den ganzen Abend miteinander rumgeschäkert.",
+      "example_zh": "在聚会上，他俩一整晚都在互相打趣调情。",
+      "example_en": "At the party, the two of them flirted playfully with each other all evening."
+    },
+    {
+      "word": "ausmerzen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Fehler, Mängel oder Missstände vollständig beseitigen",
+      "meaning_zh": "根除，彻底消除（错误、弊端等）",
+      "meaning_en": "to eradicate, to eliminate completely",
+      "quote_de": "… also jetzt sollen wir überall fair sein und überall die Klischees ausmerzen, also rausstreichen und so …",
+      "example_de": "Bevor das Buch in den Druck geht, müssen wir noch die letzten Tippfehler ausmerzen.",
+      "example_zh": "在这本书付印之前，我们必须把最后的拼写错误彻底清除。",
+      "example_en": "Before the book goes to print, we still have to eliminate the last typos."
+    },
+    {
+      "word": "an einem Strang ziehen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "gemeinsam und solidarisch auf dasselbe Ziel hinarbeiten",
+      "meaning_zh": "齐心协力，往一处使劲",
+      "meaning_en": "to pull together, to work toward the same goal",
+      "quote_de": "… und es gibt mehr Leute auf meiner Seite, die mit mir an einem Strang ziehen als auf der anderen, die dann gegenhalten.",
+      "example_de": "Nur wenn Eltern, Lehrkräfte und Politik an einem Strang ziehen, können wir die Bildung verbessern.",
+      "example_zh": "只有家长、教师和政界齐心协力，我们才能改善教育。",
+      "example_en": "Only if parents, teachers, and politicians pull together can we improve education."
+    },
+    {
+      "word": "Rechtsruck",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e (selten)",
+      "meaning_de": "eine politische und gesellschaftliche Entwicklung hin zu stärker rechten Positionen",
+      "meaning_zh": "政治/社会右倾",
+      "meaning_en": "shift to the right",
+      "quote_de": "… da gab es einen großen Rechtsruck, wenn wir jetzt nach Ungarn, Frankreich, aber auch Amerika schauen, so auch Polen."
+    },
+    {
+      "word": "unterrepräsentiert",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "in einer Gruppe oder Institution zahlenmäßig zu schwach vertreten",
+      "meaning_zh": "代表性不足的，比例过低的",
+      "meaning_en": "underrepresented",
+      "quote_de": "… dass Menschen mit Migrationshintergrund mit 11 Prozent und Schwarze und People of Colour mit 5 Prozent in deutschen TV-Programmen weiterhin unterrepräsentiert sind."
+    },
+    {
+      "word": "auf etwas verzichten",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "freiwillig etwas nicht annehmen oder nicht tun",
+      "meaning_zh": "放弃某物，不要某物",
+      "meaning_en": "to forgo, to do without",
+      "quote_de": "… und vielleicht ab und zu Schauspieler und Schauspielerinnen auf große Gagen verzichten, anstatt alte Stereotype zu reproduzieren.",
+      "example_de": "Aus Umweltschutzgründen verzichtet sie immer häufiger auf Inlandsflüge.",
+      "example_zh": "出于环保原因，她越来越经常地放弃乘坐国内航班。",
+      "example_en": "For environmental reasons, she increasingly forgoes domestic flights."
+    },
+    {
+      "word": "Es ist nicht alles Gold, was glänzt.",
+      "pos": "Redewendung / Sprichwort",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Der äußere Schein trügt oft; nicht alles, was attraktiv wirkt, ist auch wirklich wertvoll.",
+      "meaning_zh": "闪光的不一定都是金子（切勿以貌取人/只看表面）。",
+      "meaning_en": "All that glitters is not gold.",
+      "quote_de": "Es ist nicht alles Gold, was glänzt. Also die Werte liegen ganz woanders …",
+      "example_de": "Der Job klang traumhaft, aber es ist nicht alles Gold, was glänzt – die Arbeitszeiten sind extrem hart.",
+      "example_zh": "这份工作听起来像梦想一样，但闪光的不一定都是金子——工作时间极其苛刻。",
+      "example_en": "The job sounded like a dream, but all that glitters is not gold—the working hours are extremely tough."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听力与阅读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Was beschreibt Hassan Akkouch über den Beginn seiner Schauspielkarriere ab 2011?",
+            "prompt_zh": "哈桑·阿库什是如何描述自己2011年起步时的演艺生涯的？",
+            "options": [
+              "A) Er durfte von Anfang an vor allem deutsche Kommissare spielen.",
+              "B) Ihm war klar, dass man von ihm Rollen als Nicht-Deutsche, Kriminelle oder „Fremde“ erwartete.",
+              "C) Im Theater bekam er deutlich vielfältigere Rollen als im Fernsehen."
+            ],
+            "answer": "B",
+            "explanation_zh": "他在访谈中明确提到，2011年刚入行时就知道别人想听他说“会演非德国人和罪犯”，在剧院里也总是演对主流社会而言显得“陌生/外来”（fremd）的角色。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wie hat sich seine Rolle als Farid Çelik in der Serie „WaPo Berlin“ entwickelt?",
+            "prompt_zh": "他在《柏林水警》（WaPo Berlin）中饰演的法里德·切利克这一角色发生了怎样的变化？",
+            "options": [
+              "A) Die Figur wurde erwachsener und übernimmt inzwischen mehr Verantwortung im Team.",
+              "B) Die Figur wurde aus der Serie gestrichen, weil sie zu viele Klischees enthielt.",
+              "C) Die Figur blieb ein rein komischer Nebencharakter ohne ernsthafte Aufgaben."
+            ],
+            "answer": "A",
+            "explanation_zh": "阿库什提到，法里·切利克起初偏向风趣和少年气，但在他与剧组沟通共同塑造下，角色变得更成熟、在团队中承担了更多责任。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Welche internationalen Entwicklungen nennt Hassan Akkouch als Treiber für mehr Diversität?",
+            "prompt_zh": "哈桑·阿库什列举了哪些国际趋势作为推动多元化的动力？",
+            "options": [
+              "A) Staatliche Gesetze in Europa, die ausländische Serien verbieten.",
+              "B) Neue Oscar-Kriterien sowie Diversitätsanforderungen großer Anbieter wie Netflix, Amazon und HBO.",
+              "C) Sinkende Produktionskosten bei Streamingdiensten."
+            ],
+            "answer": "B",
+            "explanation_zh": "他指出奥斯卡最佳影片设立了镜头前后的多元化标准，网飞、亚马逊、HBO等巨头也把多元化视为重要价值，同时德国电影学院也吸纳了200多名BPOC成员。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Wie verhielt sich der Regisseur in Hamburg, als Akkouch eine radikale Imam-Rolle hinterfragte?",
+            "prompt_zh": "当阿库什质疑汉堡一部电影中激进伊玛目的角色设定时，导演的反应是什么？",
+            "options": [
+              "A) Er sah das Problem sofort ein und schrieb das Drehbuch um.",
+              "B) Er bot Akkouch stattdessen die Hauptrolle als Kommissar an.",
+              "C) Er war genervt und nicht gesprächsbereit, woraufhin Akkouch die Rolle absagte."
+            ],
+            "answer": "C",
+            "explanation_zh": "与之前愿意修改难民营角色的导演不同，汉堡那部片的导演完全听不进去、对讨论多元与反刻板印象感到厌烦，最终阿库什推掉了这个角色。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Was nennt Hassan Akkouch als das Schwierigste an dem langfristigen Veränderungsprozess?",
+            "prompt_zh": "哈桑·阿库什认为长期变革过程中最困难的是什么？",
+            "options": [
+              "A) Dass es überhaupt keine Quoten oder Strukturänderungen an Theatern gibt.",
+              "B) Den langen Atem und die Geduld zu behalten, weil der Wandel ein Marathon ist.",
+              "C) Dass sich junge Menschen nicht für neue Vorbilder interessieren."
+            ],
+            "answer": "B",
+            "explanation_zh": "他认为最难的是保持持久的耐力和耐心（diesen großen Atem zu haben, geduldig zu sein），因为这是一场马拉松，目前甚至还没跑到一半。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "abbilden",
+          "altbacken",
+          "ausmerzen",
+          "Rechtsrucks",
+          "unterrepräsentiert",
+          "voranzutreiben"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Laut einer Studie der Universität Rostock sind Menschen mit Migrationshintergrund im deutschen Fernsehen weiterhin stark _______.",
+            "answer": "unterrepräsentiert",
+            "explanation_zh": "unterrepräsentiert（代表性不足的）符合罗斯托克大学研究指出的“移民背景人群在德国电视中占比过低”的语境。"
+          },
+          {
+            "number": 2,
+            "text_de": "Eine moderne Medienlandschaft sollte die kulturelle Vielfalt der Gesellschaft realistisch _______.",
+            "answer": "abbilden",
+            "explanation_zh": "abbilden（反映、呈现）与情态动词 sollte 搭配使用原形，意为“如实呈现社会文化多样性”。"
+          },
+          {
+            "number": 3,
+            "text_de": "Wenn eine Filmrolle sehr _______ geschrieben ist und nur alte Vorurteile wiederholt, versucht Hassan Akkouch, sie umzugestalten.",
+            "answer": "altbacken",
+            "explanation_zh": "altbacken 在此处取比喻义“陈旧老套的、过时的”，修饰 geschrieben。"
+          },
+          {
+            "number": 4,
+            "text_de": "Jeder Einzelne in der Branche trägt Verantwortung dafür, den gesellschaftlichen Wandel aktiv _______.",
+            "answer": "voranzutreiben",
+            "explanation_zh": "Verantwortung dafür tragen, etwas voranzutreiben（负有推动某事前进的责任），此处用带 zu 的不定式 voranzutreiben。"
+          },
+          {
+            "number": 5,
+            "text_de": "Manche Regisseure sind genervt, wenn Schauspielerinnen und Schauspieler fordern, problematische Klischees aus Drehbüchern zu _______.",
+            "answer": "ausmerzen",
+            "explanation_zh": "Klischees ausmerzen 意为“根除/彻底清除刻板印象”。"
+          },
+          {
+            "number": 6,
+            "text_de": "Trotz eines weltweiten _______ in der Politik engagieren sich viele Initiativen noch stärker für Gleichberechtigung.",
+            "answer": "Rechtsrucks",
+            "explanation_zh": "介词 trotz 接第二格（Genitiv），eines weltweiten Rechtsrucks（尽管全球政治右倾）符合访谈中对2015年以来局势的描述。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Redewendungen und Begriffe zuordnen",
+        "title_zh": "第三部分：固定表达与概念配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "an einem Strang ziehen",
+            "match": "gemeinsam auf dasselbe Ziel hinarbeiten",
+            "meaning_zh": "齐心协力，共同朝同一目标努力",
+            "answer": "gemeinsam auf dasselbe Ziel hinarbeiten",
+            "explanation_zh": "字面意思是“拉同一根绳子”，比喻团结一致、共同努力。"
+          },
+          {
+            "number": 2,
+            "term": "einen Grundstein legen",
+            "match": "die Basis für zukünftige Entwicklungen schaffen",
+            "meaning_zh": "奠定基石，打下基础",
+            "answer": "die Basis für zukünftige Entwicklungen schaffen",
+            "explanation_zh": "源于建筑奠基，比喻为后续发展创造基础条件。"
+          },
+          {
+            "number": 3,
+            "term": "etwas nicht von der Hand weisen können",
+            "match": "etwas nicht bestreiten oder ablehnen können",
+            "meaning_zh": "无可否认，无法反驳",
+            "answer": "etwas nicht bestreiten oder ablehnen können",
+            "explanation_zh": "表示某观点或事实极具说服力，不能轻易否定。"
+          },
+          {
+            "number": 4,
+            "term": "rumschäkern",
+            "match": "spielerisch und mit kleinen Scherzen flirten",
+            "meaning_zh": "打趣调情，打情骂俏",
+            "answer": "spielerisch und mit kleinen Scherzen flirten",
+            "explanation_zh": "口语动词，指以开玩笑的方式轻松调情。"
+          },
+          {
+            "number": 5,
+            "term": "Es ist nicht alles Gold, was glänzt.",
+            "match": "Der äußere Schein trügt oft; wahrer Wert liegt woanders.",
+            "meaning_zh": "闪光的不一定都是金子（表象常具欺骗性）。",
+            "answer": "Der äußere Schein trügt oft; wahrer Wert liegt woanders.",
+            "explanation_zh": "阿库什最喜欢的德语谚语，提醒人们看清真正价值而非只看表面光鲜或高额片酬。"
+          }
+        ]
+      }
+    ]
+  }
+}

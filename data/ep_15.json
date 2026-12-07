@@ -1,0 +1,744 @@
+{
+  "id": "folge-15",
+  "number": 15,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 15: Gegen Obdachlosigkeit",
+  "title_zh": "第 15 期：对抗无家可归问题",
+  "title_en": "Episode 15: Against Homelessness",
+  "host": "Linda Achtermann",
+  "guest": "Corinna Müncho (Vorsitzende des Bundesverbandes Housing First)",
+  "duration": "00:14:14",
+  "pub_date": "2023-11-03",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/aa/64536fd390db11132807a0aa/8a1fa75fd78cdf5407c248c97fa59200.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/gegen-obdachlosigkeit_64536f2754365ab8a505d46b",
+  "source_pdf": "kub_15_obdachlosigkeit_skript_final-v1.pdf",
+  "vocab_source": "official",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "本期节目围绕德国的无家可归（Obdachlosigkeit）问题展开，专访了柏林“住房优先”项目（Housing First Berlin）负责人及德国“住房优先”联邦协会主席科琳娜·明肖（Corinna Müncho）。她解释了为何关于无家可归者人数的统计差异巨大，介绍了发源于美国并在芬兰大获成功的“住房优先”理念——即把“住房是基本人权”置于首位，先无条件提供独立租约的住所，再辅以多学科团队的自愿帮扶，彻底颠覆传统的“阶梯式帮扶模式”。此外，她还探讨了德国联邦政府“2030年消除无家可归”目标的可行性，并指出可负担住房短缺与僵化的行政思维是当前最大的挑战。",
+  "summary_en": "This episode addresses homelessness in Germany through an interview with Corinna Müncho, head of Housing First Berlin and chairwoman of the Federal Association Housing First. She explains why homelessness statistics vary so widely, introduces the 'Housing First' approach—which treats housing as a human right by providing an unconditional permanent lease upfront alongside voluntary multidisciplinary support, reversing traditional staircase models—and discusses Finland's success. She also evaluates the German coalition government's goal of ending homelessness by 2030, identifying the shortage of affordable housing and bureaucratic reluctance to rethink established systems as the greatest obstacles.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig – Sie verändern Deutschland]",
+      "zh": "[片头音乐：简明扼要——他们正在改变德国]",
+      "en": "[Jingle kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–15",
+      "de": "Willkommen zu einer neuen Ausgabe kurz & bündig. Mein Name ist Linda Achtermann und ich freue mich, dass Sie auch heute wieder mit dabei sind. In dieser Folge wollen wir uns dem Thema Obdachlosigkeit widmen. In Deutschland gelten laut dem ersten Obdachlosenbericht der Bundesregierung aus dem Jahr 2022 40.000 Menschen als obdachlos, die also z.B. über keinen festen Wohnsitz verfügen und im öffentlichen Raum, im Freien oder in Notunterkünften übernachten. Doch das ist nicht die einzige Zahl, die man dazu findet: Die Bundesarbeitsgemeinschaft Wohnungslosenhilfe spricht nach einer Erhebung aus dem Jahr 2018 von 237.000 Menschen ohne Obdach. Doch wie kommen so unterschiedliche Zahlen zustande?",
+      "zh": "欢迎收听新一期的《简明扼要》（kurz & bündig）。我是琳达·阿赫特曼，很高兴您今天继续收听我们的节目。本期我们将聚焦无家可归问题。根据德国联邦政府2022年发布的首份无家可归者报告，德国有4万人被界定为无家可归者，即没有固定住所、在公共场所、露天或紧急收容所过夜的人。然而，这并不是唯一能查到的数字：德国联邦无家可归者援助工作组根据2018年的一项调查指出，有23.7万人没有固定住所。那么，如此悬殊的统计数字究竟是如何产生的呢？",
+      "en": "Welcome to a new edition of kurz & bündig. My name is Linda Achtermann, and I am glad you are joining us again today. In this episode we want to dedicate ourselves to the topic of homelessness. According to the German federal government's first homelessness report from 2022, 40,000 people in Germany are considered homeless—meaning, for example, they have no permanent residence and sleep in public spaces, outdoors, or in emergency shelters. Yet that is not the only figure you can find: the Federal Association for Assistance to Homeless People speaks of 237,000 people without a home based on a 2018 survey. How do such differing numbers come about?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "16–29",
+      "de": "Es gibt keine wirklich verlässlichen Statistiken. Wir können ganz viele Menschen gar nicht erfassen, weil wir sie nicht sehen, weil sie sich zu Recht auch verstecken, also auch bei Zählungen nicht sichtbar werden. Es gibt ganz viele Menschen, die aus unterschiedlichsten Gründen, sicherlich auch aus Scham, sich nicht registrieren lassen würden. Ich kann mir auch gar nicht vorstellen, wie so was … wie so was funktionieren kann. Die leben dann vielleicht bei Freunden auf dem Sofa oder werden irgendwo geduldet. Und bei Wohnungsnotfällen reden wir ja auch von ganz vielen Wohnverhältnissen, die vielleicht nicht … wo wir vielleicht nicht von Obdachlosigkeit reden, aber von Wohnungsnotfällen.",
+      "zh": "其实根本没有真正可靠的统计数据。有非常多的人我们根本无法统计到，因为我们看不到他们，他们出于正当的自我保护也会躲藏起来，因此在普查计数时根本不会露面。还有很多人出于各种原因——其中肯定也包括羞耻感——绝不会去登记注册。我甚至很难想象（全面登记）要怎么操作。这些人可能借宿在朋友家的沙发上，或者在某个地方勉强被容留。而且在谈到住房紧急困境时，我们涉及的其实是各种各样的居住状况——也许我们不会把所有这些都称作“露宿街头式的无家可归”，但它们都属于严重的住房危机。",
+      "en": "There are no truly reliable statistics. We cannot record a great many people at all because we don't see them, because they understandably hide as well, so they don't show up in counts. There are many people who for all sorts of reasons—certainly also out of shame—would never let themselves be registered. I can't even imagine how something like that could work. They may live on a friend's sofa or are merely tolerated somewhere. And when it comes to housing emergencies, we are also talking about many living situations where we might not speak of street homelessness, but of acute housing emergencies."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "30–46",
+      "de": "Das war Corinna Müncho, unser heutiger Gast der Folge. Und auch wenn Frau Müncho Recht hat und es verschiedene Parameter dafür gibt, ab wann jemand wirklich als obdachlos gilt, ist klar, dass wir in Deutschland von einer Zahl ausgehen können, die mindestens in den Zehntausendern liegt. Ganz anders sieht das bei unserem europäischen Nachbarn Finnland aus. Dort gelang es, die Zahl von einst rund 17.000 Wohnungslosen auf rund 4.000 zu verringern. Das Konzept dahinter heißt „Housing First“, stammt aus Amerika und findet mittlerweile auch in Deutschland Anwendung. Unser Gast, Corinna Müncho, ist die Leiterin von „Housing First“ Berlin und Vorsitzende des Bundesverbandes „Housing First“. Schön, dass Sie bei uns sind.",
+      "zh": "刚才说话的是我们本期节目的嘉宾科琳娜·明肖。尽管明肖女士说得没错，界定一个人是否真正属于无家可归者存在不同标准，但可以肯定的是，德国无家可归者的数量至少在数万人以上。而在我们的欧洲邻国芬兰，情况则截然不同：那里成功将无家可归者人数从曾经的约1.7万人减少到了约4000人。这背后的理念叫做“住房优先”（Housing First），它起源于美国，如今也在德国得到应用。我们的嘉宾科琳娜·明肖正是柏林“住房优先”项目的负责人，同时也是德国“住房优先”联邦协会主席。很高兴您能做客我们的节目。",
+      "en": "That was Corinna Müncho, our guest for today's episode. And even though Ms. Müncho is right and there are different parameters for when someone truly counts as homeless, it is clear that in Germany we can assume a figure at least in the tens of thousands. Things look very different in our European neighbor Finland. There, they succeeded in reducing the number of homeless people from once around 17,000 to around 4,000. The concept behind it is called 'Housing First,' originates from America, and is now also being applied in Germany. Our guest, Corinna Müncho, is the head of 'Housing First' Berlin and chairwoman of the Federal Association 'Housing First.' It is wonderful to have you with us."
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "47–48",
+      "de": "Sehr gerne. Vielen Dank für die Einladung.",
+      "zh": "非常荣幸，感谢您的邀请。",
+      "en": "My pleasure. Thank you very much for the invitation."
+    },
+    {
+      "type": "timestamp",
+      "lines": "49",
+      "time": "02:12"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "50–52",
+      "de": "In Deutschland startete „Housing First“ 2018 in Berlin und wurde inzwischen auf weitere Städte ausgeweitet. Doch was ist „Housing First“ eigentlich?",
+      "zh": "在德国，“住房优先”项目于2018年在柏林启动，如今已推广到其他多个城市。那么，“住房优先”究竟是什么呢？",
+      "en": "In Germany, 'Housing First' started in Berlin in 2018 and has since been expanded to other cities. But what actually is 'Housing First'?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "53–72",
+      "de": "Ich versuche das einmal kurz zu fassen: Unser Leitmotiv ist „Wohnen ist ein Menschenrecht“. Und das gilt dann für alle Menschen, auch für Menschen, die eben viele Probleme haben. Die Idee ist zu schauen, was genau brauchen diese Menschen denn, um trotzdem in einer Wohnung leben zu können? Deswegen „Housing First“. Es ist ein ganz umfangreiches Hilfeangebot, aber die Wohnung steht am Anfang und nicht wie in vielen herkömmlichen Wohnungslosenhilfe-Konzepten, dass man sich eben erst das Wohnen in einer Wohnung erarbeiten muss, indem man ganz viele Teilschritte gegangen ist. Man hat erst eine Therapie absolviert, man hat sich um seine Schulden gekümmert, man hat versucht, wieder einen Job zu finden und dann irgendwann, wie auf so einer Karriereleiter, steht dann ganz oben der Erhalt der Wohnung. Das funktioniert für einen Großteil der Menschen gut und für einen großen Teil der Menschen gar nicht. Und für die, für die dieses Modell nicht funktioniert, haben wir den Spieß umgedreht und sagen: Die Wohnung braucht es erstmal, damit die Menschen ankommen können, dass sie Kraft tanken können, dass sie ein gesichertes Umfeld haben.",
+      "zh": "我试着用简短的话概括一下：我们的核心理念是“住房是一项人权”，这适用于所有人，包括那些身负诸多困境的人。我们的思路是去了解：这些人究竟需要什么支持，才能即便带着这些问题也能在自己的公寓里安稳生活？这就是“住房优先”的由来。它是一套非常全面的帮扶体系，但把“提供住房”放在了第一步——而不是像许多传统的无家可归者帮扶方案那样，要求人们必须先走完许多个阶段性步骤才能“挣得”住进公寓的资格：先完成戒瘾或心理治疗、处理好债务、努力重新找份工作，然后像爬职业阶梯一样，到了最顶端才能获得一套住房。这种传统模式对一部分人很有效，但对另一大群人却完全行不通。针对那些不适用传统模式的人，我们把顺序彻底颠倒过来：首先必须有房子，这样人们才能安定下来、恢复元气，拥有一个有保障的生活环境。",
+      "en": "I will try to put it briefly: our guiding principle is 'Housing is a human right.' And that applies to all people, including people who have many problems. The idea is to look at what exactly these people need in order to be able to live in an apartment nonetheless. That is why it is called 'Housing First.' It is a very comprehensive support program, but the apartment comes at the beginning—not like in many conventional homelessness assistance concepts where you first have to earn the right to live in an apartment by completing lots of intermediate steps: first completing therapy, taking care of your debts, trying to find a job again, and then eventually, as if on a career ladder, receiving an apartment sits at the very top. That works well for a large proportion of people, and for a large proportion of people it does not work at all. For those for whom that model does not work, we turned the tables and say: first of all, you need the apartment so that people can settle in, recharge their batteries, and have a secure environment."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "73–82",
+      "de": "Bei „Housing First“ wird nach mehreren Prinzipien gearbeitet. Zentral dabei ist, dass davon ausgegangen wird, dass Wohnen ein Menschenrecht ist. Darüber hinaus ist wichtig, dass bei allem die Wahlfreiheit und Entscheidungsmöglichkeit der Teilnehmenden gewahrt bleibt. Das heißt: Wenn jemand Hilfe über „Housing First“ bekommt, bekommt er einen eigenständigen Hauptmietvertrag, an den keine Bedingungen geknüpft sind. Allerdings gibt es ein großes Hilfsangebot und eine umfassende Begleitung.",
+      "zh": "“住房优先”项目遵循多项原则。最核心的一点是认定住房是一项基本人权。此外非常重要的是，在整个过程中，参与者的选择自由和自主决定权都必须得到维护。也就是说，如果有人通过“住房优先”获得帮助，他会拿到一份独立的正式租房主合同，且不附加任何前提条件。同时，项目也提供丰富的帮扶服务与全方位的陪伴支持。",
+      "en": "'Housing First' operates according to several principles. Central to this is the premise that housing is a human right. Furthermore, it is important that participants' freedom of choice and decision-making autonomy are preserved throughout. That means: when someone receives help through 'Housing First,' they get an independent main lease with no conditions attached. However, there is a broad range of support services and comprehensive accompaniment."
+    },
+    {
+      "type": "vocab",
+      "term": "gewahrt bleiben",
+      "lines": "83–91",
+      "de": "gewahrt bleiben: Gewahrt bleiben ist ein Ausdruck, der gleichbedeutend mit dem Wort „erhalten“ verwendet wird. Es bedeutet, dass darauf geachtet wird, dass etwas bestehen bleibt. Hier wird damit ausgedrückt, dass bei allen Teilnehmer*innen des Projekts „Housing First“ die Wahlfreiheit bei den Angeboten, die sie wahrnehmen wollen, bestehen bleibt und es keine Konsequenzen gibt, wenn sie diese Angebote ablehnen sollten.",
+      "zh": "词汇解析——gewahrt bleiben（得到维护 / 保持不变）：这一表达与 erhalten bleiben（得以保留）同义，意指确保某项权利或状态持续存在。在这里指“住房优先”项目的所有参与者始终保有选择是否接受帮扶服务的自由，即使拒绝某些服务也不会产生任何不利后果。",
+      "en": "Word explanation – gewahrt bleiben: 'Gewahrt bleiben' is an expression used synonymously with 'erhalten bleiben' (to remain preserved). It means ensuring that something continues to exist. Here it expresses that all participants in the 'Housing First' project retain their freedom of choice regarding which services they wish to use, and there are no consequences if they decline these services."
+    },
+    {
+      "type": "timestamp",
+      "lines": "92",
+      "time": "04:25"
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "93–109",
+      "de": "Und deswegen haben wir im Team Sozialarbeiter*innen: Wir haben eine Psychologin, wir haben Sozialbetreuer*innen, wir haben einen Peer-Group-Mitarbeiter, der das alles selbst erfahren hat, selber auf der Straße gelebt hat. Und vieles ist Beziehungsarbeit. Vieles ist eben auch alleine in schweren Zeiten dabei zu sein, Gespräche anzubieten, die eine Reflexion ermöglichen, Zeit zu geben, sich mit sich selbst auseinanderzusetzen, [das] hilft, dass die Personen ganz allein realistische Wege entwickeln können. Es wird ja auch immer gesagt: „Dann machen Sie eine Therapie und dann ist alles schön.“ So ist es nicht. Eine erfolgreiche Therapie zu absolvieren, das ist was ganz, ganz Komplexes und das kann man nicht einfach aufdrücken und das kann man sich auch nicht vornehmen und ist nach einem halben Jahr wieder gut.",
+      "zh": "正因如此，我们的团队里配备了社工、一位心理学家、社会辅导员，还有一位“同伴支持”工作人员——他自己亲身经历过这一切，曾经也露宿街头。很多工作其实都是建立信任关系的工作。很多时候就是在他们艰难的时刻陪伴左右，提供能引发深度反思的对话机会，给他们时间去面对和梳理自己，这有助于他们独立摸索出切合实际的人生道路。外界总爱轻描淡写地说：“那您去做个治疗，一切就好了。”事实并非如此。完成一次成功的治疗是一件极其复杂的事，既不能强行塞给别人，也不是下个决心半年就能彻底痊愈的。",
+      "en": "And that is why we have social workers on our team: we have a psychologist, we have social support workers, we have a peer-group staff member who has experienced all of this himself and lived on the street himself. And much of it is relationship work. Much of it is simply being there during difficult times, offering conversations that enable reflection, giving time to come to terms with oneself—that helps people develop realistic paths entirely on their own. People always say: 'Just do therapy and then everything will be fine.' It isn't like that. Completing a successful therapy is something very, very complex; you cannot simply force it on someone, nor can you just resolve to do it and be all better after half a year."
+    },
+    {
+      "type": "question",
+      "lines": "110",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题一：德国必须在哪些方面做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "111–141",
+      "de": "Zunächst mal – das wird Sie jetzt nicht überraschen – brauchen wir mehr bezahlbaren Wohnraum. Es kann ganz tolle Konzepte geben und ganz viele Bemühungen im Wohnungslosenhilfebereich. Das alles wird nicht ausreichen, wenn wir nicht ausreichend Wohnraum haben. Wenn wir eine flächendeckende Versorgung aller Menschen mit Wohnraum haben wollen, müssen wir den Wohnraum haben. Das ist es ja! Aber damit alle Menschen diesen Wohnraum auch gut nutzen können und da auch rankommen, den bekommen, dort gut auch leben können, braucht es natürlich auch Unterstützungskonzepte, die das ermöglichen. Und da sehen wir, dass „Housing First“ ein großes Potenzial hat, eben auch Menschen, die jetzt viele, viele Jahre ohne Hilfe waren oder wo die Hilfen nicht gegriffen haben, dass man diesen Menschen eine Perspektive geben kann. Und dazu braucht es den politischen Willen, den gibt es noch nicht im ganzen Bundesgebiet. Da ist Berlin relativ weit vorne. Andere Städte fangen jetzt erst an, sich mit der Thematik auseinanderzusetzen. Es gibt keine bundesweite Strategie, also alles ist so … wenn wir sagen, gerade in den Großstädten haben wir das Problem am meisten, dann versucht jetzt irgendwie jede Großstadt für sich herauszufinden: Wie können wir es machen? Und was ich auch finde, was ganz, ganz wichtig ist, es braucht den gesellschaftlichen Rückhalt. Wir brauchen eine Gesellschaft, die sagt: „… genau, alle Bemühungen und wir nehmen auch einen Euro in die Hand. Wir möchten das nicht, dass Menschen auf der Straße wohnen. Das sollte ein Mindeststandard sein, dass in unserem Land niemand auf der Straße leben muss.“ Auch das brauchen wir.",
+      "zh": "首先——这一点您肯定不会感到意外——我们需要更多负担得起的住房。无家可归者帮扶领域可以有很多极佳的方案和巨大的努力，但如果没有足够的房源，这一切都远远不够。如果我们想实现全民住房的全覆盖保障，就必须先有房子，道理就这么简单！不过，要让每个人都能顺利租到这些房子并在里面安稳生活，自然还需要相应的支持方案。在这方面我们看到，“住房优先”潜力巨大，它能够为那些多年未获帮扶或传统帮扶措施未能奏效的人带来新的人生前景。而这需要政治意愿，目前德国全国范围内还缺乏这种意愿。柏林在这方面走得相对靠前，其他城市才刚刚开始关注这一议题。目前没有全国统一的战略，所以现状就是……虽然大城市的问题最为突出，但每个大城市都只能各自摸索该怎么做。另外我觉得极其重要的一点，是社会大众的支持。我们需要这样一个社会，大家共同表态：“没错，我们支持一切努力，也愿意掏出资金。我们不希望看到有人露宿街头。在我们国家，不让任何人流落街头应该是一项最起码的底线标准。”这也是我们所需要的。",
+      "en": "First of all—this won't surprise you—we need more affordable housing. There can be fantastic concepts and lots of efforts in the homelessness assistance sector. None of that will be enough if we do not have sufficient housing. If we want comprehensive housing provision for everyone, we have to have the housing. That's the point! Yet in order for everyone to be able to access, obtain, and live well in that housing, we naturally also need support concepts that make this possible. And here we see that 'Housing First' has great potential to give prospects even to people who have been without help for many, many years or for whom previous help has not worked. That requires political will, which does not yet exist across the entire country. Berlin is relatively far ahead there. Other cities are only just beginning to engage with the topic. There is no nationwide strategy, so even though the problem is greatest in major cities, every big city is trying to figure out on its own how to do it. And what I also find very, very important is societal backing. We need a society that says: 'Exactly, let's make every effort and also invest money. We don't want people living on the street. It should be a minimum standard that nobody in our country has to live on the street.' We need that too."
+    },
+    {
+      "type": "timestamp",
+      "lines": "142",
+      "time": "06:52"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "143–151",
+      "de": "Ich habe in Vorbereitung für dieses Gespräch auch im Koalitionsvertrag noch mal nachgeschaut, weil ich das auch im Kopf hatte, da stand doch was drin. Und ich habe es tatsächlich gefunden, dass die Ampel sich vorgenommen hat, die Obdachlosigkeit bis 2030 komplett abzuschaffen. Und da gerate ich ins Stutzen, weil [ich] dachte: „Puh, okay, direkt abschaffen?“ Ich weiß gar nicht, ob das so realistisch ist. Was sagen Sie? Kann man Obdachlosigkeit abschaffen?",
+      "zh": "在准备这次访谈时，我又去翻了一下执政联盟协议，因为我记得里面似乎写过相关内容。结果我真的找到了：“红绿灯”执政联盟立下目标，要在2030年前彻底消除无家可归现象。看到这里我不禁愣了一下，心想：“哇，直接彻底消除？”我真不知道这现不现实。您怎么看？无家可归现象真的能彻底消除吗？",
+      "en": "In preparation for this conversation, I also looked back at the coalition agreement because I had it in mind that something was in there. And indeed I found that the 'traffic-light' coalition has set itself the goal of completely eliminating homelessness by 2030. And that makes me pause, because I thought: 'Whoa, okay, eliminate it completely?' I don't even know if that is realistic. What do you say? Can homelessness be eliminated?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "152–163",
+      "de": "Das kann man vielleicht, aber ganz bestimmt nicht in diesem Zeitraum. Diese Zahl 2030 ist ja in Europa schon als Idee und steht dann jetzt im Koalitionsvertrag und es steht auch für Berlin im Masterplan vom sozialen Senat. Und ich finde das nicht schlimm, dass das da so gesagt wird und dass es da drin steht, weil in meinen Augen ist es eine Absichtserklärung. Es ist vielleicht auch wie ein visionäres Ziel, das man mit allen Kräften und Mitteln jetzt angehen sollte. Und wenn man 2030 feststellt, wir haben es nicht geschafft, aber wir haben schon die richtigen Weichen gestellt, dann wäre das für mich auch schon ein Erfolg.",
+      "zh": "也许可以做到，但绝对不可能在这个时间期限内实现。2030年这个节点本来就是欧洲层面提出的一个构想，现在写进了联邦执政协议，也写进了柏林社会事务参议院的总体规划中。我并不觉得把这句话写进去有什么不好，因为在我看来这是一份意向宣言，也可以说是一个富有远见的目标，激励我们现在就倾尽全力去推进。即便到了2030年我们发现还没有完全达成，但只要我们已经铺设好了正确的轨道、定好了方向，那对我来说就已经是一种成功了。",
+      "en": "Perhaps it can be, but definitely not within that timeframe. This target of 2030 already exists as an idea in Europe and is now in the coalition agreement as well as in Berlin's master plan from the Senate Department for Social Affairs. And I don't think it is a bad thing that it is stated and written down like that, because in my eyes it is a declaration of intent. It is perhaps also like a visionary goal that one should now tackle with all strength and resources. And if in 2030 we find that we haven't achieved it yet, but we have already set the right course, then for me that would already be a success."
+    },
+    {
+      "type": "question",
+      "lines": "164–165",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题二：这些改变应当如何推动和落实？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "166–181",
+      "de": "Ich glaube nicht, dass es dafür nur „Housing First“ braucht. Das ist ein Zusammenwirken von ganz, ganz vielen Kräften. Wir haben ja ein ganz, ganz umfangreiches Wohnungsnotfallprogramm mit ganz, ganz vielen unterschiedlichen Hilfen. Und „Housing First“ sollte dort in angemessener Größe eine wichtige Rolle spielen. Ja, da muss man einfach das Gesamtkonzept angucken und überlegen: Wie viel brauchen wir an Notversorgung? Wie viel mehr sollte „Housing First“ angeboten werden? Für welche Personengruppe sind auch diese klassischen Stufenmodelle geeignet? Das muss man sich einmal im Gesamten angucken, dann kann man auch Gelder besser verteilen. Denn ich glaube, dass bereits ganz, ganz viel Geld ausgegeben wird. Die Frage ist nur: Wie sinnvoll sind die Maßnahmen? Wenn ich ganz viel Geld in die Notversorgung stecke, dann habe ich für noch niemanden eine Perspektive geschaffen.",
+      "zh": "我不认为单靠“住房优先”就够了，这需要非常多方力量的协同配合。我们本来就有一套非常庞大的住房紧急援助体系，包含各种不同的帮扶措施，而“住房优先”应当在其中以适当的规模扮演重要角色。我们需要审视整个全局方案并思考：我们需要多少紧急收容保障？应当扩大多少“住房优先”项目？传统的阶梯式帮扶又适合哪些群体？必须从整体上加以审视，这样才能更合理地分配资金。因为我认为目前其实已经投入了大量资金，问题只在于这些措施到底有多合理？如果把大把的钱都投进临时紧急收容里，那其实并没有为任何人创造出长远的生活出路。",
+      "en": "I don't believe that it only takes 'Housing First.' It is a collaboration of many, many forces. We already have a very extensive housing emergency program with many different forms of assistance. And 'Housing First' should play an important role there on an appropriate scale. You simply have to look closely at the overall concept and consider: how much emergency shelter provision do we need? How much more should 'Housing First' be offered? For which target groups are these classic staircase models also suitable? You have to look at it as a whole, and then funds can also be distributed better. Because I believe a great deal of money is already being spent. The only question is: how sensible are the measures? If I put a huge amount of money into emergency shelters, I still haven't created a long-term perspective for anyone."
+    },
+    {
+      "type": "vocab",
+      "term": "angucken",
+      "lines": "182–187",
+      "de": "angucken: Angucken ist ein Verb, das ausdrückt, dass man sich jemanden oder etwas prüfend ansieht. Hier bedeutet es, dass Frau Müncho fordert, dass sich die Verantwortlichen das aktuelle Gesamtkonzept zur Obdachlosenhilfe in Deutschland ansehen und prüfen.",
+      "zh": "词汇解析——angucken（查看 / 审视）：口语中常用的动词，此处意为仔细审视、检查某人或某事。在这里表示明肖女士呼吁负责人重新审视和评估德国当前的无家可归者援助总体方案。",
+      "en": "Word explanation – angucken: 'Angucken' is a colloquial verb expressing that one looks closely at or examines someone or something. Here it means that Ms. Müncho calls for those responsible to review and examine the current overall concept for homelessness assistance in Germany."
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "188–204",
+      "de": "Und da sollten wir die Verhältnisse verändern. Und dazu braucht es alles. Dazu braucht es die Politik, dazu braucht es die sozialen Verbände. Dazu braucht es aber auch die Verwaltung. Denn Verwaltung ist etwas, was oftmals sehr, sehr starr ist. Da gibt es den politischen Willen, aber noch keine Idee, wie man das umsetzen soll. Und das ist gerade etwas, wo wir in Berlin uns sehr versuchen: Wie kriegt man dann jetzt den politischen Willen, „Housing First“ wirklich auch eine bedeutende Rolle zuzumessen? Wie kriegen wir das integriert? An was müssen wir jetzt noch schrauben? Wir brauchen andere Finanzierungsmodelle vielleicht, wir brauchen vielleicht in der Verwaltung andere Abläufe, andere Regelungen. Das ist ganz schön viel. Aber ich glaube fest daran, dass es machbar ist.",
+      "zh": "我们应当改变这种投入比例。而这需要方方面面的配合：需要政界，需要社会福利协会，也需要行政部门。因为行政体系往往非常僵化——有时候政治意愿已经有了，但还不知道具体怎么落实。这正是我们目前在柏林努力探索的方向：如何把政治意愿转化为行动，真正赋予“住房优先”举足轻重的地位？如何将其融入现有体系？还有哪些环节需要微调？也许我们需要新的融资模式，也许行政部门需要调整办事流程和规章制度。要做的事情确实很多，但我坚信这是完全可以实现的。",
+      "en": "And there we should change the proportions. That requires everything. It requires politics, it requires the social welfare associations. But it also requires the administration. Because administration is often very, very rigid. Sometimes the political will is there, yet there is no idea yet of how to implement it. And that is precisely what we are working hard on in Berlin right now: how do we translate the political will into genuinely giving 'Housing First' a major role? How do we integrate it? What else do we need to tweak? Perhaps we need different funding models, perhaps we need different workflows and different regulations in the administration. That is quite a lot. Yet I firmly believe it is doable."
+    },
+    {
+      "type": "timestamp",
+      "lines": "205",
+      "time": "10:02"
+    },
+    {
+      "type": "question",
+      "lines": "206",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题三：推动这一改变最大的障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "207–222",
+      "de": "Ich glaube, es sind tatsächlich zwei Stellschrauben. Wir brauchen die Wohnungen, wir können nicht „Housing First“ flächendeckend anbieten mit dem Anspruch, eine Wohnung zuerst zu geben, wenn wir die Wohnungsgeber nicht haben, die den bezahlbaren Wohnraum zur Verfügung halten. Das ist das eine. Und das andere ist die Bereitschaft umzudenken, die Bereitschaft, Dinge anders zu machen, Dinge auszuprobieren. Ich erlebe das oft, dass viel darüber geredet wird, was vielleicht schiefgehen könnte oder was möglicherweise nicht geht. Also ich würde mir wünschen, dass es mehr Mut gibt, mehr Engagement einfach zu sagen, wir müssen es anders machen, weil so wie es ist, funktioniert es nicht gut und lasst uns alle die Ärmel hochkrempeln und die Sache angehen. Das wünsche ich mir.",
+      "zh": "我认为实际上有两个关键症结。第一，我们需要房源——如果没有房东和住房机构愿意提供可负担的住房，我们就无法在全范围推广主打“先给房子”的“住房优先”项目。这是一方面。另一方面则是转变观念的意愿，也就是愿意换一种方式做事、敢于尝试新事物的心态。我经常遇到这样的情况：大家总是喋喋不休地讨论什么可能会出错、什么可能行不通。所以我真希望多一点勇气和干劲，干脆地说：现状行不通，我们必须另辟蹊径，大家一起撸起袖子大干一场吧！这就是我的心愿。",
+      "en": "I think there are actually two key levers. We need the apartments—we cannot offer 'Housing First' across the board with the promise of providing an apartment first if we don't have landlords who make affordable housing available. That is one thing. And the other is the willingness to rethink, the willingness to do things differently, to try things out. I often experience a lot of talk about what might go wrong or what might not work. So I would wish for more courage, more commitment to simply say: we have to do it differently because the way it is now doesn't work well, so let's all roll up our sleeves and tackle this. That is what I wish for."
+    },
+    {
+      "type": "vocab",
+      "term": "schiefgehen",
+      "lines": "223–229",
+      "de": "schiefgehen: Schiefgehen ist ein Verb, das im Deutschen in der Umgangssprache Verwendung findet. Es bedeutet, dass etwas misslingt beziehungsweise nicht so ausgeht, wie man es sich erhofft oder vorgestellt hat. Hier spricht Frau Müncho davon, dass viele beim Projekt „Housing First“ immer erst daran denken, wie es scheitern könnte.",
+      "zh": "词汇解析——schiefgehen（出错 / 搞砸 / 失败）：德语口语常用动词，意为某事未能成功或没有按预期的那样发展。这里明肖女士指的是，许多人在面对“住房优先”项目时总是第一时间想到它可能会怎么失败。",
+      "en": "Word explanation – schiefgehen: 'Schiefgehen' is a colloquial German verb meaning that something goes wrong or does not turn out as hoped or imagined. Here Ms. Müncho is talking about how many people, when hearing about 'Housing First,' always think first about how it could fail."
+    },
+    {
+      "type": "timestamp",
+      "lines": "230",
+      "time": "11:10"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "234–238",
+      "de": "Corinna Müncho ist von „Housing First“ überzeugt, das wird auch in unserem Gespräch deutlich. Was für sie auch deutlich ist, ist, dass „Housing First“ da ansetzen kann, wo andere Hilfestellungen nicht hinkommen, was für sie auch aus ihrer eigenen Berufserfahrung klar wird.",
+      "zh": "科琳娜·明肖对“住房优先”深信不疑，这在我们的对话中也显而易见。同样明确的是，在她看来，“住房优先”能够在其他帮扶措施触及不到的地方发挥作用，这一点也是她从自身多年的职业经历中深刻体会到的。",
+      "en": "Corinna Müncho is convinced of 'Housing First,' which is also clear in our conversation. What is also clear to her is that 'Housing First' can step in where other support measures cannot reach, something that has also become evident to her from her own professional experience."
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "239–266",
+      "de": "Ich bin eigentlich schon seit 2005, gleich nach Ende meines Studiums – ich habe Sozialpädagogik studiert –, habe ich direkt in der Wohnungslosenhilfe angefangen. Habe da also ganz viele Bereiche in Berlin kennengelernt, von ganz niedrigschwelligen Einrichtungen, Notunterkünften, bis eben auch die hochschwelligen Hilfen, die dazu da sind, Menschen auch wieder in eigenen Wohnraum zu integrieren. Das habe ich ganz, ganz viele Jahre gemacht. Und die Träger, die das in Berlin machen, und auch die Kolleginnen und Kollegen, die das machen, die sind da sehr, sehr engagiert bei der Sache. Aber durch die Strukturen, die es in diesen herkömmlichen Hilfeangeboten gibt, habe ich gelernt und gemerkt, dass ganz, ganz viele Menschen herausfallen, dass die durch diese Hilfen nicht erreicht werden. Und es scheint eine Personengruppe zu geben und das sind die Menschen, die so eine Mehrfachproblemlage haben, wo Sucht eine Rolle spielt, wo psychische Erkrankungen eine Rolle spielen, wo wir von der langjährigen Wohnungslosigkeit sprechen, da scheint es, in Berlin – oder das sind eben unsere Erfahrungen –, kein richtiges Angebot gegeben zu haben. Mich hat es sehr frustriert, dass ich eben einer bestimmten Person keine Hilfe anbieten konnte. Und von daher war ich ganz neugierig auf das Projekt „Housing First“, weil das ja eben genau für diese Zielgruppe in Berlin gedacht war. Eine Hilfe zu schaffen, die es Menschen ermöglicht, auch trotz der vielen Probleme, die sie haben, im eigenen Wohnraum eine Perspektive entwickeln zu können. Und das mache ich jetzt seit vier Jahren und ich habe meine Entscheidung nicht bereut.",
+      "zh": "其实我从2005年大学一毕业——我学的是社会教育学——就直接进入了无家可归者帮扶领域。我在柏林接触过非常多不同的机构，从门槛极低的设施、紧急收容所，一直到门槛较高的深度帮扶项目，后者旨在帮助人们重新融入独立住房。这项工作我干了很多很多年。在柏林从事这项工作的运营机构和同事们都非常敬业、全身心投入。但正因为传统帮扶体系的固有结构，我逐渐发现，有太多人从这个体系中滑落出去，根本无法被这些服务覆盖到。有一类群体同时面临多重困境——涉及成瘾问题、精神疾病，以及长达数年的无家可归状态——根据我们的经验，柏林以前似乎一直没有真正适合他们的帮扶方案。眼睁睁看着自己无法为某个特定的人提供帮助，这让我感到非常挫败。因此我当时对“住房优先”项目充满了好奇，因为它在柏林正是专门针对这一群体设立的：打造一种帮扶模式，让人们即使身负诸多问题，也能在自己的住所里重新建立起生活的希望。如今我已经从事这项工作四年了，我从未后悔过自己的决定。",
+      "en": "Actually, ever since 2005, right after finishing my studies—I studied social pedagogy—I started directly in homelessness assistance. So I got to know many different areas in Berlin, from very low-threshold facilities and emergency shelters all the way to high-threshold support services designed to reintegrate people into their own housing. I did that for many, many years. And the organizations running these services in Berlin, as well as the colleagues doing the work, are very, very dedicated. Yet because of the structures in these conventional support services, I learned and noticed that a great many people fall through the cracks and are not reached by these services. And there seems to be a group of people—those facing multiple overlapping problems, where addiction plays a role, where mental illnesses play a role, where we are talking about long-term homelessness—for whom in Berlin, at least in our experience, there didn't seem to be a suitable program. It frustrated me deeply not to be able to offer help to a particular person. So I was very curious about the 'Housing First' project, because in Berlin it was designed specifically for this target group: creating a form of support that enables people, despite the many problems they have, to develop a perspective in their own home. I have been doing this for four years now, and I have not regretted my decision."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "267–272",
+      "de": "Am Beispiel Finnlands ist zu sehen, dass das Konzept „Housing First“ das Potential hat, viel zu bewegen. Doch wie Frau Müncho es angedeutet hat: Allein das Konzept macht noch keine Lösung. Aber es scheint, einen Lösungsweg zu eröffnen für diejenigen, die als hoffnungslos galten. Und dazu passt auch Frau Münchos Lieblingsspruch:",
+      "zh": "从芬兰的例子可以看出，“住房优先”这一理念拥有推动巨大变革的潜力。但正如明肖女士所暗示的：光靠理念本身还不足以解决问题。不过，它似乎确实为那些曾被视为“毫无希望”的人们开辟了一条出路。明肖女士最喜欢的一句俗语也正好契合这一点：",
+      "en": "Finland's example shows that the 'Housing First' concept has the potential to achieve a great deal. Yet as Ms. Müncho hinted: the concept alone is not yet a solution. However, it seems to open up a path toward a solution for those who were considered hopeless. And Ms. Müncho's favorite saying fits right in with this:"
+    },
+    {
+      "type": "guest",
+      "speaker": "Corinna Müncho",
+      "lines": "273–275",
+      "de": "Ein deutscher Spruch, der mir da einfällt, was mich oft begleitet, ist, dass man sagt: Geht nicht, gibt's nicht!",
+      "zh": "我立刻想到一句常常伴随我的德语俗语，那就是：“没有办不成的事！（Geht nicht, gibt's nicht!）”",
+      "en": "A German saying that comes to mind and often accompanies me is: 'Geht nicht, gibt's nicht!' (Can't be done doesn't exist!)"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "276–280",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig. Tschüss!",
+      "zh": "我是琳达·阿赫特曼，现在轮到您来思考和行动了。欢迎访问歌德学院网站以及“欧洲德语网络”（Europanetzwerk Deutsch）。和往常一样，本期节目的文稿、词汇表以及练习与答案均可在 www.goethe.de/kurzundbuendig 获取。再见！",
+      "en": "I am Linda Achtermann, and now it's over to you. Do take a look at the website of the Goethe-Institut and the Europanetzwerk Deutsch. The script, a vocabulary list, and a worksheet with answer key for this episode are available as always at www.goethe.de/kurzundbuendig. Bye!"
+    },
+    {
+      "type": "footnote",
+      "lines": "281–282",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文稿基于口语录音整理，因此可能包含口语语法误差。",
+      "en": "* This transcript is based on spoken language and may therefore contain linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Obdachlosigkeit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "ohne Wohnung / Zuhause sein",
+      "meaning_zh": "无家可归；流离失所",
+      "meaning_en": "homelessness",
+      "quote_de": "In dieser Folge wollen wir uns dem Thema Obdachlosigkeit widmen."
+    },
+    {
+      "word": "Wohnsitz",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, -e",
+      "meaning_de": "Wohnort; Ort, an dem jemand ständig wohnt",
+      "meaning_zh": "住所；居住地；固定住址",
+      "meaning_en": "place of residence; domicile",
+      "quote_de": "In Deutschland gelten […] 40.000 Menschen als obdachlos, die also z.B. über keinen festen Wohnsitz verfügen und im öffentlichen Raum, im Freien oder in Notunterkünften übernachten."
+    },
+    {
+      "word": "Erhebung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "eine Untersuchung/Befragung, die Material z.B. für Statistiken sammelt",
+      "meaning_zh": "调查；统计普查；数据采集",
+      "meaning_en": "survey; statistical data collection",
+      "quote_de": "Die Bundesarbeitsgemeinschaft Wohnungslosenhilfe spricht nach einer Erhebung aus dem Jahr 2018 von 237.000 Menschen ohne Obdach."
+    },
+    {
+      "word": "Scham",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "unangenehmes Gefühl der Verlegenheit",
+      "meaning_zh": "羞耻感；羞愧；难为情",
+      "meaning_en": "shame; embarrassment",
+      "quote_de": "Es gibt ganz viele Menschen, die aus unterschiedlichsten Gründen, sicherlich auch aus Scham, sich nicht registrieren lassen würden."
+    },
+    {
+      "word": "dulden",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: jemanden oder etwas mit Geduld ertragen",
+      "meaning_zh": "容忍；姑息；勉强容留",
+      "meaning_en": "to tolerate; to put up with",
+      "quote_de": "Die leben dann vielleicht bei Freunden auf dem Sofa oder werden irgendwo geduldet.",
+      "example_de": "In unserer Schule wird Mobbing unter keinen Umständen geduldet.",
+      "example_zh": "我们学校绝不容忍任何形式的校园霸凌。",
+      "example_en": "Bullying is not tolerated under any circumstances at our school."
+    },
+    {
+      "word": "Parameter",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -",
+      "meaning_de": "eine veränderbare Größe",
+      "meaning_zh": "参数；衡量标准；指标",
+      "meaning_en": "parameter; criterion",
+      "quote_de": "Und auch wenn Frau Müncho Recht hat und es verschiedene Parameter dafür gibt, ab wann jemand wirklich als obdachlos gilt, ist klar, dass wir in Deutschland von einer Zahl ausgehen können, die mindestens in den Zehntausendern liegt."
+    },
+    {
+      "word": "Leitmotiv",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e",
+      "meaning_de": "ein Leitgedanke; der wichtigste Grundsatz / Gedanke",
+      "meaning_zh": "主导思想；核心理念；主旋律",
+      "meaning_en": "guiding principle; leitmotif",
+      "quote_de": "Unser Leitmotiv ist „Wohnen ist ein Menschenrecht“."
+    },
+    {
+      "word": "umfangreich",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "groß, umfassend",
+      "meaning_zh": "广泛的；全面的；内容丰富的",
+      "meaning_en": "extensive; comprehensive",
+      "quote_de": "Es ist ein ganz umfangreiches Hilfeangebot, aber die Wohnung steht am Anfang […]."
+    },
+    {
+      "word": "herkömmlich",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "bisher üblich",
+      "meaning_zh": "传统的；惯常的；常规的",
+      "meaning_en": "conventional; traditional",
+      "quote_de": "Es ist ein ganz umfangreiches Hilfeangebot, aber die Wohnung steht am Anfang und nicht wie in vielen herkömmlichen Wohnungslosenhilfe-Konzepten, dass man sich eben erst das Wohnen in einer Wohnung erarbeiten muss […]."
+    },
+    {
+      "word": "sich etwas erarbeiten",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "durch Arbeit bekommen",
+      "meaning_zh": "通过努力赢得/挣得某物",
+      "meaning_en": "to earn something through effort; to work one's way to something",
+      "quote_de": "Es ist ein ganz umfangreiches Hilfeangebot, aber die Wohnung steht am Anfang und nicht wie in vielen herkömmlichen Wohnungslosenhilfe-Konzepten, dass man sich eben erst das Wohnen in einer Wohnung erarbeiten muss, indem man ganz viele Teilschritte gegangen ist.",
+      "example_de": "Durch jahrelanges Training hat sie sich einen Platz in der Nationalmannschaft erarbeitet.",
+      "example_zh": "经过多年的刻苦训练，她为自己赢得了国家队的一席之地。",
+      "example_en": "Through years of training, she earned herself a spot on the national team."
+    },
+    {
+      "word": "Schulden",
+      "pos": "Nomen (Pl.)",
+      "article": "die (Pl.)",
+      "plural": "nur Plural",
+      "meaning_de": "Geldbetrag, den man von einer Person geliehen hat und noch nicht zurückgezahlt hat",
+      "meaning_zh": "债务；欠款",
+      "meaning_en": "debts",
+      "quote_de": "Man hat erst eine Therapie absolviert, man hat sich um seine Schulden gekümmert, man hat versucht, wieder einen Job zu finden und dann irgendwann, wie auf so einer Karriereleiter, steht dann ganz oben der Erhalt der Wohnung."
+    },
+    {
+      "word": "Karriereleiter",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "der Weg des beruflichen Aufstiegs",
+      "meaning_zh": "职业晋升阶梯",
+      "meaning_en": "career ladder",
+      "quote_de": "Man hat erst eine Therapie absolviert, man hat sich um seine Schulden gekümmert, man hat versucht, wieder einen Job zu finden und dann irgendwann, wie auf so einer Karriereleiter, steht dann ganz oben der Erhalt der Wohnung."
+    },
+    {
+      "word": "den Spieß umdrehen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: etwas umkehren",
+      "meaning_zh": "反客为主；颠倒顺序；扭转局面",
+      "meaning_en": "to turn the tables; to reverse the order",
+      "quote_de": "Und für die, für die dieses Modell nicht funktioniert, haben wir den Spieß umgedreht und sagen: Die Wohnung braucht es erstmal […].",
+      "example_de": "Statt sich nur zu verteidigen, drehte der Journalist den Spieß um und stellte dem Politiker kritische Gegenfragen.",
+      "example_zh": "这位记者没有一味辩解，而是反客为主，向政客提出了犀利的反问。",
+      "example_en": "Instead of merely defending himself, the journalist turned the tables and asked the politician critical counter-questions."
+    },
+    {
+      "word": "knüpfen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: verbinden",
+      "meaning_zh": "（将条件等）附加于、与……挂钩；打结",
+      "meaning_en": "to attach (conditions to); to tie; to link",
+      "quote_de": "Wenn jemand Hilfe über „Housing First“ bekommt, bekommt er einen eigenständigen Hauptmietvertrag, an den keine Bedingungen geknüpft sind.",
+      "example_de": "Das Stipendium ist an bestimmte akademische Leistungen geknüpft.",
+      "example_zh": "这项奖学金与特定的学业成绩挂钩。",
+      "example_en": "The scholarship is tied to specific academic achievements."
+    },
+    {
+      "word": "Reflexion",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "vertieftes, prüfendes Nachdenken",
+      "meaning_zh": "反思；深入思考",
+      "meaning_en": "reflection; deep contemplation",
+      "quote_de": "Vieles ist eben auch alleine in schweren Zeiten dabei zu sein, Gespräche anzubieten, die eine Reflexion ermöglichen, Zeit zu geben, sich mit sich selbst auseinanderzusetzen, […]."
+    },
+    {
+      "word": "flächendeckend",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein bestimmtes Gebiet vollständig erfassend",
+      "meaning_zh": "全覆盖的；全面普及的；遍及全境的",
+      "meaning_en": "nationwide; comprehensive; area-wide",
+      "quote_de": "Wenn wir eine flächendeckende Versorgung aller Menschen mit Wohnraum haben wollen, müssen wir den Wohnraum haben."
+    },
+    {
+      "word": "etwas greift (nicht)",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas zeigt (nicht) das gewünschte Ergebnis",
+      "meaning_zh": "（措施、办法等）奏效 / 不奏效、不起作用",
+      "meaning_en": "to take effect / not to work as intended",
+      "quote_de": "Und da sehen wir, dass „Housing First“ ein großes Potenzial hat, eben auch Menschen, die jetzt viele, viele Jahre ohne Hilfe waren oder wo die Hilfen nicht gegriffen haben, dass man diesen Menschen eine Perspektive geben kann.",
+      "example_de": "Die neuen Maßnahmen zur Energieeinsparung greifen langsam und senken die Kosten.",
+      "example_zh": "新的节能措施正在逐渐奏效，降低了开支。",
+      "example_en": "The new energy-saving measures are slowly taking effect and reducing costs."
+    },
+    {
+      "word": "Rückhalt",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, Plural selten",
+      "meaning_de": "Unterstützung; Stütze, Hilfe",
+      "meaning_zh": "支持；后盾；靠山",
+      "meaning_en": "backing; support",
+      "quote_de": "Und was ich auch finde, was ganz, ganz wichtig ist, es braucht den gesellschaftlichen Rückhalt."
+    },
+    {
+      "word": "Mindeststandard",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -s",
+      "meaning_de": "der unterste Wert, der mindestens eingehalten oder erfüllt werden muss",
+      "meaning_zh": "最低标准；基本底线",
+      "meaning_en": "minimum standard",
+      "quote_de": "Das sollte ein Mindeststandard sein, dass in unserem Land niemand auf der Straße leben muss."
+    },
+    {
+      "word": "Ampel",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "hier: die Ampelkoalition in Deutschland; die Zusammenarbeit der drei politischen Parteien SPD (rot), FDP (gelb) und Bündnis 90/Die Grünen (grün)",
+      "meaning_zh": "（此处指）德国“红绿灯”执政联盟（社民党红、自民党黄、绿党绿）",
+      "meaning_en": "here: Germany's 'traffic-light' governing coalition (SPD, FDP, Greens)",
+      "quote_de": "Und ich habe es tatsächlich gefunden, dass die Ampel sich vorgenommen hat, die Obdachlosigkeit bis 2030 komplett abzuschaffen."
+    },
+    {
+      "word": "ins Stutzen geraten",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "aufmerksam werden, innehalten",
+      "meaning_zh": "愣住；停顿下来产生疑虑；感到诧异",
+      "meaning_en": "to be taken aback; to pause in doubt",
+      "quote_de": "Und da gerate ich ins Stutzen, weil [ich] dachte: „Puh, okay, direkt abschaffen?“ Ich weiß gar nicht, ob das so realistisch ist.",
+      "example_de": "Als er den ungewöhnlich niedrigen Preis sah, geriet er kurz ins Stutzen.",
+      "example_zh": "看到这个低得反常的价格，他不由得愣了一下。",
+      "example_en": "When he saw the unusually low price, he paused in doubt for a moment."
+    },
+    {
+      "word": "die Weichen stellen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "die künftige Richtung von etwas bestimmen",
+      "meaning_zh": "定好方向；铺设轨道；为未来奠定基础",
+      "meaning_en": "to set the course; to pave the way",
+      "quote_de": "Und wenn man 2030 feststellt, wir haben es nicht geschafft, aber wir haben schon die richtigen Weichen gestellt, dann wäre das für mich auch schon ein Erfolg.",
+      "example_de": "Mit diesem Reformpaket hat die Regierung die Weichen für eine nachhaltige Verkehrspolitik gestellt.",
+      "example_zh": "凭借这一揽子改革方案，政府为可持续交通政策指明了方向。",
+      "example_en": "With this reform package, the government has set the course for a sustainable transport policy."
+    },
+    {
+      "word": "Zusammenwirken",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, ohne Plural",
+      "meaning_de": "das gemeinsame Arbeiten",
+      "meaning_zh": "协同作用；通力合作",
+      "meaning_en": "cooperation; interplay; joint effort",
+      "quote_de": "Das ist ein Zusammenwirken von ganz, ganz vielen Kräften."
+    },
+    {
+      "word": "starr",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "unbeweglich",
+      "meaning_zh": "僵化的；死板的；一成不变的",
+      "meaning_en": "rigid; inflexible",
+      "quote_de": "Denn Verwaltung ist etwas, was oftmals sehr, sehr starr ist."
+    },
+    {
+      "word": "Bereitschaft",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "das Bereitsein; das Einverständnis",
+      "meaning_zh": "意愿；准备就绪；乐意",
+      "meaning_en": "willingness; readiness",
+      "quote_de": "Und das andere ist die Bereitschaft umzudenken, die Bereitschaft, Dinge anders zu machen, Dinge auszuprobieren."
+    },
+    {
+      "word": "die Ärmel hochkrempeln",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "voller Energie an die Arbeit gehen",
+      "meaning_zh": "卷起袖子大干一场；干劲十足地投入工作",
+      "meaning_en": "to roll up one's sleeves and get to work",
+      "quote_de": "Also ich würde mir wünschen, dass es mehr Mut gibt, mehr Engagement einfach zu sagen, wir müssen es anders machen, weil so wie es ist, funktioniert es nicht gut und lasst uns alle die Ärmel hochkrempeln und die Sache angehen.",
+      "example_de": "Jetzt müssen wir alle die Ärmel hochkrempeln, damit das Projekt pünktlich fertig wird.",
+      "example_zh": "现在我们所有人都得卷起袖子加油干，好让项目按时完工。",
+      "example_en": "Now we all have to roll up our sleeves so that the project gets finished on time."
+    },
+    {
+      "word": "niedrigschwellig",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit geringem Aufwand verbunden",
+      "meaning_zh": "低门槛的；易于接触和获取的",
+      "meaning_en": "low-threshold; easily accessible",
+      "quote_de": "Habe da also ganz viele Bereiche in Berlin kennengelernt, von ganz niedrigschwelligen Einrichtungen, Notunterkünften, bis eben auch die hochschwelligen Hilfen, die dazu da sind, Menschen auch wieder in eigenen Wohnraum zu integrieren."
+    },
+    {
+      "word": "Träger",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -",
+      "meaning_de": "eine Einrichtung, die für etwas verantwortlich ist und dafür aufkommen muss",
+      "meaning_zh": "主办机构；运营方；负责单位（如公益/社会机构）",
+      "meaning_en": "sponsoring organization; provider; operating body",
+      "quote_de": "Und die Träger, die das in Berlin machen, und auch die Kolleginnen und Kollegen, die das machen, die sind da sehr, sehr engagiert bei der Sache."
+    },
+    {
+      "word": "Sucht",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, Süchte",
+      "meaning_de": "krankhafte Abhängigkeit von etwas wie z.B. Alkohol",
+      "meaning_zh": "成瘾；癖好；病态依赖（如酒瘾、毒瘾）",
+      "meaning_en": "addiction; dependency",
+      "quote_de": "Und es scheint eine Personengruppe zu geben und das sind die Menschen, […], wo Sucht eine Rolle spielt, wo psychische Erkrankungen eine Rolle spielen […]."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum gibt es in Deutschland so stark voneinander abweichende Zahlen zur Obdachlosigkeit?",
+            "prompt_zh": "为什么德国关于无家可归者人数的统计数据差异如此之大？",
+            "options": [
+              "A. Weil viele Betroffene sich aus Scham oder zum eigenen Schutz nicht registrieren lassen und verschiedene Definitionen (Parameter) verwendet werden.",
+              "B. Weil es in Deutschland gar keine Behörden gibt, die sich mit dem Thema beschäftigen.",
+              "C. Weil obdachlose Menschen in Deutschland regelmäßig zwischen verschiedenen Ländern umziehen."
+            ],
+            "answer": "A",
+            "explanation_zh": "明肖女士解释，很多人出于羞耻或自我保护不愿登记，有些借宿在朋友沙发上，且各方对无家可归的界定标准（Parameter）不同。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wodurch unterscheidet sich „Housing First“ von herkömmlichen Stufenmodellen der Wohnungslosenhilfe?",
+            "prompt_zh": "“住房优先”（Housing First）与传统的阶梯式无家可归者帮扶模式有何不同？",
+            "options": [
+              "A. Bei „Housing First“ müssen die Teilnehmenden zuerst eine Therapie machen und einen Job finden, bevor sie eine Wohnung bekommen.",
+              "B. Bei „Housing First“ steht die eigene Wohnung mit unbefristetem Hauptmietvertrag ohne Vorbedingungen ganz am Anfang.",
+              "C. Bei „Housing First“ gibt es keinerlei soziale oder psychologische Begleitung."
+            ],
+            "answer": "B",
+            "explanation_zh": "“住房优先”颠倒了传统顺序，把无条件的独立租房合同放在第一步，同时提供自愿选择的全方位专业团队支持。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Wie beurteilt Corinna Müncho das Ziel der Ampelkoalition, Obdachlosigkeit bis 2030 komplett abzuschaffen?",
+            "prompt_zh": "科琳娜·明肖如何评价“红绿灯”执政联盟提出“2030年前彻底消除无家可归”的目标？",
+            "options": [
+              "A. Sie hält es für absolut realistisch und leicht umsetzbar.",
+              "B. Sie lehnt das Ziel ab, weil es zu viel Geld kostet.",
+              "C. Sie hält den Zeitraum für zu kurz, sieht es aber positiv als visionäre Absichtserklärung, um die richtigen Weichen zu stellen."
+            ],
+            "answer": "C",
+            "explanation_zh": "她认为在2030年前完全消除并不现实，但将其写入执政协议是一份积极的意向宣言，只要届时能铺好正确的轨道，就已经是成功。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Welche zwei großen Hindernisse („Stellschrauben“) nennt Corinna Müncho für eine flächendeckende Umsetzung von „Housing First“?",
+            "prompt_zh": "科琳娜·明肖指出了在全范围推广“住房优先”面临哪两大障碍（“关键症结”）？",
+            "options": [
+              "A. Den Mangel an bezahlbarem Wohnraum und die fehlende Bereitschaft, umzudenken und Neues auszuprobieren.",
+              "B. Zu wenig Interesse bei den Betroffenen und zu wenige Sozialarbeiter*innen.",
+              "C. Zu hohe Temperaturen im Sommer und fehlende Notunterkünfte."
+            ],
+            "answer": "A",
+            "explanation_zh": "她明确提出两个关键点：一是缺乏愿意提供可负担住房的房源/房东，二是缺乏转变思维、勇于尝试新做法的意愿。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Für welche Zielgruppe war „Housing First“ in Berlin besonders gedacht?",
+            "prompt_zh": "柏林的“住房优先”项目尤其针对哪一类目标群体？",
+            "options": [
+              "A. Für Studierende, die keine WG finden.",
+              "B. Für langjährig Wohnungslose mit Mehrfachproblemlagen wie Sucht oder psychischen Erkrankungen, die durch herkömmliche Hilfen nicht erreicht wurden.",
+              "C. Für Menschen, die nur für eine Woche eine Übergangswohnung suchen."
+            ],
+            "answer": "B",
+            "explanation_zh": "她结合自己自2005年以来的工作经验指出，该项目专门针对同时面临长期无家可归、成瘾和精神疾病等多重困境、被传统体系遗漏的群体。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "Wohnsitz",
+          "Leitmotiv",
+          "herkömmlichen",
+          "geknüpft",
+          "flächendeckend",
+          "Bereitschaft"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Als obdachlos gelten Menschen, die über keinen festen _______ verfügen und auf der Straße oder in Notunterkünften schlafen.",
+            "answer": "Wohnsitz",
+            "explanation_zh": "über keinen festen Wohnsitz verfügen 为固定表达，意为“没有固定住所”。"
+          },
+          {
+            "number": 2,
+            "text_de": "Das zentrale _______ von „Housing First“ lautet: „Wohnen ist ein Menschenrecht“.",
+            "answer": "Leitmotiv",
+            "explanation_zh": "das Leitmotiv 意为“核心理念、主导思想”。"
+          },
+          {
+            "number": 3,
+            "text_de": "Im Gegensatz zu vielen _______ Hilfsmodellen muss man sich bei „Housing First“ die Wohnung nicht erst durch viele Schritte erarbeiten.",
+            "answer": "herkömmlichen",
+            "explanation_zh": "herkömmlich 意为“传统的、常规的”，此处作第三格复数定语，词尾加 -en。"
+          },
+          {
+            "number": 4,
+            "text_de": "Die Teilnehmenden erhalten einen regulären Mietvertrag, an den keine Bedingungen _______ sind.",
+            "answer": "geknüpft",
+            "explanation_zh": "an etwas geknüpft sein 意为“与某条件挂钩、附加于……”，此处与 keine Bedingungen 搭配表示“无附加条件”。"
+          },
+          {
+            "number": 5,
+            "text_de": "Ohne genügend bezahlbare Wohnungen lässt sich das Konzept in Deutschland nicht _______ umsetzen.",
+            "answer": "flächendeckend",
+            "explanation_zh": "flächendeckend 意为“全覆盖地、全面普及地”。"
+          },
+          {
+            "number": 6,
+            "text_de": "Neben bezahlbarem Wohnraum braucht es vor allem die _______ in Politik und Verwaltung, neue Wege auszuprobieren.",
+            "answer": "Bereitschaft",
+            "explanation_zh": "die Bereitschaft 意为“意愿、准备”，常与带 zu 的不定式连用（die Bereitschaft, ... auszuprobieren）。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Redewendungen & Ausdrücke zuordnen",
+        "title_zh": "第三部分：惯用语与核心表达配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "den Spieß umdrehen",
+            "match": "ein bisheriges Prinzip oder eine Reihenfolge komplett umkehren",
+            "meaning_zh": "颠倒顺序；反客为主",
+            "answer": "ein bisheriges Prinzip oder eine Reihenfolge komplett umkehren",
+            "explanation_zh": "此处指彻底改变先治病/找工作再给房子的传统顺序，改为先给房子。"
+          },
+          {
+            "number": 2,
+            "term": "die Weichen stellen",
+            "match": "die künftige Richtung für eine Entwicklung bestimmen",
+            "meaning_zh": "定好方向；铺设轨道",
+            "answer": "die künftige Richtung für eine Entwicklung bestimmen",
+            "explanation_zh": "源自铁路扳道岔，比喻为未来发展奠定正确方向。"
+          },
+          {
+            "number": 3,
+            "term": "die Ärmel hochkrempeln",
+            "match": "voller Energie und Tatkraft an eine Aufgabe herangehen",
+            "meaning_zh": "卷起袖子大干一场",
+            "answer": "voller Energie und Tatkraft an eine Aufgabe herangehen",
+            "explanation_zh": "形容充满干劲地着手解决难题。"
+          },
+          {
+            "number": 4,
+            "term": "ins Stutzen geraten",
+            "match": "plötzlich innehalten, weil einem etwas zweifelhaft oder überraschend vorkommt",
+            "meaning_zh": "愣住；产生疑虑",
+            "answer": "plötzlich innehalten, weil einem etwas zweifelhaft oder überraschend vorkommt",
+            "explanation_zh": "指听到某事后突然停顿、感到怀疑或惊讶。"
+          },
+          {
+            "number": 5,
+            "term": "etwas greift nicht",
+            "match": "eine Maßnahme zeigt nicht die gewünschte Wirkung",
+            "meaning_zh": "（措施等）未奏效、不起作用",
+            "answer": "eine Maßnahme zeigt nicht die gewünschte Wirkung",
+            "explanation_zh": "常用于政策或帮扶措施，表示没有达到预期效果。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "id": "folge-8",
+  "number": 8,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 8: Minderheiten stärken",
+  "title_zh": "第 8 期：增强少数群体力量",
+  "title_en": "Episode 8: Strengthening Minorities",
+  "host": "Linda Achtermann",
+  "guest": "Stefan Seidler (SSW, Bundestagsabgeordneter)",
+  "duration": "00:13:07",
+  "pub_date": "2022-09-23",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/41/6421efe1a7f90b28e9012a41/6dc5f27af1b9eaa6cf4a79ad0777dab9.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/minderheiten-staerken_6421efdfde04bee02d0e903a",
+  "source_pdf": "skript-kurzbundig_folge8-v1.pdf",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "南石勒苏益格选民协会（SSW）是石勒苏益格-荷尔斯泰因州的少数群体与地区性政党，代表丹麦裔、弗里斯兰人以及其他获官方承认的少数群体。2021年德国联邦议院选举后，斯特凡·塞德勒（Stefan Seidler）成为近70年来首位进入联邦议院的 SSW 议员。他在本期节目中讲述了作为无党团议员如何在柏林推动变革、为德国北部和少数群体发声。",
+  "summary_en": "The South Schleswig Voters' Association (SSW) is a minority and regional party in Schleswig-Holstein representing the Danish minority, the Frisians, and other recognized national minorities. After the 2021 federal election, Stefan Seidler became the first SSW member of the Bundestag in nearly 70 years. In this episode, he explains how he builds bridges as a non-attached MP to strengthen minority rights and represent northern Germany.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐 kurz & bündig —— 他们正在改变德国]",
+      "en": "[Jingle kurz & bündig - They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–7",
+      "de": "Hallo und willkommen zur nächsten Folge kurz & bündig. Ich stelle Ihnen auch in dieser Folge eine Person vor, die etwas in Deutschland verändern möchte. Doch bevor wir zu unserem heutigen Gast, Stefan Seidler kommen, machen wir einen kleinen geschichtlichen Exkurs.",
+      "zh": "您好，欢迎收听新一期《kurz & bündig》。在本期节目中，我依然会为您介绍一位希望在德国推动变革的人物。不过在见到今天的嘉宾斯特凡·塞德勒之前，我们先来做一个小小的历史回顾。",
+      "en": "Hello and welcome to the next episode of kurz & bündig. In this episode as well, I am introducing you to someone who wants to change something in Germany. But before we get to our guest today, Stefan Seidler, let's take a brief historical excursus."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "8–12",
+      "de": "1920 konnten sich die Bürgerinnen und Bürger des damaligen Herzogtums Schleswig im Norden Deutschlands entscheiden, ob sie lieber zu Deutschland oder Dänemark gehören wollen. Die Menschen im Norden Schleswigs wurden Dänen und die in Süd-Schleswig Deutsche. Und so entstanden Minderheiten auf beiden Seiten.",
+      "zh": "1920年，当时位于德国北部的石勒苏益格公国的公民可以通过投票决定，自己更愿意归属德国还是丹麦。北石勒苏益格的居民成为了丹麦人，而南石勒苏益格的居民成为了德国人。由此，边界两侧都形成了各自的少数群体。",
+      "en": "In 1920, the citizens of the former Duchy of Schleswig in northern Germany were able to decide whether they preferred to belong to Germany or to Denmark. The people in northern Schleswig became Danes and those in South Schleswig became Germans. And thus minorities emerged on both sides."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "13–19",
+      "de": "Die dänische Minderheit in Deutschland wird durch die SSW repräsentiert, den Südschleswigschen Wählerverband. Diese Partei vertritt neben den Anliegen der Dänen auch die der Friesen sowie die Belange der anderen anerkannten Minderheiten, wie die der Sorben oder auch der Sinti und Roma. Das mag überraschend klingen, aber diese Minderheiten haben keine eigenen Parteien und so entschloss sich der SSW, auch für sie einzustehen.",
+      "zh": "德国境内的丹麦少数群体由 SSW——即南石勒苏益格选民协会——所代表。该政党除了代表丹麦裔的诉求外，还维护弗里斯兰人以及其他获官方承认的少数群体（如索布人、辛提人和罗姆人）的利益。这听起来或许令人意外，但这些少数群体没有自己的政党，因此 SSW 决定一并为他们发声。",
+      "en": "The Danish minority in Germany is represented by the SSW, the South Schleswig Voters' Association. Alongside the concerns of the Danes, this party also represents those of the Frisians as well as the interests of the other recognized minorities, such as the Sorbs or the Sinti and Roma. That may sound surprising, but these minorities do not have their own parties, and so the SSW decided to stand up for them as well."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "20–22",
+      "de": "Seit der Bundestagswahl 2021 sitzt jetzt ein Vertreter der SSW-Partei das erste Mal seit fast 70 Jahren wieder im Bundestag. Und das ist - Sie ahnen es vielleicht schon - unser heutiger Gast, Stefan Seidler.",
+      "zh": "自2021年联邦议院选举以来，SSW 政党的一名代表近70年来首次重新进入联邦议院。您或许已经猜到了，他正是我们今天的嘉宾——斯特凡·塞德勒。",
+      "en": "Since the 2021 Bundestag election, a representative of the SSW party is sitting in the Bundestag again for the first time in almost 70 years. And that is—as you may have already guessed—our guest today, Stefan Seidler."
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "23–24",
+      "de": "Hallo!",
+      "zh": "您好！",
+      "en": "Hello!"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "25–32",
+      "de": "Danke, dass ich Sie in Ihrem Büro besuchen darf. Ihre Partei ist ja nur in Schleswig-Holstein wählbar. Wir sollten den Hörerinnen und Hörern einmal erklären, wie das denn möglich ist eigentlich. Wie sind Sie in den Bundestag gekommen?",
+      "zh": "感谢您允许我到您的办公室来拜访。您的政党只能在石勒苏益格-荷尔斯泰因州参选。我们应该向听众朋友们解释一下，这究竟是怎么做到的？您是如何进入联邦议院的？",
+      "en": "Thank you for letting me visit you in your office. Your party can only be voted for in Schleswig-Holstein. We should explain to our listeners how that is actually possible. How did you get into the Bundestag?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "33–41",
+      "de": "Wir haben ja in Deutschland die Fünf-Prozent-Hürde und dort hat man 1955 zwischen Dänemark und Deutschland ein Abkommen geschlossen, in dem die Partei der dänischen Minderheit von dieser Fünf-Prozent-Hürde befreit ist. Das macht es uns natürlich einfacher. Aber das Mandat ist nicht umsonst. Wir brauchen so viele Stimmen, wie der letzte Sitz im Bundestag kostet. Und das haben wir dann jetzt hier bei der letzten Wahl erreicht mit 55.000 Stimmen. Und wir freuen uns natürlich alle sehr, dass es geklappt hat.",
+      "zh": "德国选举实行5%得票率门槛，但1955年丹麦与德国之间达成了一项协议，规定代表丹麦少数群体的政党可以免受这一5%门槛的限制。这当然让我们更容易些。不过这个议席也不是白来的，我们需要获得相当于联邦议院最后一个席位所需的选票数。在最近这次大选中，我们凭借5.5万张选票实现了这一目标。我们大家当然都非常高兴，最终成功了。",
+      "en": "In Germany we have the five-percent threshold, and in 1955 an agreement was concluded between Denmark and Germany under which the party of the Danish minority is exempt from this five-percent threshold. Of course, that makes it easier for us. However, the seat is not free. We need as many votes as the last seat in the Bundestag costs. And we achieved that in the last election with 55,000 votes. And of course we are all very happy that it worked out."
+    },
+    {
+      "type": "timestamp",
+      "lines": "42",
+      "time": "02:02"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "43–50",
+      "de": "Der Südschleswigsche Wählerverband ist eine Minderheiten- und Regionalpartei, die die dänische Minderheit und die nationalen Friesen in Schleswig-Holstein vertritt. Politisch fährt der SSW als Minderheiten- und Regionalpartei zweigleisig. Er vertritt die Belange der Friesen und Dänen sowie anderer anerkannter Minderheiten, wie beispielsweise die der Sinti und Roma und die der Sorben. So möchte die Partei aber gleichzeitig schleswig-holsteinische Themen in den Bundestag bringen und auf Minderheiten aufmerksam machen.",
+      "zh": "南石勒苏益格选民协会是一个少数群体与地区性政党，在石勒苏益格-荷尔斯泰因州代表丹麦少数群体和弗里斯兰族群。在政治上，SSW 作为少数群体与地区政党采取双轨并行的路线：一方面维护弗里斯兰人、丹麦人以及其他受承认少数群体（例如辛提人、罗姆人和索布人）的权益；另一方面也希望把石勒苏益格-荷尔斯泰因州的地区议题带入联邦议院，并唤起人们对少数群体的关注。",
+      "en": "The South Schleswig Voters' Association is a minority and regional party representing the Danish minority and the national Frisians in Schleswig-Holstein. Politically, the SSW takes a two-track approach as both a minority and a regional party. It represents the interests of the Frisians and Danes as well as other recognized minorities, such as the Sinti and Roma and the Sorbs. At the same time, the party wants to bring Schleswig-Holstein's regional issues into the Bundestag and raise awareness of minorities."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "51–55",
+      "de": "Seit der SSW Anfang der 1990er Jahre in ganz Schleswig-Holstein gewählt werden kann und nicht mehr nur im Landesteil Schleswig, ist er meist mit mehreren Abgeordneten im Landtag Kiel vertreten. Im Jahr 2012 war der SSW sogar an der Regierung beteiligt, an der sogenannten Küstenkoalition mit SPD und Grünen.",
+      "zh": "自20世纪90年代初 SSW 可以在石勒苏益格-荷尔斯泰因全州（而不再仅限于石勒苏益格地区）参选以来，该党通常在基尔州议会中拥有多名议员。2012年，SSW 甚至参与了州政府执政，与社民党和绿党组成了所谓的“海岸联盟”。",
+      "en": "Since the early 1990s, when the SSW became eligible to run throughout all of Schleswig-Holstein and no longer just in the Schleswig region, it has usually been represented by several MPs in the state parliament in Kiel. In 2012, the SSW was even part of the state government, in the so-called Coastal Coalition with the SPD and the Greens."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "56–57",
+      "de": "Im SSW war man sich uneins, ob man eine Aufstellung für den Bundestag wagen sollte.",
+      "zh": "对于是否要冒险参加联邦议院选举，SSW 党内此前曾存在分歧。",
+      "en": "Within the SSW, there was disagreement about whether to venture running for the Bundestag."
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "58–72",
+      "de": "Ja, das stimmt, das war ein zäher Prozess bei uns in der Partei. Wir haben ab 1961 nicht mehr für den Bundestag kandidiert. Haben jetzt aber in den letzten Jahren gesehen mit den Ergebnissen, die wir zu den Kommunalwahlen und zu den Landtagswahlen haben, dass es durchaus realistisch ist, das Mandat zu gewinnen. Das hat uns natürlich auch verlockt, aber ausschlaggebend war letztendlich, dass wir in den letzten Jahren gesehen haben, dass die Minderheiten - unsere Minderheit auch - und unsere Region, wie eben schon gesagt, in Berlin des Öfteren vergessen wurde.",
+      "zh": "是的，没错，这在我们党内是一个颇为艰难漫长的讨论过程。自1961年起，我们就不再竞选联邦议院议席了。但近几年从我们在地方选举和州议会选举中的成绩来看，赢得一个联邦议席完全是现实可行的。这当然很诱人，但最终起决定性作用的因素在于，我们近年来看到，少数群体——包括我们的少数群体——以及我们所在的地区，正如刚才所说，在柏林时常被遗忘。",
+      "en": "Yes, that's true, it was a tough process within our party. From 1961 onwards, we stopped running for the Bundestag. However, in recent years we saw from our results in local and state elections that winning the seat was entirely realistic. Of course, that tempted us as well, but ultimately the decisive factor was that we had seen in recent years that minorities—our minority too—and our region, as just mentioned, were quite often forgotten in Berlin."
+    },
+    {
+      "type": "vocab",
+      "term": "verlocken",
+      "lines": "73–77",
+      "de": "verlocken bedeutet, dass etwas auf jemanden so anziehend wirkt, dass er kaum widerstehen kann. So waren es in diesem Beispiel die guten Wahlergebnisse der SSW-Partei, die verlockt haben, zur Bundestagswahl anzutreten.",
+      "zh": "“verlocken”（诱惑、吸引）指某事物对人产生极大的吸引力，使其几乎难以抗拒。在这个例子中，正是 SSW 政党良好的选举成绩吸引着他们去参加联邦议院选举。",
+      "en": "'verlocken' (to tempt, to entice) means that something appears so attractive to someone that they can hardly resist it. In this example, it was the SSW party's good election results that tempted them to run in the Bundestag election."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "78–80",
+      "de": "Und auch wenn der Plan feststand und die Chancen gut aussahen, war der Wahlabend doch ein besonderes Ereignis - für den SSW, aber auch für Stefan Seidler ganz persönlich:",
+      "zh": "尽管计划早已敲定，胜算也颇为乐观，但选举之夜依然是一个非同寻常的时刻——对 SSW 如此，对斯特凡·塞德勒个人而言更是如此：",
+      "en": "And even though the plan was set and the chances looked good, election night was still a special event—for the SSW, and for Stefan Seidler personally as well:"
+    },
+    {
+      "type": "timestamp",
+      "lines": "81",
+      "time": "04:00"
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "82–100",
+      "de": "Für uns als kleine Minderheit ist das ja sehr historisch. Und wie Sie sagten, wir haben uns ja ausrechnen können, dass es sehr wahrscheinlich ist, dass wir das Mandat bekommen. Wir haben jetzt auch besser abgeschnitten im Wahlergebnis, als wir uns das selbst ausgerechnet hatten. Das freut nochmal besonders. Ich kann mich erinnern, am Wahlabend da saßen wir und haben die Hochrechnungen im Fernsehen gesehen und da sagte ich schon zu allen: Jetzt bei der ARD kann es sein, dass wir tatsächlich schon mit drin sind bei der allerersten Hochrechnung. Ich habe gesagt: Nehmt es bitte mit der Ruhe, die Nacht ist noch lang. Alle Stimmen müssen ausgezählt werden. Und obwohl ich sagte: Nehmt es bitte mit der Ruhe - als dann die Torte auf den Bildschirm kam und das eine Mandat für den SSW dort drin aufsprang, da haben wir alle gejubelt. Da gibt es in der Zeitung ein tolles Bild, wo ich da wirklich sitze mit offenem Mund und ausgestreckten Armen und laut juble. Und in den Tagen danach muss ich auch gestehen, war so viel Trubel und auch so viel Medienaufmerksamkeit, dass ich gar nicht die Zeit hatte, um das so richtig zu realisieren.",
+      "zh": "对我们这样一个小小的少数群体而言，这极具历史意义。正如您所说，我们此前确实算得出，拿到这个席位的可能性很大。而且最终的选举结果甚至比我们自己预估的还要好，这更令人欣喜。我记得选举之夜，我们坐在一起看电视上的实时预测，当时我就对大家说：现在德国电视一台（ARD）公布的第一轮预测里，我们可能就已经在里面了。我还叮嘱大家：请保持冷静，这一夜还长着呢，所有选票都得统计完。可尽管我嘴上说着“请冷静”，当屏幕上出现议席分布饼图、里面跳出属于 SSW 的那一个席位时，我们所有人都欢呼起来！报纸上还登了一张特别棒的照片，拍到我张大嘴巴、高举双臂大声欢呼的样子。老实说，随后的几天里实在太喧嚣、媒体关注度太高了，我甚至根本没时间真正消化这一切。",
+      "en": "For us as a small minority, this is very historic. And as you said, we could calculate that it was very likely we would win the seat. We even performed better in the election results than we had calculated ourselves, which is especially gratifying. I remember on election night we were sitting there watching the projections on TV, and I already said to everyone: now on ARD, it could be that we are actually already in it on the very first projection. I said: please stay calm, the night is still long, all votes have to be counted. And even though I said 'please stay calm'—when the pie chart came up on the screen and that one seat for the SSW popped up in it, we all cheered. There's a great photo in the newspaper where I'm really sitting there with my mouth wide open and arms outstretched, cheering loudly. And in the days that followed, I have to admit, there was so much commotion and so much media attention that I didn't even have time to really take it all in."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "101–116",
+      "de": "Mit 15 Jahren trat Stefan Seidler in den SSW ein und baute den Jugendverband neu auf, besetzte parteiintern verschiedene Ämter und koordinierte ab 2014 im Auftrag der schleswig-holsteinischen Landesregierung die Zusammenarbeit mit Dänemark. Zuhause mit seiner Familie spricht Seidler ausschließlich Dänisch und auch wenn es sich mit seinen politischen Kollegen anbietet, wird Dänisch gesprochen - wie mit Robert Habeck beispielsweise. Beide teilen sich den gleichen Wahlkreis, Flensburg-Schleswig. Robert Habeck zog über das Direktmandat in den Bundestag ein, Seidler über die Zweitstimme. Nun ist Robert Habeck als Minister für Wirtschaft und Energie Teil der Regierungskoalition, Stefan Seidler will sich im Bundestag für Minderheiten starkmachen.",
+      "zh": "斯特凡·塞德勒15岁时加入 SSW 并重建了该党的青年组织，曾在党内担任多个职务，并从2014年起受石勒苏益格-荷尔斯泰因州政府委托，负责协调与丹麦的合作。在家里，塞德勒与家人完全讲丹麦语；如果与政界同僚交流时合适，也会讲丹麦语——比如和罗伯特·哈贝克。两人同属弗伦斯堡-石勒苏益格选区：罗伯特·哈贝克通过直选议席进入联邦议院，塞德勒则通过第二选票当选。如今罗伯特·哈贝克作为经济与能源部长进入执政联盟，而斯特凡·塞德勒则希望在联邦议院里为少数群体积极发声。",
+      "en": "At the age of 15, Stefan Seidler joined the SSW and rebuilt its youth wing, held various positions within the party, and from 2014 coordinated cooperation with Denmark on behalf of the Schleswig-Holstein state government. At home with his family, Seidler speaks exclusively Danish, and whenever it fits with his political colleagues, Danish is spoken too—for example with Robert Habeck. Both share the same constituency, Flensburg-Schleswig. Robert Habeck entered the Bundestag via a direct mandate, Seidler via the second vote. Now Robert Habeck is part of the governing coalition as Minister for Economic Affairs and Energy, while Stefan Seidler wants to champion minorities in the Bundestag."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "117–118",
+      "de": "Dann lassen Sie uns doch zur ersten von unseren drei großen Fragen kommen, die wir all unseren Interviewpartnern in diesem Podcast stellen:",
+      "zh": "那么接下来，让我们进入我们在这个播客中向所有受访嘉宾提出的三个核心问题中的第一个：",
+      "en": "Then let's come to the first of our three big questions that we ask all of our interview guests on this podcast:"
+    },
+    {
+      "type": "question",
+      "lines": "119",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：德国必须在哪些方面做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "120–156",
+      "de": "Ja, na, da gibt es einiges bei uns. Also wir haben in den letzten Jahren ja erlebt, dass der Norden generell zu kurz kommt in ganz vielen Dingen. Also dass wir in Berlin schlichtweg übersehen werden. Und das ist auch einer der Gründe, weshalb wir kandidiert haben. Wir sind zwar eine Minderheitenpartei, wir sind aber auch eine Regionalpartei. Und wir möchten natürlich, dass unsere Heimat, unsere Region sich entwickelt. Das heißt nicht, dass wir jetzt sagen, „Schleswig-Holstein first“ oder „Make Schleswig-Holstein great again“, aber wir wollen ein gerechteres Stück vom Kuchen abhaben. Und schauen wir uns beispielsweise die Infrastruktur bei uns an, hat ein Bundesland wie Bayern im Verkehrswegeplan 325 Initiativen, Schleswig-Holstein hat 22. Wir zahlen beispielsweise in Schleswig-Holstein die allerhöchsten Strompreise im deutschen Vergleich. Das hängt damit zusammen, dass wir alles auf grüne Energie umgestellt haben. Und jetzt sitzen unsere Bürgerinnen und Bürger auf den Extrapreisen, auf den Extrakosten. Weil wir alles modernisiert haben und umgestellt haben, haben wir gesagt, da muss es einen Ausgleich geben. Das ist das Erste. Das Zweite ist natürlich, als Minderheitenpartei möchten wir die Minderheiten stärken. Wir möchten die Minderheiten im Grundgesetz haben. Wir möchten auch, dass die Zuschüsse selbstverständlich für unsere Kultur und für unsere Bildung konsolidiert werden, also verstetigt werden. Im Augenblick kriegen wir immer so kleine Kleckerbeträge. Das funktioniert nicht. Und zu guter Letzt möchten wir den Blick in den Norden richten, also nach Skandinavien. Dort gibt es viele Lösungen, die hier in Deutschland auch guttun könnten, beispielsweise in der Digitalisierung. Dänemark ist uns dort Lichtjahre voraus und da sagen wir auch: Man muss nicht immer das Rad neu erfinden. Schauen wir uns an, wie man es in Dänemark gemacht hat. Das könnte man hier auch umsetzen.",
+      "zh": "嗯，我们这边可有不少问题。近几年我们切身体会到，德国北部在很多事情上总体上都吃了亏，在柏林干脆被忽视了。这也是我们参选的原因之一。我们固然是少数群体政党，但同时也是地区政党，我们当然希望自己的家乡和地区得到发展。这并不意味着我们要喊“石荷州优先”或“让石荷州再次伟大”，而是我们希望在蛋糕分配中获得更公平的一份。举个基础设施的例子：像巴伐利亚州在联邦交通基础设施规划中有325个项目，而石勒苏益格-荷尔斯泰因州只有22个。再比如，我们在石荷州支付着全德国最高的电价，原因就在于我们全面转向了绿色能源，结果现在却是我们的公民独自承担这些额外价格和额外成本。正因为我们完成了现代化改造和能源转型，所以我们提出，这里必须有相应的补偿机制。这是第一点。第二点当然是，作为少数群体政党，我们希望增强少数群体的地位。我们希望将少数群体写入《基本法》，也希望用于我们文化和教育的补贴能够得到巩固和长期稳定。目前我们拿到的总是些零星的小额拨款，这样行不通。最后一点，我们希望把目光投向北方，也就是斯堪的纳维亚地区。那里有许多方案在德国同样能发挥积极作用，比如在数字化领域。丹麦在这方面领先我们好几个光年，所以我们常说：不必事事重新发明轮子，看看丹麦是怎么做的，完全可以在德国借鉴落实。",
+      "en": "Well, there is quite a lot for us. In recent years we have experienced that the North generally gets the short end of the stick in very many things—that we are simply overlooked in Berlin. And that is also one of the reasons why we ran. We are a minority party, yes, but we are also a regional party. And of course we want our home, our region, to develop. That doesn't mean we're saying 'Schleswig-Holstein first' or 'Make Schleswig-Holstein great again,' but we want a fairer slice of the pie. If we look at our infrastructure, for example, a state like Bavaria has 325 projects in the Federal Transport Infrastructure Plan, whereas Schleswig-Holstein has 22. In Schleswig-Holstein, we also pay the very highest electricity prices in Germany. That's because we converted everything to green energy. And now our citizens are stuck with the extra prices, the extra costs. Because we modernized and converted everything, we said: there has to be compensation for that. That's the first thing. The second thing, of course, as a minority party, is that we want to strengthen minorities. We want minorities enshrined in the Basic Law. We also want the subsidies for our culture and education to be consolidated—made permanent and reliable. At the moment we only ever get tiny dribs and drabs. That doesn't work. And last but not least, we want to direct our gaze northwards, toward Scandinavia. There are many solutions there that could do Germany good as well, for example in digitalization. Denmark is light-years ahead of us there, and we say: you don't always have to reinvent the wheel. Let's look at how Denmark did it—we could implement that here too."
+    },
+    {
+      "type": "vocab",
+      "term": "Ausgleich",
+      "lines": "157–164",
+      "de": "Ein Ausgleich balanciert die Unterschiede zwischen etwas beziehungsweise löst diese auf und soll ein Gleichgewicht herstellen. Hier möchte Stefan Seidler, dass die Strompreise in Schleswig-Holstein gesenkt werden, da dort bereits viel in grünen Strom investiert wurde und es deswegen unfair erscheint, wenn die Bürgerinnen und Bürger für diese Anstrengungen auch noch mehr bezahlen als in anderen Bundesländern.",
+      "zh": "“Ausgleich”（平衡、补偿）指平衡或消除事物之间的差异，以建立一种均衡状态。在这里，斯特凡·塞德勒希望降低石勒苏益格-荷尔斯泰因州的电价，因为当地已经对绿色电力投入巨大，如果当地公民在付出这些努力之后反而还要比其他联邦州支付更高的电费，那就显得有失公平。",
+      "en": "An 'Ausgleich' (compensation / balance) balances out or resolves differences between things and is meant to restore equilibrium. Here, Stefan Seidler wants electricity prices in Schleswig-Holstein to be lowered, because a lot has already been invested in green electricity there, and it therefore seems unfair if citizens have to pay even more for these efforts than people in other federal states."
+    },
+    {
+      "type": "question",
+      "lines": "165–166",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：如何才能推动这些变革落地？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "167",
+      "time": "08:00"
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "168–181",
+      "de": "Wir bauen Brücken. Dafür sind wir in Schleswig-Holstein auch bekannt. Da haben wir in der Regierung gesessen. Also wir bauen auch Brücken über die politischen Gräben hinweg und so muss das geschehen. Als einzelner Abgeordneter habe ich keine Riesenfraktion. Ich muss mich mit anderen Politikern alliieren. Und ich kann Ihnen sagen, ich wurde bislang - und gehe auch davon aus, dass das weiterhin der Fall ist - sehr offen und sehr herzlich im Bundestag angenommen und entgegengenommen. Alle freuen sich, dass wir da sind, und das ist auch aufrichtig. Man sagt immer, Berlin ist ein hartes Pflaster und Ellenbogen …, ich fühle mich, … muss sagen, habe es noch nicht erlebt. Vielleicht bin ich da auch zu naiv, aber ich glaube nicht. Da habe ich eigentlich einen ziemlich guten Riecher für.",
+      "zh": "我们致力于架设桥梁。这也是我们在石勒苏益格-荷尔斯泰因州素来闻名的风格，我们曾在那里参与执政。所以我们同样会跨越政治分歧的鸿沟去架设桥梁，也必须这样做。作为一名孤身一人的议员，我身后没有庞大的党团，我必须与其他政治人物结盟合作。而且我可以告诉您，迄今为止——我也相信今后依然如此——我在联邦议院受到了非常开放、热情的接纳。大家都很高兴我们来到这里，而且这份善意是真诚的。人们总说柏林政坛是个残酷的地方，尔虞我诈、弱肉强食……但我必须说，我目前还没有体会到这一点。也许我有点太天真了，但我觉得并不是——我在这方面的直觉其实相当准。",
+      "en": "We build bridges. That's what we are known for in Schleswig-Holstein too, where we were part of the government. So we also build bridges across political divides, and that's how it has to happen. As a single MP, I don't have a huge parliamentary group. I have to ally myself with other politicians. And I can tell you that so far—and I assume that will continue to be the case—I have been received very openly and warmly in the Bundestag. Everyone is glad that we are here, and that is genuine. People always say Berlin is a tough place with sharp elbows... I have to say I haven't experienced that yet. Maybe I'm too naive, but I don't think so. I actually have a pretty good instinct for that."
+    },
+    {
+      "type": "question",
+      "lines": "182",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：推动这一变革的最大障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "183–196",
+      "de": "Als ich mich über Sie informiert habe und vorgeschlagen habe, dass wir dieses Interview durchführen, wollte ich herkommen, weil Sie eben gesagt haben: Ich möchte fraktionslos bleiben im Bundestag. Deswegen habe ich mir gedacht, vielleicht ist das auch die Antwort auf die dritte Frage: Was ist das größte Hindernis bei diesen Veränderungen - ist das Ihre Fraktionslosigkeit?",
+      "zh": "在我了解您的背景并提议进行这次专访时，我之所以很想来采访您，正是因为您曾说过：“我希望在联邦议院保持无党团身份。”所以我就在想，这或许也正是第三个问题的答案：推动这些变革的最大障碍，是不是就是您的无党团身份？",
+      "en": "When I read up on you and suggested that we do this interview, I wanted to come here precisely because you had said: 'I want to remain non-attached in the Bundestag.' So I thought to myself, maybe that's also the answer to the third question: what is the biggest obstacle to these changes—is it your non-attached status?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "197–220",
+      "de": "Ja, das behindert natürlich in einigen Punkten. Also einige Rechte, die andere Abgeordnete haben, habe ich nicht. Beispielsweise das Recht, Anträge zu stellen. Aber gerade deshalb alliier ich mich ja wiederum mit anderen Abgeordneten. Da bin ich mir jetzt auch nicht zu fein, für meine Ideen weiterzugeben, wenn ich sehe, dass die letztendlich dann auch durchgeboxt werden. Und gestern beispielsweise saß ich in einer kleinen Runde mit anderen Politikern im Bundestag, die sich auch für Minderheiten starkmachen möchten. Und wir haben vereinbart, dass wir natürlich zusammenarbeiten und uns gegenseitig helfen. Ich mit meinen Infos und meinem Know-how und die mit den Möglichkeiten, die sie nun mal als Abgeordnete haben. Aber ich sag auch mal so, das Unabhängigsein im Bundestag ist auch kein Hindernis, es ist auch ein Vorteil. Ich kann mich zu allen Themen, die auf der Tagesordnung sind, zu Wort melden, das können andere Abgeordnete nicht, die müssen …, die dürfen nur zu den Themen sprechen, die sie in der Fraktion zugeteilt bekommen haben, und wenn der Fraktionsvorsitzende sagt: Ist nicht, soll jemand anderes machen, dann ist das nun mal so, und ich kann mich generell auch zu all den Themen melden, zu denen ich gerne sprechen möchte. Ich habe keinen Fraktionszwang, keine Fraktionsdisziplin und keine Zentrale hier in Berlin, die mir sagt, was ich sagen darf und wie ich [es] sagen soll.",
+      "zh": "是的，这在某些方面确实会带来掣肘。比如其他议员享有的某些权利我并没有，例如提交议案的权利。但也正因为如此，我才会转而与其他议员结盟合作。只要看到我的想法最终能够获得推动通过，我绝不会端着架子不肯把好点子分享给别人。比如昨天，我就和联邦议院里几位同样希望为少数群体发声的政治人物开了个小会，大家约定要通力合作、互相支持——我贡献我的信息和专业经验，他们则贡献他们作为党团议员所拥有的渠道与权限。不过换个角度说，在联邦议院保持独立也并非全是障碍，它同样是一种优势。我可以就议程上的任何议题申请发言，而其他议员做不到——他们只能就党团分配给自己的议题发言，要是党团主席说“不行，换别人上”，那也就只能作罢；而我原则上可以就任何我想谈的话题发言。我没有任何党团强制、没有党团纪律，柏林这儿也没有什么总部对我指手画脚，规定我能说什么、该怎么说。",
+      "en": "Yes, of course that hinders me in some respects. I don't have certain rights that other MPs have—for example, the right to table motions. But that is precisely why I ally myself with other MPs. I'm not too proud to pass my ideas on if I see that they ultimately get pushed through. Yesterday, for example, I sat in a small group with other politicians in the Bundestag who also want to champion minorities. And we agreed that we will of course work together and help each other: me with my information and know-how, and them with the possibilities they have as MPs in a parliamentary group. But let me also put it this way: being independent in the Bundestag is not just an obstacle, it's also an advantage. I can request to speak on any topic on the agenda—other MPs can't do that; they are only allowed to speak on the topics assigned to them by their parliamentary group, and if the group chair says 'no, someone else should do it,' then that's just how it is. I, on the other hand, can generally sign up to speak on any topic I want. I have no party whip, no group discipline, and no headquarters here in Berlin telling me what I'm allowed to say and how I should say it."
+    },
+    {
+      "type": "timestamp",
+      "lines": "221",
+      "time": "10:11"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "222–224",
+      "de": "Wir haben jetzt vier Jahre vor uns … oder beziehungsweise Sie vielmehr, sich dann doch noch mal einer Fraktion anzuschließen. Sie bleiben da hart?",
+      "zh": "我们面前还有四年任期……或者更准确地说是您还有四年时间，期间依然有可能加入某个党团。您会在这个立场上坚持到底吗？",
+      "en": "We now have four years ahead of us—or rather, you do—during which you could still join a parliamentary group. Are you staying firm on that?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "225–238",
+      "de": "Also ich schulde meinen Wählerinnen und Wählern und unseren Wählerinnen und Wählern, dass wir unabhängig bleiben. Das haben wir von Anfang an gesagt. Ich möchte hier auf den Tisch hauen, wenn ich sehe, dass Minderheitenrechte zu kurz kommen und dass unser Norden zu kurz kommt. Aber natürlich sehe ich auch, dass man in einer Fraktion einen Informationsvorteil hat, den ich so nicht habe. Im Augenblick bin ich da im guten Austausch. Sollte sich das in irgendeiner Form ändern, dann müssen wir uns da noch mal drüber Gedanken machen. Aber im Augenblick sehe ich da keinen Bedarf.",
+      "zh": "保持独立是我对我和我们政党选民的承诺，这一点我们从一开始就明确表态了。当我看到少数群体权利受损、看到我们德国北部受到冷落时，我希望能够在这里拍案而起、大声疾呼。当然，我也清楚加入党团能获得信息优势，这是我目前所没有的。现阶段我和各方沟通顺畅；如果未来情况以某种方式发生变化，那我们届时再重新考量。但目前我看不到这个必要。",
+      "en": "Well, I owe it to my voters and our voters that we remain independent. We said that from the very beginning. I want to bang my fist on the table here when I see that minority rights are getting short shrift and that our North is being neglected. Of course, I also see that being in a parliamentary group gives you an information advantage that I don't have right now. At the moment, I am in good communication with others. Should that change in any way, we would have to rethink it. But right now I see no need for that."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "239–240",
+      "de": "Stefan Seidler hat jetzt vier Jahre vor sich, in denen er die Rechte von Minderheiten im Bundestag vertritt, und das hat sich rumgesprochen.",
+      "zh": "斯特凡·塞德勒现在还有四年的时间在联邦议院捍卫少数群体的权利，而这一消息也早已传开。",
+      "en": "Stefan Seidler now has four years ahead of him in which to represent the rights of minorities in the Bundestag, and word of that has gotten around."
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "241–252",
+      "de": "Gestern beispielsweise hatte ich den Vertreter, den Vorsitzenden der deutschen Minderheit in Polen hier zu Besuch und der hat mir auch über deren Arbeit berichtet. Und es ist auch interessant zu hören, wie viele ähnliche Punkte, gleiche Probleme, Herausforderungen es dort gibt, aber auch wie sie unterschiedlich behandelt werden und natürlich sehen die mich jetzt auch als Vertreter [von] deren Belangen und deren Interessen im Bundestag. Und das habe ich auch von Anfang an gesagt, das möchte ich gerne wahrnehmen. Solange es immer auf Grundlage eines offenen, liberalen und demokratischen Grundverständnisses ist, mache ich mich gerne auch für andere nationale Minderheiten stark.",
+      "zh": "比如昨天，波兰德意志少数群体的代表——他们的主席——来这里拜访了我，并向我介绍了他们的工作。听他讲述那边有多少相似的议题、相同的问题与挑战，以及他们所受到的不同待遇，非常有意思。他们现在自然也把我视作自己在联邦议院里的利益代言人。这一点我从一开始就表过态，我非常乐意承担这份职责。只要始终建立在开放、自由和民主的基本共识之上，我很愿意也为其他民族少数群体挺身而出。",
+      "en": "Yesterday, for example, I had a visit here from the representative—the chairman—of the German minority in Poland, and he also told me about their work. It's interesting to hear how many similar points, identical problems, and challenges exist there, as well as how differently they are treated, and of course they now also see me as a representative of their concerns and interests in the Bundestag. And I said from the very beginning that I gladly want to take on that role. As long as it is always based on an open, liberal, and democratic foundation, I am happy to stand up for other national minorities as well."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "253–257",
+      "de": "Wir haben jetzt nur noch einen allerletzten Punkt und zwar frage ich all unsere Interviewpartner*innen auch nach einem Lieblingssprichwort, einer Lieblingsredewendung, die für Sie besonders bedeutsam ist und die Sie unseren Deutschlernenden mit auf den Weg geben wollen. Haben Sie da vielleicht direkt eine parat?",
+      "zh": "我们现在只剩下最后一个环节了：我都会询问每一位受访嘉宾一句对他们而言意义非凡、且想送给我们德语学习者的最喜爱的谚语或习语。您手头刚好有一句吗？",
+      "en": "We now have just one very last point: I ask all of our interview guests for a favorite proverb or idiom that is particularly meaningful to them and that they would like to share with our German learners. Do you happen to have one ready right away?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Stefan Seidler",
+      "lines": "258–265",
+      "de": "Ja, also normalerweise habe ich immer dänische Zitate, aber bei mir zu Hause wurde auch Plattdeutsch gesprochen - also der Dialekt - und mein Vater sagte immer: Geiht nich, gifft nich. Also das heißt: Geht nicht, das gibt's nicht. Also alles ist möglich. Und ich denke, gerade als Minderheitenpartei und als kleiner Einzelkämpfer ist es wichtig, immer dieses Sprichwort noch mal im Hinterkopf zu haben. Alles ist möglich.",
+      "zh": "有的！平时我一般总引用丹麦谚语，不过我家里也说低地德语（Plattdeutsch）——也就是北德方言——我父亲常说：“Geiht nich, gifft nich.”意思就是：“没有‘行不通’这回事。”也就是说，一切皆有可能。我认为，尤其是作为一个少数群体政党和孤军奋战的小小独行侠，时刻在心底牢记这句谚语非常重要：一切皆有可能。",
+      "en": "Yes—normally I always have Danish quotes, but at home we also spoke Low German (Plattdeutsch)—the dialect—and my father always said: 'Geiht nich, gifft nich.' That means: 'Can't be done doesn't exist.' In other words, anything is possible. And I think, especially as a minority party and a lone fighter, it's important to always keep this proverb in the back of your mind. Anything is possible."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "266–277",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig. Ich hoffe, dass Ihnen unser Format gefällt und dass Sie Lust haben, auch in den anderen Folgen eine spannende Person kennenzulernen. Tschüss!",
+      "zh": "我是琳达·阿赫特曼，现在轮到您参与了。欢迎浏览歌德学院和欧洲德语网络（Europanetzwerk Deutsch）的网站。本期节目的文字稿、词汇表以及练习与答案纸一如既往可在 www.goethe.de/kurzundbuendig 下载。希望您喜欢我们的节目形式，也有兴趣在其他各期中认识更多精彩的人物。再见！",
+      "en": "I'm Linda Achtermann and now it's your turn. Take a look at the website of the Goethe-Institut and Europanetzwerk Deutsch. As always, the script, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig. I hope you enjoy our format and feel like getting to know another exciting person in the other episodes. Bye!"
+    },
+    {
+      "type": "footnote",
+      "lines": "278–279",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文稿基于口语录音整理，因此可能包含口语化的语言瑕疵。",
+      "en": "* The script is based on spoken language and may therefore contain linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Exkurs",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, -e",
+      "meaning_de": "eine kurze Abschweifung oder ergänzende Erläuterung zu einem bestimmten Thema",
+      "meaning_zh": "附论；插叙；简短的专题回顾",
+      "meaning_en": "excursus, brief digression or background overview",
+      "quote_de": "[Z. 7] Doch bevor wir zu unserem heutigen Gast, Stefan Seidler kommen, machen wir einen kleinen geschichtlichen Exkurs."
+    },
+    {
+      "word": "Fünf-Prozent-Hürde",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "Wahlrechtsklausel in Deutschland, nach der eine Partei mindestens fünf Prozent der Zweitstimmen benötigt, um ins Parlament einzuziehen",
+      "meaning_zh": "5%得票率门槛（德国选举法规定政党进入议会的最低得票比例）",
+      "meaning_en": "five-percent electoral threshold",
+      "quote_de": "[Z. 34] Wir haben ja in Deutschland die Fünf-Prozent-Hürde und dort hat man 1955 zwischen Dänemark und Deutschland ein Abkommen geschlossen, in dem die Partei der dänischen Minderheit von dieser Fünf-Prozent-Hürde befreit ist."
+    },
+    {
+      "word": "zweigleisig fahren",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "zwei Strategien, Ziele oder Wege gleichzeitig verfolgen",
+      "meaning_zh": "双轨并行；同时采取两种策略或兼顾两个方向",
+      "meaning_en": "to pursue a two-track strategy, to operate on two tracks",
+      "quote_de": "[Z. 45] Politisch fährt der SSW als Minderheiten- und Regionalpartei zweigleisig.",
+      "example_de": "Das Unternehmen fährt zweigleisig und investiert sowohl in den Onlinehandel als auch in klassische Filialen.",
+      "example_zh": "这家企业采取双轨并行策略，同时投资线上电商和传统实体门店。",
+      "example_en": "The company is pursuing a two-track strategy, investing in both online retail and traditional brick-and-mortar stores."
+    },
+    {
+      "word": "sich uneins sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "unterschiedlicher Meinung sein; sich nicht einig sein",
+      "meaning_zh": "意见不一；存在分歧",
+      "meaning_en": "to be divided, to disagree",
+      "quote_de": "[Z. 56] Im SSW war man sich uneins, ob man eine Aufstellung für den Bundestag wagen sollte.",
+      "example_de": "Die Koalitionspartner waren sich lange uneins über die Finanzierung der Reform.",
+      "example_zh": "执政联盟各伙伴在改革的资金来源问题上长期存在分歧。",
+      "example_en": "The coalition partners were divided for a long time over how to finance the reform."
+    },
+    {
+      "word": "zäh",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: langwierig, mühsam, nur schwer vorankommend",
+      "meaning_zh": "艰难漫长的；进展缓慢的；顽强的",
+      "meaning_en": "tough, protracted, arduous",
+      "quote_de": "[Z. 59] Ja, das stimmt, das war ein zäher Prozess bei uns in der Partei."
+    },
+    {
+      "word": "verlocken",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "auf jemanden so anziehend wirken, dass er kaum widerstehen kann",
+      "meaning_zh": "吸引；诱惑；促使人动心",
+      "meaning_en": "to tempt, to entice",
+      "quote_de": "[Z. 64] Das hat uns natürlich auch verlockt, aber ausschlaggebend war letztendlich, dass wir in den letzten Jahren gesehen haben, dass die Minderheiten (…) in Berlin des Öfteren vergessen wurde.",
+      "example_de": "Das sonnige Frühlingswetter verlockte viele Menschen zu einem spontanen Ausflug ans Meer.",
+      "example_zh": "阳光明媚的春日天气吸引着许多人临时起意去海边郊游。",
+      "example_en": "The sunny spring weather tempted many people into taking a spontaneous trip to the sea."
+    },
+    {
+      "word": "ausschlaggebend",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "für eine Entscheidung oder ein Ergebnis entscheidend, maßgeblich",
+      "meaning_zh": "起决定性作用的；关键的",
+      "meaning_en": "decisive, crucial",
+      "quote_de": "[Z. 64] Das hat uns natürlich auch verlockt, aber ausschlaggebend war letztendlich, dass wir in den letzten Jahren gesehen haben, dass die Minderheiten (…) in Berlin des Öfteren vergessen wurde."
+    },
+    {
+      "word": "Hochrechnung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "statistische Berechnung des voraussichtlichen Gesamtergebnisses einer Wahl anhand erster ausgezählter Stimmbezirke",
+      "meaning_zh": "（选举）初步统计推算；实时票数预测",
+      "meaning_en": "election projection, extrapolation",
+      "quote_de": "[Z. 87] Ich kann mich erinnern, am Wahlabend da saßen wir und haben die Hochrechnungen im Fernsehen gesehen."
+    },
+    {
+      "word": "sich für jdn./etw. starkmachen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich mit Nachdruck für jemanden oder etwas einsetzen",
+      "meaning_zh": "大力支持、力挺某人/某事；积极为……奔走发声",
+      "meaning_en": "to champion, to advocate strongly for sb./sth.",
+      "quote_de": "[Z. 116] Stefan Seidler will sich im Bundestag für Minderheiten starkmachen.",
+      "example_de": "Die Gewerkschaft macht sich seit Jahren für kürzere Arbeitszeiten stark.",
+      "example_zh": "工会多年来一直大力呼吁缩短工作时间。",
+      "example_en": "The union has been advocating strongly for shorter working hours for years."
+    },
+    {
+      "word": "zu kurz kommen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "benachteiligt werden; nicht die angemessene Beachtung oder den gerechten Anteil erhalten",
+      "meaning_zh": "吃亏；受到忽视；未得到应有的关注或份额",
+      "meaning_en": "to get the short end of the stick, to be neglected",
+      "quote_de": "[Z. 122] Also wir haben in den letzten Jahren ja erlebt, dass der Norden generell zu kurz kommt in ganz vielen Dingen.",
+      "example_de": "Bei der engen Zeitplanung kam die Diskussion am Ende leider etwas zu kurz.",
+      "example_zh": "由于时间安排紧凑，最后的讨论环节遗憾地有些仓促不足。",
+      "example_en": "Due to the tight schedule, the discussion at the end unfortunately got cut a bit short."
+    },
+    {
+      "word": "ein Stück vom Kuchen abhaben wollen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "einen Anteil an einem Gewinn, an Ressourcen oder Fördermitteln beanspruchen",
+      "meaning_zh": "想分一杯羹；希望在资源或利益分配中占有一席之地",
+      "meaning_en": "to want a slice of the pie",
+      "quote_de": "[Z. 128] Aber wir wollen ein gerechteres Stück vom Kuchen abhaben.",
+      "example_de": "Alle Bundesländer wollen bei der Verteilung der Fördergelder ein möglichst großes Stück vom Kuchen abhaben.",
+      "example_zh": "在分配补贴资金时，所有联邦州都想分得尽可能大的一块蛋糕。",
+      "example_en": "All federal states want as large a slice of the pie as possible when funding is distributed."
+    },
+    {
+      "word": "Ausgleich",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -e",
+      "meaning_de": "Maßnahme, die Unterschiede ausbalanciert oder eine Benachteiligung kompensiert",
+      "meaning_zh": "补偿；平衡；调剂",
+      "meaning_en": "compensation, balance, equalization",
+      "quote_de": "[Z. 137] Weil wir alles modernisiert haben und umgestellt haben, haben wir gesagt, da muss es einen Ausgleich geben."
+    },
+    {
+      "word": "verstetigen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "dauerhaft, regelmäßig und verlässlich machen",
+      "meaning_zh": "使长期化、常规化、持续稳定",
+      "meaning_en": "to make permanent, to stabilize continuously",
+      "quote_de": "[Z. 142] Wir möchten auch, dass die Zuschüsse selbstverständlich für unsere Kultur und für unsere Bildung konsolidiert werden, also verstetigt werden.",
+      "example_de": "Die Stadt möchte die erfolgreiche Projektförderung für Jugendzentren dauerhaft verstetigen.",
+      "example_zh": "市政府希望将针对青少年中心的成功项目资助常规化、长期化。",
+      "example_en": "The city wants to make the successful project funding for youth centers permanent."
+    },
+    {
+      "word": "das Rad neu erfinden",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas bereits Bestehendes und Bewährtes unnötigerweise noch einmal ganz neu entwickeln",
+      "meaning_zh": "重新发明轮子（多用于否定，指不必重复已有的成熟做法）",
+      "meaning_en": "to reinvent the wheel",
+      "quote_de": "[Z. 154] Man muss nicht immer das Rad neu erfinden. Schauen wir uns an, wie man es in Dänemark gemacht hat.",
+      "example_de": "Für die neue App müssen wir nicht das Rad neu erfinden, sondern können bewährte Module nutzen.",
+      "example_zh": "开发这款新应用时，我们不必重新发明轮子，可以直接采用经过验证的成熟模块。",
+      "example_en": "For the new app, we don't need to reinvent the wheel; we can use proven modules."
+    },
+    {
+      "word": "Brücken bauen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "zwischen unterschiedlichen Gruppen oder gegensätzlichen Positionen vermitteln und Verständigung schaffen",
+      "meaning_zh": "架设桥梁；弥合分歧、促进沟通与合作",
+      "meaning_en": "to build bridges",
+      "quote_de": "[Z. 169] Also wir bauen auch Brücken über die politischen Gräben hinweg und so muss das geschehen.",
+      "example_de": "Kulturprojekte können zwischen verschiedenen Generationen wichtige Brücken bauen.",
+      "example_zh": "文化项目能够在不同代际之间架起重要的沟通桥梁。",
+      "example_en": "Cultural projects can build important bridges between different generations."
+    },
+    {
+      "word": "ein hartes Pflaster sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein schwieriges, raues oder stark von Konkurrenz geprägtes Umfeld sein",
+      "meaning_zh": "是个残酷/竞争激烈/不好混的地方",
+      "meaning_en": "to be a tough place / rough environment",
+      "quote_de": "[Z. 177] Man sagt immer, Berlin ist ein hartes Pflaster und Ellenbogen …, ich muss sagen, habe es noch nicht erlebt.",
+      "example_de": "Die internationale Modebranche gilt für junge Designer als besonders hartes Pflaster.",
+      "example_zh": "国际时尚界对年轻设计师来说向来是个竞争极其残酷的领域。",
+      "example_en": "The international fashion industry is considered a particularly tough place for young designers."
+    },
+    {
+      "word": "einen guten Riecher für etw. haben",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein gutes Gespür oder eine zuverlässige Intuition für etwas besitzen",
+      "meaning_zh": "对某事有敏锐的直觉/嗅觉",
+      "meaning_en": "to have a good nose / instinct for sth.",
+      "quote_de": "[Z. 180] Da habe ich eigentlich einen ziemlich guten Riecher für.",
+      "example_de": "Unsere Redakteurin hat immer einen guten Riecher für gesellschaftliche Trends.",
+      "example_zh": "我们的女编辑对社会趋势总有着敏锐的嗅觉。",
+      "example_en": "Our editor always has a good nose for social trends."
+    },
+    {
+      "word": "etw. durchboxen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich) etwas gegen Widerstände energisch durchsetzen",
+      "meaning_zh": "（口语）力排众议强行推动通过；硬推成功",
+      "meaning_en": "to push sth. through against resistance",
+      "quote_de": "[Z. 201] Da bin ich mir jetzt auch nicht zu fein, für meine Ideen weiterzugeben, wenn ich sehe, dass die letztendlich dann auch durchgeboxt werden.",
+      "example_de": "Nach monatelangen Verhandlungen konnte die Ministerin den Gesetzentwurf schließlich durchboxen.",
+      "example_zh": "经过数月的谈判，这位女部长最终成功推动该法案获得通过。",
+      "example_en": "After months of negotiations, the minister was finally able to push the bill through."
+    },
+    {
+      "word": "Fraktionszwang",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-(e)s, ohne Plural",
+      "meaning_de": "Druck innerhalb einer Parlamentsfraktion, bei Abstimmungen einheitlich nach der Fraktionslinie zu stimmen",
+      "meaning_zh": "党团强制；党团投票纪律约束",
+      "meaning_en": "party whip, parliamentary group discipline",
+      "quote_de": "[Z. 217] Ich habe keinen Fraktionszwang, keine Fraktionsdisziplin und keine Zentrale hier in Berlin, die mir sagt, was ich sagen darf und wie ich [es] sagen soll."
+    },
+    {
+      "word": "auf den Tisch hauen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich) energisch und deutlich seine Meinung äußern oder Protest einlegen",
+      "meaning_zh": "拍桌子；拍案而起、强硬发声抗议",
+      "meaning_en": "to bang one's fist on the table, to speak out forcefully",
+      "quote_de": "[Z. 228] Ich möchte hier auf den Tisch hauen, wenn ich sehe, dass Minderheitenrechte zu kurz kommen und dass unser Norden zu kurz kommt.",
+      "example_de": "Wenn berechtigte Beschwerden ignoriert werden, muss man manchmal einfach auf den Tisch hauen.",
+      "example_zh": "当正当的投诉遭到无视时，有时就必须强硬发声、拍案而起。",
+      "example_en": "When legitimate complaints are ignored, sometimes you simply have to bang your fist on the table."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "I. Hör- und Leseverstehen: Wählen Sie die jeweils richtige Antwort (a, b oder c).",
+        "title_zh": "一、听读理解选择题：请根据本期内容选出唯一正确答案（a、b 或 c）。",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum konnte der SSW mit 55.000 Stimmen in den Bundestag einziehen, obwohl er nur in Schleswig-Holstein wählbar ist?",
+            "prompt_zh": "为什么 SSW 只能在石勒苏益格-荷尔斯泰因州参选，却能凭借 5.5 万张选票进入联邦议院？",
+            "options": [
+              "a) Weil der SSW ein Direktmandat im Wahlkreis Flensburg-Schleswig gewonnen hat.",
+              "b) Weil die Partei der dänischen Minderheit aufgrund eines deutsch-dänischen Abkommens von 1955 von der Fünf-Prozent-Hürde befreit ist.",
+              "c) Weil der SSW eine Wahlkoalition mit der SPD und den Grünen gebildet hat."
+            ],
+            "answer": "b",
+            "explanation_zh": "根据1955年德丹两国达成的协议，代表丹麦少数群体的政党免受5%门槛限制，只需获得相当于联邦议院最后一个席位所需的票数（约5.5万票）即可通过第二选票当选。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Was war für den SSW letztendlich ausschlaggebend, nach 60 Jahren wieder für den Bundestag zu kandidieren?",
+            "prompt_zh": "促使 SSW 时隔60年再次竞选联邦议院议席的最终决定性因素是什么？",
+            "options": [
+              "a) Dass Minderheiten und die Region Schleswig-Holstein in Berlin häufig vergessen wurden.",
+              "b) Dass die Partei unbedingt Teil der neuen Bundesregierung werden wollte.",
+              "c) Dass der SSW im Kieler Landtag alle Sitze verloren hatte."
+            ],
+            "answer": "a",
+            "explanation_zh": "塞德勒提到，良好的地方和州选举成绩固然很有吸引力，但最终起决定性作用的是，他们发现少数群体和石荷州地区在柏林屡屡被忽视。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Warum fordert Stefan Seidler beim Thema Strompreise einen „Ausgleich“ für Schleswig-Holstein?",
+            "prompt_zh": "为什么斯特凡·塞德勒在电价问题上要求给石勒苏益格-荷尔斯泰因州提供“补偿”？",
+            "options": [
+              "a) Weil Schleswig-Holstein bisher kaum in erneuerbare Energien investiert hat.",
+              "b) Weil das Bundesland den Strom teuer aus Dänemark importieren muss.",
+              "c) Weil Schleswig-Holstein stark auf grüne Energie umgestellt hat, die Bürgerinnen und Bürger aber trotzdem die höchsten Strompreise Deutschlands zahlen."
+            ],
+            "answer": "c",
+            "explanation_zh": "石荷州完成了现代化改造并全面转向绿色能源，但当地公民却为此承担了全德国最高的电价和额外成本，因此塞德勒认为应当给予公平补偿。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Welchen Vorteil sieht Stefan Seidler in seiner Fraktionslosigkeit im Bundestag?",
+            "prompt_zh": "斯特凡·塞德勒认为自己在联邦议院保持无党团身份有什么优势？",
+            "options": [
+              "a) Er darf allein und ohne Unterstützung anderer Abgeordneter Gesetzesanträge stellen.",
+              "b) Er unterliegt keinem Fraktionszwang und kann sich zu allen Themen auf der Tagesordnung zu Wort melden.",
+              "c) Er erhält einen größeren Informationsvorsprung als Abgeordnete großer Fraktionen."
+            ],
+            "answer": "b",
+            "explanation_zh": "无党团身份虽然让他无法独自提交议案、也缺乏大党团的信息优势，但好处是没有党团强制与纪律束缚，可以就议程上的任何议题申请发言。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Was bedeutet das plattdeutsche Lieblingssprichwort von Stefan Seidlers Vater „Geiht nich, gifft nich“?",
+            "prompt_zh": "斯特凡·塞德勒父亲常说的低地德语谚语“Geiht nich, gifft nich”是什么意思？",
+            "options": [
+              "a) Wer einmal lügt, dem glaubt man nicht.",
+              "b) Man sollte keine unnötigen Risiken eingehen.",
+              "c) Geht nicht, das gibt's nicht – alles ist möglich."
+            ],
+            "answer": "c",
+            "explanation_zh": "低地德语“Geiht nich, gifft nich”对应的标准德语是“Geht nicht, das gibt's nicht”，意为“没有办不成的事，一切皆有可能”。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Wortschatz im Kontext (Lückentext): Ergänzen Sie die passenden Wörter oder Wendungen in der richtigen grammatischen Form.",
+        "title_zh": "二、语境词汇填空（Lückentext）：请从词库中选出恰当词语并按正确语法形式填空。",
+        "type": "cloze",
+        "word_bank": [
+          "ausschlaggebend",
+          "Ausgleich",
+          "durchboxen",
+          "Fraktionszwang",
+          "verstetigen",
+          "zweigleisig"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Als Minderheiten- und Regionalpartei fährt der SSW politisch _______, um sowohl Minderheiten als auch Schleswig-Holstein zu vertreten.",
+            "answer": "zweigleisig",
+            "explanation_zh": "固定搭配 zweigleisig fahren，意为“双轨并行”。"
+          },
+          {
+            "number": 2,
+            "text_de": "Für die Entscheidung zur Kandidatur war _______, dass die Anliegen des Nordens in Berlin oft übersehen wurden.",
+            "answer": "ausschlaggebend",
+            "explanation_zh": "ausschlaggebend（起决定性作用的），此处作表语不变格。"
+          },
+          {
+            "number": 3,
+            "text_de": "Da die Bürgerinnen und Bürger in Schleswig-Holstein hohe Kosten für die Energiewende tragen, fordert Seidler einen gerechten _______.",
+            "answer": "Ausgleich",
+            "explanation_zh": "einen gerechten Ausgleich fordern（要求获得公平补偿），阳性第四格。"
+          },
+          {
+            "number": 4,
+            "text_de": "Statt einmaliger Kleckerbeträge möchte der SSW die Zuschüsse für Kultur und Bildung dauerhaft _______.",
+            "answer": "verstetigen",
+            "explanation_zh": "情态动词 möchte 后接动词原形 verstetigen（使持续稳定、长期化）。"
+          },
+          {
+            "number": 5,
+            "text_de": "Um seine Ideen im Parlament trotz fehlender eigener Fraktion _______ zu können, sucht Seidler Bündnisse mit anderen Abgeordneten.",
+            "answer": "durchboxen",
+            "explanation_zh": "Ideen durchboxen（推动想法通过），与 können 搭配用原形。"
+          },
+          {
+            "number": 6,
+            "text_de": "Als unabhängiger Abgeordneter unterliegt Stefan Seidler keinem _______ und kann frei entscheiden, zu welchen Themen er spricht.",
+            "answer": "Fraktionszwang",
+            "explanation_zh": "unterliegen + Dativ，keinem Fraktionszwang unterliegen（不受党团强制约束）。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Redewendungen zuordnen: Verbinden Sie jede Wendung aus der Folge mit ihrer passenden Bedeutung.",
+        "title_zh": "三、习语与释义配对：请将本期节目中的德语习语与对应的德语/中文释义匹配。",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "zu kurz kommen",
+            "match": "benachteiligt werden; nicht genug Aufmerksamkeit oder Ressourcen erhalten",
+            "meaning_zh": "吃亏；受到忽视",
+            "answer": "zu kurz kommen -> benachteiligt werden; nicht genug Aufmerksamkeit oder Ressourcen erhalten",
+            "explanation_zh": "der Norden kommt zu kurz 表示“北部地区受到冷落/吃了亏”。"
+          },
+          {
+            "number": 2,
+            "term": "Brücken bauen",
+            "match": "Verständigung schaffen und politische Gräben überwinden",
+            "meaning_zh": "架设桥梁；弥合分歧",
+            "answer": "Brücken bauen -> Verständigung schaffen und politische Gräben überwinden",
+            "explanation_zh": "Brücken über politische Gräben hinweg bauen 表示跨越政治鸿沟促成合作。"
+          },
+          {
+            "number": 3,
+            "term": "das Rad neu erfinden",
+            "match": "etwas bereits Bewährtes unnötigerweise ganz neu entwickeln",
+            "meaning_zh": "重新发明轮子",
+            "answer": "das Rad neu erfinden -> etwas bereits Bewährtes unnötigerweise ganz neu entwickeln",
+            "explanation_zh": "多用于否定句：Man muss nicht immer das Rad neu erfinden（不必事事重头摸索，可借鉴丹麦的数字化经验）。"
+          },
+          {
+            "number": 4,
+            "term": "auf den Tisch hauen",
+            "match": "energisch protestieren und deutlich seine Meinung sagen",
+            "meaning_zh": "拍案而起；强硬发声",
+            "answer": "auf den Tisch hauen -> energisch protestieren und deutlich seine Meinung sagen",
+            "explanation_zh": "在联邦议院为少数群体和北部利益大声疾呼。"
+          },
+          {
+            "number": 5,
+            "term": "einen guten Riecher für etwas haben",
+            "match": "eine zuverlässige Intuition oder ein feines Gespür für etwas besitzen",
+            "meaning_zh": "对某事有敏锐的直觉/嗅觉",
+            "answer": "einen guten Riecher für etwas haben -> eine zuverlässige Intuition oder ein feines Gespür für etwas besitzen",
+            "explanation_zh": "塞德勒表示自己很能分辨同僚的善意是否真诚。"
+          }
+        ]
+      }
+    ]
+  }
+}

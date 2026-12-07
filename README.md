@@ -1,0 +1,58 @@
+# kurz & bündig — 歌德学院德语播客中德英三语精读库
+
+本项目持续维护歌德学院（Goethe-Institut）**Europanetzwerk Deutsch** 旗下德语播客 **《kurz & bündig》**（第二季《Sie verändern Deutschland》，B2/C1 级别）的完整学习资料，输出为单一可离线打开的交互式 HTML 阅读器。
+
+## 核心特性
+
+- **🎧 顶部吸顶音频播放器 + 时间戳跳转**：每期均内置官方 MP3 音频播放器（支持 `0.75x / 0.9x / 1.0x / 1.25x` 倍速、±10 秒快进/退、MP3 直链），点击正文 `[Zeit: xx:xx] ▶` 可直接跳转至对应音频位置。
+- **📄 中 / 德 / 英三语逐段对照**：完整保留全部 15 期逐字稿、主持/嘉宾标签、核心问题（FRAGE 1–3）、词汇讲解卡片（Worterklärung）与行号，支持三栏并排 / 逐段堆叠、任意开关语言栏自测、全文关键词搜索、深浅色模式。
+- **🎯 选中德语自动高亮与定位译文**：点击或划选任意德语原文，自动高亮对应中/英译文、自动滚动对齐并弹出右下角译文浮窗。
+- **📖 每期核心词汇表**：名词均标注词性（`der / die / das`）及复数，重要动词与固定搭配均附带 **德 / 中 / 英三语例句** 和播客原句。
+- **✏️ 配套练习与参考答案**：包含听力理解选择、词汇完形填空、术语配对，支持一键显示/隐藏参考答案与中文解析。
+
+## 快速开始（任意新设备零成本接入）
+
+```bash
+git clone git@github.com:LexwithGod/goethe-podcast.git
+cd goethe-podcast
+open index.html   # macOS（Windows 用 start index.html，Linux 用 xdg-open index.html）
+```
+
+## 目录结构
+
+```text
+goethe-podcast/
+├── index.html          # 自动生成的独立三语精读 HTML（直接用浏览器打开即可）
+├── build.py            # 零依赖构建脚本：合并 data/ep_*.json -> episodes.json & index.html
+├── episodes.json       # 合并后的全剧集数据（同时作为更新监控基线）
+├── rss_meta.json       # 官方播客 RSS 元数据快照（含音频 MP3 直链与时长）
+├── data/
+│   ├── ep_01.json      # 第 1 期结构化数据（逐字稿 + 词汇 + 练习）
+│   └── ...ep_15.json   # 第 15 期结构化数据
+├── pdfs/               # 官方德语逐字稿 PDF 归档（Folge 1–15）
+├── vocab_pdfs/         # 官方第二季 Vokabelliste PDF 归档
+├── work_pdfs/          # 官方 Arbeits- und Lösungsblatt PDF 归档
+├── AGENTS.md           # AI 代理跨设备零成本接管规范（工作流、偏好、Git 同步规则）
+├── CONTEXT.md          # 项目完整上下文、数据结构契约与自动化监控配置
+└── README.md
+```
+
+## 日常更新与跨设备同步
+
+每次有新剧集更新或修改页面功能时：
+
+```bash
+git pull --rebase origin main
+# 1. 新增 data/ep_XX.json（或修改 build.py / CONTEXT.md）
+# 2. 重新构建
+python3 build.py
+# 3. 提交并推送，确保所有设备同步
+git add -A
+git commit -m "feat: add Episode XX (<Title>)"
+git push origin main
+```
+
+## 官方数据源
+
+- 歌德学院播客官网：<https://www.goethe.de/en/spr/sbp/eur/pod.html>
+- 官方播客 RSS 源：<https://goethe-institut.stationista.com/feeds/kurz-buendig>

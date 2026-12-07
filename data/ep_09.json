@@ -1,0 +1,763 @@
+{
+  "id": "folge-9",
+  "number": 9,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 9: Nachhaltigere Kantinen",
+  "title_zh": "第 9 期：更可持续的食堂",
+  "title_en": "Episode 9: More Sustainable Canteens",
+  "host": "Linda Achtermann",
+  "guest": "Patrick Wodni & Philipp Stierand (Kantine Zukunft)",
+  "duration": "00:15:03",
+  "pub_date": "2022-10-24",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/7b/6421efe12f4f465c5d0e1c7b/a7fc29749a70cc7e2f3e906aa62b4c65.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/nachhaltigere-kantinen_6421efdfde04bee02d0e903c",
+  "source_pdf": "skript-kurzbundig_folge9.pdf",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "至今德国食堂最畅销的午餐依然是咖喱香肠、番茄肉酱意面和炸猪排。厨师帕特里克·沃德尼（Patrick Wodni）与空间规划师菲利普·施蒂兰德（Philipp Stierand）通过“未来食堂”（Kantine Zukunft）咨询项目，致力于彻底革新德国的集体餐饮体系。他们在本期节目中探讨如何在不增加预算的前提下提高有机食材比例、重拾烹饪工艺，以及为何政策与框架条件的改变同样不可或缺。",
+  "summary_en": "To this day, the best-selling lunch dishes in German canteens remain currywurst, spaghetti Bolognese, and schnitzel. Chef Patrick Wodni and spatial planner Philipp Stierand want to overhaul Germany's institutional catering with their project Kantine Zukunft. In this episode, they explain how canteens can raise their organic share without increasing food budgets, why culinary craftsmanship matters, and where political framework conditions must change.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐 kurz & bündig —— 他们正在改变德国]",
+      "en": "[Jingle kurz & bündig - They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–6",
+      "de": "Hallo bei einer neuen Folge kurz & bündig. Mein Name ist Linda Achtermann und ich habe auch heute wieder Menschen zu Gast, die etwas in Deutschland verändern wollen.",
+      "zh": "您好，欢迎收听新一期《kurz & bündig》。我是琳达·阿赫特曼，今天我再次邀请到了希望在德国推动变革的嘉宾。",
+      "en": "Hello and welcome to a new episode of kurz & bündig. My name is Linda Achtermann, and today I once again have guests who want to change something in Germany."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "7–13",
+      "de": "In dieser Folge geht es um einen Ort, den wir alle mit Sicherheit kennen: die Kantine. Bis heute sind die meistverkauften Mittagsgerichte in deutschen Kantinen Currywurst, Spaghetti Bolognese und Schnitzel. Und meine heutigen Gäste wollen im buchstäblichen Sinne ran an die Wurst und genau das ändern. Patrick Wodni ist Koch und Philipp Stierand ist studierter Raumplaner. Beide wollen sie mit dem Projekt Kantine Zukunft die deutsche Gemeinschaftsgastronomie umkrempeln.",
+      "zh": "本期节目的主题是一个我们所有人都肯定非常熟悉的地方：食堂。直到今天，德国食堂里最畅销的午餐依然是咖喱香肠、番茄肉酱意面和炸肉排。而我今天的嘉宾们，从字面和引申意义上都要“拿香肠开刀”，彻底改变这一现状。帕特里克·沃德尼是一名厨师，菲利普·施蒂兰德是科班出身的空间规划师。两人希望通过“未来食堂”（Kantine Zukunft）项目，彻底革新德国的集体餐饮业。",
+      "en": "This episode is about a place we all surely know: the canteen. To this day, the best-selling lunch dishes in German canteens are currywurst, spaghetti Bolognese, and schnitzel. And my guests today want to literally get down to brass tacks—or rather, 'tackle the sausage'—and change precisely that. Patrick Wodni is a chef and Philipp Stierand is a trained spatial planner. Together, with the project Kantine Zukunft, they want to turn German institutional catering upside down."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "14–15",
+      "de": "Und ich freue mich sehr, dass ich heute mit Ihnen sprechen kann. Hallo Herr Wodni und Hallo Herr Stierand.",
+      "zh": "非常高兴今天能与二位对话。您好，沃德尼先生；您好，施蒂兰德先生。",
+      "en": "And I am very glad to be able to speak with you today. Hello Mr. Wodni and hello Mr. Stierand."
+    },
+    {
+      "type": "guest",
+      "speaker": "Philipp Stierand",
+      "lines": "16–17",
+      "de": "Hallo, vielen Dank für die Einladung.",
+      "zh": "您好，非常感谢您的邀请。",
+      "en": "Hello, thank you very much for the invitation."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "18–20",
+      "de": "Sehr gerne. Herr Wodni, Sie haben Ihre Kochschürze aus dem Sterne- und Szenelokal „Nobelhart und Schmutzig“ in Berlin gegen eine Kochschürze in den Kantinen dieser Stadt eingetauscht. Wie kam es dazu?",
+      "zh": "不客气。沃德尼先生，您脱下了柏林米其林星级网红餐厅“Nobelhart und Schmutzig”的厨师围裙，换上了这座城市各大食堂的围裙。这是怎么发生的呢？",
+      "en": "My pleasure. Mr. Wodni, you swapped your chef's apron from the Michelin-starred trendy restaurant 'Nobelhart & Schmutzig' in Berlin for an apron in this city's canteens. How did that come about?"
+    },
+    {
+      "type": "vocab",
+      "term": "Kochschürze",
+      "lines": "21–25",
+      "de": "Kochschürze bezeichnet ein Kleidungsstück, das genutzt wird, um sich beim Kochen vor Flecken zu schützen. Meistens handelt es sich dabei um ein Stück Stoff, das über der eigentlichen Kleidung getragen wird.",
+      "zh": "“Kochschürze”（厨师围裙/烹饪围裙）指一种在做饭时用来防止衣服沾染污渍的衣物，通常是一块穿在日常衣服外面的布料。",
+      "en": "'Kochschürze' (cooking apron / chef's apron) refers to a garment worn to protect oneself from stains while cooking. Usually it is a piece of fabric worn over one's regular clothing."
+    },
+    {
+      "type": "guest",
+      "speaker": "Patrick Wodni",
+      "lines": "31–41",
+      "de": "Was mich aus den Restaurants - das kann man auch, glaube ich, dann schon eher so ein bisschen verallgemeinern - in die Gemeinschaftsgastronomie geführt hat, war einfach, dass man da einen sehr großen Effekt auf sehr viele Essen haben kann. Und das Arbeiten, das ich jetzt beispielsweise [bei] „Nobelhart und Schmutzig“ kennengelernt habe - dass man einen sehr stark regionalen Fokus hat, der dann natürlich auch immer sehr saisonabhängig ist -, den kann man auch in einen größeren Maßstab übertragen und den kann man auch an Orten wie Schulen, Kitas oder auch eben Krankenhäuser übertragen.",
+      "zh": "促使我从高端餐厅——我觉得这点其实也可以稍微泛化来说——转向集体餐饮的原因很简单：在这里，你可以对海量餐食产生极为巨大的影响。而且我在像“Nobelhart und Schmutzig”这样的餐厅所学到的工作理念——高度注重本地食材，自然也非常讲究时令性——完全可以放大到更大的规模，并移植到学校、幼儿园乃至医院等场所。",
+      "en": "What led me out of restaurants—and I think you can actually generalize this a bit—into institutional catering was simply that you can have a very big impact on a huge number of meals there. And the way of working that I got to know at 'Nobelhart & Schmutzig,' for example—having a very strong regional focus, which of course is always very seasonal—can also be scaled up and transferred to places like schools, daycare centers, or hospitals."
+    },
+    {
+      "type": "timestamp",
+      "lines": "42",
+      "time": "01:46"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "43–46",
+      "de": "Dann kommen wir zu Ihnen. Herr Stierand, Sie sind ja, wie bereits erwähnt, studierter Raumplaner und beschäftigen sich auch seit Jahren mit Ernährungssystemen. Was ist denn Ihre Aufgabe bei der Kantine Zukunft?",
+      "zh": "接下来请教您。施蒂兰德先生，正如刚才提到的，您是空间规划专业出身，多年来也一直研究食品与膳食体系。您在“未来食堂”中承担什么职责呢？",
+      "en": "Now let's turn to you. Mr. Stierand, as already mentioned, you are a trained spatial planner and have also been working on food systems for years. What is your role at Kantine Zukunft?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Philipp Stierand",
+      "lines": "47–58",
+      "de": "Also ganz formal einmal die … die Projektleitung. Ich komme eher aus … aus der Ernährungspolitik und habe mich so diesem Projekt angenähert. Und als klar war, dass das irgendwie in Berlin stattfinden sollte, haben sich Patrick und ich zusammengesetzt und haben überlegt: Wie müsste so ein Projekt aussehen? Und was da zusammengekommen ist und was dieses Projekt sehr prägt, sind zwei Blickrichtungen: Nämlich einmal die, die Patrick so hat aus …, aus der Küche raus und dann kommt meine Blickrichtung so eher in die …, in die Küche rein. Also was …, was braucht denn die Stadt von so einer Küche? Was braucht die Stadtpolitik von so einer Küche, um die Stadt weiterzuentwickeln?",
+      "zh": "从正式分工来说，我负责项目统筹管理。我更偏向于从食品与营养政策的背景切入这个项目。当初确定要在柏林开展这个项目时，帕特里克和我坐在一起商量：这样的项目应该是什么样子的？最终融合在一起、也深深塑造了整个项目的，是两种视角：一种是帕特里克“从厨房向外看”的视角，另一种则是我“从外部向厨房内看”的视角——也就是说，一座城市需要这样的厨房提供什么？城市政策需要这样的厨房发挥什么作用，以推动城市进一步发展？",
+      "en": "Formally speaking, project management. I come more from food policy and approached this project from that angle. When it became clear that this was going to happen in Berlin, Patrick and I sat down together and thought about what such a project should look like. What came together there—and what really shapes this project—are two perspectives: Patrick's perspective looking out from the kitchen, and my perspective looking into the kitchen. Namely: what does the city need from such a kitchen? What does municipal policy need from such a kitchen in order to develop the city further?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "59–63",
+      "de": "Hinter Patrick Wodni und Philipp Stierand steht ein motiviertes Team aus Köchen, aber auch aus wissenschaftlichen Mitarbeiter*innen, die Beratungsleitfäden und Leitlinien erarbeiten, um die Kantinen Berlins und bald ganz Deutschlands nach dem Konzept Kantine Zukunft umzugestalten.",
+      "zh": "在帕特里克·沃德尼和菲利普·施蒂兰德背后，有一支干劲十足的团队，既有厨师，也有科研人员，他们共同编写咨询指南和指导方针，旨在按照“未来食堂”的理念改造柏林乃至不久后全德国的食堂。",
+      "en": "Behind Patrick Wodni and Philipp Stierand stands a motivated team of chefs as well as research staff who develop advisory handbooks and guidelines to transform canteens in Berlin—and soon all over Germany—according to the Kantine Zukunft concept."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "64–65",
+      "de": "Dann lassen Sie uns mal zum Eingemachten kommen und damit auch zu unserer ersten Frage:",
+      "zh": "那么接下来我们就直奔主题，进入我们的第一个问题：",
+      "en": "Then let's get down to the nitty-gritty and move to our first question:"
+    },
+    {
+      "type": "question",
+      "lines": "72",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：德国必须在哪些方面做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "73–74",
+      "de": "Und das hat ja eine politische und eine ganz praktische Ebene, deswegen lassen Sie uns doch in der Küche anfangen, Herr Wodni.",
+      "zh": "这既涉及政治层面，也涉及非常实际的操作层面，因此沃德尼先生，不如我们先从厨房聊起吧。",
+      "en": "This has both a political and a very practical level, so let's start in the kitchen, Mr. Wodni."
+    },
+    {
+      "type": "guest",
+      "speaker": "Patrick Wodni",
+      "lines": "75–94",
+      "de": "Finde ich gut. Die Reihenfolge macht auch insofern Sinn, weil als Gast einer Kantine vermutet man ja ganz oft das Problem in der Küche. Das kann ich nur in wenigen Fällen bestätigen, dass das so ist. Also meist fangen die Probleme, warum das Essen, was man bekommt, so ist, wie es ist …, also diese Probleme fangen meist schon lange an, bevor das überhaupt in der Küche ankommt. Immer weniger Menschen wollen diesen Beruf, Koch überhaupt, lernen. Das Handwerk hat sich in den letzten Jahrzehnten extrem stark verändert. Man hat versucht, Prozesse zu standardisieren, man …, man versucht - um betriebswirtschaftlich auch in großen Strukturen [den] Überblick zu behalten -, alles in Warenwirtschaftssystemen zu hinterlegen und das ist auch alles sinnvoll, aber das Endergebnis davon ist, dass man in der Kreativität als Koch oder Köchin in der Küche dann auch noch super stark eingeschränkt ist. Und da sehe ich schon mal ein Riesenproblem drinnen, denn ich persönlich kenne viele Köche, die …, und Köchinnen, die in dem, was sie machen, einfach sehr gut sind, die sich aber aus eben solchen Gründen nicht vorstellen könnten, in einer Kantine zu arbeiten.",
+      "zh": "很好。这个顺序也很有道理，因为作为食堂的食客，人们往往会以为问题出在厨房本身。但根据我的经验，只有极少数情况真是如此。饭菜之所以变成如今这样，大多数问题其实早在食材进厨房之前就已经开始了。如今愿意学厨师这门手艺的人越来越少，这门行当在过去几十年里发生了翻天覆地的变化。人们试图把一切流程标准化，为了在大型机构中从企业经营角度保持掌控，试图把所有环节都录入商品管理系统中——这些本身都有道理，但最终结果却是，厨师在厨房里的创造力受到了极大束缚。我认为这是一个巨大的问题，因为我个人就认识许多手艺极其精湛的男女厨师，但恰恰因为上述原因，他们根本无法想象去食堂工作。",
+      "en": "I like that. The order also makes sense because as a canteen guest, you very often suspect the problem lies in the kitchen. Only in a few cases can I confirm that this is actually true. Usually, the problems behind why the food you get is the way it is begin long before it ever arrives in the kitchen. Fewer and fewer people want to learn the profession of chef at all. The craft has changed dramatically over recent decades. People have tried to standardize processes—to keep an overview in large structures from a business standpoint, everything is stored in inventory management systems, and all of that makes sense, but the end result is that as a chef in the kitchen, your creativity is also extremely restricted. And I see a huge problem in that, because I personally know many chefs who are simply very good at what they do, yet for those very reasons could never imagine working in a canteen."
+    },
+    {
+      "type": "timestamp",
+      "lines": "95",
+      "time": "04:15"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "96–97",
+      "de": "Dann kommen wir doch mal zur politischen Ebene oder gesellschaftlichen Ebene: Was läuft da falsch? Warum muss sich da was ändern?",
+      "zh": "那么我们再来谈谈政治层面或社会层面：哪里出了问题？为什么必须改变？",
+      "en": "Then let's turn to the political or societal level: what is going wrong there? Why does something have to change?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Philipp Stierand",
+      "lines": "98–118",
+      "de": "Es gab da in den letzten Jahrzehnten eine wesentliche Anforderung an …, an die vor allem öffentliche Gemeinschaftsverpflegung: Nämlich, dass sie billig sein sollte. Also es wurde über Jahrzehnte immer wieder durchgerechnet und immer wieder Geld gespart, die Budgets nach unten korrigiert, am Personal gespart, an den Lebensmittelbudgets gespart, sodass am Ende das, was …, was Patrick Wodni gerade beschrieben hat, also das Kochen, quasi aus …, aus den Küchen verschwunden ist und durch Fertigprodukte ersetzt wurde. Dass immer mehr zentralisiert wurde und ja in den Küchen vor Ort nur noch aufgewärmt wird. Da muss mittelfristig eine neue Wertschätzung her, die auch mit mehr Geld zu tun hat. Und da muss sich auch an …, an der Personalstärke, an der Infrastruktur und an …, an …, an den Lebensmittelbudgets etwas ändern.",
+      "zh": "过去几十年来，对集体供餐——尤其是公共机构食堂——一直有一项核心要求，那就是“便宜”。于是几十年来反复精打细算、一再压缩开支，预算不断下调，削减人力、削减食材预算，最终导致帕特里克·沃德尼刚才描述的局面：真正的“烹饪”几乎从厨房里消失了，取而代之的是预制成品。供餐越来越集中化，现场厨房只剩下加热复热的工作。从中期来看，我们必须重新建立对食堂餐饮的重视与尊重，而这必然伴随着更多资金投入；同时在人员配置、基础设施和食材预算方面也必须做出改变。",
+      "en": "Over the past decades, there has been one main requirement for institutional catering—especially public catering: namely, that it should be cheap. So for decades, everything was calculated and recalculated, money was cut again and again, budgets were revised downwards, staff was cut, food budgets were cut, so that in the end what Patrick Wodni just described—actual cooking—practically disappeared from kitchens and was replaced by convenience products. Everything became more and more centralized, and in the kitchens on site, food is merely reheated. In the medium term, a new appreciation is needed, which also involves more money. And something has to change regarding staffing levels, infrastructure, and food budgets."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "119–121",
+      "de": "Da wäre meine Anschlussfrage: Was ist denn der grundlegende Unterschied zwischen Ihrem Ansatz und dem Ansatz konventioneller Kantinen?",
+      "zh": "由此我想追问一句：您们的理念与传统食堂的做法之间，最根本的区别是什么？",
+      "en": "My follow-up question would be: what is the fundamental difference between your approach and the approach of conventional canteens?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "122",
+      "time": "05:24"
+    },
+    {
+      "type": "guest",
+      "speaker": "Philipp Stierand",
+      "lines": "123–135",
+      "de": "Wir sind ja keine Kantine, wir sind ein Beratungsprogramm und wir erarbeiten zusammen mit Kantinen in einem Transformationsprozess, ja …, ein neues Angebot, sag ich mal, und versuchen da die Anforderung, die die Gesellschaft heute an eine Küche hat, gemeinsam mit den Kantinenteams umzusetzen. Und da geht es um Klimafreundlichkeit, da geht es um Ökologie. Da geht es - auch wenn wir das nicht so nach vorne stellen - auch um Gesundheit. Das ist eine Idee, die aus Kopenhagen inspiriert ist, mithilfe eines hohen Bio-Anteils umzusetzen. Also wir gehen in die Küche mit dem Benchmark: 60 Prozent Bio wollen wir erreichen. Und das Ganze in …, in einem …, ja …, im gleichen Budgetrahmen, ohne mehr Geld für Lebensmittel auszugeben.",
+      "zh": "我们本身并不是一家食堂，而是一个咨询辅导项目。我们与食堂合作，通过一个转型过程共同打造全新的菜单与供餐方案，并尝试与食堂团队一起落实当今社会对厨房的期待。这关乎气候友好、关乎生态环保，也关乎健康——尽管我们不会把“健康”挂在最前面大肆宣扬。这一灵感源自哥本哈根，核心是通过提高有机食材比例来实现转型。因此我们走进厨房时设定的基准目标是：达到60%的有机食材比例，而且是在同样的预算框架内完成，不需要为食材多花一分钱。",
+      "en": "We aren't a canteen ourselves; we are an advisory program, and together with canteens we develop a new offering in a transformation process, trying to implement the demands that society places on a kitchen today together with the canteen teams. It's about climate friendliness, it's about ecology. It's also—even if we don't put that front and center—about health. It's an idea inspired by Copenhagen, implemented through a high share of organic ingredients. So we go into the kitchen with the benchmark: we want to achieve 60 percent organic—and all of that within the same budget framework, without spending more money on food."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "136–139",
+      "de": "Herr Wodni, wenn man jetzt an deutsche Kantinen denkt, dann denkt man sofort an Schnitzel, Currywurst, Spaghetti Bolognese, das habe ich ja eingangs schon gesagt. Was ist denn mit solchen Kantinenklassikern? Sollen die nach dem Konzept Kantine Zukunft komplett verschwinden?",
+      "zh": "沃德尼先生，一提到德国食堂，人们立刻就会想到炸肉排、咖喱香肠和番茄肉酱意面，我开头也提到过。那这些食堂经典菜肴怎么办？按照“未来食堂”的理念，它们要彻底消失吗？",
+      "en": "Mr. Wodni, when you think of German canteens, you immediately think of schnitzel, currywurst, spaghetti Bolognese, as I already mentioned at the beginning. What about such canteen classics? Are they supposed to disappear completely under the Kantine Zukunft concept?"
+    },
+    {
+      "type": "vocab",
+      "term": "Fritte",
+      "lines": "140–144",
+      "de": "Fritte ist eine sehr umgangssprachliche Bezeichnung für das Küchengerät Fritteuse. In die Fritte feuern beschreibt den Prozess, ein Produkt wie Pommes oder Schnitzel schnell und ohne großen Aufwand zuzubereiten. Diese Vokabel werden Sie gleich brauchen.",
+      "zh": "“Fritte”是德语中对厨房设备“Fritteuse”（油炸锅）非常口语化的称呼。“in die Fritte feuern”（往油锅里一扔）形容把薯条或炸肉排之类的半成品迅速、省事地炸一下就出锅的做法。接下来的对话中您很快就会听到这个词。",
+      "en": "'Fritte' is a very colloquial term for the kitchen appliance 'Fritteuse' (deep fryer). 'In die Fritte feuern' (to toss into the fryer) describes the process of preparing a product like fries or schnitzel quickly and with little effort. You will need this vocabulary right away."
+    },
+    {
+      "type": "guest",
+      "speaker": "Patrick Wodni",
+      "lines": "145–176",
+      "de": "Nein, auf keinen Fall! Also es geht ja in erster Linie auch bei den Kantinenklassikern um Produktqualität. Also man kann Schnitzel durchaus gut machen. Wenn ich aber - und das ist ja in den meisten Kantinen dann doch tatsächlich eher die Realität -, wenn das erstmal aus einer konventionellen Massentierhaltung kommt, danach durchläuft es verschiedene Prozesse und schlussendlich wird dieses Schnitzel vorgefertigt und paniert in diese Kantine angeliefert und dort wird es nur noch in die Fritte gefeuert …, schade um das Schnitzel! Das kann man anders gestalten. Und das gilt für alle drei dieser Gerichte. Wir haben ja den hohen Bio-Anteil erstmal zentral stehen und wenn ich diesen hohen Bio-Anteil innerhalb der gegebenen Rahmenbedingungen erreichen möchte - also Budgets und Stellenpläne, etc. -, dann kommen ganz viele Dinge auf den Weg, die automatisch bedingen, dass der Speiseplan vegetarischer wird, dass der Speiseplan einen höheren Anteil an pflanzlichen Rohprodukten bekommt, dass das Fleisch natürlich noch serviert wird, aber die Realität ist ja auch, dass wir beispielsweise … Wir haben in der Kantine drei Menülinien, dann sind in der Regel zwei davon mit Fleisch und eine vegetarisch. Also wir haben zwei Drittel immer mit …, mit meist konventionellem Fleisch in den Kantinen und sowas entwickelt sich dann natürlich auch zumindest in eine Richtung, dass man sagen kann, dass der halbe Speiseplan vegetarisch, vegan ist. Und selbst das sind dann ja noch sehr viele Gerichte, die man jeden Tag mit Fleisch hat.",
+      "zh": "不，绝对不是！即便是食堂经典菜，首要关注的也是食材品质。炸肉排完全可以做得非常美味。但如果——而这恰恰是大多数食堂的现实——肉先是来自传统的集约化养殖，随后经过层层工业加工，最后裹好面包糠做成预制半成品送到食堂，在那里只是往油炸锅里一扔……那真是糟蹋了炸肉排！这完全可以换种做法，而且这三道经典菜全都如此。我们把高比例有机食材放在核心位置；如果我想在现有框架条件（即预算、人员编制等）内实现这一高有机比例，就会自然而然地引发一系列变化：菜单会变得更偏素食，植物性原始食材的比例会提高；肉类当然还会继续供应，但现实情况是，比如食堂有三条供餐线，通常其中两条是荤菜，一条是素菜——也就是说食堂里三分之二的菜品一直都是以普通工业养殖肉为主。经过转型后，自然会朝着至少一半菜单是素食或纯素的方向发展，而即便如此，每天依然还有相当多的肉菜可供选择。",
+      "en": "No, not at all! Even with canteen classics, it's primarily about product quality. You can definitely make a good schnitzel. But if—and in most canteens that is actually the reality—it first comes from conventional factory farming, then goes through various industrial processes, and finally this schnitzel is delivered pre-made and breaded to the canteen where it's simply tossed into the deep fryer... what a shame for the schnitzel! That can be done differently, and the same applies to all three of those dishes. We put the high organic share at the center first, and if I want to achieve this high organic share within the given framework conditions—budgets, staffing plans, etc.—then many things get set in motion that automatically mean the menu becomes more vegetarian, with a higher share of plant-based raw ingredients. Meat is of course still served, but the reality is, for instance, if a canteen has three menu lines, usually two of them have meat and one is vegetarian. So two-thirds always feature mostly conventional meat, and that naturally evolves at least in a direction where half the menu is vegetarian or vegan. And even then, there are still plenty of meat dishes available every single day."
+    },
+    {
+      "type": "timestamp",
+      "lines": "177",
+      "time": "08:05"
+    },
+    {
+      "type": "question",
+      "lines": "178–179",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：如何才能推动这些变革落地？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Philipp Stierand",
+      "lines": "180–204",
+      "de": "Also es ist natürlich wie fast alle Transformationen sehr vielschichtig. Also zum einen ist es die Politik, die da gefragt ist, die ja die öffentliche Hand steuert. Die öffentliche Hand ist bei der Gemeinschaftsverpflegung irgendwie selber Verbraucher und kauft Lebensmittel ein. Dafür müssen Richtlinien her, die über preiswert hinausgehen. Das gibt es in einigen Bereichen schon, aber eben in vielen Bereichen auch nicht. Also hier in Berlin ist das für die Schulverpflegung der Grundschüler sehr gut geregelt, aber für die Rathauskantine zum Beispiel gar nicht. Also da …, da müssen Richtlinien her und da muss auch die Bereitschaft her, mehr Geld auszugeben. Und die Institution und die Kantinen müssen sich auch auf diese neuen Anforderungen von Politik und Gästen einstellen. Es muss ihnen aber auch die Möglichkeit gegeben werden, durch andere Rahmenbedingungen sich darauf einstellen zu können. Und wir als Kantine Zukunft machen da so ein bisschen Slalom durch und haben eine Methode, wo wir in vielen Rahmenbedingungen es schaffen - über …, ja …, das Engagement der Küchenteams letztendlich -, innerhalb dieser Rahmenbedingungen ein deutlich besseres Angebot auf die Beine zu stellen mit …, mit einem deutlich höheren Bio-Anteil.",
+      "zh": "和几乎所有转型一样，这当然是多层次的。一方面需要政策层面发力，因为政府掌控着公共部门。在集体供餐领域，公共部门本身就是消费者，负责采购食材，因此必须出台超越“只求便宜”的采购准则。目前在部分领域已经有了这类规定，但在很多领域依然缺失。比如在柏林，小学生的校园供餐规定得非常完善，但市政厅食堂却完全没有相关标准。所以这里既需要出台准则，也需要有愿意多花钱的决心。同时，各大机构和食堂本身也必须适应政策与食客的新要求，但也必须通过改善外部框架条件，赋予它们做出调整的能力。而我们“未来食堂”就像在障碍之间灵活绕行（Slalom），摸索出了一套方法：归根结底依靠厨房团队的热情与投入，在诸多现有框架条件之内，依然能够打造出品质显著提升、有机比例大幅提高的餐食。",
+      "en": "Of course, like almost all transformations, it is very multi-layered. On the one hand, politics is called upon, since it steers the public sector. In institutional catering, the public sector is itself a consumer and purchases food. For that, guidelines are needed that go beyond just 'inexpensive.' Those already exist in some areas, but in many areas they do not. Here in Berlin, for example, school meals for primary school pupils are very well regulated, whereas for the city hall canteen they aren't regulated at all. So guidelines are needed, as well as the willingness to spend more money. And the institutions and canteens themselves also have to adapt to these new demands from politics and guests—though they also have to be given the opportunity to adapt through better framework conditions. And we at Kantine Zukunft sort of slalom through all of this and have developed a method where, ultimately through the commitment of the kitchen teams, we manage within many existing framework conditions to get a significantly better offering off the ground with a much higher organic share."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "205–207",
+      "de": "Das Projekt Kantine Zukunft startete im Jahr 2019 und die Akquise von Kantinen ging schnell von alleine, denn kurz nach dem Start kamen schon die ersten Küchen auf sie zu.",
+      "zh": "“未来食堂”项目于2019年启动，合作食堂的拓展很快就水到渠成，因为项目刚启动不久，就有首批厨房主动找上门来。",
+      "en": "The Kantine Zukunft project launched in 2019, and acquiring canteens quickly happened all by itself, because shortly after the launch the first kitchens were already approaching them."
+    },
+    {
+      "type": "timestamp",
+      "lines": "208",
+      "time": "09:47"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "209–212",
+      "de": "Aktuell hat die Kantine Zukunft 40 Kantinen im Programm und diese bereits umgestaltet. 2022 sollen 40 weitere dazukommen. Und nicht nur die Kantinen sind von der Umstellung angetan, auch bei den Gästen scheint es gutes Feedback zu geben.",
+      "zh": "目前，“未来食堂”项目已纳入并成功改造了40家食堂，2022年计划再新增40家。不仅食堂方对这次转型赞不绝口，食客们的反馈似乎也相当积极。",
+      "en": "Currently, Kantine Zukunft has 40 canteens in its program and has already transformed them. Another 40 are set to join in 2022. And not only are the canteens impressed by the transition, there also seems to be positive feedback from the guests."
+    },
+    {
+      "type": "guest",
+      "speaker": "Patrick Wodni",
+      "lines": "213–224",
+      "de": "Also ist es überwiegend super, weil wir auch da niemandem was wegnehmen. Aber natürlich kommen Rückfragen: Warum ist das so? Oder warum ist der Grünkohl jetzt roh? Oder solche Geschichten und der rohe Grünkohl, der mit viel Zitrone und Öl einmal geknetet wurde, der ist ja streng genommen nicht mehr roh und zum anderen schmeckt er als Salat ganz fantastisch. Wenn man ihn aber irgendwie 30 Jahre lang nur gekocht bekommen hat, dann ist diese Frage auch berechtigt. Also wir setzen uns gar nicht so sehr mit …, mit „Frust über Veränderungen“ auseinander, sondern eher mit „Verwunderung über Veränderung“. Also da beantworte ich gerne jede Frage und da gehe ich auch gerne ins Gespräch.",
+      "zh": "总体反馈绝大多数都非常棒，因为我们也没有剥夺任何人的选择。当然也会有疑问，比如：“为什么会这样？”或者“为什么羽衣甘蓝现在是生的？”诸如此类。其实用大量柠檬汁和食用油揉捏过的生羽衣甘蓝，严格来说已经不算生的了，而且做成沙拉味道棒极了。不过如果一个人30年来吃到的羽衣甘蓝一直都是煮熟的，那提出这个问题也完全合情合理。所以我们面对的其实并不是“对变化的抵触与挫败”，而更多是“对变化的好奇与惊讶”。对于这类问题我非常乐意一一解答，也很高兴与食客交流。",
+      "en": "Overall it's overwhelmingly great, because we're not taking anything away from anyone either. Of course questions come up: 'Why is that?' or 'Why is the kale raw now?' and things like that. And raw kale that has been massaged with plenty of lemon and oil is strictly speaking no longer raw—and furthermore it tastes fantastic as a salad. Still, if you've only ever been served it cooked for 30 years, then that question is completely justified. So we aren't really dealing with 'frustration about change,' but rather with 'amazement at change.' I'm always happy to answer every question and engage in conversation."
+    },
+    {
+      "type": "vocab",
+      "term": "Grünkohl",
+      "lines": "225–229",
+      "de": "Grünkohl oder Braunkohl ist ein typisches Wintergemüse und eine Zuchtform des Gemüsekohls. In Deutschland wird Grünkohl vor allem von Herbst bis Winter gekocht serviert und findet vorrangig in Norddeutschland Verbreitung.",
+      "zh": "“Grünkohl”（羽衣甘蓝，又称 Braunkohl）是一种典型的冬季蔬菜，属于甘蓝的栽培变种。在德国，羽衣甘蓝主要在秋冬两季炖煮食用，尤其在德国北部广为流行。",
+      "en": "'Grünkohl' (kale, also called Braunkohl) is a typical winter vegetable and a cultivar of cabbage. In Germany, kale is mainly served cooked from autumn to winter and is especially widespread in northern Germany."
+    },
+    {
+      "type": "question",
+      "lines": "236",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：推动这一变革的最大障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "237–240",
+      "de": "Nach dem Konzept der Kantine Zukunft und in der Vorbereitung auch mit meinem Kollegen zusammen sind wir direkt darauf gekommen, das müssen eigentlich die Kosten sein. Ist das der größte Knackpunkt oder liege ich da falsch?",
+      "zh": "了解了“未来食堂”的理念并与我的同事一起做准备时，我们第一时间想到的就是：最大的问题肯定在于成本。这真的是最核心的痛点吗，还是我想错了？",
+      "en": "Looking at the Kantine Zukunft concept and preparing together with my colleague, we immediately thought: it must really be the costs. Is that the biggest sticking point, or am I wrong?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Patrick Wodni",
+      "lines": "241–263",
+      "de": "Nee, also das …, das ist tatsächlich nicht der größte, das ist einer der Knackpunkte, aber ich würde es nicht als den größten sehen. Also sagen wir es mal so, wir haben …, wir arbeiten immer in gegebenen Rahmenbedingungen in den Küchen. Die meisten Küchen, mit denen wir beginnen zu arbeiten, haben einen Bio-Anteil von 0 bis 10 Prozent. Und wir haben Küchen jetzt abgeschlossen - jetzt nicht in diesem, sondern im vorigen Jahr - mit Bio-Anteilen von über 94 Prozent und das war auch innerhalb deren Budgets. Und da wurde auch niemand neu eingestellt und da arbeitet sich jetzt auch niemand zu Tode und wird vollkommen überlastet, sondern es geht wirklich darum, die Speisepläne so umzustellen und so anzupassen, dass den Rahmenbedingungen der Einrichtung entsprechend - Budget wie Hände - das umgesetzt werden kann, was wir uns da überlegen. Weil jetzt nur mal als Beispiel, wenn wir wieder dieses vorpanierte Schnitzel nehmen, davon muss ich jetzt 300 Stück braten. Ich parke ja auch eine Person an so einer großen Kippbratpfanne, die dann diese 300 Tiefkühldinger braten muss. Aber wenn ich jetzt, was weiß ich, ein Linsen-Dal zum Beispiel koche, das geht schneller. Ich mache auch 300 Portionen davon, habe im Idealfall noch 100 Prozent Bio. Und wenn ich jetzt noch Reis und hausgemachte Röstzwiebeln oder so dazu mache, habe ich ein wunderbares Gericht und habe im Grunde dieselbe Arbeitszeit.",
+      "zh": "不，那其实并不是最大的障碍——它是痛点之一，但我不会把它看作最大的。这么说吧，我们始终是在每家厨房现有的框架条件内开展工作。大多数厨房刚开始和我们合作时，有机食材比例只有0%到10%。而我们去年完成改造的一些厨房，有机比例超过了94%，而且完全是在它们原有预算之内实现的。既没有新招人手，也没有让谁累死累活或严重超负荷工作，关键在于重新调整和优化菜单，让我们的构想能够贴合该机构的框架条件——无论是预算还是人手。举个例子，还是拿预制裹粉炸肉排来说，如果我要煎300块，就得派一个人守在大型翻斗煎锅旁，把这300块冷冻半成品一块块煎完。但如果我改做一道比如扁豆咖喱（Linsen-Dal），速度反而更快，同样做出300份，理想情况下还能做到100%有机；再配上米饭和自制炸洋葱酥，就是一道极佳的美味，而耗费的工时基本一样。",
+      "en": "No, that's actually not the biggest one—it is one of the sticking points, but I wouldn't see it as the biggest. Let's put it this way: we always work within the given framework conditions in the kitchens. Most kitchens we start working with have an organic share of 0 to 10 percent. And we finished kitchens last year with organic shares of over 94 percent, all within their existing budgets. Nobody new was hired, and nobody is working themselves to death or getting completely overworked; rather, it's really about restructuring and adapting the menus so that what we come up with can be implemented in line with the facility's framework conditions—both budget and hands. Just as an example, if we take that pre-breaded schnitzel again and I have to fry 300 of them, I have to station someone at a giant tilting skillet to fry those 300 frozen pieces. But if I cook, say, a lentil dal instead, that's faster. I also make 300 portions of it, ideally 100 percent organic, and if I add rice and homemade crispy onions or something alongside it, I have a wonderful dish in basically the same working time."
+    },
+    {
+      "type": "timestamp",
+      "lines": "264",
+      "time": "12:29"
+    },
+    {
+      "type": "guest",
+      "speaker": "Philipp Stierand",
+      "lines": "265–280",
+      "de": "Das funktioniert da, wo noch gekocht wird. Es gibt ganze Institutionen, wo überhaupt niemand mehr kocht, wo nur noch fertige Sachen aufgewärmt werden und auf Tabletts gepackt und da funktioniert diese Methode natürlich auch nicht mehr. Und andere Systeme sind so durchrationalisiert, dass es auch für uns - weil da vorher schon 15 BWLer sich Gedanken darüber gemacht haben, wie sie da den letzten Cent rauspressen -, da …, da haben dann auch wir keine Möglichkeiten. Und besonders in solchen Systemen geht es auch dann darum, ja …, die Rahmenbedingungen zu verändern und da auch einfach mehr Geld zur Verfügung zu stellen und mehr Leute, um da ein vernünftiges Essen hinzukriegen.",
+      "zh": "这套方法只有在“还在真正做饭”的厨房里才行得通。有些机构压根没人做饭了，只是把成品加热一下装上餐盘，在那里这种方法自然就失灵了。还有一些体系被过度精简和成本优化到了极致——之前已经有15个企业管理专家绞尽脑汁把最后一分钱都榨干了——面对那种情况，我们也束手无策。尤其在这样的体系里，就必须改变外部框架条件，实实在在地投入更多资金、配备更多人手，才能做出像样的饭菜。",
+      "en": "That works where people still cook. There are entire institutions where nobody cooks anymore at all, where ready-made items are just reheated and put on trays, and of course this method doesn't work there anymore. And other systems are so thoroughly rationalized—because 15 business economists have already figured out how to squeeze out the very last cent—that we have no options there either. Especially in such systems, it really is about changing the framework conditions and simply providing more money and more staff in order to pull off decent food."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "281–285",
+      "de": "Genau darum geht es dem Team von Kantine Zukunft, gutes, genussvolles Essen auf die Teller Deutschlands zu bringen. Dabei ist der erhöhte Bio-Anteil nur ein Bestandteil der Lösung. Das Konzept setzt ferner auf deutlich mehr Rohkost, weniger Fleisch und eine gezielte Zusammensetzung der Zutaten.",
+      "zh": "把美味可口的食物端上德国人的餐盘，这正是“未来食堂”团队的初心。提高有机食材比例只是解决方案的一部分，该理念还注重显著增加生鲜蔬果比例、减少肉类摄入，并科学搭配食材结构。",
+      "en": "That is precisely what the Kantine Zukunft team is all about: putting good, enjoyable food on plates across Germany. The increased organic share is only one part of the solution. The concept also relies on significantly more raw vegetables, less meat, and a thoughtful composition of ingredients."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "286–288",
+      "de": "Bis jetzt passiert das hauptsächlich in der Bundeshauptstadt, aber das Berliner Modell, so wie die Kantine Zukunft ihren Ansatz nennt, ist natürlich auch überall in Deutschland anwendbar.",
+      "zh": "目前这项实践主要在联邦首都柏林展开，但正如“未来食堂”所称的“柏林模式”，这一方法当然也适用于德国的每一个角落。",
+      "en": "So far this has been happening mainly in the federal capital, but the 'Berlin Model,' as Kantine Zukunft calls its approach, can of course also be applied anywhere in Germany."
+    },
+    {
+      "type": "timestamp",
+      "lines": "289",
+      "time": "13:46"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "290–292",
+      "de": "Für Philipp Stierand und Patrick Wodni ist klar, dass der Trend zu gesunder Kost nicht nur auf den heimischen Tellern Programm sein sollte - dazu passt auch ihr Lieblingssprichwort:",
+      "zh": "在菲利普·施蒂兰德和帕特里克·沃德尼看来，健康饮食的潮流不应只停留在家庭餐桌上——这也正契合他们最喜爱的谚语：",
+      "en": "For Philipp Stierand and Patrick Wodni, it is clear that the trend toward healthy food should not only be on the menu at home—and their favorite proverb fits right in:"
+    },
+    {
+      "type": "guest",
+      "speaker": "Philipp Stierand",
+      "lines": "293–296",
+      "de": "Der Mensch ist, was er isst. Ich glaube, das macht deutlich, wie wichtig es ist, darauf zu achten, was man isst und …, und welche Qualität die Zutaten haben.",
+      "zh": "“人如其食。”（Der Mensch ist, was er isst.）我认为这句话非常清楚地说明了，关注自己吃下什么以及食材的品质究竟有多重要。",
+      "en": "'You are what you eat.' (Literally: Man is what he eats.) I think that makes clear how important it is to pay attention to what you eat and what quality the ingredients have."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "297–301",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig.",
+      "zh": "我是琳达·阿赫特曼，现在轮到您参与了。欢迎浏览歌德学院和欧洲德语网络（Europanetzwerk Deutsch）的网站。本期节目的文字稿、词汇表以及练习与答案纸一如既往可在 www.goethe.de/kurzundbuendig 下载。",
+      "en": "I'm Linda Achtermann and now it's your turn. Take a look at the website of the Goethe-Institut and Europanetzwerk Deutsch. As always, the script, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "302–304",
+      "de": "Ich hoffe, dass Sie Lust haben, auch in der nächsten Folge wieder eine spannende Person kennenzulernen und würde mich freuen, wenn wir uns wiederhören - bis bald!",
+      "zh": "希望您有兴趣在下一期继续认识一位精彩的人物，期待与您再次在电波中相会——回头见！",
+      "en": "I hope you're keen to meet another exciting person in the next episode and I'd be glad if we hear each other again—see you soon!"
+    },
+    {
+      "type": "footnote",
+      "lines": "305–306",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文稿基于口语录音整理，因此可能包含口语化的语言瑕疵。",
+      "en": "* The script is based on spoken language and may therefore contain linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Gemeinschaftsgastronomie",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "Verpflegung großer Personengruppen in Einrichtungen wie Kantinen, Schulen, Kitas oder Krankenhäusern",
+      "meaning_zh": "集体餐饮业；团体供餐（如食堂、学校、医院供餐）",
+      "meaning_en": "institutional catering, communal catering",
+      "quote_de": "[Z. 12] Beide wollen sie mit dem Projekt Kantine Zukunft die deutsche Gemeinschaftsgastronomie umkrempeln."
+    },
+    {
+      "word": "etw. umkrempeln",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas von Grund auf verändern, völlig neu gestalten",
+      "meaning_zh": "彻底革新；从头到尾大改一番",
+      "meaning_en": "to overhaul, to turn sth. upside down, to radically reform",
+      "quote_de": "[Z. 12] Beide wollen sie mit dem Projekt Kantine Zukunft die deutsche Gemeinschaftsgastronomie umkrempeln.",
+      "example_de": "Die neue Geschäftsführung will die gesamte Unternehmenskultur umkrempeln.",
+      "example_zh": "新管理层打算彻底革新整个企业文化。",
+      "example_en": "The new management wants to overhaul the entire corporate culture."
+    },
+    {
+      "word": "ran an die Wurst gehen / wollen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich) eine Sache entschlossen anpacken; hier zugleich ein Wortspiel mit der Currywurst",
+      "meaning_zh": "（口语）动真格地着手解决核心问题（此处亦与咖喱香肠构成双关）",
+      "meaning_en": "to get down to business / tackle the real issue (here also a pun on currywurst)",
+      "quote_de": "[Z. 10] Und meine heutigen Gäste wollen im buchstäblichen Sinne ran an die Wurst und genau das ändern.",
+      "example_de": "Nach der langen Planungsphase geht es nächste Woche endlich ran an die Wurst.",
+      "example_zh": "经过漫长的筹备阶段，下周终于要动真格开始干了。",
+      "example_en": "After the long planning phase, next week it's finally time to get down to business."
+    },
+    {
+      "word": "zum Eingemachten kommen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich) zum Wesentlichen, zum eigentlichen Kernpunkt einer Sache kommen",
+      "meaning_zh": "言归正传；直奔主题；触及核心问题",
+      "meaning_en": "to get down to the nitty-gritty, to get to the heart of the matter",
+      "quote_de": "[Z. 64] Dann lassen Sie uns mal zum Eingemachten kommen und damit auch zu unserer ersten Frage:",
+      "example_de": "Nach der kurzen Begrüßung kamen die Verhandlungspartner sofort zum Eingemachten.",
+      "example_zh": "简短寒暄之后，谈判双方立刻直奔核心议题。",
+      "example_en": "After the brief welcome, the negotiating partners immediately got down to the nitty-gritty."
+    },
+    {
+      "word": "Leitfaden",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -fäden",
+      "meaning_de": "schriftliche Anleitung oder Orientierungshilfe für ein bestimmtes Vorgehen",
+      "meaning_zh": "指南；手册；指导纲要",
+      "meaning_en": "guideline, handbook, manual",
+      "quote_de": "[Z. 61] (...) wissenschaftliche Mitarbeiter*innen, die Beratungsleitfäden und Leitlinien erarbeiten, um die Kantinen Berlins (...) umzugestalten."
+    },
+    {
+      "word": "Warenwirtschaftssystem",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e",
+      "meaning_de": "digitales System zur Verwaltung von Einkauf, Lagerbestand, Kalkulation und Warenfluss in einem Betrieb",
+      "meaning_zh": "商品管理系统；进销存管理系统",
+      "meaning_en": "inventory management system, merchandise management system",
+      "quote_de": "[Z. 87] (...) man versucht – um betriebswirtschaftlich auch in großen Strukturen [den] Überblick zu behalten –, alles in Warenwirtschaftssystemen zu hinterlegen."
+    },
+    {
+      "word": "Wertschätzung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "Anerkennung, Achtung und Hochschätzung gegenüber Menschen, Arbeit oder Produkten",
+      "meaning_zh": "重视；尊重；认可；珍视",
+      "meaning_en": "appreciation, esteem, recognition",
+      "quote_de": "[Z. 114] Da muss mittelfristig eine neue Wertschätzung her, die auch mit mehr Geld zu tun hat."
+    },
+    {
+      "word": "Transformationsprozess",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, -e",
+      "meaning_de": "tiefgreifender, meist längerfristiger Wandlungs- und Umgestaltungsprozess",
+      "meaning_zh": "转型过程；变革进程",
+      "meaning_en": "transformation process",
+      "quote_de": "[Z. 125] Wir sind ja keine Kantine, wir sind ein Beratungsprogramm und wir erarbeiten zusammen mit Kantinen in einem Transformationsprozess ein neues Angebot."
+    },
+    {
+      "word": "Rahmenbedingungen",
+      "pos": "Nomen (Pl.)",
+      "article": "die (Pl.)",
+      "plural": "(meist Plural)",
+      "meaning_de": "grundlegende äußere Voraussetzungen (z. B. Budget, Personal, Gesetze), innerhalb derer gehandelt wird",
+      "meaning_zh": "框架条件；基本外部环境（如预算、编制、法规等）",
+      "meaning_en": "framework conditions, general parameters",
+      "quote_de": "[Z. 162] (...) wenn ich diesen hohen Bio-Anteil innerhalb der gegebenen Rahmenbedingungen erreichen möchte – also Budgets und Stellenpläne, etc."
+    },
+    {
+      "word": "Massentierhaltung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "industrielle Haltung sehr vieler Nutztiere auf engem Raum zur kostengünstigen Fleischproduktion",
+      "meaning_zh": "集约化养殖；工厂化大规模畜牧养殖",
+      "meaning_en": "factory farming, intensive livestock farming",
+      "quote_de": "[Z. 156] (...) wenn das erstmal aus einer konventionellen Massentierhaltung kommt, danach durchläuft es verschiedene Prozesse (...)."
+    },
+    {
+      "word": "in die Fritte feuern",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich) Fertigprodukte schnell und ohne handwerklichen Aufwand in die Fritteuse werfen",
+      "meaning_zh": "（口语）往油炸锅里一扔了事（形容敷衍地用油炸加工预制菜）",
+      "meaning_en": "to toss into the deep fryer (colloquial)",
+      "quote_de": "[Z. 159] (...) schlussendlich wird dieses Schnitzel vorgefertigt und paniert in diese Kantine angeliefert und dort wird es nur noch in die Fritte gefeuert.",
+      "example_de": "Statt Tiefkühlpommes einfach in die Fritte zu feuern, bereitet das Team die Beilagen frisch zu.",
+      "example_zh": "团队没有直接把冷冻薯条往油炸锅里一扔了事，而是新鲜制作配菜。",
+      "example_en": "Instead of simply tossing frozen fries into the fryer, the team prepares the side dishes fresh."
+    },
+    {
+      "word": "öffentliche Hand",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "Staat, Bundesländer und Kommunen als Träger öffentlicher Aufgaben und Auftraggeber",
+      "meaning_zh": "公共部门；政府财政/公营机构",
+      "meaning_en": "the public sector, public authorities",
+      "quote_de": "[Z. 183] Die öffentliche Hand ist bei der Gemeinschaftsverpflegung irgendwie selber Verbraucher und kauft Lebensmittel ein."
+    },
+    {
+      "word": "etw. auf die Beine stellen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas organisieren, verwirklichen oder erfolgreich ins Leben rufen",
+      "meaning_zh": "筹办；做成；成功打造某事",
+      "meaning_en": "to get sth. off the ground, to pull sth. together",
+      "quote_de": "[Z. 203] (...) innerhalb dieser Rahmenbedingungen ein deutlich besseres Angebot auf die Beine zu stellen mit einem deutlich höheren Bio-Anteil.",
+      "example_de": "Die Studierenden haben in nur zwei Wochen ein beeindruckendes Kulturfestival auf die Beine gestellt.",
+      "example_zh": "大学生们仅用两周时间就成功筹办了一场令人印象深刻的文化节。",
+      "example_en": "In just two weeks, the students got an impressive cultural festival off the ground."
+    },
+    {
+      "word": "Akquise",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "Gewinnung neuer Kunden, Partner oder teilnehmender Betriebe",
+      "meaning_zh": "客户开拓；招揽合作方",
+      "meaning_en": "acquisition (of clients or partners)",
+      "quote_de": "[Z. 205] Das Projekt Kantine Zukunft startete im Jahr 2019 und die Akquise von Kantinen ging schnell von alleine."
+    },
+    {
+      "word": "von etw. angetan sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "von etwas positiv beeindruckt oder begeistert sein",
+      "meaning_zh": "对某事颇为满意、印象深刻、赞不绝口",
+      "meaning_en": "to be impressed by / taken with sth.",
+      "quote_de": "[Z. 211] Und nicht nur die Kantinen sind von der Umstellung angetan, auch bei den Gästen scheint es gutes Feedback zu geben.",
+      "example_de": "Die Jury war von der kreativen Präsentation der jungen Architektin sehr angetan.",
+      "example_zh": "评委会对这位年轻女建筑师富有创意的展示赞不绝口。",
+      "example_en": "The jury was very impressed by the young architect's creative presentation."
+    },
+    {
+      "word": "Knackpunkt",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-(e)s, -e",
+      "meaning_de": "entscheidende Schwierigkeit; heikelster und wichtigster Punkt eines Problems",
+      "meaning_zh": "关键难点；核心痛点；症结所在",
+      "meaning_en": "crux, sticking point, key hurdle",
+      "quote_de": "[Z. 239] Ist das der größte Knackpunkt oder liege ich da falsch?"
+    },
+    {
+      "word": "sich zu Tode arbeiten",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich, übertrieben) extrem hart und bis zur völligen Erschöpfung arbeiten",
+      "meaning_zh": "（口语夸张）累死累活；拼命工作到精疲力竭",
+      "meaning_en": "to work oneself to death",
+      "quote_de": "[Z. 249] Und da wurde auch niemand neu eingestellt und da arbeitet sich jetzt auch niemand zu Tode und wird vollkommen überlastet.",
+      "example_de": "Durch kluge Arbeitsabläufe muss sich im Team niemand zu Tode arbeiten.",
+      "example_zh": "通过合理优化工作流程，团队里谁都不必累死累活。",
+      "example_en": "Thanks to smart workflows, nobody on the team has to work themselves to death."
+    },
+    {
+      "word": "durchrationalisiert",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "bis ins letzte Detail auf maximale Effizienz und niedrigste Kosten optimiert",
+      "meaning_zh": "彻底合理化/高度精简压榨成本的",
+      "meaning_en": "thoroughly rationalized (streamlined to the extreme for cost-cutting)",
+      "quote_de": "[Z. 270] Und andere Systeme sind so durchrationalisiert, dass es auch für uns (…) keine Möglichkeiten gibt."
+    },
+    {
+      "word": "den letzten Cent rauspressen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich) rücksichtslos jede noch so kleine Einsparung oder jeden möglichen Gewinn erzwingen",
+      "meaning_zh": "（口语）把最后一分钱都榨干；极致压榨成本/利润",
+      "meaning_en": "to squeeze out the very last cent",
+      "quote_de": "[Z. 272] (...) weil da vorher schon 15 BWLer sich Gedanken darüber gemacht haben, wie sie da den letzten Cent rauspressen.",
+      "example_de": "Wenn man überall nur den letzten Cent rauspressen will, leidet am Ende die Qualität.",
+      "example_zh": "如果处处只想把最后一分钱都榨干，最终受损的一定是品质。",
+      "example_en": "If you only try to squeeze out the very last cent everywhere, quality suffers in the end."
+    },
+    {
+      "word": "etw. hinkriegen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich) etwas trotz Schwierigkeiten schaffen, erfolgreich zustande bringen",
+      "meaning_zh": "（口语）搞定；做成；办妥",
+      "meaning_en": "to manage to do sth., to pull sth. off",
+      "quote_de": "[Z. 279] (...) mehr Geld zur Verfügung zu stellen und mehr Leute, um da ein vernünftiges Essen hinzukriegen.",
+      "example_de": "Mit guter Vorbereitung werden wir die Umstellung der Kantine bestimmt hinkriegen.",
+      "example_zh": "只要准备充分，我们一定能把食堂转型这件事搞定。",
+      "example_en": "With good preparation, we will definitely pull off the canteen transition."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "I. Hör- und Leseverstehen: Wählen Sie die jeweils richtige Antwort (a, b oder c).",
+        "title_zh": "一、听读理解选择题：请根据本期内容选出唯一正确答案（a、b 或 c）。",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum ist der Koch Patrick Wodni aus der Spitzengastronomie in die Gemeinschaftsgastronomie gewechselt?",
+            "prompt_zh": "厨师帕特里克·沃德尼为什么从高端餐饮转向集体餐饮业？",
+            "options": [
+              "a) Weil man in Kantinen viel mehr Freizeit hat als in Sternerestaurants.",
+              "b) Weil man in der Gemeinschaftsgastronomie einen sehr großen Effekt auf sehr viele Essen erzielen und regionale, saisonale Küche in großem Maßstab umsetzen kann.",
+              "c) Weil er eine eigene große Kantinenkette in Berlin eröffnen wollte."
+            ],
+            "answer": "b",
+            "explanation_zh": "沃德尼表示，集体餐饮能对海量餐食产生巨大影响，他希望把在星级餐厅学到的本地化、时令化理念推广到学校、幼儿园和医院等更大规模的场所。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Welches Problem beschreibt Philipp Stierand hinsichtlich der öffentlichen Gemeinschaftsverpflegung der letzten Jahrzehnte?",
+            "prompt_zh": "菲利普·施蒂兰德指出过去几十年公共集体供餐存在什么核心问题？",
+            "options": [
+              "a) Die Gäste lehnten klassische Gerichte wie Schnitzel und Currywurst grundsätzlich ab.",
+              "b) Die Hauptanforderung war, dass das Essen billig sein sollte, sodass Budgets und Personal gekürzt wurden und echtes Kochen durch Fertigprodukte ersetzt wurde.",
+              "c) Es gab zu strenge Bio-Richtlinien für alle öffentlichen Kantinen in Berlin."
+            ],
+            "answer": "b",
+            "explanation_zh": "过去几十年对公共食堂的核心要求就是“便宜”，导致预算和人手不断被削减，真正的烹饪几乎消失，只剩下集中配送和现场加热预制成品。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Welches Ziel („Benchmark“) verfolgt Kantine Zukunft, inspiriert von Kopenhagen?",
+            "prompt_zh": "受哥本哈根启发，“未来食堂”设定的核心基准目标（Benchmark）是什么？",
+            "options": [
+              "a) Einen Bio-Anteil von 60 Prozent zu erreichen – und zwar innerhalb des gleichen Lebensmittelbudgets.",
+              "b) Fleischgerichte in allen Berliner Kantinen komplett zu verbieten.",
+              "c) Alle Kantinen mit doppelt so viel Personal auszustatten."
+            ],
+            "answer": "a",
+            "explanation_zh": "施蒂兰德介绍，他们受哥本哈根模式启发，目标是在不增加食材预算的前提下，帮助食堂达到60%的有机食材比例。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Warum sind nach Patrick Wodnis Erfahrung die Kosten nicht unbedingt der größte Knackpunkt?",
+            "prompt_zh": "根据帕特里克·沃德尼的经验，为什么成本未必是最大的症结所在？",
+            "options": [
+              "a) Weil Bio-Lebensmittel in Berlin günstiger sind als konventionelle Fertigprodukte.",
+              "b) Weil sich durch geschickte Umstellung der Speisepläne (z. B. Linsen-Dal statt 300 Tiefkühl-Schnitzel) selbst sehr hohe Bio-Anteile im bestehenden Budget und mit gleicher Arbeitszeit erreichen lassen.",
+              "c) Weil die Gäste bereit sind, doppelt so viel für ihr Mittagessen zu bezahlen."
+            ],
+            "answer": "b",
+            "explanation_zh": "沃德尼以扁豆咖喱（Linsen-Dal）对比300块冷冻预制炸肉排为例，说明只要合理优化菜单，就能在现有预算和同等工时内实现极高的有机比例（甚至有厨房达到94%以上）。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Wo stößt die Methode von Kantine Zukunft laut Philipp Stierand an ihre Grenzen?",
+            "prompt_zh": "据菲利普·施蒂兰德所述，“未来食堂”的方法在哪些地方会遇到局限？",
+            "options": [
+              "a) In Grundschulen, weil Kinder keinen rohen Grünkohl mögen.",
+              "b) In Institutionen, in denen gar nicht mehr selbst gekocht wird oder die bereits extrem durchrationalisiert sind.",
+              "c) In Krankenhäusern, weil dort keine vegetarischen Gerichte erlaubt sind."
+            ],
+            "answer": "b",
+            "explanation_zh": "施蒂兰德明确指出，该方法只适用于“还在真正做饭”的厨房；如果机构完全只加热预制菜，或者已被过度精简压榨到最后一分钱，就必须改变外部框架条件，增加资金和人手。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Wortschatz im Kontext (Lückentext): Ergänzen Sie die passenden Wörter aus der Wortbank in der richtigen grammatischen Form.",
+        "title_zh": "二、语境词汇填空（Lückentext）：请从词库中选出恰当词语并按正确语法形式填空。",
+        "type": "cloze",
+        "word_bank": [
+          "durchrationalisiert",
+          "Knackpunkt",
+          "Rahmenbedingungen",
+          "Transformationsprozess",
+          "umkrempeln",
+          "Wertschätzung"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Mit dem Projekt Kantine Zukunft wollen Patrick Wodni und Philipp Stierand die deutsche Gemeinschaftsgastronomie grundlegend _______.",
+            "answer": "umkrempeln",
+            "explanation_zh": "情态动词 wollen 后接动词原形 umkrempeln（彻底革新）。"
+          },
+          {
+            "number": 2,
+            "text_de": "Philipp Stierand fordert mittelfristig eine neue _______ für gutes Essen in öffentlichen Kantinen.",
+            "answer": "Wertschätzung",
+            "explanation_zh": "eine neue Wertschätzung（新的重视与认可），阴性名词。"
+          },
+          {
+            "number": 3,
+            "text_de": "Gemeinsam mit den Küchenteams erarbeitet das Beratungsprogramm in einem _______ ein nachhaltigeres Speiseangebot.",
+            "answer": "Transformationsprozess",
+            "explanation_zh": "in einem Transformationsprozess（在一个转型过程中），阳性第三格。"
+          },
+          {
+            "number": 4,
+            "text_de": "Viele glauben, dass die hohen Kosten der größte _______ bei der Umstellung auf Bio-Küche sind.",
+            "answer": "Knackpunkt",
+            "explanation_zh": "der größte Knackpunkt（最大的核心难点/痛点），阳性第一格。"
+          },
+          {
+            "number": 5,
+            "text_de": "Manche Kantinensysteme sind betriebswirtschaftlich so _______, dass ohne zusätzliches Geld kaum Verbesserungen möglich sind.",
+            "answer": "durchrationalisiert",
+            "explanation_zh": "表语形容词/分词不变格，表示“被彻底合理化/极致压榨成本的”。"
+          },
+          {
+            "number": 6,
+            "text_de": "In solchen Fällen muss die Politik die _______ verbessern und mehr Personal sowie höhere Budgets bereitstellen.",
+            "answer": "Rahmenbedingungen",
+            "explanation_zh": "die Rahmenbedingungen verbessern（改善框架条件），复数第四格。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Redewendungen und Begriffe zuordnen: Verbinden Sie jeden Ausdruck mit seiner passenden Erklärung.",
+        "title_zh": "三、习语与表达配对：请将本期节目中的表达与对应的释义匹配。",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "zum Eingemachten kommen",
+            "match": "zum Wesentlichen, zum eigentlichen Kernpunkt kommen",
+            "meaning_zh": "言归正传；直奔主题",
+            "answer": "zum Eingemachten kommen -> zum Wesentlichen, zum eigentlichen Kernpunkt kommen",
+            "explanation_zh": "主持人引入第一大核心问题时使用的地道口语表达。"
+          },
+          {
+            "number": 2,
+            "term": "etwas auf die Beine stellen",
+            "match": "etwas erfolgreich organisieren und verwirklichen",
+            "meaning_zh": "成功筹办、打造某事",
+            "answer": "etwas auf die Beine stellen -> etwas erfolgreich organisieren und verwirklichen",
+            "explanation_zh": "ein deutlich besseres Angebot auf die Beine stellen（打造明显更优质的餐食）。"
+          },
+          {
+            "number": 3,
+            "term": "von etwas angetan sein",
+            "match": "von etwas positiv beeindruckt oder begeistert sein",
+            "meaning_zh": "对某事赞不绝口、颇为满意",
+            "answer": "von etwas angetan sein -> von etwas positiv beeindruckt oder begeistert sein",
+            "explanation_zh": "die Kantinen sind von der Umstellung angetan（食堂对转型非常满意）。"
+          },
+          {
+            "number": 4,
+            "term": "den letzten Cent rauspressen",
+            "match": "rücksichtslos jede noch so kleine Einsparung erzwingen",
+            "meaning_zh": "把最后一分钱都榨干",
+            "answer": "den letzten Cent rauspressen -> rücksichtslos jede noch so kleine Einsparung erzwingen",
+            "explanation_zh": "形容过度追求压缩成本、不顾餐饮品质的做法。"
+          },
+          {
+            "number": 5,
+            "term": "etwas hinkriegen",
+            "match": "etwas trotz Schwierigkeiten schaffen und zustande bringen",
+            "meaning_zh": "搞定；做成某事",
+            "answer": "etwas hinkriegen -> etwas trotz Schwierigkeiten schaffen und zustande bringen",
+            "explanation_zh": "ein vernünftiges Essen hinkriegen（做出一顿像样的饭菜）。"
+          }
+        ]
+      }
+    ]
+  }
+}

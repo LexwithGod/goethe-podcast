@@ -1,0 +1,792 @@
+{
+  "id": "folge-7",
+  "number": 7,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 7: Rechtsextremismus brechen",
+  "title_zh": "第 7 期：打破右翼极端主义",
+  "title_en": "Episode 7: Breaking Right-Wing Extremism",
+  "host": "Linda Achtermann",
+  "guest": "Dr. Bernd Wagner (EXIT Deutschland)",
+  "duration": "00:14:51",
+  "pub_date": "2022-08-26",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/23/6421efe1a11426d5f004b623/8d8e42f5a20e9c5984506266e2cda9db.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/rechtsextremismus-brechen_6421efdfde04bee02d0e9038",
+  "source_pdf": "skript-kurzbundig_folge7-v1.pdf",
+  "vocab_source": "official",
+  "worksheet_source": "official",
+  "added_at": "2026-12-07",
+  "summary_zh": "民间退出援助组织 EXIT Deutschland 二十多年来一直致力于帮助右翼极端分子脱离极右圈子并消除极端意识形态。本期节目中，联合创始人贝恩德·瓦格纳博士（Dr. Bernd Wagner）介绍了去极端化项目如何运作、退出计划的具体步骤，以及德国在打击右翼极端主义方面仍面临的挑战。",
+  "summary_en": "For over 20 years, the civil-society initiative EXIT Deutschland has helped right-wing extremists leave the far-right scene and dismantle extremist ideology. In this episode, co-founder Dr. Bernd Wagner explains how deradicalization and exit programs work, how individual exit plans are built, and what Germany must change to counter right-wing extremism more effectively.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐 kurz & bündig —— 他们正在改变德国]",
+      "en": "[Jingle kurz & bündig - They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–13",
+      "de": "Herzlich willkommen zu einer neuen Folge kurz & bündig. Mein Name ist Linda Achtermann und ich freue mich, dass Sie auch heute wieder dabei sind. In dieser Staffel stellen wir unter dem Titel „Sie verändern Deutschland“ Menschen und Initiativen vor, die etwas in Deutschland bewegen wollen, und in Deutschland bewegt sich gerade ganz schön viel. Seit dem Dezember 2021 hat Deutschland nach 16 Jahren einen neuen Bundeskanzler. Die Bundesregierung unter Olaf Scholz will viele Themen angehen und eines davon ist auch der Umgang mit Extremismus. Schon im Koalitionsvertrag wurde festgestellt: „Rechtsextremismus ist derzeit die größte Bedrohung unserer Demokratie“.",
+      "zh": "热烈欢迎收听新一期《kurz & bündig》。我是琳达·阿赫特曼，很高兴您今天再次收听。在本季《他们正在改变德国》系列中，我们为您介绍那些希望在德国推动变革的人物和倡议组织，而如今德国确实正在发生许多变化。2021年12月起，德国在16年后迎来了新任联邦总理。奥拉夫·朔尔茨领导的联邦政府计划着手解决诸多议题，其中之一便是应对极端主义。早在执政联盟协议中就明确指出：“右翼极端主义目前是我国民主面临的最大威胁。”",
+      "en": "A warm welcome to a new episode of kurz & bündig. My name is Linda Achtermann and I'm glad you're joining us again today. In this season, under the title 'They Are Changing Germany', we introduce people and initiatives who want to make a difference in Germany—and quite a lot is moving in Germany right now. Since December 2021, after 16 years, Germany has a new Federal Chancellor. The federal government under Olaf Scholz wants to tackle many issues, and one of them is dealing with extremism. Even in the coalition agreement it was stated: 'Right-wing extremism is currently the greatest threat to our democracy.'"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "14–22",
+      "de": "Im Jahr 2020 zählte das Bundesamt für Verfassungsschutz 22.357 rechtsextremistische Straf- und Gewalttaten in Deutschland. Das ist ein Anstieg von 5 Prozent im Vergleich zum Vorjahr. 2019 waren es noch über 1000 weniger und auch die Zahl der Personen, die dem rechtsextremen Spektrum zugerechnet werden, steigt in den letzten Jahren. Was rechtsextrem genau bedeutet, dazu kommen wir später, denn wir wollen uns heute diesem Thema genauer widmen und sprechen mit der Initiative EXIT.",
+      "zh": "2020年，联邦宪法保卫局在德国统计到了22,357起右翼极端主义违法与暴力犯罪案件，比前一年增长了5%。2019年这一数字还少1000多起，而且近年来被归入极右翼阵营的人数也在持续上升。究竟什么是“右翼极端主义”，我们稍后会详细说明，因为今天我们要深入探讨这一话题，并与民间倡议组织 EXIT 对话。",
+      "en": "In 2020, the Federal Office for the Protection of the Constitution recorded 22,357 right-wing extremist criminal and violent offenses in Germany. That is an increase of 5 percent compared to the previous year. In 2019 there were still over 1,000 fewer, and the number of people attributed to the far-right spectrum has also been rising in recent years. We will come back later to what 'right-wing extremist' actually means, because today we want to explore this topic more closely and speak with the initiative EXIT."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "23–30",
+      "de": "EXIT Deutschland unterstützt seit über 20 Jahren Rechtsextreme dabei, aus der rechten Szene auszusteigen. Dr. Bernd Wagner hat die Organisation zusammen mit dem ehemaligen Neonazi Ingo Hasselbach gegründet und wie solche Aussteiger-Programme ablaufen und wie sie einen Beitrag für die demokratische Gesellschaft leisten können, das erzählt er uns in der heutigen Folge. Schön, dass Sie da sind. Hallo Herr Wagner!",
+      "zh": "二十多年来，EXIT Deutschland 一直致力于帮助右翼极端分子脱离极右圈子。贝恩德·瓦格纳博士与前新纳粹分子英戈·哈塞尔巴赫共同创立了该组织。这类退出援助项目是如何运作的？它们又能为民主社会做出怎样的贡献？他在今天的节目中将为我们娓娓道来。很高兴您能到来，您好，瓦格纳先生！",
+      "en": "For over 20 years, EXIT Deutschland has been supporting right-wing extremists in leaving the far-right scene. Dr. Bernd Wagner founded the organization together with former neo-Nazi Ingo Hasselbach, and in today's episode he tells us how such exit programs work and how they can contribute to a democratic society. Great to have you here. Hello, Mr. Wagner!"
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "31–32",
+      "de": "Einen schönen guten Tag!",
+      "zh": "您好，祝您今天愉快！",
+      "en": "A very good day to you!"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "33–35",
+      "de": "Was sagen Sie denn zu der Feststellung der Ampelkoalition im Koalitionsvertrag? Ist Rechtsextremismus derzeit die größte Bedrohung unserer Demokratie?",
+      "zh": "您如何看待“交通灯”执政联盟在执政协议中的这一论断？右翼极端主义目前真的是我们民主面临的最大威胁吗？",
+      "en": "What do you say to the statement by the traffic-light coalition in the coalition agreement? Is right-wing extremism currently the greatest threat to our democracy?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "36–49",
+      "de": "Dieser Feststellung kann man nicht widersprechen. Also das ist schon länger anhaltend, diese Problemlage und es gab ja auch einen analytischen Paradigmenwechsel in den 90er Jahren, wo zuerst ja der Linksextremismus als die größte Bedrohung festgestellt wurde. Und das hat sich dann zeithistorisch geändert. Wir dürfen allerdings trotz dieser Feststellung, dass der Rechtsextremismus heute die Hauptgefahr darstellt, auch die anderen Phänomene nicht vernachlässigen. Also, weil Folgendes passiert, die feuern sich auch gegenseitig an, sodass dann also auch Phänomen übergreifende Reaktionen feststellbar sind, die auch in schwere Straftaten, politisch motivierte Gewaltkriminalität umschlägt.",
+      "zh": "这一论断无可反驳。这种问题局势已经持续很长时间了。上世纪90年代曾出现过一次分析层面的范式转变——最初左翼极端主义曾被认定为最大威胁，但随着时代历史的发展，情况发生了变化。不过，尽管我们认定右翼极端主义是当今的主要威胁，也绝不能忽视其他极端现象。因为它们会相互煽动、彼此助推，从而引发跨现象的连锁反应，甚至演变为严重犯罪和带有政治动机的暴力犯罪。",
+      "en": "One cannot contradict that statement. This problematic situation has been ongoing for quite some time, and there was also an analytical paradigm shift in the 1990s, when left-wing extremism was initially identified as the greatest threat. Historically, that then changed. However, despite recognizing that right-wing extremism represents the main danger today, we must not neglect the other phenomena either. Because what happens is that they spur each other on, resulting in cross-phenomenon reactions that can turn into serious criminal offenses and politically motivated violent crime."
+    },
+    {
+      "type": "timestamp",
+      "lines": "50",
+      "time": "02:40"
+    },
+    {
+      "type": "vocab",
+      "term": "Paradigmenwechsel",
+      "lines": "51–59",
+      "de": "Ein Paradigmenwechsel beschreibt den Wechsel oder den Umschwung von einer Grundauffassung zu einer anderen. Bernd Wagner beschreibt hier den Wechsel von einer gesamtpolitischen Strategie, bei welcher bis in die späten 1990er Jahre die Bekämpfung von Linksextremismus im Mittelpunkt stand. Dass Rechtsextremismus in den Fokus rückte, geht auf zunehmende rechtsextreme Gewalt und rechtsextreme Straftaten Ende der 1990er Jahre zurück.",
+      "zh": "“Paradigmenwechsel”（范式转变）指的是从一种基本观念向另一种基本观念的转变或转向。贝恩德·瓦格纳在这里描述的是德国整体政治战略的转变：直到20世纪90年代末，打击左翼极端主义一直是核心重点；而右翼极端主义之所以成为关注焦点，源于90年代末不断增加的极右翼暴力事件和犯罪行为。",
+      "en": "A 'Paradigmenwechsel' (paradigm shift) describes the transition or swing from one fundamental viewpoint to another. Here, Bernd Wagner describes the shift in overall political strategy, in which combating left-wing extremism was the central focus until the late 1990s. The fact that right-wing extremism moved into focus goes back to increasing far-right violence and far-right offenses in the late 1990s."
+    },
+    {
+      "type": "timestamp",
+      "lines": "60",
+      "time": "03:06"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "61–75",
+      "de": "Rechtsextremismus an sich ist ein Sammelbegriff und wird beispielsweise in der Politikwissenschaft unterschiedlich ausgelegt. Das Bundesamt für Verfassungsschutz definiert Rechtsextremismus allerdings als „eine unterschiedlich ausgeprägte nationalistische, rassistische oder staatsautoritäre bis totalitäre Weltanschauung, die im Gegensatz zu den grundlegenden Prinzipien der freiheitlich demokratischen Grundordnung steht.“ Dieser Definition schließt sich auch die Organisation EXIT an. Der Übergang zu dem Begriff rechtsradikal ist dabei fließend. Für Dr. Bernd Wagner und EXIT ist der größte Unterschied, dass rechtsextreme Menschen und Gruppen aktiv daran arbeiten, die freiheitlich demokratische Grundordnung umzuwerfen.",
+      "zh": "“右翼极端主义”本身是一个统称，例如在政治学界就存在不同的解读。不过，联邦宪法保卫局将其定义为：“一种程度各异的民族主义、种族主义或国家威权主义乃至极权主义的世界观，与自由民主基本秩序的根本原则相对立。”EXIT 组织也认同这一定义。它与“右翼激进”（rechtsradikal）之间的界限是流动的。对贝恩德·瓦格纳博士和 EXIT 而言，最大的区别在于：右翼极端分子和团体积极致力于推翻自由民主基本秩序。",
+      "en": "Right-wing extremism in itself is an umbrella term and is interpreted differently in political science, for example. However, the Federal Office for the Protection of the Constitution defines right-wing extremism as 'a variously pronounced nationalist, racist, or state-authoritarian to totalitarian worldview that stands in opposition to the fundamental principles of the free democratic basic order.' The organization EXIT also subscribes to this definition. The boundary to the term 'right-wing radical' is fluid. For Dr. Bernd Wagner and EXIT, the biggest difference is that right-wing extremist individuals and groups actively work to overthrow the free democratic basic order."
+    },
+    {
+      "type": "question",
+      "lines": "76",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：德国必须在哪些方面做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "77",
+      "time": "03:56"
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "78–99",
+      "de": "Unverzüglichkeit der Strafe! Also es ist ein Unding, wenn Aussteiger berichten, zum Beispiel bei uns, dass die jahrelang auf Strafverfahren gewartet haben. Also hier muss was passieren in Gestalt der Zügigkeit und der Qualität, der Beweisqualität in der staatlichen Repression und die stehenden Fußes folgende Strafe. Die ist sehr wichtig. Hier kann man zulegen. Die zweite Richtung ist, dass wir stärker betonen sollten den Gedanken der Deradikalisierung, das heißt Einwirkungsmöglichkeiten auf das rechtsextreme Akteursfeld zu nehmen, dass bei ihnen zumindest in den Teilen und bei auch prominenten Individuen, die dort agieren, dass dort ein Gesinnungswandel bewirkt werden kann. Das ist eine ziemlich komplizierte Angelegenheit, dort wirksam werden zu können, aber es funktioniert, weil wir das jetzt schon seit - ich selber - 30 Jahren mache und 20 Jahre in Gestalt - also über 20 Jahre! - … jetzt auch mit der Organisation EXIT, dass das funktioniert. Also das muss breit, müsste breiter angelegt werden und gesellschaftsstrategisch einen höheren Rang einnehmen.",
+      "zh": "惩罚必须及时！比如在我们这里，退出者经常讲述他们为等待刑事诉讼耗费了数年时间，这简直荒唐。因此，国家在依法惩治方面必须在办案效率、证据质量以及立即跟进的惩罚上有所作为。这非常重要，我们在这方面完全可以加强。第二个方向是，我们应当更加重视“去极端化”的理念，也就是对极右翼活动群体施加影响，至少在其中部分人乃至一些核心人物身上促成思想观念的转变。要在这方面取得实效相当复杂，但它是行之有效的——我自己已经做了30年，而且以 EXIT 组织的形式也做了20多年，证明这确实有效。因此，这项工作必须更广泛地开展，并在社会战略层面占据更高的地位。",
+      "en": "Promptness of punishment! It is absurd when former extremists report to us, for example, that they waited years for criminal proceedings. So something has to happen here in terms of speed and quality—the quality of evidence in state law enforcement—and punishment following immediately on the spot. That is very important. We can improve here. The second direction is that we should place greater emphasis on the idea of deradicalization, meaning creating ways to influence the far-right actor field so that—at least among parts of it and also among prominent individuals active there—a change of mindset can be brought about. Being effective there is a pretty complicated matter, but it works, because I myself have been doing this for 30 years and for over 20 years now with the organization EXIT, proving that it works. So this needs to be set up more broadly and occupy a higher rank in societal strategy."
+    },
+    {
+      "type": "vocab",
+      "term": "Deradikalisierung",
+      "lines": "100–106",
+      "de": "Deradikalisierung beschreibt generell den Prozess der Abkehr von extremistischen Handlungen und Weltbildern. Ziel von Deradikalisierungs-Arbeit wie der von EXIT Deutschland ist es, dass sich Menschen nachhaltig von extremistischem Denken und Handeln lösen.",
+      "zh": "“Deradikalisierung”（去极端化）总体上指远离极端主义行为与世界观的过程。像 EXIT Deutschland 这样的去极端化工作的目标，是帮助人们持久地摆脱极端主义的思想与行为。",
+      "en": "'Deradikalisierung' (deradicalization) generally describes the process of turning away from extremist actions and worldviews. The goal of deradicalization work like that of EXIT Deutschland is for people to sustainably detach themselves from extremist thinking and behavior."
+    },
+    {
+      "type": "timestamp",
+      "lines": "107",
+      "time": "05:25"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "108–115",
+      "de": "Bei dem zivilgesellschaftlichen Programm EXIT Deutschland steht demzufolge der Abbau der rechtsextremen Ideologie im Mittelpunkt. Damit unterscheidet sich das Programm methodisch von staatlichen Programmen des Verfassungsschutzes. EXIT geht es nicht nur darum, dass ihre Klienten nicht mehr straffällig werden, sondern sich eine Identität fernab der rechtsextremen Szene aufbauen.",
+      "zh": "因此，在民间社会项目 EXIT Deutschland 中，消除右翼极端意识形态处于核心位置。在方法上，这与宪法保卫局的官方项目有所不同。EXIT 不仅希望其服务对象不再犯罪，更致力于帮助他们在远离极右翼圈子的地方建立起全新的自我认同。",
+      "en": "Accordingly, the civil-society program EXIT Deutschland focuses on dismantling right-wing extremist ideology. Methodologically, this distinguishes the program from state programs run by the Office for the Protection of the Constitution. EXIT is not only concerned with ensuring its clients no longer commit crimes, but with helping them build an identity far removed from the far-right scene."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "116–118",
+      "de": "Wenn jetzt jemand sich aus der rechtsradikalen Szene entscheidet: „Ich möchte nicht mehr Teil davon sein, ich möchte aussteigen“ und er wendet sich an Sie, was passiert dann?",
+      "zh": "如果现在有一个身处右翼激进圈子的人下定决心：“我不想再成为其中一员了，我想退出”，然后向您求助，接下来会发生什么？",
+      "en": "If someone from the far-right scene decides, 'I don't want to be part of this anymore, I want to get out,' and turns to you, what happens next?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "119–133",
+      "de": "Die Person macht eigentlich Folgendes: Die guckt ins Internet oder sie weiß von uns schon vorher. Also wir sind ja durchaus Gesprächsthema in der Szene selbst. Also es kann mir passieren, dass ich dann direkt mit dem Namen angesprochen werde, also Telefonanruf erfolgt, E-Mail oder es gibt auch Briefe aus dem Gefängnis, da kann man ja nicht immer flott telefonieren, das klappt nicht so recht. Also auch Briefe erreichen uns und dann kann die Sache eigentlich so losgehen, dass wir erst mal erörtern, in welcher Gruppe, in welcher Bewegung, in welchem Netzwerk sich die Person befindet und was eigentlich der Beweggrund des Ausstiegs ist. Das muss man grundsätzlich immer am Anfang erörtern, sonst kann man das, … den ganzen Fall nicht definieren.",
+      "zh": "这个人通常会这样做：先上网查询，或者此前就已经听说过我们。毕竟我们在那个圈子内部也是颇具讨论度的话题。有时对方甚至会直接叫出我的名字，通过打电话、发邮件，或者从监狱里寄信联系我们——在监狱里没法随时方便地打电话，不太行得通。所以我们也会收到信件。之后事情就可以正式启动了：我们首先要探讨此人身处哪个组织、哪场运动、哪个关系网络中，以及他想要退出的真正动机是什么。这一点原则上必须在一开始就弄清楚，否则根本无法界定整个个案。",
+      "en": "What the person actually does is: they look online, or they already know about us beforehand. We are definitely a topic of conversation within the scene itself. So it can happen that I'm addressed directly by name—a phone call comes in, an email, or there are also letters from prison, since you can't always make a quick phone call from there, that doesn't really work. So letters reach us too, and then things can get started by first examining which group, movement, or network the person is in and what their actual motive for leaving is. You always have to clarify that at the very beginning, otherwise you can't define the whole case."
+    },
+    {
+      "type": "timestamp",
+      "lines": "134",
+      "time": "06:47"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "135–142",
+      "de": "Ziel des begleiteten Ausstiegs ist es, dass die Aussteigenden ein selbstreflektiertes, verantwortungsbewusstes und auf Respekt basierendes Menschenbild entwickeln. Etwa 20 bis 25 Prozent der aussteigenden Personen sind weiblich. In der anfänglichen etwa zwei- bis dreimonatigen Kennenlernphase entwickeln die Aussteiger und die Betreuer einen gemeinsamen Ausstiegsplan. Der Kontaktabbruch zur Szene und das Beenden krimineller Handlungen ist dabei eine wichtige Grundvoraussetzung.",
+      "zh": "伴随式退出援助的目标，是让退出者建立起善于自我反思、富有责任感且以尊重为基础的人性观。在退出者中，女性约占20%至25%。在最初大约两到三个月的相互了解阶段，退出者与辅导员会共同制定一份退出计划。与原有圈子断绝联系以及停止一切犯罪行为，是其中重要的基本前提。",
+      "en": "The goal of the guided exit is for those leaving to develop a self-reflective, responsible view of humanity based on respect. Roughly 20 to 25 percent of the people leaving are female. During the initial two- to three-month getting-to-know-you phase, the leavers and the counselors develop a joint exit plan. Cutting off contact with the scene and ending criminal activities are key basic prerequisites."
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "143–173",
+      "de": "Man muss wissen, warum jemand da weggehen will, und vor allen Dingen, in welcher Struktur man sich aufgehalten hat und warum man ursprünglich dem Angebot erlegen ist. Manche sind ja schon eingeboren in die Szene, dass da qua Geburt … Vater, Mutter, Bruder, Schwester sind alle da drin. Dann ist das relativ klar. Aber es gibt ja auch Menschen - das ist die Mehrheit! -, die da nicht eingeboren wurden in diese Szene. Und irgendwann mal dahin gekommen sind und auch einen Grund hatten, warum sie da sich bewegt haben. Und vor allen Dingen wichtig ist auch der Grund, warum sie da in Zweifel geraten sind. Die Ordnung des Zweifels ist sehr wichtig, weil daran die Festigkeit auch des Ausstiegsentschlusses ablesbar ist. Dann gibt es eine ganze Kaskade von weiteren Schritten, die dann folgen. Also wir müssen zuallererst mal erkennen - nachdem die ersten Fragen geklärt sind -, ist die Person und in welchem Grade gefährdet. Dann muss man - also wenn man das ganze Gefahrenthema ausgeleuchtet hat - auch ausleuchten, wie sieht es denn mit den sozialen Bindungen aus? Also manche haben sich ja über Jahre aus dem normalen Leben ausgeklinkt, manchmal auch mit dem Elternhaus gebrochen, dann ist natürlich die Frage, wohin steige ich dann aus, in welches soziale System? Die Familie, neue Kontakte müssen eher … also das ist eine große Frage: Wer will ich denn sein? Welche gesellschaftliche Rolle will ich spielen? Wir müssen daran arbeiten, an einem Vorher- und Nachher-Bild. Wenn ich nicht mehr Nazi bin beispielsweise, muss ich ja irgendwer werden. Also ich muss mich irgendwohin bewegen kulturell, geistig, ideologisch, religiös - egal wie.",
+      "zh": "我们必须了解一个人为什么想要离开那里，尤其要弄清他曾身处何种组织结构，以及当初为何会陷入极右翼的诱惑。有些人是生来就在这个圈子里的——父母、兄弟姐妹全都在里面，那情况就比较明确。但还有更多人——而且是大多数——并非天生身处其中，而是某天进入了这个圈子，并且有其留在其中的原因。尤为重要的是，他们为什么开始产生怀疑。梳理“怀疑的脉络”非常关键，因为从中可以看出退出决心的坚定程度。接下来还有一连串后续步骤。厘清初步问题后，我们首先要判断此人是否面临危险、危险程度有多高。在彻底查明所有安全风险之后，还要深入分析其社会关系状况：有些人已经脱离正常生活好几年，有时甚至与原生家庭决裂，那么问题就来了——我退出后要去往何处、融入哪个社会体系？家庭、新的人际关系都必须重新建立……这是一个重大命题：我想成为什么样的人？我想扮演怎样的社会角色？我们必须共同塑造一个“前后对比”的自我蓝图。比如说，如果我不再是纳粹了，我总得成为某种人，必须在文化、精神、思想或宗教等层面找到新的方向。",
+      "en": "You have to know why someone wants to leave, and above all, what kind of structure they were in and why they originally succumbed to what was offered. Some people are born into the scene—by birth, father, mother, brother, sister are all in it. Then it's relatively clear. But there are also people—and that's the majority!—who were not born into this scene, who ended up there at some point and had a reason for moving in those circles. And above all, the reason why they started having doubts is also important. Mapping out that doubt is very important because it shows how firm the decision to leave really is. Then a whole cascade of further steps follows. First of all, once the initial questions are clarified, we have to determine whether the person is in danger and to what degree. Then, once the entire danger issue has been thoroughly examined, you also have to examine what their social ties look like. Some have dropped out of normal life for years, sometimes even broken with their parents, so naturally the question arises: where am I exiting to, into what social system? Family, new contacts have to be... well, it's a big question: who do I want to be? What social role do I want to play? We have to work on a before-and-after picture. If I'm no longer a Nazi, for example, I have to become someone. I have to move somewhere—culturally, intellectually, ideologically, religiously, whatever it may be."
+    },
+    {
+      "type": "timestamp",
+      "lines": "174",
+      "time": "09:06"
+    },
+    {
+      "type": "vocab",
+      "term": "Ausleuchten",
+      "lines": "175–182",
+      "de": "Etwas ausleuchten hat im Deutschen zwei Bedeutungen: Im praktischen Sinne kann es heißen, dass man beispielsweise einen Raum mit einer Lichtquelle erhellt und so ausleuchtet. Im übertragenen Sinne kann es aber auch bedeuten, dass man ein bestimmtes Thema ergründet und wie hier herausfindet, in welcher Gefahr sich ein Aussteiger befinden könnte.",
+      "zh": "德语中的“etwas ausleuchten”有两层含义：在实际意义上，指用光源照亮某个空间（如房间）；在引申意义上，则指深入探究某个议题，就像这里所说的查明退出者可能面临怎样的危险。",
+      "en": "'Etwas ausleuchten' has two meanings in German: in a practical sense, it can mean illuminating a room with a light source. In a figurative sense, however, it can also mean thoroughly investigating a certain topic—as here, finding out what kind of danger a person leaving the scene might be in."
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "183–193",
+      "de": "Also da können tausend kleine Probleme und große Probleme lauern. Die müssen wir auch alle aufschreiben und müssen Szenarien für jedes einzelne Problem dann mit, … mit den Betroffenen erarbeiten. Es entsteht da so eine Art Hausaufgabenheft mit vielen, vielen To-do-Punkten und die müssen dann ja auch abgearbeitet werden und das müssen die Leute selber machen. Sie müssen ihr Leben dann selbst in die Hand nehmen. Wir stehen daneben, gucken zu und helfen.",
+      "zh": "这其中可能潜伏着成千上万个大大小小的问题。我们必须把它们全部记录下来，并与当事人一起针对每一个问题制定应对方案。这样就会形成一本类似“家庭作业本”的东西，上面列着密密麻麻的待办事项，而这些都必须逐一完成，且必须由当事人自己去完成。他们必须自己把人生掌握在手中。我们站在身旁，观察并提供帮助。",
+      "en": "There can be a thousand small and big problems lurking there. We have to write them all down and work out scenarios for each individual problem together with the people affected. What emerges is a kind of homework notebook with lots and lots of to-do items, and those have to be worked through—and the people have to do that themselves. They have to take their lives into their own hands. We stand alongside them, watch, and help."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "194–198",
+      "de": "In der eigentlichen Ausstiegsphase werden diese To-do-Punkte abgearbeitet. Diese Phase folgt einem individuellen Plan und dauert durchschnittlich 3 bis 4 Jahre. Die Rückfallquote ist bei EXIT Deutschland sehr gering. Bisher seien nur 17 von fast 900 begleiteten Personen wieder ins rechtsextreme Milieu zurückgekehrt.",
+      "zh": "在正式的退出阶段，这些待办事项会被逐项落实。这一阶段遵循个性化方案，平均持续3到4年。EXIT Deutschland 的复发率非常低：迄今为止，在近900名接受辅导的人员中，仅有17人重新回到了极右翼圈子。",
+      "en": "In the actual exit phase, these to-do items are worked through. This phase follows an individualized plan and lasts an average of 3 to 4 years. The relapse rate at EXIT Deutschland is very low. So far, only 17 out of almost 900 people supported have reportedly returned to the far-right milieu."
+    },
+    {
+      "type": "question",
+      "lines": "199–200",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：如何才能推动这些变革落地？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "201",
+      "time": "10:21"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "202–206",
+      "de": "Was würden Sie denn jetzt von der neuen Bundesregierung, von der Ampel-Koalition erwarten, wenn sie jetzt eben schon einen Koalitionsvertrag definieren: „Rechtsextremismus ist einer der größten Gefahren für unsere Demokratie derzeit.“ Was muss dann getan werden jetzt?",
+      "zh": "既然新一届联邦政府——“交通灯”执政联盟——已经在执政协议中明确指出“右翼极端主义是目前我们民主面临的最大威胁之一”，那么您对他们有何期待？现在究竟该做些什么？",
+      "en": "What would you expect now from the new federal government, from the traffic-light coalition, given that they already state in their coalition agreement: 'Right-wing extremism is currently one of the greatest threats to our democracy.' What needs to be done now?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "207–218",
+      "de": "Wir haben ja die politische Situation, dass viel, viel mehr Geld als Anfang der 2000er Jahre heute im System der Anti-Arbeit drinsteckt. Also das mehr als Zehnfache und trotzdem reichert sich spektral …, die rechtsradikale und rechtsextreme Szene wird zahlenmäßig stärker und die Taten - Sie haben das Anfangs ja gesagt - nehmen nicht ab, sondern zu. Da muss man sich dann die Frage stellen, was ist da nicht richtig? Also muss das evaluiert werden, ja, weil das eine System entwickelt sich schneller als das andere.",
+      "zh": "目前的政治现实是，如今投入到反极端主义工作体系中的资金比21世纪初要多得多，超过当时的十倍。然而，右翼激进和极右翼圈子在人数上却依然在壮大，相关犯罪案件——正如您开头提到的——不仅没有减少，反而在增加。对此我们必须反问：究竟哪里出了问题？因此必须进行系统评估，因为一方（极端主义体系）的发展速度比另一方（应对体系）更快。",
+      "en": "We have the political situation that much, much more money is in the system of anti-extremism work today than at the beginning of the 2000s—more than ten times as much—and yet across the spectrum, the far-right and right-wing extremist scene is growing stronger in numbers and the offenses, as you said at the beginning, are not decreasing but increasing. So you have to ask yourself: what is wrong here? That has to be evaluated, because one system is developing faster than the other."
+    },
+    {
+      "type": "timestamp",
+      "lines": "219",
+      "time": "11:11"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "220–226",
+      "de": "Die Evaluation der vorhandenen Aussteiger- und Deradikalisierungsprogramme ist für Dr. Bernd Wagner besonders wichtig. Die aktuelle Bundesregierung plant ein Demokratiefördergesetz. Dieses Gesetz soll Initiativen gegen Extremismus fördern und würde auch die langfristige Finanzierung von zivilen Aussteigerprogrammen wie EXIT ermöglichen. Für Dr. Bernd Wagner kratzt das aber nur an der Oberfläche.",
+      "zh": "对现有退出援助和去极端化项目进行评估，在贝恩德·瓦格纳博士看来尤为重要。现任联邦政府正在筹划一部《民主促进法》。该法案旨在扶持反极端主义倡议组织，也能为像 EXIT 这样的民间退出项目提供长期资金保障。但在瓦格纳博士看来，这只是停留在表面。",
+      "en": "Evaluating existing exit and deradicalization programs is particularly important to Dr. Bernd Wagner. The current federal government is planning a Democracy Promotion Act. This law is intended to support initiatives against extremism and would also enable long-term funding for civil exit programs like EXIT. For Dr. Bernd Wagner, however, that only scratches the surface."
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "227–236",
+      "de": "Also da muss man sich darüber Gedanken machen, warum da der Wirkungsmangel ist, da kann man nicht einfach so hinkommen und sagen: „Ja, jetzt machen wir ein Demokratiegesetz und dann sind wir ja perfekt“. Damit ist es nicht getan!",
+      "zh": "所以大家必须认真思考，为什么成效不足，不能轻描淡写地说一句：“好吧，现在我们出台一部《民主法》，一切就完美了。”事情绝非这么简单！",
+      "en": "So you have to think about why there is a lack of effectiveness—you can't just come along and say, 'Well, now we'll pass a Democracy Act and then we're perfect.' That's not enough!"
+    },
+    {
+      "type": "question",
+      "lines": "237",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：推动这一变革的最大障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "238–256",
+      "de": "Ja, das ist die Frage der Fragen. Ich bin da ein bisschen ratlos an der Stelle und kann Ihnen da gar keine so starken, klugen Sätze zurufen. Weil all die Leute, die jetzt sagen, sie wollen jetzt noch mehr tun oder was anderes tun, den Rechtsextremismus in den Mittelpunkt [zu] stellen, dazu war ja bisher - jetzt 30 Jahre deutsche Einheit! - hinreichend Gelegenheit, das zu machen. Also soll da investiert werden. Das heißt nicht, das x-te Forschungsinstitut wieder zu entwickeln oder das 35. Aussteigerprogramm. Darum geht es nicht. Sondern das nochmal durchzuforsten, strategisch zu ordnen und dann die Leistungsträger dabei, die sich dann herausstellen, besonders stark auch finanziell und personell aufzurüsten, weil … wenn die hohe Wirkungsgrade haben, diese Institutionen …, es gibt ja verschiedene Netzwerkansätze, verschiedene Träger, die da ein hohes Potenzial haben. Das muss man dann bündeln und qualifizieren.",
+      "zh": "是啊，这正是核心中的核心问题。说实话，在这里我也有点束手无策，没法抛给您什么铿锵有力的金句。因为所有现在声称要做得更多、要换种方式、要把右翼极端主义置于工作中心的人——德国统一至今已经30年了——过去其实早就有充足的机会去做这些事。所以确实应该加大投入，但这并不意味着再去建立第N个研究所或第35个退出项目。重点不在这里，而是要把现有体系彻底梳理一遍、从战略上进行整顿，然后对脱颖而出的骨干机构在资金和人力上予以重点加强。因为只要这些机构成效显著——目前确实存在不少富有潜力的网络合作模式和执行机构——就应当将它们整合起来并提升专业水平。",
+      "en": "Yes, that is the question of all questions. I'm a bit at a loss at this point and can't really toss out any grand, clever lines to you. Because all the people who now say they want to do even more or do something different, to put right-wing extremism at the center—it's been 30 years of German unity now!—there has been ample opportunity to do that already. So investments should be made, yes. That doesn't mean setting up the umpteenth research institute again or the 35th exit program. That's not the point. Rather, it's about combing through what exists, organizing it strategically, and then significantly strengthening the top performers that emerge—both financially and in terms of staff—because when these institutions have high effectiveness... there are various network approaches and organizations with high potential. Those need to be bundled and qualified."
+    },
+    {
+      "type": "timestamp",
+      "lines": "257",
+      "time": "12:57"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "258–266",
+      "de": "Dr. Bernd Wagner hofft auf eine Auswertung der Wirksamkeit bestehender Aussteigerprogramme und einer gemeinsamen Strategie im Umgang mit Rechtsextremismus. Die bräuchte es, um dem Wachstum der rechtsextremen Szene angemessen begegnen zu können. Für Dr. Bernd Wagner bilden Aussteigerprogramme wie EXIT dafür eine wichtige Grundlage. Gegenseitiges Vertrauen bei der Arbeit des Aussteigerprogramms ist unabdingbar, auch wenn es nicht unerschütterlich ist. Das spiegelt sich auch in Dr. Bernd Wagners Lieblingssprichwort wider:",
+      "zh": "贝恩德·瓦格纳博士希望能够评估现有退出援助项目的实效，并形成应对右翼极端主义的共同战略。唯有如此，才能恰当应对极右翼圈子的扩张。在瓦格纳博士看来，像 EXIT 这样的退出项目构成了重要基础。在退出援助工作中，相互信任不可或缺，尽管这种信任并非牢不可破。这一点也体现在贝恩德·瓦格纳博士最喜爱的谚语中：",
+      "en": "Dr. Bernd Wagner hopes for an evaluation of the effectiveness of existing exit programs and a joint strategy for dealing with right-wing extremism. That is needed to adequately counter the growth of the far-right scene. For Dr. Bernd Wagner, exit programs like EXIT form an important foundation for this. Mutual trust is indispensable in the work of an exit program, even if it is not unshakeable. This is also reflected in Dr. Bernd Wagner's favorite proverb:"
+    },
+    {
+      "type": "guest",
+      "speaker": "Dr. Bernd Wagner",
+      "lines": "267–270",
+      "de": "Also was mir sehr oft …, also auch im Alltag entgegentritt, ist das Sprichwort: Wer einmal lügt, dem glaubt man nicht.",
+      "zh": "在我的日常工作和生活中，经常浮现的一句谚语是：“撒过一次谎的人，便不再值得信任。”（一朝撒谎，人皆不信。）",
+      "en": "Well, what I encounter very often—also in everyday life—is the proverb: 'Once a liar, never believed.' (Literally: He who lies once is not believed.)"
+    },
+    {
+      "type": "timestamp",
+      "lines": "271",
+      "time": "13:36"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "276–281",
+      "de": "Denn auch wegen der teils extrem belasteten Vorgeschichten seiner Klienten muss Dr. Bernd Wagner darauf vertrauen können, dass der Entschluss des Ausstiegs so gefestigt ist, dass Lügen bei diesem Prozess keinen Platz haben. Aber auch von ihm wird radikale Ehrlichkeit erwartet, denn Aussteiger geben ihr Leben auf, um der rechtsradikalen Szene zu entkommen.",
+      "zh": "因为他的服务对象中有些人的过往极其沉重，贝恩德·瓦格纳博士必须能够确信，对方的退出决心足够坚定，在这个过程中容不得半点谎言。同样，对方也期待他做到彻底坦诚，因为退出者为了逃离右翼激进圈子，等于放弃了原本的全部生活。",
+      "en": "Because, partly due to the extremely burdened pasts of his clients, Dr. Bernd Wagner must be able to trust that the decision to leave is firm enough that lies have no place in this process. At the same time, radical honesty is also expected from him, because those leaving are giving up their entire lives to escape the far-right scene."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "282–289",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig. Ich hoffe, dass Sie Lust haben, auch in der nächsten Folge wieder eine spannende Person kennenzulernen, und würde mich freuen, wenn wir uns wiederhören - Tschüss!",
+      "zh": "我是琳达·阿赫特曼，现在轮到您参与了。欢迎浏览歌德学院和欧洲德语网络（Europanetzwerk Deutsch）的网站。本期节目的文字稿、词汇表以及练习与答案纸一如既往可在 www.goethe.de/kurzundbuendig 下载。希望您有兴趣在下一期继续认识一位精彩的人物，期待与您再次在电波中相会——再见！",
+      "en": "I'm Linda Achtermann and now it's your turn. Take a look at the website of the Goethe-Institut and Europanetzwerk Deutsch. As always, the script, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig. I hope you're keen to meet another exciting person in the next episode, and I'd be glad if we hear each other again—bye!"
+    },
+    {
+      "type": "footnote",
+      "lines": "290–291",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文稿基于口语录音整理，因此可能包含口语化的语言瑕疵。",
+      "en": "* The script is based on spoken language and may therefore contain linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Ampelkoalition",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "eine regierende Koalition der Parteien SPD, FDP und Bündnis 90/Die Grünen, da die traditionellen Farben dieser Parteien den Farben einer Ampel (rot-gelb-grün) entsprechen",
+      "meaning_zh": "“交通灯”执政联盟（由德国社民党红、自民党黄、绿党绿组成的联合政府）",
+      "meaning_en": "traffic-light coalition (governing coalition of SPD, FDP, and Greens in Germany)",
+      "quote_de": "[Z. 34] Was sagen Sie denn zu der Feststellung der Ampelkoalition im Koalitionsvertrag?"
+    },
+    {
+      "word": "Paradigmenwechsel",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -",
+      "meaning_de": "Wechsel oder Umschwung von einer Grundauffassung zu einer anderen",
+      "meaning_zh": "范式转变；基本观念的根本转向",
+      "meaning_en": "paradigm shift",
+      "quote_de": "[Z. 41] Also das ist schon länger anhaltend, diese Problemlage und es gab ja auch einen analytischen Paradigmenwechsel."
+    },
+    {
+      "word": "sich gegenseitig anfeuern",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich gegenseitig anspornen, motivieren",
+      "meaning_zh": "相互煽动；互相鼓劲、助推",
+      "meaning_en": "to spur each other on, to egg each other on",
+      "quote_de": "[Z. 46-47] Also, weil Folgendes passiert, die feuern sich auch gegenseitig an, sodass dann also auch Phänomen übergreifende Reaktionen feststellbar sind (…).",
+      "example_de": "Im Finale feuerten sich die Spielerinnen gegenseitig an, um nicht aufzugeben.",
+      "example_zh": "在决赛中，女队员们互相鼓劲，绝不轻言放弃。",
+      "example_en": "In the final, the players spurred each other on so as not to give up."
+    },
+    {
+      "word": "umschlagen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas in eine andere Richtung, auf die andere Seite wenden; plötzlich in einen anderen Zustand übergehen",
+      "meaning_zh": "突然转变；演变为（某种状态）",
+      "meaning_en": "to turn into, to shift suddenly",
+      "quote_de": "[Z. 49] Also, weil Folgendes passiert, die feuern sich auch gegenseitig an, sodass dann also auch Phänomen übergreifende Reaktionen feststellbar sind, die auch in schwere Straftaten, politisch motivierte Gewaltkriminalität umschlägt.",
+      "example_de": "Die friedliche Demonstration drohte am Abend in Gewalt umzuschlagen.",
+      "example_zh": "这场和平示威在傍晚时分险些演变为暴力冲突。",
+      "example_en": "In the evening, the peaceful demonstration threatened to turn into violence."
+    },
+    {
+      "word": "Sammelbegriff",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -e",
+      "meaning_de": "Begriff, der die Inhalte mehrerer Begriffe zusammenfasst",
+      "meaning_zh": "统称；总称；集合概念",
+      "meaning_en": "umbrella term, collective term",
+      "quote_de": "[Z. 65] Rechtsextremismus an sich ist ein Sammelbegriff und wird beispielsweise in der Politikwissenschaft unterschiedlich ausgelegt."
+    },
+    {
+      "word": "auslegen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: in bestimmter Weise deutend interpretieren",
+      "meaning_zh": "解读；诠释；解释",
+      "meaning_en": "to interpret, to construe",
+      "quote_de": "[Z. 66] Rechtsextremismus an sich ist ein Sammelbegriff und wird beispielsweise in der Politikwissenschaft unterschiedlich ausgelegt.",
+      "example_de": "Juristen können diesen Paragrafen sehr unterschiedlich auslegen.",
+      "example_zh": "法学家们对这一条款可能会做出截然不同的解读。",
+      "example_en": "Legal scholars can interpret this paragraph in very different ways."
+    },
+    {
+      "word": "Unding",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e",
+      "meaning_de": "etwas, das unsinnig, völlig unangebracht oder unpassend ist",
+      "meaning_zh": "荒唐事；不可理喻的事；荒谬现象",
+      "meaning_en": "absurdity, outrageous thing",
+      "quote_de": "[Z. 83] Also es ist ein Unding, wenn Aussteiger berichten, zum Beispiel bei uns, dass die jahrelang auf Strafverfahren gewartet haben."
+    },
+    {
+      "word": "Deradikalisierung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "Umkehrung des Prozesses, durch den eine Person zum (Radikalen und/oder) Extremisten wurde",
+      "meaning_zh": "去极端化；去激进化",
+      "meaning_en": "deradicalization",
+      "quote_de": "[Z. 90] Die zweite Richtung ist, dass wir stärker betonen sollten den Gedanken der Deradikalisierung (…)."
+    },
+    {
+      "word": "Gesinnungswandel",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -",
+      "meaning_de": "Wandel der (politischen) Einstellung",
+      "meaning_zh": "思想观念的转变；（政治）立场的改变",
+      "meaning_en": "change of mindset, change of political conviction",
+      "quote_de": "[Z. 93] Die zweite Richtung ist, dass wir stärker betonen sollten den Gedanken der Deradikalisierung (…), dass bei ihnen zumindest in den Teilen und bei auch prominenten Individuen, die dort agieren, dass dort ein Gesinnungswandel bewirkt werden kann."
+    },
+    {
+      "word": "einen (höheren) Rang einnehmen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "an höherer Stelle stehen; eine wichtigere Stellung haben",
+      "meaning_zh": "占据（更高的）地位；具有更高的优先级",
+      "meaning_en": "to occupy a (higher) rank / status",
+      "quote_de": "[Z. 99] Also das muss breit, müsste breiter angelegt werden und gesellschaftsstrategisch einen höheren Rang einnehmen.",
+      "example_de": "Klimaschutz sollte in der Wirtschaftspolitik einen deutlich höheren Rang einnehmen.",
+      "example_zh": "气候保护应当在经济政策中占据明显更高的地位。",
+      "example_en": "Climate protection should occupy a significantly higher rank in economic policy."
+    },
+    {
+      "word": "Abbau",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, die Abbauten",
+      "meaning_de": "hier: Herabsetzung, Senkung, Beseitigung",
+      "meaning_zh": "消除；削减；瓦解",
+      "meaning_en": "dismantling, reduction, elimination",
+      "quote_de": "[Z. 111] Bei dem zivilgesellschaftlichen Programm EXIT Deutschland steht demzufolge der Abbau der rechtsextremen Ideologie im Mittelpunkt."
+    },
+    {
+      "word": "flott",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: schnell, zügig",
+      "meaning_zh": "迅速的；麻利的；方便的",
+      "meaning_en": "quick, brisk, snappy",
+      "quote_de": "[Z. 127] [D]a kann man ja nicht immer flott telefonieren, das klappt nicht so recht."
+    },
+    {
+      "word": "Beweggrund",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -gründe",
+      "meaning_de": "einen Menschen zu einer Handlung bewegender Grund; Motiv",
+      "meaning_zh": "动机；动因",
+      "meaning_en": "motive, motivation",
+      "quote_de": "[Z. 131] Also auch Briefe erreichen uns und dann kann die Sache eigentlich so losgehen, dass wir erst mal erörtern, in welcher Gruppe, in welcher Bewegung, in welchem Netzwerk sich die Person befindet und was eigentlich der Beweggrund des Ausstiegs ist."
+    },
+    {
+      "word": "Ausstieg",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -e",
+      "meaning_de": "hier: Abkehr, Abwendung von etwas (z. B. einer Szene oder Ideologie)",
+      "meaning_zh": "退出；脱离（某圈子或组织）",
+      "meaning_en": "exit, departure, leaving (a scene or movement)",
+      "quote_de": "[Z. 131] Also auch Briefe erreichen uns und dann kann die Sache eigentlich so losgehen, dass wir erst mal erörtern, in welcher Gruppe, in welcher Bewegung, in welchem Netzwerk sich die Person befindet und was eigentlich der Beweggrund des Ausstiegs ist."
+    },
+    {
+      "word": "etw. erlegen sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas oder jemandem nicht widerstehen können, von etwas/jemandem überwältigt werden",
+      "meaning_zh": "抵挡不住某事物的诱惑；屈服于、陷入某事物（搭配第三格 Dativ）",
+      "meaning_en": "to succumb to sth., to fall prey to sth.",
+      "quote_de": "[Z. 149] Man muss wissen, warum jemand da weggehen will, und vor allen Dingen, in welcher Struktur man sich aufgehalten hat und warum man ursprünglich dem Angebot erlegen ist.",
+      "example_de": "Viele Jugendliche sind damals dem falschen Versprechen von Zugehörigkeit erlegen.",
+      "example_zh": "当时许多青少年抵挡不住那种虚假归属感的诱惑。",
+      "example_en": "Back then, many young people succumbed to the false promise of belonging."
+    },
+    {
+      "word": "ausleuchten",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier (im übertragenen Sinne): ein bestimmtes Thema ergründen, einer bestimmten Frage genau nachgehen",
+      "meaning_zh": "（引申）深入探究；彻查；全面剖析",
+      "meaning_en": "to illuminate; (figurative) to thoroughly examine or investigate",
+      "quote_de": "[Z. 162] Dann muss man – also wenn man das ganze Gefahrenthema ausgeleuchtet hat – auch ausleuchten, wie sieht es denn mit den sozialen Bindungen aus?",
+      "example_de": "Die Studie leuchtet die Ursachen von Altersarmut genau aus.",
+      "example_zh": "这项研究深入剖析了老年贫困的成因。",
+      "example_en": "The study thoroughly examines the causes of old-age poverty."
+    },
+    {
+      "word": "sich ausklinken",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich aus etwas, besonders aus einer Gemeinschaft, zurückziehen",
+      "meaning_zh": "退出；脱离（集体或正常生活）",
+      "meaning_en": "to drop out, to withdraw from a group or normal life",
+      "quote_de": "[Z. 164] Also manche haben sich ja über Jahre aus dem normalen Leben ausgeklinkt (…).",
+      "example_de": "Nach der langen Diskussion hat er sich einfach aus dem Gespräch ausgeklinkt.",
+      "example_zh": "长时间的讨论过后，他干脆退出了这场谈话。",
+      "example_en": "After the long discussion, he simply opted out of the conversation."
+    },
+    {
+      "word": "lauern",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "angespannt, begierig, voller Ungeduld auf jemanden/etwas warten; verborgen drohen",
+      "meaning_zh": "潜伏；暗藏（危险或问题）；窥伺",
+      "meaning_en": "to lurk, to lie in wait",
+      "quote_de": "[Z. 185] Also da können tausend kleine Probleme und große Probleme lauern.",
+      "example_de": "Hinter dem günstigen Vertragsangebot lauern oft versteckte Kosten.",
+      "example_zh": "这份看似划算的合同报价背后往往暗藏隐性费用。",
+      "example_en": "Hidden costs often lurk behind the cheap contract offer."
+    },
+    {
+      "word": "etw. selbst in die Hand nehmen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "unabhängig werden, sein Leben oder eine Aufgabe selbst gestalten",
+      "meaning_zh": "亲手掌握；自己主宰（人生或事务）",
+      "meaning_en": "to take sth. into one's own hands",
+      "quote_de": "[Z. 191] Sie müssen ihr Leben dann selbst in die Hand nehmen.",
+      "example_de": "Anstatt auf Hilfe zu warten, nahm sie ihre berufliche Zukunft selbst in die Hand.",
+      "example_zh": "她没有坐等帮助，而是亲手掌握了自己的职业未来。",
+      "example_en": "Instead of waiting for help, she took her professional future into her own hands."
+    },
+    {
+      "word": "jemanden im Stich lassen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden seinem Schicksal überlassen, nicht helfen, wenn Hilfe gebraucht wird",
+      "meaning_zh": "抛弃某人；在关键时刻丢下某人不管",
+      "meaning_en": "to let someone down, to leave someone in the lurch",
+      "quote_de": "[Z. 179] Also man darf auf jeden Fall die Auszubildenden nicht im Stich lassen.",
+      "example_de": "Gute Freunde lassen einander in schwierigen Zeiten nicht im Stich.",
+      "example_zh": "好朋友在困难时期绝不会抛下彼此不管。",
+      "example_en": "Good friends do not leave each other in the lurch in difficult times."
+    },
+    {
+      "word": "Rückfallquote",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "bezeichnet im Bereich der Medizin, der Suchtbehandlung und des Strafrechts den Anteil der Rückfälle im Verhältnis zur Gesamtzahl der betroffenen Personen; sie wird in Prozent angegeben",
+      "meaning_zh": "复发率；重犯率；重新堕入旧习的比例",
+      "meaning_en": "relapse rate, recidivism rate",
+      "quote_de": "[Z. 196] Die Rückfallquote ist bei EXIT Deutschland sehr gering. Bisher seien nur 17 von fast 900 begleiteten Personen wieder ins rechtsextreme Milieu zurückgekehrt."
+    },
+    {
+      "word": "an der Oberfläche kratzen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "nur einen kleinen, oberflächlichen Teil eines größeren Problems berühren oder lösen",
+      "meaning_zh": "停留在表面；只触及皮毛",
+      "meaning_en": "to only scratch the surface",
+      "quote_de": "[Z. 230] Für Dr. Bernd Wagner kratzt das aber nur an der Oberfläche.",
+      "example_de": "Diese kurze Reform kratzt bei den strukturellen Problemen leider nur an der Oberfläche.",
+      "example_zh": "这项简短的改革对于结构性问题而言，遗憾的是只触及了皮毛。",
+      "example_en": "Unfortunately, this brief reform only scratches the surface of the structural problems."
+    },
+    {
+      "word": "etw. durchforsten",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: auf etwas Bestimmtes hin kritisch durchsehen (und Überflüssiges entfernen)",
+      "meaning_zh": "彻底梳理；仔细筛选清理（去除多余部分）",
+      "meaning_en": "to comb through, to sift through critically",
+      "quote_de": "[Z. 250] Sondern das nochmal durchzuforsten, strategisch zu ordnen und dann die Leistungsträger dabei, die sich dann herausstellen.",
+      "example_de": "Die neue Leitung will alle bestehenden Förderprogramme kritisch durchforsten.",
+      "example_zh": "新管理层计划对所有现有的资助项目进行彻底梳理。",
+      "example_en": "The new leadership wants to critically comb through all existing funding programs."
+    },
+    {
+      "word": "etw. bündeln",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "zusammenfassen, konzentrieren",
+      "meaning_zh": "整合；集中；汇集",
+      "meaning_en": "to bundle, to pool, to consolidate",
+      "quote_de": "[Z. 256] Das muss man dann bündeln und qualifizieren.",
+      "example_de": "Um stärker aufzutreten, müssen die Initiativen ihre Kräfte bündeln.",
+      "example_zh": "为了更有影响力，这些倡议组织必须整合各自的力量。",
+      "example_en": "In order to have a stronger presence, the initiatives must pool their strengths."
+    }
+  ],
+  "exercises": {
+    "source_note": "官方 Arbeits- und Lösungsblatt",
+    "sections": [
+      {
+        "title_de": "I. Rechtsextremismus, Linksextremismus und Islamismus in Deutschland. Ergänzen Sie die Lücken und achten Sie dabei auf die korrekten Deklinationsendungen.",
+        "title_zh": "一、德国的右翼极端主义、左翼极端主义与伊斯兰极端主义。请选词填空，并注意正确的词尾变化。",
+        "type": "cloze",
+        "word_bank": [
+          "Autonome",
+          "demokratisch",
+          "Erscheinungsbild",
+          "extremistisch",
+          "Gleichheit",
+          "Grundrechte",
+          "„herrschaftsfrei“",
+          "Ideologie",
+          "islamistisch",
+          "Staats- und Gesellschaftsordnung",
+          "Subkulturen",
+          "Verfassungsschutz",
+          "Weltanschauung"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "a) Rechtsextremismus",
+            "prompt_zh": "a) 右翼极端主义",
+            "text_de": "Die rechtsextremistische Szene wird geeint durch ein starkes ideologisches Band: Fremdenfeindlichkeit, Rassismus, Antisemitismus, Geschichtsrevisionismus und Autoritarismus sind zentrale Aspekte der rechtsextremistischen (1) _______, die in unterschiedlichen Ausprägungen in allen Teilaspekten des Rechtsextremismus erkennbar sind. Rechtsextremistische Bestrebungen richten sich gegen die universelle Geltung der Menschenrechte und die im Grundgesetz verankerte (2) _______ der Menschen vor dem Gesetz. Wenn Herkunft oder Rasse über den Wert eines Menschen entscheiden sollen, oder wenn in der „Volksgemeinschaft“ kein Raum für „Fremde“ sein soll, dann werden zentrale Werte der freiheitlichen (3) _______ Grundordnung missachtet. Die rechtsextremistische Szene gliedert sich in Parteien, Vereine, informelle Personenzusammenschlüsse, (4) _______ sowie – mehr oder weniger – organisationsunabhängige Verlage, Medien und Einzelaktivisten. In ihrem äußeren (5) _______ weisen Rechtsextremisten mittlerweile eine große Vielfalt auf. So gibt es neben dem äußerlich Unauffälligen und dem Neonazi, der mit seinem Äußeren Vorbilder aus dem historischen Nationalsozialismus nachahmt, auch den Skinhead, der sich im Stil der subkulturellen britischen Jugendbewegung angleicht, und den „Autonomen Nationalisten“, der rein äußerlich eher einem linksextremistischen Autonomen gleicht.",
+            "answer": "(1) Weltanschauung; (2) Gleichheit; (3) demokratischen; (4) Subkulturen; (5) Erscheinungsbild",
+            "explanation_zh": "(1) die rechtsextremistische Weltanschauung（右翼极端世界观）；(2) die Gleichheit der Menschen vor dem Gesetz（法律面前人人平等）；(3) 固定政治术语 der freiheitlichen demokratischen Grundordnung（自由民主基本秩序，形容词弱变化加 -en）；(4) Subkulturen（亚文化群体）；(5) im äußeren Erscheinungsbild（在外在形象/外貌上）。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "b) Linksextremismus",
+            "prompt_zh": "b) 左翼极端主义",
+            "text_de": "Linksextremisten wollen die durch das Grundgesetz der Bundesrepublik Deutschland vorgegebene (6) _______ beseitigen. Sie richten ihr politisches Handeln an revolutionär-marxistischen oder anarchistischen Vorstellungen aus und zielen auf eine sozialistische bzw. kommunistische oder eine (7) _______ Gesellschaft ab. Die linksextremistischen Vorstellungen richten sich insbesondere gegen durch das Grundgesetz garantierte (8) _______, die parlamentarische Demokratie, die Gewaltenteilung, das Rechtsstaatsprinzip und den Pluralismus. Linksextremisten sind nicht bereit, zumindest Minimalbedingungen eines demokratischen Verfassungsstaates zu akzeptieren. Neben linksextremistischen Parteien und Organisationen mit parteiähnlichem Charakter bilden (9) _______ einen bedeutenden Teil des linksextremistischen Spektrums. Sie haben keine einheitliche (10) _______, bedienen sich diffuser, anarchistischer, kommunistischer und sozialrevolutionärer Ideologiefragmente und binden in der linksextremistischen Szene den weitaus größten Teil des gewaltbereiten Personenpotentials. Linksextremisten besetzen auch Themen, die an sich nicht (11) _______ sind. Ihr Ziel ist es dabei aber in erster Linie, ihre linksextremistischen politischen Vorstellungen zu verbreiten. Dazu arbeiten sie auch mit bürgerlich-demokratischen Organisationen zusammen.",
+            "answer": "(6) Staats- und Gesellschaftsordnung; (7) „herrschaftsfreie“; (8) Grundrechte; (9) Autonome; (10) Ideologie; (11) extremistisch",
+            "explanation_zh": "(6) Staats- und Gesellschaftsordnung（国家与社会秩序）；(7) eine „herrschaftsfreie“ Gesellschaft（“无统治的”社会，阴性第四格混合变化加 -e）；(8) Grundrechte（基本权利）；(9) Autonome（自治派/无政府左翼分子）；(10) keine einheitliche Ideologie（没有统一的意识形态）；(11) 表语形容词不变格，填 extremistisch（极端的）。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "c) Islamismus",
+            "prompt_zh": "c) 伊斯兰极端主义",
+            "text_de": "Der Islam als Religion und seine Ausübung werden nicht vom (12) _______ beobachtet. Dem gesetzlichen Beobachtungsauftrag unterliegen jedoch islamisch-extremistische (Kurzform: (13) _______), d.h. religiös-politisch motivierte Organisationen und Einzelpersonen, die verfassungsfeindliche Bestrebungen verfolgen. Islamismus beginnt dort, wo religiöse islamische Gebote und Normen als verbindliche politische Handlungsanweisungen mit Absolutheitsanspruch gegenüber anderen gesellschaftlichen Modellen gedeutet werden. Dieses „Islam“-Verständnis steht im Widerspruch zur freiheitlichen demokratischen Grundordnung.",
+            "answer": "(12) Verfassungsschutz; (13) islamistische",
+            "explanation_zh": "(12) vom Verfassungsschutz beobachtet werden（受宪法保卫局监控）；(13) 与前文 islamisch-extremistische 对应，修饰复数 Organisationen und Einzelpersonen，填 islamistische。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Hörverstehen. Hören Sie das Gespräch mit Dr. Bernd Wagner. Beantworten Sie dann die Fragen.",
+        "title_zh": "二、听力理解。请收听与贝恩德·瓦格纳博士的访谈，并回答以下问题。",
+        "type": "open",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Was ist EXIT Deutschland?",
+            "prompt_zh": "什么是 EXIT Deutschland？",
+            "answer": "Es ist eine Initiative, die Rechtsextreme dabei unterstützt, aus der rechten Szene auszusteigen.",
+            "explanation_zh": "它是一个民间倡议组织，致力于帮助右翼极端分子脱离极右翼圈子。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wer hat EXIT Deutschland gegründet?",
+            "prompt_zh": "是谁创立了 EXIT Deutschland？",
+            "answer": "EXIT Deutschland wurde von Dr. Bernd Wagner und dem ehemaligen Neonazi Ingo Hasselbach gegründet.",
+            "explanation_zh": "EXIT Deutschland 由贝恩德·瓦格纳博士（Dr. Bernd Wagner）和前新纳粹分子英戈·哈塞尔巴赫（Ingo Hasselbach）共同创立。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Was versteht EXIT Deutschland unter „Rechtsextremismus“?",
+            "prompt_zh": "EXIT Deutschland 如何界定“右翼极端主义”？",
+            "answer": "Eine unterschiedlich ausgeprägte nationalistische, rassistische oder staatsautoritäre bis totalitäre Weltanschauung, die im Gegensatz zu den grundlegenden Prinzipien der freiheitlich demokratischen Grundordnung steht.",
+            "explanation_zh": "一种程度各异的民族主义、种族主义或国家威权主义乃至极权主义的世界观，与自由民主基本秩序的根本原则相对立（与联邦宪法保卫局的定义一致）。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Warum wird Rechtsextremismus als große Bedrohung einer demokratischen Grundordnung angesehen?",
+            "prompt_zh": "为什么右翼极端主义被视为民主基本秩序的重大威胁？",
+            "answer": "Weil rechtsextreme Menschen und Gruppen (gezielt) daran arbeiten, diese Grundordnung umzuwerfen/zu beseitigen.",
+            "explanation_zh": "因为右翼极端分子和团体积极、有目的地致力于推翻/消除自由民主基本秩序。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Was versteht EXIT Deutschland unter „Ausstieg“?",
+            "prompt_zh": "EXIT Deutschland 如何理解“退出（Ausstieg）”？",
+            "answer": "Sowohl die Aufarbeitung des bisherigen rechtsextremen Handelns, als auch den Aufbau einer neuen Identität fernab der rechtsextremen Szene.",
+            "explanation_zh": "既包括对以往极右翼思想与行为的反思和消除，也包括在远离极右圈子的地方建立全新的自我认同。"
+          },
+          {
+            "number": 6,
+            "prompt_de": "Ist EXIT Deutschland das einzige Aussteigerprogramm in Deutschland?",
+            "prompt_zh": "EXIT Deutschland 是德国唯一的退出援助项目吗？",
+            "answer": "Nein, es gibt auch staatliche Programme des Verfassungsschutzes. EXIT Deutschland ist eine private/zivilgesellschaftliche Initiative.",
+            "explanation_zh": "不是，宪法保卫局也运营着官方的退出项目；EXIT Deutschland 则是一个民间社会倡议项目。"
+          },
+          {
+            "number": 7,
+            "prompt_de": "Welche Methoden werden im Aussteigerprogramm von EXIT eingesetzt?",
+            "prompt_zh": "EXIT 的退出援助项目采用哪些方法？",
+            "answer": "Zuerst wird ein individueller Ausstiegsplan inkl. einer To-do-Liste vom Aussteiger und den Betreuern ausgearbeitet. Dann wird der Plan von dem Aussteiger umgesetzt. Der Aussteiger wird jedoch nicht sich selbst überlassen – er wird von den EXIT-Mitarbeitern betreut und beraten.",
+            "explanation_zh": "首先由退出者与辅导员共同制定个性化的退出计划及待办事项清单，然后由退出者亲自落实，而 EXIT 工作人员会在旁全程陪伴、辅导与协助。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Komposita: Was gehört zusammen? Wählen Sie aus.",
+        "title_zh": "三、复合词配对：请从词库中选出正确后缀组成复合词。",
+        "type": "matching",
+        "word_bank": [
+          "-begriff",
+          "-gesetz",
+          "-grund",
+          "-koalition",
+          "-programm",
+          "-quote",
+          "-wandel",
+          "-wechsel"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "term": "die Ampel_______",
+            "match": "-koalition",
+            "meaning_zh": "“交通灯”执政联盟",
+            "answer": "die Ampelkoalition",
+            "explanation_zh": "Ampel + Koalition = die Ampelkoalition（社民党、自民党、绿党联合政府）。"
+          },
+          {
+            "number": 2,
+            "term": "der Paradigmen_______",
+            "match": "-wechsel",
+            "meaning_zh": "范式转变",
+            "answer": "der Paradigmenwechsel",
+            "explanation_zh": "Paradigmen + Wechsel = der Paradigmenwechsel。"
+          },
+          {
+            "number": 3,
+            "term": "der Sammel_______",
+            "match": "-begriff",
+            "meaning_zh": "统称；总称",
+            "answer": "der Sammelbegriff",
+            "explanation_zh": "Sammel + Begriff = der Sammelbegriff。"
+          },
+          {
+            "number": 4,
+            "term": "der Gesinnungs_______",
+            "match": "-wandel",
+            "meaning_zh": "思想观念转变",
+            "answer": "der Gesinnungswandel",
+            "explanation_zh": "Gesinnungs + Wandel = der Gesinnungswandel。"
+          },
+          {
+            "number": 5,
+            "term": "der Beweg_______",
+            "match": "-grund",
+            "meaning_zh": "动机；动因",
+            "answer": "der Beweggrund",
+            "explanation_zh": "Beweg + Grund = der Beweggrund。"
+          },
+          {
+            "number": 6,
+            "term": "die Rückfall_______",
+            "match": "-quote",
+            "meaning_zh": "复发率；重犯率",
+            "answer": "die Rückfallquote",
+            "explanation_zh": "Rückfall + Quote = die Rückfallquote。"
+          },
+          {
+            "number": 7,
+            "term": "das Demokratie_______",
+            "match": "-gesetz",
+            "meaning_zh": "民主法案",
+            "answer": "das Demokratiegesetz",
+            "explanation_zh": "Demokratie + Gesetz = das Demokratiegesetz。"
+          },
+          {
+            "number": 8,
+            "term": "das Aussteiger_______",
+            "match": "-programm",
+            "meaning_zh": "退出援助项目",
+            "answer": "das Aussteigerprogramm",
+            "explanation_zh": "Aussteiger + Programm = das Aussteigerprogramm。"
+          }
+        ]
+      }
+    ]
+  }
+}

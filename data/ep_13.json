@@ -1,0 +1,794 @@
+{
+  "id": "folge-13",
+  "number": 13,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 13: Vielfältigkeit stärken",
+  "title_zh": "第 13 期：增强社会多样性",
+  "title_en": "Episode 13: Strengthening Diversity",
+  "host": "Linda Achtermann",
+  "guest": "Awet Tesfaiesus (Bundestagsabgeordnete, Bündnis 90/Die Grünen)",
+  "duration": "00:15:18",
+  "pub_date": "2023-07-10",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/5d/64536dfca7a462341e06615d/d460f625cf7a427dbb9f4619d088e2c4.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/vielfaeltigkeit-staerken_64536d357816bc11470faef4",
+  "source_pdf": "kub_skript_13_vielfaltigkeit-starken_final-v1.pdf",
+  "vocab_source": "official",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "本期节目专访了德国联邦议院首位黑人女性议员、联盟90/绿党成员阿维特·特斯法耶苏斯（Awet Tesfaiesus）。她十岁时随家人从厄立特里亚逃往德国，后来成为庇护法专业律师并开设了自己的律所。2020年哈瑙极右翼袭击事件成为她毅然弃律从政的转折点。在访谈中，她探讨了如何让德国社会的多样性真正“可见”、为何必须让少数群体进入决策层、改革《一般平等待遇法》（AGG）并引入团体诉讼权的重要性，以及直面无意识偏见的挑战。",
+  "summary_en": "This episode features Awet Tesfaiesus (Bündnis 90/Die Grünen), the first Black woman elected to the German Bundestag. Having fled Eritrea with her family at age ten, she studied law, built her own asylum-law practice, and decided to enter federal politics after the 2020 racist attack in Hanau. She discusses making Germany's diversity visible, bringing underrepresented groups into decision-making positions, reforming the General Equal Treatment Act (AGG) with collective legal action rights, and overcoming unconscious bias.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig – Sie verändern Deutschland]",
+      "zh": "[片头音乐：简明扼要——他们正在改变德国]",
+      "en": "[Jingle kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–6",
+      "de": "Hallo und willkommen zu einer neuen Folge kurz & bündig. Ich bin Linda Achtermann und auch heute darf ich wieder jemanden für Sie unter dem Titel „Sie verändern Deutschland“ treffen.",
+      "zh": "大家好，欢迎收听新一期的《简明扼要》（kurz & bündig）。我是琳达·阿赫特曼，今天我又将在“他们正在改变德国”的栏目下，为大家采访一位嘉宾。",
+      "en": "Hello and welcome to a new episode of kurz & bündig. I am Linda Achtermann, and today I once again get to meet someone for you under the title 'They Are Changing Germany.'"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "7–18",
+      "de": "Unser heutiger Gast ist Awet Tesfaiesus. Frau Tesfaiesus flüchtete, als sie 10 Jahre alt war, mit ihrer Familie aus Eritrea nach Deutschland. Sie studierte Jura, wurde Rechtsanwältin für Asylrecht und entschloss sich, etwas in Deutschland verändern zu wollen. 2009 trat sie in die Partei Bündnis 90/Die Grünen ein, saß für sie von 2016 bis 2021 im Kasseler Stadtparlament und stellte sich 2021 für die Grünen zur Bundestagswahl auf. Seitdem sitzt sie als erste Schwarze Frau im Bundestag. Wir sprechen mit ihr darüber, wo für sie in Deutschland Handlungsbedarf besteht. Herzlich willkommen Frau Tesfaiesus. Schön, dass Sie sich die Zeit nehmen.",
+      "zh": "我们今天的嘉宾是阿维特·特斯法耶苏斯。特斯法耶苏斯女士10岁时随家人从厄立特里亚逃难来到德国。她攻读了法学，成为一名庇护法专业律师，并决心要在德国推动改变。2009年她加入了联盟90/绿党，2016年至2021年代表该党担任卡塞尔市议会议员，2021年代表绿党参加联邦议院选举。自此，她成为德国联邦议院历史上的首位黑人女性议员。今天我们将和她聊聊，在她看来德国在哪些方面亟需采取行动。热烈欢迎您，特斯法耶苏斯女士，很高兴您能抽出时间。",
+      "en": "Our guest today is Awet Tesfaiesus. Ms. Tesfaiesus fled Eritrea with her family to Germany when she was 10 years old. She studied law, became an asylum-law attorney, and decided she wanted to change something in Germany. In 2009 she joined the party Bündnis 90/Die Grünen, served for them in the Kassel city parliament from 2016 to 2021, and ran for the Greens in the 2021 Bundestag election. Since then, she has been sitting in the Bundestag as the first Black woman. We are speaking with her about where she sees a need for action in Germany. A warm welcome, Ms. Tesfaiesus. It is wonderful that you are taking the time."
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "19–20",
+      "de": "Vielen, vielen Dank! Ich freue mich.",
+      "zh": "非常非常感谢！我很高兴来到这里。",
+      "en": "Thank you very, very much! I'm delighted."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "21–25",
+      "de": "Direkt die erste Frage: Vielleicht rechnen Sie damit schon. Ich habe es ein bisschen umgeändert, wie oft werden Sie denn gefragt, wie es ist, die erste Schwarze Frau im Bundestag zu sein?",
+      "zh": "直接切入第一个问题：也许您已经料到我会问这个了。我稍微改了一下问法——您有多频繁会被问到“作为联邦议院首位黑人女性是什么感受”？",
+      "en": "Right to the first question: perhaps you are already expecting this. I changed it a little bit—how often are you asked what it is like to be the first Black woman in the Bundestag?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "26–29",
+      "de": "Mittlerweile jetzt etwas weniger. Die ersten Wochen und Monate war es sehr, sehr, sehr häufig. Ja, aber das ist eine der häufigsten Fragen, die ich höre.",
+      "zh": "现在稍微少一些了。最初的几周和几个月里，被问得非常、非常、非常频繁。是的，但这依然是我听到最多的问题之一。",
+      "en": "By now a bit less. In the first weeks and months it was very, very, very frequent. Yes, but that is still one of the most common questions I hear."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "30–31",
+      "de": "Darf ich dann trotzdem auch noch mal nachfragen, wie es ist, die erste Schwarze Frau im Deutschen Bundestag zu sein?",
+      "zh": "那我还是可以再追问一下吗：作为德国联邦议院的首位黑人女性，究竟是什么样的感受？",
+      "en": "May I still ask you again anyway what it is like to be the first Black woman in the German Bundestag?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "32–48",
+      "de": "Es ist natürlich etwas Besonderes im Bundestag zu sein wie für viele andere auch. Aber der Umstand, die einzige Schwarze Frau irgendwo zu sein, der begleitet mich ja mein Leben lang. Das ist jetzt kein neuer Umstand, sondern ich bin überall …, in der Schule, als Anwältin habe ich nie Schwarze Menschen um mich herum gehabt. Das ist ein Gefühl, was mich begleitet. Von daher ist es für mich ein Stück weit Normalität. Kognitiv kann ich sagen, für uns als Schwarze Community ist das schon was Großes, dass diese Tür geöffnet wurde. Und natürlich auch aus den vielen Glückwünschen und Berichterstattungen und den vielen Anrufen, die selbst bei meinen Eltern aufgelaufen sind, weiß ich, dass es für viele Schwarze Menschen in Deutschland, aber auch über Deutschland hinaus, schon große Bedeutung hatte.",
+      "zh": "进入联邦议院当然是一件很特别的事，对许多其他人来说也是如此。但“在某个场合成为唯一一位黑人女性”这种情况，其实一直伴随着我的整个人生。这并不是什么新鲜事，无论在哪里……在学校里，还是当律师时，我身边从来没有过黑人同事或同学。这种感受一直伴随着我，因此对我个人而言，这在某种程度上已经是常态了。不过从理性认知上来说，对我们黑人群体而言，这扇大门终于被打开确实意义重大。而且从收到的众多祝贺、媒体报道，以及甚至打到我父母家里的无数电话中，我也清楚地知道，这对德国乃至德国以外的许多黑人来说都具有非凡的意义。",
+      "en": "Of course it is something special to be in the Bundestag, just as it is for many others. But the circumstance of being the only Black woman somewhere has accompanied me my whole life. That is not a new situation—everywhere I went, in school, as a lawyer, I never had Black people around me. That is a feeling that accompanies me. So for me it is, to a certain extent, normality. Cognitively I can say that for us as the Black community it is something huge that this door has been opened. And of course, from the many congratulations and media reports and the many phone calls that even poured in to my parents, I know that it meant a great deal to many Black people in Germany and beyond."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "49–53",
+      "de": "Was mich überrascht hat und mich auch ein bisschen erschrocken hat: Mir war das gar nicht bewusst, dass das erst 2021 so weit war. Und sollte einem bewusster sein, deswegen wollte ich diese Frage jetzt auch nicht unter den Tisch fallen lassen.",
+      "zh": "让我既惊讶又有点震惊的是：我之前完全没有意识到，直到2021年才走到这一步。大家其实应该对此有更清醒的认知，所以我也不想把这个问题略过不谈。",
+      "en": "What surprised me and also shocked me a little: I wasn't even aware that it took until 2021 for that to happen. One really should be more aware of it, which is why I didn't want to sweep this question under the table."
+    },
+    {
+      "type": "timestamp",
+      "lines": "54",
+      "time": "02:27"
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "55–69",
+      "de": "Also das ist etwas, was ich bei vielen Gesprächen auch höre, dass die Journalist*innen auch das erst recherchieren müssen. Und deshalb finde ich diese Gespräche auch so wichtig, weil dadurch sich ja auch zeigt, wie gespalten wir als Gesellschaft sind. Weil wenn ich die POC-Community frage, die wissen ganz genau, dass wir noch nie eine Schwarze Frau im Parlament hatten. Und wenn ein Teil der Gesellschaft das weiß und ein Teil der Gesellschaft das überhaupt nicht im Bewusstsein hat, dann leben wir ein Stück weit in verschiedenen Realitäten und müssen das zusammenbringen. Und deshalb ist es mir auch wichtig, das immer wieder zur Sprache zu bringen.",
+      "zh": "在很多采访中我也常听到类似的话，连记者们也是事先查资料才知道的。正因如此，我觉得这样的对话非常重要，因为这恰恰反映出我们作为一个社会有多么割裂。如果我去问有色人种群体（POC社区），他们清清楚楚地知道议会里从来没有过黑人女性。当社会的一部分人深知这一点，而另一部分人完全没有意识时，我们在某种程度上就生活在不同的现实世界里，我们必须把这些现实连接起来。因此对我来说，反复提起这件事非常重要。",
+      "en": "Well, that is something I hear in many conversations too—that journalists also have to research that first. And that's why I find these conversations so important, because it shows how divided we are as a society. Because if I ask the POC community, they know very well that we have never had a Black woman in parliament before. And when one part of society knows this and another part of society is not aware of it at all, then we are living to some extent in different realities and need to bring them together. And that's why it is important to me to keep bringing it up."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "70–79",
+      "de": "Ja, kann ich komplett nachvollziehen. Meine zweite Frage bezieht sich so ein bisschen auf Ihren Werdegang. Und zwar habe ich schon in der Anmoderation gesagt: Sie waren hauptberuflich Anwältin. Was erst mal sowieso für viele Menschen ein unglaublich interessanter, prestigeträchtiger Job ist. Jetzt sind Sie sogar geflüchtet nach Deutschland mit zehn Jahren und haben trotzdem Jura studiert und hatten dann auch eine eigene Kanzlei und haben sich dann trotzdem entschieden: „Die Politik, da gehe ich jetzt rein.“ Einfach auch einen Job, der vielleicht noch anstrengender, noch fordernder ist. Warum?",
+      "zh": "是的，我完全能理解。我的第二个问题与您的个人履历有关。我在开场白里提到过，您的本职工作是一名律师，对很多人来说，这本来就是一份非常有意思且很有声望的职业。您十岁时还是以难民身份逃到德国的，却依然读完了法学，还开办了自己的律师事务所，但您后来还是毅然决定：“我要进入政坛。”这可是一份可能更辛苦、要求更高的工作。为什么呢？",
+      "en": "Yes, I can completely understand that. My second question relates a bit to your career path. As I already mentioned in the introduction, you were a full-time lawyer—which for many people is already an incredibly interesting, prestigious job. You even fled to Germany at the age of ten, still studied law, had your own law firm, and then still decided: 'Politics, I'm going into that now.' A job that is perhaps even more exhausting, even more demanding. Why?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "80–97",
+      "de": "Ja, die Frage habe ich mir auch manchmal gestellt, weil ich natürlich auch mir selbst gesagt habe: „Mein Gott, wer hätte das gedacht? Das 10-jährige Mädchen, das irgendwie auf einem Kamel geflüchtet ist, hat es nicht nur geschafft, sich hier ein Leben aufzubauen, sondern ist selbständig, hat eine Kanzlei, ist Anwältin? Und jetzt willst du das Ganze aufgeben?“ Da ist ja auch finanziell einfach viel Geld in die Kanzlei reingeflossen. Man baut sich ja auf, das ist ja auch eine Zukunft, und dann was Neues starten. Aber ich war tatsächlich, als ich das entschieden habe …, hatte ich das Gefühl, ich stehe mit dem Rücken zur Wand. Und das war ein Moment in meinem Leben, wo ich das Gefühl hatte, ich habe gar keine andere Wahl. Also ich hatte das Gefühl, die Alternativen gibt es für mich nicht. Ich muss handeln, sonst kann ich mir und meinem Kind nicht ins Gesicht schauen. Ich kann bei dem, was hier passiert, nicht wegschauen und kann nicht nur auf meine Zukunft und mein Wohlsein und auf das, was ich mir persönlich aufbaue, schauen, sondern ich muss schauen, dass wir gesellschaftlich was verändern, damit auch mein Kind eine Zukunft in diesem Land hat.",
+      "zh": "是的，我自己有时候也会问这个问题，因为我当然也对自己说过：“天哪，谁能想到呢？那个骑着骆驼逃难的10岁小女孩，不仅在这里站稳了脚跟，还实现了职业独立，拥有自己的律所，成为一名律师——现在你竟然想放弃这一切？”而且我也在律所里投入了很多资金。一个人好不容易建立起自己的事业和未来，却要重新开始。但说实话，在我做出这个决定的时候……我感觉自己已经退无可退、背水一战了。那是我人生中觉得别无选择的时刻。我觉得自己没有其他退路。我必须采取行动，否则我无法面对自己，也无法面对我的孩子。面对这里发生的一切，我不能视而不见，不能只顾着自己的未来、自己的安逸和个人打拼出来的事业，我必须努力推动社会的改变，让我的孩子也能在这个国家拥有未来。",
+      "en": "Yes, I have asked myself that question sometimes too, because of course I also said to myself: 'My God, who would have thought? The 10-year-old girl who somehow fled on a camel not only managed to build a life here, but is self-employed, has a law firm, is a lawyer? And now you want to give all of that up?' Financially, a lot of money had gone into the firm as well. You build yourself up, that's a future too, and then to start something new. But actually, when I decided this, I had the feeling that my back was against the wall. And that was a moment in my life where I felt I had no other choice at all. I felt there were no alternatives for me. I have to act, otherwise I cannot look myself and my child in the eye. I cannot look away from what is happening here and only look out for my own future, my well-being, and what I am personally building—I have to make sure that we change something in society so that my child also has a future in this country."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "98–100",
+      "de": "Welche Schlüsselmomente waren das denn für Sie, als Sie das Gefühl hatten, jetzt geht es hier so nicht weiter?",
+      "zh": "那么对您来说，是哪些关键时刻让您觉得“情况不能再这样下去了”呢？",
+      "en": "What were the key moments for you when you felt things just could not go on like this?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "101–116",
+      "de": "Also es gab viele, viele Momente. Ich weiß, wie ich mit einer Freundin immer wieder, wenn so ein Moment kam, immer wieder über Messenger geschrieben habe und wir uns gesagt haben: „Jetzt reicht's aber, jetzt ist wirklich die rote Linie überschritten“, jedes Mal. Und dann haben wir gelacht und uns gefragt: „Und die wievielte rote Linie ist es denn?“ Also wenn ein Minister sagt: „Migration ist die Mutter aller Probleme“, fühle ich mich persönlich und direkt angesprochen. Da bin ich persönlich gemeint. Diese Diskussion mit Sarrazin, dann die Anschläge, die es gab. Und ich weiß nicht warum, aber bei mir war Hanau der Moment, wo ich dann emotional einfach wusste, ich … ich kann gar nicht anders handeln, also innerlich in so einer Situation gefühlt habe: „Ich hab keine Wahl in dieser Situation. Ich muss so handeln, sonst ersticke ich tatsächlich an dieser Frustration, an dieser Wut.“ Ja.",
+      "zh": "这样的时刻有很多很多。我记得每当这种时候到来，我都会和一位女性朋友在聊天软件上反复发消息，每次都说：“真的受够了，这回真是越过红线了。”然后我们苦笑着互相问：“这已经是第几条红线了？”比如当一位部长说“移民是一切问题之母”时，我觉得这话就是直接冲着我个人来的，说的就是我本人。还有之前围绕萨拉青（Sarrazin）的争议，以及后来接连发生的袭击事件。我不知道为什么，但对我而言，哈瑙袭击案就是那个在情感上让我彻底明白自己别无他法的时刻——内心深处觉得：“在这种情况下我没有选择。我必须这么做，否则我真的会被这种挫败感和愤怒压得窒息。”是的。",
+      "en": "Well, there were many, many moments. I remember how whenever such a moment came, I would keep messaging a friend and we would say to each other: 'That's enough now, the red line has really been crossed,' every single time. And then we laughed and asked ourselves: 'And which number red line is this now?' When a minister says 'Migration is the mother of all problems,' I feel personally and directly addressed. That means me personally. That debate with Sarrazin, then the attacks that happened. And I don't know why, but for me Hanau was the moment when I simply knew emotionally that I could not act any other way—I felt inwardly in that situation: 'I have no choice in this situation. I have to act like this, otherwise I will literally suffocate from this frustration, from this anger.' Yes."
+    },
+    {
+      "type": "timestamp",
+      "lines": "117",
+      "time": "05:37"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "118–126",
+      "de": "Awet Tesfaiesus hatte schon lange das Gefühl, sich gegen Rassismus engagieren zu müssen. Die übertretene rote Linie, die sie schließlich zu ihrer Bundestags-Kandidatur bewegte, war der Anschlag in Hanau am 19. Februar 2020. Bei dem rechtsextremistischen Anschlag tötete der Attentäter neun Menschen mit Migrationshintergrund. Das wollte und konnte sie nicht einfach so hinnehmen und trat an, um etwas zu verändern. Ihr Wahlkampfmotto lautete dementsprechend: „Mut zur Veränderung“.",
+      "zh": "阿维特·特斯法耶苏斯很早就觉得自己必须投身反种族主义事业。而最终促使她决定竞选联邦议院议员的那条“被跨越的红线”，正是2020年2月19日的哈瑙袭击案。在那起极右翼袭击中，凶手杀害了九名有移民背景的人。她不愿也无法对此逆来顺受，于是毅然参选以推动改变。她的竞选口号也正是：“改变的勇气”。",
+      "en": "Awet Tesfaiesus had long felt the need to campaign against racism. The crossed red line that finally moved her to run for the Bundestag was the attack in Hanau on February 19, 2020. In that right-wing extremist attack, the perpetrator killed nine people with a migration background. She neither wanted to nor could simply accept that, and ran in order to change something. Accordingly, her campaign motto was: 'Courage to Change.'"
+    },
+    {
+      "type": "question",
+      "lines": "131",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题一：德国必须在哪些方面做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "132–150",
+      "de": "Ja, ich wünsche mir natürlich, dass die Diversität in Deutschland sichtbar wird. Also wir haben ja eine Diversität und wir sind divers. Aber je nachdem, wo man sich bewegt, sieht man diese Diversität eventuell gar nicht und kann gar nicht glauben, dass mindestens ein Viertel unserer Bevölkerung eine Migrationsgeschichte hat. Aber es ist so. Aber wenn ich mir die Schulen anschaue, und zwar nicht die Schüler*innen, sondern die Lehrerschaft, dann sehe ich das nicht. Wenn ich in bestimmte Stadtteile gehe, dann sehe ich das nicht. Wenn ich in die Politik gehe, wenn ich da in die Verantwortung in den Firmen gehe, dann sehe ich das nicht. Und dann kann ich verstehen, dass manche Menschen denken, das ist ein Randthema. Also ich sehe keine Menschen mit Migration, ich sehe keine Menschen mit sichtbarer Behinderung. Viele queere Menschen verheimlichen das bis heute. Und dann denke ich, das sind lauter Randthemen, die aber in der Mehrheit der Gesellschaft eigentlich keine Rolle spielen. Aber das ist nicht wahr und das müssen wir ändern.",
+      "zh": "是的，我当然希望德国的多样性能够变得可见。我们本来就拥有多样性，我们本身就是一个多元的社会。但取决于你身处的圈子，你可能根本看不到这种多样性，甚至难以相信我们至少有四分之一的人口拥有移民背景——但事实确实如此。如果我去看看学校——不是看学生，而是看教师队伍——我就看不到这种多样性。去到某些城区，我看不到；进入政界，或者看看企业的管理层，我也看不到。这样我就能理解为什么有些人会觉得这只是个边缘议题。他们心想：我看不到有移民背景的人，看不到有明显残障的人，很多酷儿群体至今仍在隐瞒自己的身份，于是就会觉得这些全都是边缘问题，在主流社会里根本无关紧要。但事实并非如此，我们必须改变这种状况。",
+      "en": "Yes, of course I wish for diversity in Germany to become visible. We do have diversity and we are diverse. But depending on where you move, you might not see this diversity at all and might not be able to believe that at least a quarter of our population has a migration history. Yet it is true. If I look at schools—not the students, but the teaching staff—I don't see it. If I go into certain neighborhoods, I don't see it. If I look into politics or leadership positions in companies, I don't see it. And then I can understand why some people think this is a marginal issue. They think: I don't see people with a migration background, I don't see people with visible disabilities, many queer people still hide it to this day—so these must all be marginal issues that don't really play a role for the majority of society. But that is not true, and we have to change that."
+    },
+    {
+      "type": "question",
+      "lines": "151–152",
+      "de": "FRAGE 2: Wie können diese Veränderungen denn auf den Weg gebracht werden?",
+      "zh": "问题二：这些改变应当如何推动和落实？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "153–162",
+      "de": "Wir müssen schauen, dass diese Menschen auch mehr Macht haben. So einfach ist das. Also, sie müssen bei den Gesetzgebungsprozessen, bei den Unternehmen …, wenn ein Mensch, der im Rolli sitzt, in einem Unternehmen Entscheidungskompetenzen hat, dann verändert sich auch die Kultur im Unternehmen, weil er natürlich auch sieht … also es ist ja nicht nur so, dass die anderen böswillig sind, sondern sie sehen die Probleme ja einfach auch nicht.",
+      "zh": "我们必须确保这些群体也拥有更多的话语权和权力，道理就这么简单。也就是说，他们必须参与到立法进程中、进入到企业里……如果一位坐轮椅的人在企业里拥有决策权，那么企业的文化也会随之改变，因为他自然能看到问题所在……其实并不是说其他人有多么恶意，而是他们根本看不到这些问题。",
+      "en": "We have to make sure that these people also have more power. It's as simple as that. They need to be involved in legislative processes, in companies… If a person who uses a wheelchair has decision-making authority in a company, the corporate culture changes as well, because of course they see… I mean, it's not just that others are malicious, they simply don't see the problems."
+    },
+    {
+      "type": "timestamp",
+      "lines": "166",
+      "time": "07:41"
+    },
+    {
+      "type": "vocab",
+      "term": "[der] Rolli / [der] Rollstuhl",
+      "lines": "167–170",
+      "de": "[der] Rolli / [der] Rollstuhl: Rolli ist eine umgangssprachliche Bezeichnung für einen Rollstuhl. Ein Rollstuhl wiederum ist ein Hilfsmittel für Menschen mit Behinderung, deren Fähigkeit zum Gehen beeinträchtigt ist.",
+      "zh": "词汇解析——Rolli / Rollstuhl（轮椅）：Rolli 是德语中对 Rollstuhl（轮椅）的口语简称。轮椅是为行动能力受限的残障人士提供的辅助工具。",
+      "en": "Word explanation – [der] Rolli / [der] Rollstuhl: 'Rolli' is a colloquial term for a wheelchair (Rollstuhl). A wheelchair is an assistive device for people with disabilities whose ability to walk is impaired."
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "171–179",
+      "de": "Und wenn ich nicht Rollifahrer bin, dann weiß ich nicht, dass Pflastersteine ein Problem sind. Dann denke ich noch, Pflastersteine sind doch so schön für Altstädte und weiß nicht, dass es ein Problem ist. Aber wenn diese Menschen aktiv an den Entscheidungen beteiligt sind, können sie uns ja auch darauf hinweisen, wo die Probleme sind und haben auch Interesse daran, das zu ändern. Also es braucht auch Menschen einfach, die an den Entscheidungsprozessen [beteiligt] sind.",
+      "zh": "如果我不是轮椅使用者，我就不知道鹅卵石路面是个大问题。我还以为老城区的石板路多漂亮啊，根本意识不到这会造成障碍。但如果这些人能够积极参与决策，他们就能向我们指出问题出在哪里，而且他们也有动力去改变它。所以，我们就是需要他们参与到决策过程中来。",
+      "en": "And if I am not a wheelchair user, I don't know that cobblestones are a problem. I still think cobblestones look so lovely in old towns and don't realize they are an issue. But when these people are actively involved in decisions, they can point out to us where the problems are and also have an interest in changing them. So we simply need people who are involved in the decision-making processes."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "180–187",
+      "de": "Awet Tesfaiesus setzt sich für eine Reform des Allgemeinen Gleichbehandlungsgesetzes ein, abgekürzt AGG. Das AGG wird auch als Antidiskriminierungsgesetz bezeichnet und wurde 2006 eingeführt. Es soll verhindern, dass Menschen aus rassistischen Gründen, wegen ihrer Herkunft, des Geschlechts, der Religion oder Weltanschauung, einer Behinderung, des Alters oder der sexuellen Identität durch private Akteure wie Arbeitgeber oder Vermieter diskriminiert werden.",
+      "zh": "阿维特·特斯法耶苏斯致力于推动《一般平等待遇法》（简称AGG）的改革。这部法律也被称为《反歧视法》，于2006年颁布实施，旨在防止人们因种族主义原因、出身、性别、宗教或世界观、残障、年龄或性取向，而受到雇主或房东等私营主体的歧视。",
+      "en": "Awet Tesfaiesus advocates for a reform of the General Equal Treatment Act, abbreviated AGG. The AGG is also called the Anti-Discrimination Act and was introduced in 2006. It is intended to prevent people from being discriminated against by private actors such as employers or landlords on racist grounds, or because of their origin, gender, religion or worldview, disability, age, or sexual identity."
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "188–204",
+      "de": "Es ist so, weil wir bisher immer nur darüber reden, dass wir sozusagen Softprogramme haben, wo wir Menschen überzeugen möchten. Wir machen Multikultifeste, wir möchten die Kultur näherbringen. Das ist alles ganz wichtig. Aber genauso wichtig ist es, den Menschen auch Rechte an die Hand zu geben, damit sie sich wehren können. Und das AGG, was wir momentan haben, bringt außer im Arbeitsrecht eigentlich kaum jemandem etwas. Und das liegt zum einen auch daran, dass es für die meisten Menschen einfach zu aufwendig ist zu sagen: „Ich klage jetzt.“ Sie tragen das Kostenrisiko. Sie müssen den emotionalen Stress, der ja über [eine] lange Verfahrensdauer auch kommt, tragen.",
+      "zh": "情况是这样的：到目前为止，我们谈论的总是所谓的“软性项目”，想着去说服大家。我们举办多元文化节，想让不同文化彼此贴近。这些都很重要。但同样重要的是，要赋予人们切实的法律权利，让他们能够保护自己。而我们现有的《一般平等待遇法》除了在劳动法领域外，几乎帮不到什么人。原因之一在于，对大多数人来说，要下定决心去打官司实在太费时费力了。他们要承担诉讼费用的风险，还要承受漫长诉讼程序带来的情绪压力。",
+      "en": "The thing is, up to now we have always only talked about having so-called soft programs where we try to convince people. We hold multicultural festivals, we want to bring cultures closer. That is all very important. But it is just as important to give people real rights so they can defend themselves. And the AGG we currently have barely helps anyone outside of labor law. One reason for that is that for most people it is simply too burdensome to say: 'I'm going to sue now.' They bear the financial risk. They have to endure the emotional stress that comes with a long legal proceeding."
+    },
+    {
+      "type": "timestamp",
+      "lines": "205",
+      "time": "09:39"
+    },
+    {
+      "type": "vocab",
+      "term": "[die] Verfahrensdauer",
+      "lines": "206–211",
+      "de": "[die] Verfahrensdauer: Verfahrensdauer ist ein zusammengesetztes Nomen aus den Worten Verfahren und Dauer. Verfahren beschreibt dabei einen Ablauf nach bestimmten Regeln, die Dauer beschreibt die Zeit, die dieser Ablauf in Anspruch nimmt. Verfahren können dabei auch Gerichtsverfahren sein, von denen auch Awet Tesfaiesus hier spricht.",
+      "zh": "词汇解析——Verfahrensdauer（程序耗时 / 审理周期）：这是一个由 Verfahren（程序）和 Dauer（持续时间）组成的复合名词。Verfahren 指按特定规则进行的流程，Dauer 指这一流程所耗费的时间。Verfahren 也可以指司法诉讼程序，这正是阿维特·特斯法耶苏斯在这里所谈论的。",
+      "en": "Word explanation – [die] Verfahrensdauer: 'Verfahrensdauer' is a compound noun made up of 'Verfahren' (proceeding/procedure) and 'Dauer' (duration). 'Verfahren' describes a process following specific rules, while 'Dauer' describes the time this process takes. 'Verfahren' can also mean court proceedings, which is what Awet Tesfaiesus is talking about here."
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "212–235",
+      "de": "Ein Beispiel: Ich bekomme eine Wohnung nicht, weil der Vermieter sagt mir: „An Schwarze Menschen vermiete ich nicht.“ Ja dann, was mache ich? Ich kann klagen oder ich kann einfach weitergehen und die nächste Wohnung suchen. Denn wenn ich klage, muss ich die Kosten tragen. Und so würde ich auch jedem Menschen raten: „Steiger dich nicht hinein, schau weiter, such eine andere Wohnung, mach das Beste draus.“ Wenn wir aber so handeln, werden wir Diskriminierung auf dem Wohnungsmarkt nie beseitigen können. Deshalb – zum einen – braucht es Beweiserleichterungen. Das heißt, ich muss dem das beweisen. Ich habe das ja nicht aufgenommen. Das zu beweisen ist schwieriger. Es braucht aber auch Verbände, die klagen können, dass nicht der einzelne Betroffene, der schon emotional mit Verletzungen umgehen muss, auch noch diese politische Aufgabe übernimmt, sondern es Verbände gibt, die sagen: „Hier ist eine Wohnungsbaugesellschaft, die systematisch diskriminiert.“ Dass dann Verbände sagen können: „Wir klagen jetzt, als Verband gegen solche diskriminierenden Maßnahmen.“ Und ein solches Verbandsklagerecht wäre eine große Hilfe für die Einzelnen, die dann nicht die Last hätten, dagegen vorzugehen, sondern wir könnten dieses politische Ziel, Diskriminierung zu beseitigen, durch die Verbände erreichen.",
+      "zh": "举个例子：我租不到一套房子，因为房东直接告诉我：“我不把房子租给黑人。”那我能怎么办呢？我可以去起诉，也可以直接走人，去找下一套房。因为如果我起诉，我就得承担费用。所以我自己也会劝别人：“别跟它较劲了，继续看别的，换套房找，往前看吧。”但如果我们都这么做，就永远无法消除租房市场上的歧视。因此，一方面我们需要降低举证难度——毕竟我得证明房东说了那句话，可我又没录音，举证非常困难。另一方面，我们也需要允许相关协会提起诉讼，不要让本来就已经承受情感创伤的受害者个人再去扛起这项政治任务，而是由协会出面说：“这里有一家系统性实施歧视的住房公司，我们以协会名义对这种歧视性做法提起诉讼。”这样的团体诉讼权将极大地帮助个人，让他们不必独自背负维权的重担，我们也能通过协会来实现消除歧视的政治目标。",
+      "en": "An example: I don't get an apartment because the landlord tells me: 'I don't rent to Black people.' Well, what do I do? I can sue, or I can simply move on and look for the next apartment. Because if I sue, I have to bear the costs. And so I would advise anyone: 'Don't get worked up about it, keep looking, find another apartment, make the best of it.' Yet if we act that way, we will never be able to eliminate discrimination in the housing market. Therefore, on the one hand, we need easier burden-of-proof rules—meaning I have to prove it to them, even though I didn't record it, which makes proving it difficult. On the other hand, we also need associations that can file lawsuits, so that the individual affected—who already has to deal emotionally with being hurt—doesn't also have to take on this political task, and instead associations can say: 'Here is a housing company that systematically discriminates; we are now suing as an association against such discriminatory practices.' Such a right of collective action for associations would be a huge help to individuals, who would not have the burden of taking action themselves, and we could achieve this political goal of eliminating discrimination through those associations."
+    },
+    {
+      "type": "question",
+      "lines": "236",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题三：推动这一改变最大的障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "237",
+      "time": "11:08"
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "238–260",
+      "de": "Also zum einen passiert das nicht, weil für viele Menschen, die in der Verantwortung sind, das Problem so nicht sichtbar und erkennbar ist, weil sie das ja auch selber nicht spüren, weil das in ihrem Umfeld nicht stattfindet und weil sie das, wie ich eingangs sagte, auch immer als Randphänomen erleben. Und das andere ist, wir müssen uns alle insgesamt als Gesellschaft immer bewusst sein, dass wir auch Vorurteile in unseren Köpfen haben. Die Lehrerin, die schlechter bewertet, weil er muslimisch ist oder türkisch ist, die ist sich dessen nicht bewusst und sie macht es nicht absichtlich. Aber es sind unbewusste Vorurteile, die eben wirken an der Stelle. Und wir müssen uns alle erst mal bewusst werden: Wir haben alle diese Vorurteile. Und das ist, glaube ich, eines der größten Hindernisse, dass Menschen sagen: „Nein, ich doch nicht!“ Oder das als Angriff erleben, wenn man sagt, das ist rassistisch, das ist queerfeindlich. Ja, es geht nicht um Rassismus, sondern es geht darum, dass wir alle lernen. Und eben nicht, wenn wir nicht betroffen sind, vieles nicht wissen. Und wenn man mir sagt: „Das ist queerfeindlich, guck mal, da steckt die und die Idee dahinter und das verletzt mich“, dann freue ich mich darüber und empfinde das nicht als Angriff. Und dahin würde ich mir wünschen, dass wir dahin kommen.",
+      "zh": "首先，改变之所以没有发生，是因为对许多身居要职的人来说，这个问题并不显眼、难以察觉——他们自己感受不到，在他们的生活圈子里也没有发生，就像我开头说的，他们总觉得这只是边缘现象。其次，作为整个社会，我们每个人都必须时刻意识到，我们脑子里其实都有偏见。比如那位因为学生是穆斯林或土耳其裔就给低分的女老师，她自己并没有意识到，也不是故意的，但恰恰是无意识的偏见在起作用。我们所有人首先必须承认：我们都有这些偏见。我认为最大的障碍之一就是人们总说“不，我才没有呢！”，或者在别人指出某句话带有种族主义或恐酷儿色彩时，把它当成对自己的人身攻击。其实这并不是为了给谁贴标签，而是为了让我们大家共同学习。如果我们不是当事群体，确实有很多事情我们并不了解。如果有人告诉我：“这种说法有恐酷儿倾向，你看它背后隐含着某种观念，这伤害了我”，我会很高兴对方告诉我，而不会觉得受到攻击。我衷心希望整个社会能达到这样的境界。",
+      "en": "Well, on the one hand, it doesn't happen because for many people in positions of responsibility the problem is not visible or recognizable—they don't feel it themselves, it doesn't happen in their circle, and, as I said at the beginning, they always experience it as a marginal phenomenon. And the other thing is, we all as a society must always be aware that we also carry prejudices in our heads. The teacher who grades a student worse because he is Muslim or Turkish is not aware of it and doesn't do it on purpose. Yet it is unconscious prejudices that are at work there. And we all first have to realize: we all have these prejudices. I think one of the biggest obstacles is that people say: 'No, not me!' Or they experience it as an attack when someone says, that is racist, that is queerphobic. It's not about branding people—it's about all of us learning. When we aren't affected ourselves, there is a lot we don't know. And when someone tells me: 'That is queerphobic, look, such-and-such an idea is behind it and that hurts me,' then I am glad about it and don't perceive it as an attack. And that is where I wish we would get to."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "261–269",
+      "de": "Es sind strukturelle Probleme, an denen Frau Tesfaiesus etwas ändern möchte: struktureller Rassismus, strukturelle Benachteiligung von queeren Menschen und Menschen mit Behinderungen. Sie versucht, ihnen eine Stimme zu geben und für sie den Weg in Entscheidungspositionen zu ebnen. Als sie 2021 ihre Position als antidiskriminierungspolitische Sprecherin der Grünenfraktion im Kasseler Rathaus hinter sich ließ, setzte sie sich dafür ein, dass diese mit einer Person of Color nachbesetzt werden muss.",
+      "zh": "特斯法耶苏斯女士想要改变的是结构性问题：结构性种族主义，以及酷儿群体和残障人士面临的结构性不公。她努力为他们发声，为他们铺平进入决策层的道路。2021年，当她卸任卡塞尔市政厅绿党党团反歧视政策发言人一职时，她积极争取，确保该职位由一位有色人种（Person of Color）接任。",
+      "en": "It is structural problems that Ms. Tesfaiesus wants to change: structural racism, structural disadvantage of queer people and people with disabilities. She tries to give them a voice and pave their way into decision-making positions. When she left her position as anti-discrimination policy spokesperson for the Green Party group in Kassel City Hall in 2021, she advocated for it to be filled by a Person of Color."
+    },
+    {
+      "type": "vocab",
+      "term": "nachbesetzen",
+      "lines": "271–274",
+      "de": "nachbesetzen: Nachbesetzen meint, dass eine offene Position in einem Unternehmen oder wie hier, in einem Parlament, mit einer neuen Person besetzt wird, die dann den Job ausführt.",
+      "zh": "词汇解析——nachbesetzen（补缺 / 递补职位）：指企业或（如此处）议会中出现空缺职位时，由新的人选填补并接手该工作。",
+      "en": "Word explanation – nachbesetzen: 'Nachbesetzen' means filling an open position in a company or, as here, in a parliament with a new person who then performs the job."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "275–279",
+      "de": "Und auch wenn es nicht die Aufgabe der Einzelnen ist, das System zu ändern, fängt, wie am Beispiel von Awet Tesfaiesus zu sehen ist, die Veränderung doch bei jedem Einzelnen an. Dazu passt auch das Sprichwort, das die Bundestagsabgeordnete mitgebracht hat.",
+      "zh": "尽管改变整个制度并非某个人的职责，但正如阿维特·特斯法耶苏斯的例子所展示的，改变终究始于每一个个体。这位联邦议员带来的一句格言也正好契合这一点。",
+      "en": "And even if it is not the job of individuals to change the system, as Awet Tesfaiesus's example shows, change still begins with each individual. The proverb that the Bundestag member brought along fits right in with this."
+    },
+    {
+      "type": "timestamp",
+      "lines": "280",
+      "time": "13:28"
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "281–299",
+      "de": "Also ich habe ein Sprichwort, was mich als sehr, sehr kleines Kind sehr beeindruckt hat. Ich glaube, in der ersten Klasse oder im Kindergarten, da habe ich den Spruch gehört: „Do to others as you would have them do to you.“ Also behandle andere, wie du selbst behandelt werden möchtest. Und das, das war für mich ein Spruch, wo ich dachte: „Ja, das fasst alles zusammen, was mir wichtig ist.“ Und das ist jetzt gerade in der Politik auch so tatsächlich. Zum einen natürlich im Bereich Antidiskriminierung, aber auch für mich ein Leitfaden, auch für die Politik. Weil man immer sagt, Politik korrumpiert und Macht stört auch den Charakter usw. Und da ist es mir immer wichtig, auch mir bewusst zu machen, ich habe es mit Menschen zu tun, auch wenn es unterschiedliche Parteien sind. Einfach zu schauen, wie arbeitet man miteinander, wie geht man miteinander um? Und das ist ein Spruch, den ich versuche, mir immer wieder bewusst zu machen.",
+      "zh": "我有一句从小就让我印象非常深刻的格言。我想是在一年级还是幼儿园的时候听到的：“Do to others as you would have them do to you.”也就是“己所不欲，勿施于人 / 你希望别人怎么待你，你就怎么待人”。当时我就觉得：“对，这句话概括了所有对我来说重要的东西。”如今在政界其实也是如此。一方面这当然适用于反歧视领域，但对我来说它也是从政的行动指南。因为人们总说政治会腐蚀人心、权力会败坏品格等等，所以对我来说很重要的是时刻提醒自己：即便政党不同，我面对的终究都是活生生的人。要看看彼此如何合作、如何相处。这就是我一直努力铭记于心的一句话。",
+      "en": "Well, I have a proverb that impressed me deeply as a very, very young child. I think in first grade or kindergarten I heard the saying: 'Do to others as you would have them do to you.' That is, treat others as you yourself would like to be treated. And for me that was a saying where I thought: 'Yes, that sums up everything that is important to me.' And that is actually true in politics right now as well. On the one hand, of course, in the area of anti-discrimination, but also as a guiding principle for me in politics. Because people always say politics corrupts and power spoils character, and so on. And so it is always important to me to remind myself that I am dealing with human beings, even when they are from different parties. Simply looking at how we work together and how we treat one another. That is a saying I try to keep reminding myself of."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "300–302",
+      "de": "Vielen Dank, Awet Tesfaiesus für dieses interessante Gespräch. Schön, dass Sie Zeit hatten.",
+      "zh": "非常感谢您，阿维特·特斯法耶苏斯，感谢您带来这场精彩的对话。很高兴您能抽出时间。",
+      "en": "Thank you very much, Awet Tesfaiesus, for this interesting conversation. It was wonderful that you had the time."
+    },
+    {
+      "type": "guest",
+      "speaker": "Awet Tesfaiesus",
+      "lines": "303–304",
+      "de": "Vielen, vielen Dank!",
+      "zh": "非常非常感谢！",
+      "en": "Thank you very, very much!"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "306–311",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig.",
+      "zh": "我是琳达·阿赫特曼，现在轮到您来思考和行动了。欢迎访问歌德学院网站以及“欧洲德语网络”（Europanetzwerk Deutsch）。和往常一样，本期节目的文稿、词汇表以及练习与答案均可在 www.goethe.de/kurzundbuendig 获取。",
+      "en": "I am Linda Achtermann, and now it's over to you. Do take a look at the website of the Goethe-Institut and the Europanetzwerk Deutsch. The script, a vocabulary list, and a worksheet with answer key for this episode are available as always at www.goethe.de/kurzundbuendig."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "312–313",
+      "de": "Ich hoffe, dass Sie Lust haben, auch in der nächsten Folge wieder eine spannende Person kennenzulernen und würde mich freuen, wenn wir uns wiederhören. Tschüss!",
+      "zh": "希望您有兴趣在下一期节目中继续认识一位精彩的人物，期待下次在电波中与您再会。再见！",
+      "en": "I hope you feel like getting to know another fascinating person in the next episode as well, and I would be happy to hear from you again. Bye!"
+    },
+    {
+      "type": "footnote",
+      "lines": "314–315",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文稿基于口语录音整理，因此可能包含口语语法误差。",
+      "en": "* This transcript is based on spoken language and may therefore contain linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "flüchten",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich in Sicherheit bringen; fliehen",
+      "meaning_zh": "逃难；逃离；躲避到安全处",
+      "meaning_en": "to flee; to escape to safety",
+      "quote_de": "Frau Tesfaiesus flüchtete, als sie 10 Jahre alt war, mit ihrer Familie aus Eritrea nach Deutschland.",
+      "example_de": "Viele Menschen mussten wegen des Krieges aus ihrer Heimat flüchten.",
+      "example_zh": "许多人因为战争不得不逃离自己的家乡。",
+      "example_en": "Many people had to flee their homeland because of the war."
+    },
+    {
+      "word": "Asylrecht",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e",
+      "meaning_de": "das Recht aus politischen, religiösen oder anderen Gründen Verfolgter auf Aufnahme und Schutz",
+      "meaning_zh": "庇护权；庇护法",
+      "meaning_en": "right of asylum; asylum law",
+      "quote_de": "Sie studierte Jura, wurde Rechtsanwältin für Asylrecht und entschloss sich, etwas in Deutschland verändern zu wollen."
+    },
+    {
+      "word": "Bundestagswahl",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "Wahl zum deutschen Bundestag (Parlament der Bundesrepublik Deutschland)",
+      "meaning_zh": "德国联邦议院选举",
+      "meaning_en": "German federal parliamentary election (Bundestag election)",
+      "quote_de": "2009 trat sie in die Partei Bündnis 90 die Grünen ein, […] und stellte sich 2021 für die Grünen zur Bundestagswahl auf."
+    },
+    {
+      "word": "Handlungsbedarf",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, -e",
+      "meaning_de": "Notwendigkeit, zu handeln",
+      "meaning_zh": "采取行动的必要性；亟需解决的问题",
+      "meaning_en": "need for action",
+      "quote_de": "Wir sprechen mit ihr darüber, wo für sie in Deutschland Handlungsbedarf besteht."
+    },
+    {
+      "word": "mit etwas rechnen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas erwarten",
+      "meaning_zh": "料到某事；预计到某事",
+      "meaning_en": "to expect something; to reckon with something",
+      "quote_de": "Vielleicht rechnen Sie damit schon.",
+      "example_de": "Wir müssen damit rechnen, dass der Zug wegen des Sturms Verspätung hat.",
+      "example_zh": "我们必须做好心理准备，火车可能会因为暴风雨而晚点。",
+      "example_en": "We have to expect that the train will be delayed because of the storm."
+    },
+    {
+      "word": "kognitiv",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "das Denken, Wahrnehmen betreffend",
+      "meaning_zh": "认知的；理性认识层面的",
+      "meaning_en": "cognitive; relating to thinking and perception",
+      "quote_de": "Kognitiv kann ich sagen, für uns als Schwarze Community ist das schon was Großes, dass diese Tür geöffnet wurde."
+    },
+    {
+      "word": "Berichterstattung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "hier: die Berichte in den Medien",
+      "meaning_zh": "媒体报道；新闻报道",
+      "meaning_en": "media coverage; reporting",
+      "quote_de": "Und natürlich auch aus den vielen Glückwünschen und Berichterstattungen und den vielen Anrufen, die selbst bei meinen Eltern aufgelaufen sind […]."
+    },
+    {
+      "word": "gespalten sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "wenn eine Einheit nicht mehr gegeben ist; in mehrere Teile geteilt",
+      "meaning_zh": "分裂的；割裂的",
+      "meaning_en": "to be divided; to be split",
+      "quote_de": "Und deshalb finde ich diese Gespräche auch so wichtig, weil dadurch sich ja auch zeigt, wie gespalten wir als Gesellschaft sind.",
+      "example_de": "In dieser politischen Frage ist die Bevölkerung tief gespalten.",
+      "example_zh": "在这个政治问题上，民众意见严重分裂。",
+      "example_en": "On this political issue, the population is deeply divided."
+    },
+    {
+      "word": "POC-Community",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -s",
+      "meaning_de": "kurz für: Person of Color-Community",
+      "meaning_zh": "有色人种群体（Person of Color 社区）",
+      "meaning_en": "POC (People of Color) community",
+      "quote_de": "Weil wenn ich die POC-Community frage, die wissen ganz genau, dass wir noch nie eine Schwarze Frau im Parlament hatten."
+    },
+    {
+      "word": "Werdegang",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, Werdegänge (Plural selten)",
+      "meaning_de": "die berufliche Entwicklung, der Bildungsweg eines Menschen",
+      "meaning_zh": "个人履历；成长与职业发展历程",
+      "meaning_en": "career path; personal background and development",
+      "quote_de": "Meine zweite Frage bezieht sich so ein bisschen auf Ihren Werdegang."
+    },
+    {
+      "word": "prestigeträchtig",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas, das Ansehen bringt",
+      "meaning_zh": "有声望的；体面的；令人羡慕的",
+      "meaning_en": "prestigious",
+      "quote_de": "Was erst mal sowieso für viele Menschen ein unglaublich interessanter, prestigeträchtiger Job ist."
+    },
+    {
+      "word": "Kanzlei",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "Büro eines Rechtsanwalts oder einer Behörde",
+      "meaning_zh": "律师事务所；公证处/官署办公处",
+      "meaning_en": "law firm; legal practice; chancellery",
+      "quote_de": "Jetzt sind Sie sogar geflüchtet nach Deutschland mit zehn Jahren und haben trotzdem Jura studiert und hatten dann auch eine eigene Kanzlei und haben sich dann trotzdem entschieden: […]"
+    },
+    {
+      "word": "mit dem Rücken zur Wand stehen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "in einer äußerst bedrängten Lage sein",
+      "meaning_zh": "退无可退；背水一战；陷入绝境",
+      "meaning_en": "to have one's back against the wall",
+      "quote_de": "[…] als ich das entschieden habe …, hatte ich das Gefühl, ich stehe mit dem Rücken zur Wand.",
+      "example_de": "Nach dem Verlust seines Hauptkunden stand das kleine Unternehmen mit dem Rücken zur Wand.",
+      "example_zh": "失去主要客户后，这家小企业陷入了退无可退的境地。",
+      "example_en": "After losing its main client, the small company had its back against the wall."
+    },
+    {
+      "word": "die rote Linie überschreiten",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Grenzen nicht einhalten; etwas tun, das nicht toleriert werden kann",
+      "meaning_zh": "越过红线；触碰底线",
+      "meaning_en": "to cross the red line",
+      "quote_de": "Jetzt reicht's aber, jetzt ist wirklich die rote Linie überschritten.",
+      "example_de": "Mit diesen beleidigenden Aussagen hat der Politiker eindeutig die rote Linie überschritten.",
+      "example_zh": "这位政客的侮辱性言论显然已经越过了红线。",
+      "example_en": "With these insulting statements, the politician clearly crossed the red line."
+    },
+    {
+      "word": "Anschlag",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, Anschläge",
+      "meaning_de": "ein gewalttätiger Angriff auf jemanden oder etwas; ein Attentat",
+      "meaning_zh": "袭击；暴力攻击；暗杀事件",
+      "meaning_en": "violent attack; terrorist attack; assassination attempt",
+      "quote_de": "Diese Diskussion mit Sarrazin, dann die Anschläge, die es gab."
+    },
+    {
+      "word": "ersticken",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "keine Luft zum Atmen bekommen",
+      "meaning_zh": "窒息；（引申）被某种情绪压得喘不过气",
+      "meaning_en": "to suffocate; to choke",
+      "quote_de": "Ich muss so handeln, sonst ersticke ich tatsächlich an dieser Frustration, an dieser Wut.",
+      "example_de": "In dem kleinen, überfüllten Raum hatte man das Gefühl, vor Hitze zu ersticken.",
+      "example_zh": "在这个狭小拥挤的房间里，热得让人感觉快要窒息了。",
+      "example_en": "In the small, overcrowded room, it felt as if you were suffocating from the heat."
+    },
+    {
+      "word": "rechtsextremistisch",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "extremistisch im Sinne einer politischen Richtung bzw. Ideologie der äußersten Rechten",
+      "meaning_zh": "极右翼的；右翼极端主义的",
+      "meaning_en": "right-wing extremist",
+      "quote_de": "Bei dem rechtsextremistischen Anschlag tötete der Attentäter neun Menschen mit Migrationshintergrund."
+    },
+    {
+      "word": "Migrationshintergrund",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-(e)s, -hintergründe (Plural selten)",
+      "meaning_de": "persönlicher oder familiärer Lebenshintergrund, ein Kind bzw. Enkelkind von Migranten zu sein",
+      "meaning_zh": "移民背景",
+      "meaning_en": "migration background",
+      "quote_de": "Bei dem rechtsextremistischen Anschlag tötete der Attentäter neun Menschen mit Migrationshintergrund."
+    },
+    {
+      "word": "Diversität",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "Vielfalt",
+      "meaning_zh": "多样性；多元性",
+      "meaning_en": "diversity",
+      "quote_de": "Ja, ich wünsche mir natürlich, dass die Diversität in Deutschland sichtbar wird."
+    },
+    {
+      "word": "queer",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ist ein Sammelbegriff für Menschen, die sich nicht einer bestimmten Geschlechteridentität zuordnen; von der gesellschaftlichen Geschlechternorm oder üblichen sexuellen Orientierung abweichend",
+      "meaning_zh": "酷儿的（性少数及非传统性别认同群体的统称）",
+      "meaning_en": "queer",
+      "quote_de": "Viele queere Menschen verheimlichen das bis heute."
+    },
+    {
+      "word": "diskriminieren",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden benachteiligen",
+      "meaning_zh": "歧视；区别对待",
+      "meaning_en": "to discriminate against",
+      "quote_de": "Es soll verhindern, dass Menschen aus rassistischen Gründen, wegen ihrer Herkunft, des Geschlechts, der Religion oder Weltanschauung, einer Behinderung, des Alters oder der sexuellen Identität durch private Akteure wie Arbeitgeber oder Vermieter diskriminiert werden.",
+      "example_de": "Niemand darf aufgrund seiner Herkunft oder seines Geschlechts am Arbeitsplatz diskriminiert werden.",
+      "example_zh": "任何人都不得在职场上因出身或性别而受到歧视。",
+      "example_en": "No one may be discriminated against in the workplace because of their origin or gender."
+    },
+    {
+      "word": "die Kosten tragen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "die Kosten übernehmen",
+      "meaning_zh": "承担费用",
+      "meaning_en": "to bear the costs; to cover the expenses",
+      "quote_de": "Denn wenn ich klage, muss ich die Kosten tragen.",
+      "example_de": "Die Krankenkasse trägt die Kosten für die notwendige Behandlung.",
+      "example_zh": "医疗保险机构承担必要治疗的费用。",
+      "example_en": "The health insurance provider covers the costs of the necessary treatment."
+    },
+    {
+      "word": "Verband",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, Verbände",
+      "meaning_de": "ein Zusammenschluss von mehreren Vereinigungen, Vereinen oder Klubs",
+      "meaning_zh": "协会；联合会；社团联盟",
+      "meaning_en": "association; federation",
+      "quote_de": "Es braucht aber auch Verbände, die klagen können, dass nicht der einzelne Betroffene, […], auch noch diese politische Aufgabe übernimmt […]."
+    },
+    {
+      "word": "Randphänomen",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e",
+      "meaning_de": "ein Thema, das nicht von zentralem Interesse ist",
+      "meaning_zh": "边缘现象；次要现象",
+      "meaning_en": "marginal phenomenon; fringe issue",
+      "quote_de": "Also zum einen passiert das nicht, weil für viele Menschen, die in der Verantwortung sind, das Problem so nicht sichtbar und erkennbar ist, […], weil das in ihrem Umfeld nicht stattfindet und weil sie das, […], auch immer als Randphänomen erleben."
+    },
+    {
+      "word": "struktureller Rassismus",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "ohne Plural",
+      "meaning_de": "rassistische Strukturen und Prozesse in der Gesellschaft, die z.B. People of Color benachteiligen und ausgrenzen",
+      "meaning_zh": "结构性种族主义",
+      "meaning_en": "structural racism",
+      "quote_de": "Es sind strukturelle Probleme, an denen Frau Tesfaiesus etwas ändern möchte: struktureller Rassismus, strukturelle Benachteiligung von queeren Menschen und Menschen mit Behinderungen."
+    },
+    {
+      "word": "korrumpieren",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "zu verachtenswerten Handlungen verleiten",
+      "meaning_zh": "腐蚀；使堕落；贿赂",
+      "meaning_en": "to corrupt",
+      "quote_de": "Weil man immer sagt, Politik korrumpiert und Macht stört auch den Charakter.",
+      "example_de": "Es heißt oft, dass zu viel unkontrollierte Macht Menschen korrumpieren kann.",
+      "example_zh": "人们常说，过多不受制约的权力会腐蚀人心。",
+      "example_en": "It is often said that too much unchecked power can corrupt people."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum empfindet Awet Tesfaiesus es als „ein Stück weit Normalität“, die einzige Schwarze Frau im Bundestag zu sein?",
+            "prompt_zh": "为什么阿维特·特斯法耶苏斯觉得自己作为联邦议院唯一的黑人女性在某种程度上是“常态”？",
+            "options": [
+              "A. Weil sie bereits in der Schule und als Anwältin kaum Schwarze Menschen in ihrem Umfeld hatte.",
+              "B. Weil es in ihrem früheren Stadtparlament in Kassel genauso viele Schwarze Politikerinnen gab.",
+              "C. Weil sie das Thema Diversität in der Politik nicht für besonders wichtig hält."
+            ],
+            "answer": "A",
+            "explanation_zh": "她在访谈中提到，无论在学校还是当律师时，她身边从来没有其他黑人，因此作为某个场合中唯一的黑人女性一直伴随着她的人生，对她而言已是某种常态。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Welches Ereignis war für Awet Tesfaiesus die entscheidende „rote Linie“, nach der sie für den Bundestag kandidierte?",
+            "prompt_zh": "哪一事件成为促使她决定竞选联邦议院议员的决定性“红线”？",
+            "options": [
+              "A. Die Schließung ihrer eigenen Rechtsanwaltskanzlei.",
+              "B. Der rechtsextremistische Anschlag in Hanau im Februar 2020.",
+              "C. Die Einführung des Allgemeinen Gleichbehandlungsgesetzes (AGG) im Jahr 2006."
+            ],
+            "answer": "B",
+            "explanation_zh": "她在访谈中明确表示，2020年2月19日造成九名移民背景人士遇害的哈瑙极右翼袭击案是压垮骆驼的最后一根稻草，让她感到必须挺身而出。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Warum reicht es laut Frau Tesfaiesus nicht aus, nur „Softprogramme“ wie Multikultifeste zu organisieren?",
+            "prompt_zh": "在特斯法耶苏斯女士看来，为什么仅靠举办多元文化节这类“软性项目”是不够的？",
+            "options": [
+              "A. Weil solche Feste finanziell zu teuer für die Städte sind.",
+              "B. Weil Betroffene zusätzlich wirksame Rechte brauchen, um sich gegen Diskriminierung wehren zu können.",
+              "C. Weil Menschen mit Migrationshintergrund nicht gerne an solchen Veranstaltungen teilnehmen."
+            ],
+            "answer": "B",
+            "explanation_zh": "她指出，虽然促进文化交流很重要，但同样重要的是赋予受歧视者切实的法律权利（如改革AGG、降低举证难度和引入团体诉讼权），让他们能够真正维护自身权益。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Welchen Vorteil hätte ein Verbandsklagerecht im Kampf gegen Diskriminierung auf dem Wohnungsmarkt?",
+            "prompt_zh": "在打击租房市场歧视方面，团体诉讼权（Verbandsklagerecht）有什么优势？",
+            "options": [
+              "A. Vermieter müssten keine Miete mehr verlangen.",
+              "B. Einzelne Betroffene müssten nicht allein das Kostenrisiko und den emotionalen Stress einer Klage tragen.",
+              "C. Gerichtsverfahren würden dadurch automatisch innerhalb weniger Tage beendet."
+            ],
+            "answer": "B",
+            "explanation_zh": "引入团体诉讼权后，相关协会可以代表受歧视群体对系统性歧视的机构提起诉讼，从而减轻受害者个人的经济负担与精神压力。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Worin sieht Awet Tesfaiesus eines der größten Hindernisse für gesellschaftliche Veränderung?",
+            "prompt_zh": "阿维特·特斯法耶苏斯认为推动社会变革的最大障碍之一是什么？",
+            "options": [
+              "A. Dass viele Menschen sich ihrer eigenen unbewussten Vorurteile nicht bewusst sind und Kritik sofort als persönlichen Angriff werten.",
+              "B. Dass es in Deutschland überhaupt keine Gesetze gegen Diskriminierung gibt.",
+              "C. Dass Minderheiten kein Interesse an Entscheidungspositionen haben."
+            ],
+            "answer": "A",
+            "explanation_zh": "她强调，社会上每个人都有无意识的偏见，但很多人不愿承认，一旦被指出言行带有歧视色彩就会视为人身攻击，而不是将其当作学习的机会。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "Handlungsbedarf",
+          "Kanzlei",
+          "gespalten",
+          "diskriminiert",
+          "Randphänomen",
+          "Berichterstattung"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Bevor sie in den Bundestag einzog, führte Awet Tesfaiesus eine eigene _______ als Rechtsanwältin für Asylrecht.",
+            "answer": "Kanzlei",
+            "explanation_zh": "die Kanzlei 指律师事务所，与前文的 Rechtsanwältin（律师）搭配。"
+          },
+          {
+            "number": 2,
+            "text_de": "Dass viele Menschen gar nicht wussten, dass es bis 2021 keine Schwarze Frau im Parlament gab, zeigt, wie _______ die Gesellschaft ist.",
+            "answer": "gespalten",
+            "explanation_zh": "gespalten sein 表示“分裂的、割裂的”，形容社会不同群体生活在不同的认知现实中。"
+          },
+          {
+            "number": 3,
+            "text_de": "Die ausführliche _______ in den Medien und viele Glückwünsche zeigten, wie bedeutend ihre Wahl für die Schwarze Community war.",
+            "answer": "Berichterstattung",
+            "explanation_zh": "die Berichterstattung 意为“媒体报道”，与 in den Medien 搭配。"
+          },
+          {
+            "number": 4,
+            "text_de": "Das Allgemeine Gleichbehandlungsgesetz soll verhindern, dass Menschen auf dem Wohnungs- oder Arbeitsmarkt _______ werden.",
+            "answer": "diskriminiert",
+            "explanation_zh": "diskriminieren 的第二分词 diskriminiert 与 werden 构成被动语态，意为“受到歧视”。"
+          },
+          {
+            "number": 5,
+            "text_de": "Menschen in Führungspositionen erleben Diskriminierung oft nicht selbst und halten sie deshalb fälschlicherweise für ein _______.",
+            "answer": "Randphänomen",
+            "explanation_zh": "das Randphänomen 指“边缘现象”，表示决策者误以为这不是主流社会的重要问题。"
+          },
+          {
+            "number": 6,
+            "text_de": "Im Bereich Antidiskriminierung besteht in Deutschland laut Frau Tesfaiesus noch großer _______.",
+            "answer": "Handlungsbedarf",
+            "explanation_zh": "Handlungsbedarf bestehen 为固定搭配，意为“存在采取行动的必要性”。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Redewendungen & Begriffe zuordnen",
+        "title_zh": "第三部分：惯用语与核心概念配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "mit dem Rücken zur Wand stehen",
+            "match": "in einer äußerst bedrängten Lage sein und keine andere Wahl haben",
+            "meaning_zh": "退无可退；背水一战",
+            "answer": "in einer äußerst bedrängten Lage sein und keine andere Wahl haben",
+            "explanation_zh": "形容处境极为艰难、别无退路，只能采取行动。"
+          },
+          {
+            "number": 2,
+            "term": "die rote Linie überschreiten",
+            "match": "eine Grenze nicht einhalten und etwas Untolerierbares tun",
+            "meaning_zh": "越过红线；触碰底线",
+            "answer": "eine Grenze nicht einhalten und etwas Untolerierbares tun",
+            "explanation_zh": "指突破了不可容忍的界限。"
+          },
+          {
+            "number": 3,
+            "term": "die Kosten tragen",
+            "match": "für die finanziellen Ausgaben aufkommen",
+            "meaning_zh": "承担费用",
+            "answer": "für die finanziellen Ausgaben aufkommen",
+            "explanation_zh": "在法律和经济语境中常用，意为支付或承担某项开支。"
+          },
+          {
+            "number": 4,
+            "term": "mit etwas rechnen",
+            "match": "etwas Bestimmtes erwarten",
+            "meaning_zh": "料到某事；预计到某事",
+            "answer": "etwas Bestimmtes erwarten",
+            "explanation_zh": "表示对某事已有心理预期或估计。"
+          },
+          {
+            "number": 5,
+            "term": "nachbesetzen",
+            "match": "eine frei gewordene Stelle mit einer neuen Person besetzen",
+            "meaning_zh": "补缺；递补职位",
+            "answer": "eine frei gewordene Stelle mit einer neuen Person besetzen",
+            "explanation_zh": "职场与政界常用动词，指为离任留下的空缺安排新的人选。"
+          }
+        ]
+      }
+    ]
+  }
+}

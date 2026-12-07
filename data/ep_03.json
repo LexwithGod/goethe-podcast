@@ -1,0 +1,742 @@
+{
+  "id": "folge-3",
+  "number": 3,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 3: Berlin, aber autofreier",
+  "title_zh": "第 3 期：柏林，走向更少汽车的城市",
+  "title_en": "Episode 3: Berlin, But More Car-Free",
+  "host": "Linda Achtermann",
+  "guest": "Anna Baatz (Sprecherin der Initiative „Volksentscheid Berlin autofrei“)",
+  "duration": "00:14:20",
+  "pub_date": "2022-04-25",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/5c/6421efe26c46b1855b0b3c5c/b679a638d4ee0d4707af17c4eec02409.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/berlin-aber-autofreier_6421efdede04bee02d0e9030",
+  "source_pdf": "skript-kurzbuendig_folge3-v1.pdf",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "本期嘉宾是“柏林无车公投”（Volksentscheid Berlin autofrei）倡议组织发言人 Anna Baatz。她阐述了在柏林城铁环线（S-Bahnring）内大幅减少私家车、推动以公共利益为导向的交通转型的具体方案（包括四年过渡期、每年 12 次机动出行配额以及针对行动不便者、配送、急救等群体的豁免），解释了柏林全民公投的三阶段流程，并探讨了德国深厚的“汽车情结”及其倡议可能对欧洲城市产生的示范效应。",
+  "summary_en": "Guest Anna Baatz, spokesperson for the initiative \"Volksentscheid Berlin autofrei,\" outlines the proposal to create Europe's largest largely car-free zone inside Berlin's S-Bahn ring, including a four-year transition period, exceptions for mobility-impaired people, delivery, and emergency services, and an annual quota of twelve private car trips. She explains how Berlin's three-stage referendum process works and reflects on Germany's love of cars and the potential ripple effect across other cities.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "1",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐：《简明扼要》——他们正在改变德国]",
+      "en": "[Jingle: kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "3–4",
+      "de": "Mein Name ist Linda Achtermann und ich freue mich, dass Sie auch heute wieder bei unserem Podcast kurz & bündig mit dabei sind.",
+      "zh": "我是 Linda Achtermann，很高兴您今天再次收听我们的播客《简明扼要》（kurz & bündig）。",
+      "en": "My name is Linda Achtermann, and I'm glad you're joining us again today for our podcast kurz & bündig."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "6–9",
+      "de": "Bevor wir zu unserem Thema kommen, würde ich Sie gerne darauf hinweisen, dass auf goethe.de/kurzundbuendig zu jeder Folge der zweiten Staffel von kurz & bündig das Skript und ein Arbeitsblatt inklusive Lösungen und zusätzlich eine Vokabelliste für Sie bereitgestellt sind.",
+      "zh": "在进入本期主题之前，我想提醒您，在 goethe.de/kurzundbuendig 上为您提供了第二季每一期《简明扼要》的逐字稿、附带答案的练习纸以及一份词汇表。",
+      "en": "Before we get to our topic, I'd like to point out that for every episode of the second season of kurz & bündig, the transcript, a worksheet including answer keys, and an additional vocabulary list are available for you at goethe.de/kurzundbuendig."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "11–16",
+      "de": "In dieser Staffel stellen wir unter dem Titel „Sie verändern Deutschland“ Menschen und Initiativen vor, die etwas in Deutschland bewegen wollen. Oder wie im Fall des Volksentscheides „Berlin autofrei“ bewirken wollen, dass manche Dinge stehen bleiben oder ganz aus dem Berliner Stadtring verschwinden - nämlich die Autos.",
+      "zh": "在这一季里，我们以“他们正在改变德国”为主题，介绍那些希望在德国推动变革的人物与倡议组织。或者像“柏林无车”全民公投倡议那样，希望让某些东西停下来，甚至彻底从柏林城环线内消失——那就是汽车。",
+      "en": "In this season, under the title \"They Are Changing Germany,\" we introduce people and initiatives that want to get things moving in Germany—or, as in the case of the \"Berlin autofrei\" referendum, want to make certain things stand still or disappear entirely from Berlin's inner city ring: namely, cars."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "18–22",
+      "de": "Warum die Initiative findet, dass eine lebenswerte Stadt sich eher an radfahrenden, zu Fuß gehenden Kindern und älteren Menschen orientieren sollte, das erzählt uns heute die Sprecherin von „Berlin autofrei“, Anna Baatz. Hallo Frau Baatz!",
+      "zh": "为什么该倡议组织认为，一座宜居的城市应当更多地以骑行者、步行儿童以及老年人的需求为导向？今天“柏林无车”倡议发言人 Anna Baatz 将为我们讲述。您好，Baatz 女士！",
+      "en": "Why the initiative believes a livable city should orient itself more toward cyclists, children on foot, and older people is what Anna Baatz, spokesperson for \"Berlin autofrei,\" will tell us today. Hello, Ms. Baatz!"
+    },
+    {
+      "type": "timestamp",
+      "lines": "24",
+      "time": "01:09"
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "26–28",
+      "de": "Ja, vielen Dank für die Einladung.",
+      "zh": "你好，非常感谢邀请。",
+      "en": "Yes, thank you very much for the invitation."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "31",
+      "de": "Wir können direkt mit unserer ersten Frage starten.",
+      "zh": "我们可以直接进入第一个问题。",
+      "en": "We can start straight away with our first question."
+    },
+    {
+      "type": "question",
+      "lines": "33",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：在德国有哪些方面必须做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "35–58",
+      "de": "Also da könnten wir jetzt die ganze halbe Stunde mit füllen, darum spreche ich jetzt mal über die Sachen, die wir mit unserem Volksentscheid auch angehen wollen. Das ist nämlich konkret die Verkehrswende, und zwar vor allem erstmal mit einem städtischen Blick auf Berlin. Und da gibt es ganz viele Dinge, die ja problematisch sind. Angefangen mit der Klimakrise. Es ist klar, dass wir eine Verkehrswende brauchen, um Emissionen zu sparen und auch Reifenabrieb und so weiter. Aber gerade die Pandemie hat uns jetzt auch nochmal gezeigt, dass die Leute ja ihre Stadt auch für andere Dinge wollen, als um darin Autos zu parken. Sie wollen irgendwie draußen joggen gehen. Es gab ein enormes Bedürfnis, die Flächen anders zu nutzen. Wir wollen was bewegen und wir wollen aber tatsächlich nicht, dass Sachen stehen bleiben. Wir wollen, dass alle weiter mobil sind und alle ihre Stadt total gut nutzen können und stellen uns ein viel lebenswerteres Berlin mit viel weniger Autos vor. Das ist die Idee und eben auch viel gerechter, weil im Moment stehen halt Autos dann 23 Stunden am Tag rum, bis sie dann mal 45 Minuten im Schnitt, ich glaube, 1,3 Personen transportieren dürfen. Und in der Zeit können Kinder beispielsweise diese Fläche nicht nutzen. Oder es kommt jemand im Rollstuhl, dessen Sicht dann verdeckt wird. Und das ist ganz schwierig. Und genau da haben wir einfach eine andere Lösung im Sinn.",
+      "zh": "这个问题我们聊上半个小时都聊不完，所以我还是重点谈谈我们希望通过全民公投着手解决的事情吧。具体来说就是交通转型，而且首先是从柏林这座城市的视角出发。这里有很多亟待解决的问题，首当其冲的就是气候危机。显而易见，我们需要交通转型来减少尾气排放以及轮胎磨损微粒等等。而且新冠疫情尤其再次向我们表明，市民们希望把城市空间用于停车以外的其他用途——比如到户外慢跑，人们对以不同方式利用城市空间有着巨大的需求。我们希望推动改变，但绝不是想让城市停滞不前。我们希望所有人依然保持出行便利、能够充分享受自己的城市，并设想一个汽车大幅减少、更加宜居的柏林。这就是我们的理念，而且这样也公平得多：因为目前汽车每天有 23 个小时都停在路边闲置，平均每天只开 45 分钟，而且每次好像只运载 1.3 个人。而在这期间，孩子们无法使用这些空间，或者坐轮椅的人经过时视线会被停放的车辆遮挡，这非常不便。正是在这一点上，我们提出了另一种解决方案。",
+      "en": "Well, we could easily fill a whole half hour with that, so I'll talk about the things we want to tackle with our referendum. Specifically, that is the mobility transition, first and foremost from an urban perspective on Berlin. There are a great many things that are problematic here, starting with the climate crisis. It's clear that we need a mobility transition to save emissions, tire abrasion, and so on. But the pandemic in particular has shown us once again that people want their city for other things besides parking cars in it. They want to go jogging outside; there was an enormous need to use urban space differently. We want to get things moving, and we actually don't want things to stand still. We want everyone to remain mobile and be able to make great use of their city, and we envision a much more livable Berlin with far fewer cars. That's the idea—and also a much fairer one, because right now cars sit around for 23 hours a day only to transport an average of, I think, 1.3 people for 45 minutes. During that time, children can't use that space, for instance, or someone in a wheelchair comes along whose view is blocked. That's really difficult, and right there we simply have a different solution in mind."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "60–64",
+      "de": "Die Initiative versucht nicht, wie der Name vermuten lässt, generell alle Autos aus dem gesamten Berliner Stadtgebiet zu verbannen. Es geht um den Bereich innerhalb des sogenannten Berliner S-Bahnrings. Das ist eine tatsächliche 37 Kilometer lange S-Bahnstrecke, die ringförmig die Berliner Innenstadt umschließt.",
+      "zh": "该倡议并不像名字听起来那样，试图把所有汽车一刀切地逐出整个柏林市区，而是聚焦于所谓的“柏林城铁环线”（S-Bahnring）以内的区域。这是一条全长 37 公里的城铁线路，呈环形环绕着柏林市中心。",
+      "en": "Unlike its name might suggest, the initiative is not trying to ban all cars generally from the entire city of Berlin. It focuses on the area inside the so-called Berlin S-Bahn ring—an actual 37-kilometer suburban rail line that encircles Berlin's inner city in a ring."
+    },
+    {
+      "type": "timestamp",
+      "lines": "66",
+      "time": "02:53"
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "68–84",
+      "de": "Genau, also das ist weder ganz Berlin noch ganz autofrei. Und es geht auch nicht darum, alle Autos zu verbannen. Wir hassen auch Autos überhaupt nicht. Wir glauben, dass das eine tolle Errungenschaft ist. Gerade für Menschen, die irgendwie mobilitätseingeschränkt sind, die halt gefahren werden müssen. Und da ist der ÖPNV ja noch gar nicht barrierefrei. Also für die ist es toll mit dem Auto zu fahren und die sollen auch schneller durchkommen. Genauso was Lieferverkehr angeht. Total sinnvoll, was Handwerker*innen angeht, was Polizei, Rettungsdienst angeht. Total sinnvoll, wenn solche Berufsgruppen im Auto unterwegs sind. Das soll auch weiterhin so sein.",
+      "zh": "没错，既不是整个柏林，也不是完全无车，也绝不是要把所有汽车统统赶出去。我们一点也不讨厌汽车，反而认为汽车是一项了不起的发明，尤其是对行动不便、需要乘车出行的人来说——毕竟目前的公共交通还远未实现完全无障碍。对他们而言，坐车出行非常方便，而且路况变好后他们还能更快通行。同样，货运配送、手工业技师、警察以及急救服务驾车出行都非常合理，这些职业群体理应继续使用汽车，这一点会保持不变。",
+      "en": "Exactly—so it's neither all of Berlin nor completely car-free. Nor is it about banning all cars. We don't hate cars at all; we think they're a great achievement, especially for people with limited mobility who need to be driven, since public transit isn't yet fully barrier-free. For them, traveling by car is great, and they should be able to get through faster, too. The same applies to delivery traffic, tradespeople, police, and emergency services. It makes total sense for those professional groups to travel by car, and that should remain the case."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "86–91",
+      "de": "Die Initiative strebt einen Volksentscheid an, der - so er denn die nötigen Unterzeichner*innen erreicht - Gesetz werden soll. Wie viel Unterschriften ein solcher Volksentscheid benötigt, klären wir gleich, doch erstmal noch weitere Fakten zum Gesetzesentwurf der Initiative. Dieser sieht vor, dass der Autoverkehr für Verbrenner und Elektroautos innerhalb des S-Bahnrings in Berlin verboten wird.",
+      "zh": "该倡议组织正力争推动一场全民公投——只要征集到足够多的签名支持，其方案就会成为正式法律。这样的公投究竟需要多少签名，我们稍后会详细说明；不过先来了解一下该法律草案的更多细节：草案规定，柏林城铁环线以内将禁止燃油车和电动私家车通行。",
+      "en": "The initiative is aiming for a referendum that—provided it reaches the necessary number of signatories—is meant to become law. We'll clarify how many signatures such a referendum needs shortly, but first some more facts about the initiative's draft law: it provides that private car traffic for both combustion-engine and electric cars will be prohibited within Berlin's S-Bahn ring."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "93–99",
+      "de": "Doch auch hier bestätigen Ausnahmen die Regel, wie Frau Baatz gerade schon erwähnte. Für alle anderen sieht die Initiative ein Kontingent von zwölf Fahrten im Jahr vor, die innerhalb der autofreien Zone unter Anmeldung über einen QR-Code per App erfolgen sollen. Sollte das Gesetz Realität werden, wäre das die größte autofreie Zone Europas. Aber es gibt bei solchen Vorhaben natürlich auch kritische Stimmen.",
+      "zh": "不过正如 Baatz 女士刚才提到的，规则之外也留有例外。对于其他普通市民，该倡议规划了每年 12 次的驾车配额，只需通过手机 App 登记并生成二维码，即可在无车区内行驶。如果该法案成为现实，这里将成为欧洲最大的无车区。当然，对于这样的计划，社会上自然也存在质疑之声。",
+      "en": "Yet here too, exceptions prove the rule, as Ms. Baatz just mentioned. For everyone else, the initiative provides an annual quota of twelve trips within the car-free zone, to be registered via a QR code in an app. If the law were to become reality, it would be the largest car-free zone in Europe. Naturally, however, there are also critical voices regarding such a plan."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "101–104",
+      "de": "Jetzt sitzen Sie aber einer Frau gegenüber, die im Berliner Stadtring wohnt - also innerhalb des Berliner Stadtrings, so ist es richtig -, selber ein Auto hat. Und ich frage mich, wenn das jetzt kommen würde? Was muss ich dann mit meinem Auto machen? Was passiert denn dann?",
+      "zh": "不过您现在面对面坐着的就是一位住在柏林城铁环线内、自己也有一辆车的女性。我就在想，如果这项规定真的落地了，我的车该怎么办？到时候会发生什么呢？",
+      "en": "Now you are sitting across from a woman who lives inside Berlin's city ring and owns a car herself. And I'm wondering: if this were to come into effect, what would I have to do with my car? What happens then?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "106–122",
+      "de": "Also es gibt mehrere Optionen und es gibt dann tatsächlich auch noch ein bisschen Zeit, das ist jetzt nichts, was von heute auf morgen passiert. Also wir hoffen, dass wir 2023 oder 2024 die Abstimmung machen können. Und dann gibt es noch eine vierjährige Übergangsfrist, damit halt eben Menschen wie Sie, die ein Auto haben und vielleicht erstmal gucken müssen, was mache ich jetzt mit dem Auto, wie organisiere ich meine Mobilität neu, Zeit haben, sich darauf einzustellen. Und dann ist es so, dass Sie natürlich das Auto entweder außerhalb des Rings parken können, wobei das natürlich jetzt nicht … das ist, was ich Ihnen vorschlagen will, weil wir natürlich jetzt auch nicht den Bereich um den Ring herum zum Parkplatz des Rings machen wollen - ganz im Gegenteil. Ich hoffe eigentlich, dass es für Sie so attraktiv ist, dann mit einem anderen Verkehrsmittel unterwegs zu sein, weil es eben viel mehr Platz gibt zum Radfahren, weil der Bus schneller durchkommt, weil der ÖPNV attraktiver ist. Da hoffen wir auch, dass in den aktuellen Koalitionsverhandlungen Rot-Rot-Grün in Berlin da tatsächlich mal was für den ÖPNV tut, was über Symbolpolitik hinausgeht. Und genau dann hoffe ich, dass Sie total glücklich Ihr Auto abgeben und umsatteln auf den Umweltverbund.",
+      "zh": "其实有好几种选择，而且也确实还有充裕的时间，这绝不是一夜间突然发生的事。我们希望能在 2023 或 2024 年举行全民投票，之后还会有长达四年的过渡期，让像您这样有车的居民有时间思考如何处理车辆、如何重新规划日常出行，逐步适应变化。到那时，您当然也可以把车停在环线外面——虽然这并不是我真正想向您推荐的方案，因为我们肯定不想把环线外围变成环线内的停车场，恰恰相反。我其实更希望，到那时换乘其他交通工具对您来说会变得极具吸引力：因为骑行空间大增，公交车通行更顺畅，公共交通也更具吸引力。我们也希望目前柏林红红绿（社民党-左翼党-绿党）联合组阁谈判能真正在公共交通上有所作为，而不仅仅是停留在象征性政治表态上。到那时，我希望您会非常开心地放弃私家车，转投绿色环保出行体系（Umweltverbund）。",
+      "en": "Well, there are several options, and there is also plenty of time—this isn't something that happens overnight. We hope to hold the vote in 2023 or 2024, and after that there will be a four-year transition period so that people like you who own a car and first need to figure out what to do with it and how to reorganize their mobility have time to adjust. You could of course park your car outside the ring—though that's not really what I'd recommend, because we certainly don't want to turn the area around the ring into a parking lot for the ring, quite the opposite. Actually, I hope it will become so attractive for you to get around by other modes of transport—because there will be much more space for cycling, buses will get through faster, and public transit will be more appealing. We also hope that in the current Red-Red-Green coalition talks in Berlin, they will genuinely do something for public transit that goes beyond symbolic politics. And then I hope you'll happily give up your car and switch over to eco-friendly transport."
+    },
+    {
+      "type": "timestamp",
+      "lines": "124",
+      "time": "05:45"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "126–127",
+      "de": "Gibt es da denn europäische Vorbilder? Oder jemanden, wo Sie sagen, da könnten wir uns mal eine Scheibe von abschneiden?",
+      "zh": "那么在欧洲有没有值得借鉴的榜样？或者哪些城市让您觉得我们可以向它们取经学习？",
+      "en": "Are there European role models? Or places where you'd say we could take a leaf out of their book?"
+    },
+    {
+      "type": "vocab",
+      "term": "Sich eine Scheibe von etwas abschneiden",
+      "lines": "129–132",
+      "de": "Sich eine Scheibe von etwas abschneiden: Ist eine deutsche Redewendung, die besagt, dass man gute Eigenschaften von einer anderen Person oder wie hier einer anderen Stadt übernehmen soll.",
+      "zh": "【词汇讲解】向某人/某事学习取经（Sich eine Scheibe von etwas abschneiden）：这是一句德语惯用语，字面意为“切下一片”，引申为应当学习借鉴他人（或此处指其他城市）的优良品质与成功经验。",
+      "en": "[Vocabulary Note] To take a leaf out of someone's book (Sich eine Scheibe von etwas abschneiden): A German idiom meaning that one should adopt good qualities or practices from another person or, as here, from another city."
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "134–153",
+      "de": "Ja klar, es gibt verschiedene holländische Städte, Paris, Brüssel, da passieren jetzt gerade Dinge. Wobei man auch sagen muss, dass wir somit das größte Gebiet anstreben und genau auch einen sehr konkreten Gesetzesentwurf ausgearbeitet haben, es ist ja nicht in jedem Volksentscheid und der Volksentscheid wäre bindend. Dann hätte eben dieses Gesetz die gemeinwohlorientierte Straßennutzung als Grundlage. Und insofern haben wir uns natürlich an anderen Städten orientiert. Ich war jetzt gerade im Sommer auch in der schwedischen Hauptstadt Stockholm und da gab es autofreie Straßen und es war ein totaler Traum. Also man konnte sich das mal wirklich richtig vorstellen, wovon man selber immer anderen Leuten erzählt, wie es dann sein könnte. Nichtsdestotrotz ist Berlin natürlich auch etwas eigen, was Infrastruktur angeht, was Bewohnende angeht, das ist auch das, was wir in Berlin so mögen. Und von da an, genau, braucht es hier auch nochmal eigene passfähige Lösungen. Und wir haben natürlich den Anspruch, ein relativ großes Gebiet autofrei zu machen. Das bringt auch einige Vorteile mit sich. Einer ist, dass man auch wirklich mehr Verkehrswende macht und nicht nur einzelne Straßen autofrei macht.",
+      "zh": "当然有，荷兰的许多城市，还有巴黎、布鲁塞尔，眼下都在推进变革。不过也要指出，我们瞄准的是规模最大的区域，并且起草了一份非常具体的法律草案——并不是每次公投都附带具体法案，而我们的公投结果将具有法律约束力，届时这部法律将以“面向公共利益的道路使用”为基石。从这个意义上说，我们确实借鉴了其他城市。今年夏天我刚去了瑞典首都斯德哥尔摩，那里就有无车街道，简直像梦境一般美好——在那里你能真切地感受到自己一直向别人描绘的未来图景。尽管如此，柏林在基础设施和居民特质方面毕竟独具一格，这也正是我们喜爱柏林的地方。因此这里也需要量身定制的本土方案。我们立志打造一块面积相当可观的无车区，这也能带来诸多优势，其中之一就是能够真正推进大规模交通转型，而不仅仅是把个别街道变成无车街。",
+      "en": "Yes, of course—there are various Dutch cities, Paris, Brussels, where things are happening right now. Though it must also be said that we are aiming for the largest area and have drafted a very concrete bill, which isn't the case in every referendum, and our referendum would be legally binding. This law would then establish public-interest-oriented street use as its foundation. In that sense, we certainly looked to other cities. Just this summer I was in the Swedish capital Stockholm, where there were car-free streets, and it was an absolute dream—you could really picture what you're always telling other people it could be like. Nonetheless, Berlin is naturally somewhat unique in terms of its infrastructure and its residents, which is also what we love about Berlin. So it also needs its own tailored solutions here. And of course we have the ambition to make a relatively large area car-free. That brings several advantages, one of which is that you genuinely achieve a broader mobility transition rather than just making individual streets car-free."
+    },
+    {
+      "type": "timestamp",
+      "lines": "154",
+      "time": "07:11"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "156–157",
+      "de": "Dann lassen Sie uns doch mal zur zweiten Frage kommen, also zum zweiten Fragenblock.",
+      "zh": "那么接下来让我们进入第二个问题，也就是第二个问题板块。",
+      "en": "Then let's move on to the second question—our second block of questions."
+    },
+    {
+      "type": "question",
+      "lines": "159–160",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：这些改变应当如何启动并推进？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "162–164",
+      "de": "Da würde ich gerne direkt auch nochmal auf das „Gewand“ Ihrer Initiative kommen, also diesen Volksentscheid. Vielleicht sollten wir erstmal für alle Zuhörenden erklären, was ist denn eigentlich ein Volksentscheid?",
+      "zh": "这里我想直接谈谈你们倡议所采取的“形式”，也就是全民公投（Volksentscheid）。或许我们应该先为所有听众解释一下，全民公投究竟是什么？",
+      "en": "Here I'd like to come straight back to the format of your initiative—this referendum. Perhaps we should first explain for all our listeners: what actually is a referendum?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "166–185",
+      "de": "Ja, Volksentscheide sind total toll aus meiner Perspektive, weil sie eben in Deutschland die Möglichkeit einer wirklichen politischen Mitgestaltung bieten. Es gibt so drei Phasen: Man überlegt sich erstmal so grundsätzlich, was man machen will, und schreibt ein Gesetz oder nicht. Wenn man ein Gesetz hat, wird es eben bindend, so wie bei uns. Und dann muss man 20.000 Unterschriften sammeln, um überhaupt diesen Volksentscheid einzuleiten. Und dann gibt es eine neunmonatige Prüfungsphase. Da geht der Volksentscheid mit - in unserem Fall auch dem Gesetz - in den Senat und ins Abgeordnetenhaus und wird dort nochmal geprüft, ob er verfassungswidrig ist und ob das Abgeordnetenhaus den nicht einfach annehmen möchte. Wir glauben, dass das nicht passiert. Und dann, wenn das nicht der Fall ist, es aber als verfassungskonform eingeordnet wird, dann gibt es eine zweite Unterschriftenphase, wo man eben 175.000 gültige Unterschriften braucht. Das ist natürlich eine immense Anzahl. Und erst danach gibt es dann eine Abstimmung. Und bei dieser Abstimmung muss man dann auch nochmal eine bestimmte Prozentzahl an Wahlberechtigten zur Wahl kriegen, weil nicht alle jetzt für einen Volksentscheid extra zu den Wahlurnen gehen.",
+      "zh": "在我看来，全民公投非常棒，因为它在德国为公民提供了真正参与政治决策的机会。大致分为三个阶段：首先基本构思好想做什么，决定是否起草具体法案——如果像我们这样附带法案，通过后就具有法律约束力。接着必须征集 20,000 个签名，才能正式启动公投程序。随后进入为期九个月的审查阶段：公投提案（在我们这里还包括法律草案）会提交给柏林市政府（Senat）和市议会（Abgeordnetenhaus），审查其是否违宪，以及市议会是否愿意直接采纳通过。我们预计议会不会直接采纳。如果议会未采纳，但提案被认定合宪，就会进入第二轮签名征集阶段，需要收集 175,000 个有效签名——这无疑是一个庞大的数字。只有跨过这一关后，才会举行正式全民投票。而在投票时，还必须动员一定比例的合格选民参与投票，毕竟不是所有人都会专门为了公投走进投票站。",
+      "en": "Yes, from my perspective referendums are wonderful because in Germany they offer the opportunity for genuine political participation. There are three phases: first, you figure out fundamentally what you want to do and decide whether or not to draft a law. If you draft a law, it becomes legally binding, as in our case. Then you have to collect 20,000 signatures just to initiate the referendum. After that comes a nine-month review phase, during which the referendum—in our case together with the draft law—goes to the Berlin Senate and the House of Representatives to be checked for constitutionality and to see whether the parliament simply wants to adopt it. We don't expect that to happen. If it doesn't, but the proposal is deemed constitutional, there is a second signature phase requiring 175,000 valid signatures—an immense number, of course. Only after that does a vote take place. And in that vote, you also have to get a certain percentage of eligible voters to turn out, since not everyone goes to the polls specifically for a referendum."
+    },
+    {
+      "type": "timestamp",
+      "lines": "187",
+      "time": "08:43"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "189–195",
+      "de": "Wir befinden uns ja direkt nach der Wahl, jetzt gerade, wo wir uns unterhalten. Wenn wir jetzt darüber sprechen, wie können wir solche Veränderungen wie die Klimakrise angehen und eine Mobilitätswende schaffen? Wie können die auf den Weg gebracht werden? Warum ist das für Sie und für die Initiative „Volksentscheid Berlin autofrei“ der richtige Weg mit einem Volksentscheid?",
+      "zh": "我们对话的此时正好刚刚结束选举。谈到如何应对气候危机、实现出行方式转型，这些变革应当如何推进？为什么在您和“柏林无车公投”倡议看来，通过全民公投才是正确的道路？",
+      "en": "We are speaking right after the election. When we talk about how we can tackle changes like the climate crisis and achieve a mobility transition—how can they be set in motion? Why is a referendum the right path for you and for the \"Volksentscheid Berlin autofrei\" initiative?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "197–213",
+      "de": "Ich finde, das ist der richtige Weg erstens, weil man eine Chance hat, wirklich etwas zu bewegen, und auch einen konkreten Vorschlag einbringen kann mit dem Gesetz. Also ich mache da wirklich mit und stecke da wahnsinnig viel Zeit und Energie rein, weil ich glaube, dass das der beste Vorschlag ist, aktuell. Und ich glaube, dass es wirklich sehr schlau ist, die …, die Parameter festzulegen, zu sagen: Nicht, man macht irgendwie eine City-Maut und am Ende fahren dann die reichen Leute weiter, sondern wer hat den Bedarf im Auto zu sitzen und wer nicht? Und so dann die Verkehrswende zu gestalten. Und natürlich ist es auch für uns sehr attraktiv, so ein demokratisches Instrument zu nutzen. Wir müssen zwar viel Überzeugungsarbeit leisten, aber genau das wollen wir ja auch. Wir wollen ja nicht den Berliner*innen irgendetwas aufdrücken, was sie gar nicht wollen, sondern wir wollen die gemeinsame Vision entwickeln, wie cool das sein kann.",
+      "zh": "我认为这是正确道路，首先因为我们有机会真正撬动改变，并且通过法律草案拿出一个切实具体的方案。我之所以全心投入大量时间和精力参与其中，正是因为我相信这是目前最好的方案。而且我认为以这样的方式设定标准非常明智：不是去搞什么进城拥堵费（City-Maut）——结果到头来只有有钱人继续开车——而是去问：谁真正有驾车出行的刚性需求，谁没有？以此来塑造交通转型。当然，运用这样一个民主工具对我们来说也极具吸引力。虽然我们必须做大量说服工作，但这恰恰也是我们所追求的。我们绝不想把柏林市民根本不想要的东西强加给他们，而是希望与大家共同描绘这幅愿景——看看它能变得多酷。",
+      "en": "I think it's the right path, first, because you have a chance to genuinely move the needle and put forward a concrete proposal with the bill. I'm truly participating and pouring an enormous amount of time and energy into it because I believe it's the best proposal currently on the table. And I think it's really smart to define the parameters by saying: not some kind of congestion charge where in the end wealthy people just keep driving, but rather asking who actually needs to be in a car and who doesn't, and shaping the mobility transition on that basis. And of course, using such a democratic instrument is also very appealing to us. We do have to do a lot of persuasion work, but that's precisely what we want. We don't want to force something onto Berliners that they don't want at all; rather, we want to develop a shared vision of how cool this can be."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "215–219",
+      "de": "Zum Zeitpunkt unseres Gespräches im Oktober 2021 befand sich der Volksentscheid zwischen der ersten und zweiten Stufe, lag also mit mehr als 50.000 Unterzeichnern zur Beratung bei der Berliner Landesregierung. Wann die sich nach den Koalitionsgesprächen und der Regierungsbildung diesem Thema widmet, ist unklar.",
+      "zh": "在我们 2021 年 10 月进行此次访谈时，这项公投正处于第一阶段与第二阶段之间，已凭借超过 50,000 个签名提交柏林州政府审议。在组阁谈判和新一届政府成立之后，政府何时才会着手处理这一议题，目前尚不明确。",
+      "en": "At the time of our conversation in October 2021, the referendum was between the first and second stages, sitting with the Berlin state government for review with more than 50,000 signatories. When the government will address this issue after coalition talks and forming a new cabinet remains unclear."
+    },
+    {
+      "type": "question",
+      "lines": "221",
+      "de": "Frage 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：推动这一改变的最大障碍是什么？",
+      "en": "Question 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "223–227",
+      "de": "Ich selbst komme aus Wolfsburg, aus der Autostadt Deutschlands, und da ist die Autoliebe sehr, sehr groß. Und man muss in Deutschland, aber trotzdem auch außerhalb Wolfsburgs, nicht lange suchen, bis man jemanden findet, der Autos genauso gerne mag wie man selbst. Also die deutsche Autoliebe. Steht die diesem Vorhaben auch ein bisschen so im Weg?",
+      "zh": "我自己来自沃尔夫斯堡——德国的“汽车之城”，那里人们对汽车的热爱极其深厚。而且在德国，即便是在沃尔夫斯堡以外的地方，也不用费劲就能找到同样热爱汽车的人。那么德国人的这种“汽车情结”，是不是也在一定程度上阻碍着你们的计划呢？",
+      "en": "I myself come from Wolfsburg, Germany's car city, and the love of cars there is very, very strong. Even outside Wolfsburg, you don't have to look far in Germany to find someone who loves cars just as much. So this German love of cars—does that stand in the way of your initiative a bit too?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "229",
+      "time": "10:33"
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "231–239",
+      "de": "Ja, auf jeden Fall. Genau, also das ist halt nicht nur Normalität aus einer rationalen Perspektive, sondern es ist auch ganz viel Emotion und Affekt, der da mit reinspielt. Aber ich habe das Gefühl, dass sich das durchaus auch auflöst, und zwar durch alle Generationen hinweg und gerade in Städten. Wir haben ja auch keine perfekte Lösung für jedes kleine Dorf, was halt auch nicht gut angebunden ist im ÖPNV. Aber gerade in Städten wird jetzt nach und nach wahrgenommen, dass Autos da doch ziemlich obsolet sind.",
+      "zh": "是的，绝对如此。从理性视角看这不仅仅是一种日常习惯，其中还夹杂着大量的情感与情绪因素。但我感觉这种情结其实正在逐步消解，而且是跨越各代人的，尤其是在大城市里。对于那些公共交通连接不佳的小村庄，我们确实还没有完美的解决方案；但恰恰是在城市里，人们正逐渐意识到汽车其实已经相当过时了。",
+      "en": "Yes, definitely. It's not just normality from a rational perspective; there is also a lot of emotion and strong feeling involved. Yet I have the impression that this is indeed dissolving—across all generations and especially in cities. We don't have a perfect solution for every small village that isn't well connected to public transit. But in cities in particular, people are gradually realizing that cars are actually pretty obsolete there."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "241–244",
+      "de": "Was ist denn die Hoffnung auch von einer Strahlkraft, wenn das in Berlin Realität werden sollte, der Volksentscheid durchgeht und das Gesetz kommt? Was erhofft sich vielleicht auch Ihre Initiative davon, was dann vielleicht folgen könnte?",
+      "zh": "如果这在柏林成为现实——公投顺利通过、法律正式出台——你们对它所能产生的辐射示范效应（Strahlkraft）抱有怎样的期待？你们的倡议组织希望随后能带动怎样的连锁反应？",
+      "en": "What are your hopes regarding the ripple effect—the \"Strahlkraft\"—if this becomes reality in Berlin, if the referendum passes and the law comes into force? What does your initiative hope might follow from that?"
+    },
+    {
+      "type": "vocab",
+      "term": "die Strahlkraft",
+      "lines": "246–249",
+      "de": "die Strahlkraft: Das Wort „Strahlkraft“ beschreibt die Hoffnung, dass eine Person oder eine Entscheidung, wie hier die Übernahme des Gesetzesentwurfs, ein Vorbild für andere werden könnte.",
+      "zh": "【词汇讲解】辐射力 / 示范效应（die Strahlkraft）：该词用来形容某种期待，即某个人或某项决定（如此处通过该法律草案）能够产生感召力，成为其他地方效仿的榜样。",
+      "en": "[Vocabulary Note] Radiance / Ripple effect (die Strahlkraft): The word \"Strahlkraft\" describes the hope that a person or a decision—here, the adoption of the draft law—could serve as an inspiring model for others."
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "251–266",
+      "de": "Ja, toll wäre es natürlich, wenn gerade andere innerdeutsche Städte einfach das Gesetz ein bisschen abwandeln, sich selber überlegen, für welchen Raum das gelten soll und das dann anwenden, das geht. Also man muss ja bei Volksentscheiden und auch bei Mietendeckeln übrigens ein bisschen darauf achten, was Landes- und was Bundesrecht ist und … und unsers muss eben übers Landesrecht laufen. Und deswegen geht es um Straßenrecht und nicht die Straßenverkehrsordnung. Und so wie das Gesetz jetzt aber geschrieben ist, könnten das durchaus andere Städte total nutzen und darüber abstimmen lassen. Und was ich aber noch viel mehr hoffen würde, ist, dass diese Idee, dass man eine soziale Verkehrswende macht und dass man über Bedarfe überlegt, wer mit welchem Verkehrsmittel unterwegs sein kann, dass sich das auch in Europa oder gern auch darüber hinaus verbreitet.",
+      "zh": "如果德国国内其他城市能直接把这部法律稍作调整、自行确定适用区域并加以推行，那当然再好不过了，而且这完全可行。顺便说一句，无论是全民公投还是租金上限政策，都必须留意哪些属于州法权限、哪些属于联邦法权限——我们的方案必须走州法路径，因此调整的是《道路法》而非联邦《道路交通法规》。按照目前法律文本的写法，其他城市完全可以直接借鉴并交付市民表决。而我更希望看到的是，“推动兼顾社会公平的交通转型、根据实际需求思考谁适合使用何种交通工具”这一理念，能够在欧洲乃至更广泛的地区传播开来。",
+      "en": "Yes, it would of course be wonderful if other German cities simply adapted the law slightly, decided for themselves which area it should apply to, and implemented it—that is entirely possible. With referendums—and rent caps too, by the way—you have to pay attention to what falls under state law versus federal law, and ours has to run through state law, which is why it deals with street law rather than the federal Road Traffic Act. The way the bill is currently written, other cities could definitely make use of it and put it to a vote. Even more than that, however, I would hope that this idea—pursuing a socially just mobility transition and thinking in terms of actual needs about who can travel by which mode of transport—spreads across Europe and gladly even beyond."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "268–273",
+      "de": "Die Initiative „Berlin autofrei“ will mit einem Volksentscheid die Verkehrswende ein ganzes Stück voranbringen. Für viele ist ihr Vorschlag zu radikal aber einige, nämlich über 50.000 Menschen können sich der Vision eines autofreien S-Bahnrings in Berlin anschließen. Was die Zukunft bringt, ist ungewiss. Für Anna Baatz und die Initiative „autofrei“ aber ist sicher, es muss sich etwas ändern. Das wird auch bei dem Lieblingswort von Anna Baatz deutlich:",
+      "zh": "“柏林无车”倡议希望借助全民公投，把交通转型向前推进一大步。对许多人来说，他们的方案过于激进，但也有不少人——超过 50,000 人——认同柏林城铁环线内实现无车化的愿景。未来会怎样尚未可知，但对 Anna Baatz 和“无车”倡议组织而言，有一点是确凿无疑的：现状必须改变。这一点从 Anna Baatz 最喜欢的词语中也可见一斑：",
+      "en": "The \"Berlin autofrei\" initiative aims to push the mobility transition a major step forward through a referendum. For many, their proposal is too radical, yet quite a few—namely over 50,000 people—can get behind the vision of a car-free S-Bahn ring in Berlin. What the future holds is uncertain. For Anna Baatz and the \"autofrei\" initiative, however, one thing is certain: something has to change. That is also clear from Anna Baatz's favorite word:"
+    },
+    {
+      "type": "timestamp",
+      "lines": "274",
+      "time": "12:47"
+    },
+    {
+      "type": "guest",
+      "speaker": "Anna Baatz",
+      "lines": "275–283",
+      "de": "Ich habe noch so ein Wort von Katja Diehl, die also als Mobilitätsexpertin mit eigenem Podcast auch sehr bekannt ist, und die schreibt immer von Autokorrektur. Das ist natürlich ein sehr schönes Wort, weil es sowohl so „auto“ im Sinne von automatisch, als auch „Automobil“ anspricht und Korrektur so im Sinne auch das Bild, was wir von Autos haben, versucht zu verändern. Und das finde ich sehr schön. So als leicht aggressive, aber irgendwie auch korrigierende, in die richtige Richtung gehende Idee davon, was passieren muss.",
+      "zh": "我很喜欢一个来自 Katja Diehl 的词——她是很有名的出行领域专家，也有自己的播客——她经常提到“Autokorrektur”（自动纠错 / 汽车纠偏）。这个词非常妙，因为“Auto”既指“自动”（automatisch），又双关“汽车”（Automobil）；而“Korrektur”（修正）则意味着试图扭转人们对汽车的固有印象。我觉得这个词非常精彩，它带着一点锋芒，同时又饱含纠偏之意，指向我们必须迈向的正确方向。",
+      "en": "I have a word from Katja Diehl, who is very well known as a mobility expert with her own podcast, and she always writes about \"Autokorrektur\" (autocorrect / car-correction). That's a wonderful word because it plays on both \"auto\" in the sense of automatic and \"Automobil\" (car), while \"Korrektur\" (correction) tries to change the image we have of cars. I find that really nice—a slightly edgy yet corrective idea pointing in the right direction of what needs to happen."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "285–292",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und des Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig. Ich hoffe, dass Sie Lust haben auch in der nächsten Folge wieder eine spannende Person kennenzulernen und würde mich freuen, wenn wir uns wiederhören. - Tschüss!",
+      "zh": "我是 Linda Achtermann，现在轮到您参与了。欢迎浏览歌德学院和欧洲德语网络的官网。一如既往，本期节目的逐字稿、词汇表以及练习纸和答案都可以在 www.goethe.de/kurzundbuendig 找到。希望您有兴趣在下一期节目中继续认识一位精彩的人物，期待我们下期再会。再见！",
+      "en": "I'm Linda Achtermann, and now it's your turn. Take a look around the website of the Goethe-Institut and Europanetzwerk Deutsch. As always, the transcript, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig. I hope you're excited to meet another fascinating person in the next episode and I look forward to hearing from you again. Bye!"
+    },
+    {
+      "type": "footnote",
+      "lines": "*",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本逐字稿整理自口语录音，因此可能包含口语表达偏差或语法瑕疵。",
+      "en": "* This transcript is based on the spoken word and may therefore contain minor linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "der Volksentscheid",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "eine direkte demokratische Abstimmung der wahlberechtigten Bürger*innen über ein Gesetz oder eine politische Frage",
+      "meaning_zh": "全民公投，公民表决",
+      "meaning_en": "referendum, plebiscite",
+      "quote_de": "Die Initiative strebt einen Volksentscheid an, der Gesetz werden soll."
+    },
+    {
+      "word": "die Verkehrswende",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "der gesellschaftliche und politische Wandel hin zu klimafreundlicher, nachhaltiger Mobilität",
+      "meaning_zh": "交通转型，出行革命",
+      "meaning_en": "mobility transition, transport transition",
+      "quote_de": "Es ist klar, dass wir eine Verkehrswende brauchen, um Emissionen zu sparen."
+    },
+    {
+      "word": "etwas angehen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein Problem oder eine Aufgabe aktiv in Angriff nehmen",
+      "meaning_zh": "着手处理，应对（问题、任务）",
+      "meaning_en": "to tackle, to address (a problem)",
+      "quote_de": "Darum spreche ich jetzt mal über die Sachen, die wir mit unserem Volksentscheid auch angehen wollen.",
+      "example_de": "Die neue Stadtregierung will den Mangel an Radwegen endlich konsequent angehen.",
+      "example_zh": "新一届市政府终于打算切实着手解决自行车道不足的问题。",
+      "example_en": "The new city government finally wants to consistently tackle the lack of bike lanes."
+    },
+    {
+      "word": "der Reifenabrieb",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "ohne Plural",
+      "meaning_de": "feine Partikel (Mikroplastik), die durch die Abnutzung von Autoreifen auf der Straße entstehen",
+      "meaning_zh": "轮胎磨损微粒（微塑料污染源之一）",
+      "meaning_en": "tire abrasion, tire wear particles",
+      "quote_de": "Es ist klar, dass wir eine Verkehrswende brauchen, um Emissionen zu sparen und auch Reifenabrieb und so weiter."
+    },
+    {
+      "word": "lebenswert",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "angenehm zum Leben, mit hoher Lebensqualität",
+      "meaning_zh": "宜居的，值得生活的",
+      "meaning_en": "livable, worth living in",
+      "quote_de": "Wir stellen uns ein viel lebenswerteres Berlin mit viel weniger Autos vor."
+    },
+    {
+      "word": "verbannen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas oder jemanden vollständig aus einem bestimmten Bereich entfernen oder ausschließen",
+      "meaning_zh": "驱逐，禁止进入，彻底清除",
+      "meaning_en": "to ban, to banish",
+      "quote_de": "Die Initiative versucht nicht, generell alle Autos aus dem gesamten Berliner Stadtgebiet zu verbannen.",
+      "example_de": "Viele europäische Altstädte haben den privaten Autoverkehr aus ihren Zentren verbannt.",
+      "example_zh": "许多欧洲历史老城区已将私家车彻底清出市中心。",
+      "example_en": "Many European historic old towns have banned private car traffic from their centers."
+    },
+    {
+      "word": "die Errungenschaft",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "ein bedeutender technischer, sozialer oder kultureller Fortschritt",
+      "meaning_zh": "成就，成果，重大发明",
+      "meaning_en": "achievement, accomplishment",
+      "quote_de": "Wir hassen auch Autos überhaupt nicht. Wir glauben, dass das eine tolle Errungenschaft ist."
+    },
+    {
+      "word": "der ÖPNV",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "ohne Plural",
+      "meaning_de": "Abkürzung für „Öffentlicher Personennahverkehr“ (z. B. Bus, U-Bahn, S-Bahn, Straßenbahn)",
+      "meaning_zh": "城市公共交通（Öffentlicher Personennahverkehr 缩写）",
+      "meaning_en": "local public transport",
+      "quote_de": "Und da ist der ÖPNV ja noch gar nicht barrierefrei."
+    },
+    {
+      "word": "das Kontingent",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-e",
+      "meaning_de": "eine festgelegte, begrenzte Menge oder Anzahl von etwas",
+      "meaning_zh": "配额，限额，定量",
+      "meaning_en": "quota, allowance",
+      "quote_de": "Für alle anderen sieht die Initiative ein Kontingent von zwölf Fahrten im Jahr vor."
+    },
+    {
+      "word": "die Übergangsfrist",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "ein festgelegter Zeitraum, in dem man sich an eine neue gesetzliche Regelung anpassen kann",
+      "meaning_zh": "过渡期",
+      "meaning_en": "transition period, grace period",
+      "quote_de": "Und dann gibt es noch eine vierjährige Übergangsfrist, damit Menschen Zeit haben, sich darauf einzustellen."
+    },
+    {
+      "word": "umsatteln",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "von etwas Bisherigem auf etwas Neues wechseln oder umsteigen",
+      "meaning_zh": "改换，转投，转向（新工具、新职业等）",
+      "meaning_en": "to switch over, to change tracks",
+      "quote_de": "Und genau dann hoffe ich, dass Sie total glücklich Ihr Auto abgeben und umsatteln auf den Umweltverbund.",
+      "example_de": "Immer mehr Berufspendler satteln im Sommer vom Auto aufs E-Bike um.",
+      "example_zh": "越来越多的上班族在夏天从开车改换为骑电动自行车通勤。",
+      "example_en": "More and more commuters switch from cars to e-bikes in the summer."
+    },
+    {
+      "word": "der Umweltverbund",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "ohne Plural",
+      "meaning_de": "die Gesamtheit umweltfreundlicher Verkehrsarten: Zu-Fuß-Gehen, Fahrradfahren und öffentlicher Nahverkehr",
+      "meaning_zh": "绿色环保出行体系（步行、骑行与公共交通的统称）",
+      "meaning_en": "eco-friendly transport network (walking, cycling, and public transit)",
+      "quote_de": "Dass Sie total glücklich Ihr Auto abgeben und umsatteln auf den Umweltverbund."
+    },
+    {
+      "word": "sich eine Scheibe von etwas/jemandem abschneiden",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich an jemandem oder etwas ein gutes Beispiel nehmen und positive Eigenschaften übernehmen",
+      "meaning_zh": "向某人/某事学习取经，效仿他人优点",
+      "meaning_en": "to take a leaf out of someone's book",
+      "quote_de": "Gibt es da denn europäische Vorbilder? Oder jemanden, wo Sie sagen, da könnten wir uns mal eine Scheibe von abschneiden?",
+      "example_de": "In Sachen Radinfrastruktur können sich deutsche Großstädte von Kopenhagen eine Scheibe abschneiden.",
+      "example_zh": "在自行车基础设施方面，德国各大城市大可向哥本哈根学习取经。",
+      "example_en": "When it comes to cycling infrastructure, major German cities can take a leaf out of Copenhagen's book."
+    },
+    {
+      "word": "bindend",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "rechtlich verbindlich, verpflichtend einzuhalten",
+      "meaning_zh": "有法律约束力的，必须遵守的",
+      "meaning_en": "legally binding",
+      "quote_de": "Wenn man ein Gesetz hat, wird es eben bindend, so wie bei uns."
+    },
+    {
+      "word": "gemeinwohlorientiert",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "auf den Nutzen und das Wohl der gesamten Gesellschaft ausgerichtet",
+      "meaning_zh": "以公共利益为导向的，公益导向的",
+      "meaning_en": "public-interest-oriented, focused on the common good",
+      "quote_de": "Dann hätte eben dieses Gesetz die gemeinwohlorientierte Straßennutzung als Grundlage."
+    },
+    {
+      "word": "verfassungskonform",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit der Verfassung vereinbar, nicht gegen die Verfassung verstoßend",
+      "meaning_zh": "符合宪法的，合宪的",
+      "meaning_en": "constitutional, in compliance with the constitution",
+      "quote_de": "Und dann, wenn es als verfassungskonform eingeordnet wird, dann gibt es eine zweite Unterschriftenphase."
+    },
+    {
+      "word": "die Überzeugungsarbeit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "das intensive Bemühen, andere Menschen mit Argumenten für eine Idee zu gewinnen",
+      "meaning_zh": "说服工作，思想动员工作",
+      "meaning_en": "persuasion work, effort to convince others",
+      "quote_de": "Wir müssen zwar viel Überzeugungsarbeit leisten, aber genau das wollen wir ja auch."
+    },
+    {
+      "word": "jemandem etwas aufdrücken",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemandem gegen seinen Willen etwas aufzwingen",
+      "meaning_zh": "把某事强加给某人",
+      "meaning_en": "to force something onto someone",
+      "quote_de": "Wir wollen ja nicht den Berliner*innen irgendetwas aufdrücken, was sie gar nicht wollen.",
+      "example_de": "Eine erfolgreiche Reform gelingt nur im Dialog – man darf den Bürgern nichts einfach aufdrücken.",
+      "example_zh": "成功的改革只能通过对话实现——不能把东西硬塞给市民。",
+      "example_en": "A successful reform only works through dialogue—you can't simply force things onto citizens."
+    },
+    {
+      "word": "obsolet",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "veraltet, nicht mehr zeitgemäß oder überflüssig geworden",
+      "meaning_zh": "过时的，不再适用的，淘汰的",
+      "meaning_en": "obsolete, outdated",
+      "quote_de": "Aber gerade in Städten wird jetzt nach und nach wahrgenommen, dass Autos da doch ziemlich obsolet sind."
+    },
+    {
+      "word": "die Strahlkraft",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "übertragen: die starke Wirkung und Vorbildfunktion, die von einer Idee oder Entscheidung ausgeht",
+      "meaning_zh": "辐射力，示范效应，感召力",
+      "meaning_en": "ripple effect, radiating influence, inspiring power",
+      "quote_de": "Was ist denn die Hoffnung auch von einer Strahlkraft, wenn das in Berlin Realität werden sollte?"
+    },
+    {
+      "word": "abwandeln",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas leicht verändern oder an andere Bedingungen anpassen",
+      "meaning_zh": "修改，变通，稍作调整",
+      "meaning_en": "to modify, to adapt",
+      "quote_de": "Toll wäre es natürlich, wenn gerade andere innerdeutsche Städte einfach das Gesetz ein bisschen abwandeln.",
+      "example_de": "Andere Kommunen können das Konzept leicht abwandeln und an ihre eigenen Bedürfnisse anpassen.",
+      "example_zh": "其他市镇可以对这一方案稍作调整，使之契合自身需求。",
+      "example_en": "Other municipalities can slightly adapt the concept and tailor it to their own needs."
+    },
+    {
+      "word": "die Autokorrektur",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "Wortspiel aus „automatische Korrektur“ und „Korrektur des Automobils / des Autobildes in der Gesellschaft“",
+      "meaning_zh": "自动纠错 / 汽车纠偏（双关词）",
+      "meaning_en": "autocorrect / car-correction (pun)",
+      "quote_de": "Und die schreibt immer von Autokorrektur. Das ist natürlich ein sehr schönes Wort."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "I. Hörverstehen: Was wird im Podcast gesagt? Kreuzen Sie die richtige Antwort an.",
+        "title_zh": "一、听力理解：根据播客内容选择正确答案",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Für welches Gebiet soll die Regelung der Initiative „Berlin autofrei“ gelten?",
+            "prompt_zh": "“柏林无车”倡议的方案拟适用于哪一区域？",
+            "options": [
+              "Für das gesamte Stadtgebiet von Berlin inklusive aller Vororte.",
+              "Für den Bereich innerhalb des 37 Kilometer langen Berliner S-Bahnrings.",
+              "Nur für einzelne Fußgängerzonen in Berlin-Mitte."
+            ],
+            "answer": "Für den Bereich innerhalb des 37 Kilometer langen Berliner S-Bahnrings.",
+            "explanation_zh": "主持人明确指出，该倡议并非覆盖全柏林，而是聚焦于全长 37 公里的柏林城铁环线（S-Bahnring）以内的市中心区域。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Welche Regelung sieht der Gesetzesentwurf für reguläre Privatpersonen vor?",
+            "prompt_zh": "该法律草案对普通私家车主作出了怎样的规定？",
+            "options": [
+              "Sie erhalten ein Kontingent von zwölf Fahrten pro Jahr, die per App und QR-Code angemeldet werden.",
+              "Sie dürfen überhaupt nicht mehr mit dem Auto in den S-Bahnring fahren.",
+              "Sie müssen eine tägliche City-Maut bezahlen."
+            ],
+            "answer": "Sie erhalten ein Kontingent von zwölf Fahrten pro Jahr, die per App und QR-Code angemeldet werden.",
+            "explanation_zh": "除行动不便者、配送、手工业者、警务与急救等豁免群体外，普通市民每年享有 12 次驾车配额，需通过 App 生成二维码登记；Baatz 明确反对按贫富区分的进城拥堵费（City-Maut）。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Wie lange dauert die Übergangsfrist nach einer erfolgreichen Abstimmung?",
+            "prompt_zh": "公投通过后，法律正式全面实施前有多长的过渡期？",
+            "options": [
+              "Neun Monate.",
+              "Zwei Jahre.",
+              "Vier Jahre."
+            ],
+            "answer": "Vier Jahre.",
+            "explanation_zh": "九个月是政府与议会的合宪审查期（Prüfungsphase），而投票通过后的过渡期（Übergangsfrist）为四年，供车主调整出行方式。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Wie viele gültige Unterschriften sind in der zweiten Phase des Berliner Volksentscheids erforderlich?",
+            "prompt_zh": "在柏林全民公投的第二轮签名征集阶段，需要多少个有效签名？",
+            "options": [
+              "20.000 Unterschriften.",
+              "50.000 Unterschriften.",
+              "175.000 Unterschriften."
+            ],
+            "answer": "175.000 Unterschriften.",
+            "explanation_zh": "第一阶段启动公投需要 20,000 个签名（该倡议实际征集了 50,000 多个），而通过审查后的第二阶段则需要 175,000 个有效签名。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Warum kann der Berliner Gesetzesentwurf laut Anna Baatz relativ leicht von anderen deutschen Städten übernommen werden?",
+            "prompt_zh": "在 Anna Baatz 看来，为什么其他德国城市可以较为容易地借鉴柏林的法律草案？",
+            "options": [
+              "Weil er über das Straßenrecht (Landesrecht) geregelt ist und leicht abgewandelt werden kann.",
+              "Weil er automatisch für ganz Deutschland als Bundesgesetz gilt.",
+              "Weil die Europäische Union ihn bereits verbindlich vorgeschrieben hat."
+            ],
+            "answer": "Weil er über das Straßenrecht (Landesrecht) geregelt ist und leicht abgewandelt werden kann.",
+            "explanation_zh": "Baatz 解释道，该法案走的是州法层面的《道路法》（Straßenrecht）而非联邦《道路交通法规》，因此其他德国城市可以稍作调整、划定适用范围并交付表决。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Lückentext: Ergänzen Sie die Sätze mit den passenden Wörtern aus dem Kasten (in der richtigen grammatischen Form).",
+        "title_zh": "二、选词填空：请从词库中选出恰当词汇并变换为正确语法形式填入空白处",
+        "type": "cloze",
+        "word_bank": [
+          "angehen",
+          "Kontingent",
+          "obsolet",
+          "Strahlkraft",
+          "Übergangsfrist",
+          "umsatteln"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Um die Klimaziele zu erreichen, muss die Politik die Verkehrswende endlich entschlossen _______.",
+            "answer": "angehen",
+            "explanation_zh": "etwas angehen（着手处理/应对某事），情态动词 muss 后接动词原形。"
+          },
+          {
+            "number": 2,
+            "text_de": "Nach dem Gesetzesentwurf steht Anwohner*innen ohne Sondergenehmigung ein jährliches _______ von zwölf Autofahrten zu.",
+            "answer": "Kontingent",
+            "explanation_zh": "ein jährliches Kontingent（年度配额）。"
+          },
+          {
+            "number": 3,
+            "text_de": "Damit niemand überfordert wird, sieht das Gesetz eine vierjährige _______ vor, in der man seine Mobilität neu organisieren kann.",
+            "answer": "Übergangsfrist",
+            "explanation_zh": "eine vierjährige Übergangsfrist（四年的过渡期）。"
+          },
+          {
+            "number": 4,
+            "text_de": "Wenn Busse und Bahnen zuverlässiger fahren und es mehr Radwege gibt, _______ viele Menschen gerne auf den Umweltverbund _______.",
+            "answer": "satteln ... um",
+            "explanation_zh": "可分动词 umsatteln（改换、转投），第三人称复数现在时为 satteln ... um。"
+          },
+          {
+            "number": 5,
+            "text_de": "In dicht besiedelten Innenstädten mit gutem ÖPNV empfinden immer mehr junge Menschen ein eigenes Auto als _______.",
+            "answer": "obsolet",
+            "explanation_zh": "etwas als obsolet empfinden（认为某物已经过时/不再必要）。"
+          },
+          {
+            "number": 6,
+            "text_de": "Ein erfolgreicher Volksentscheid in der Hauptstadt hätte eine enorme _______ für andere europäische Metropolen.",
+            "answer": "Strahlkraft",
+            "explanation_zh": "eine enorme Strahlkraft haben（具有巨大的示范辐射效应）。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Zuordnung: Verbinden Sie die Begriffe und Redewendungen aus der Folge mit der passenden Erklärung.",
+        "title_zh": "三、词语匹配：将本期核心术语及惯用语与对应的德语释义连线",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "der Volksentscheid",
+            "match": "a. direkte demokratische Abstimmung der Bürger*innen, die bei einem ausgearbeiteten Gesetzesentwurf rechtlich bindend ist.",
+            "meaning_zh": "全民公投（由公民直接表决，附带法案时具有法律约束力）",
+            "answer": "1 a",
+            "explanation_zh": "Volksentscheid 是德国州级直接民主的重要工具。"
+          },
+          {
+            "number": 2,
+            "term": "der Umweltverbund",
+            "match": "b. Zusammenschluss der nachhaltigen Verkehrsarten: Fußverkehr, Fahrradverkehr und öffentlicher Personennahverkehr.",
+            "meaning_zh": "绿色环保出行体系（步行、骑行与城市公共交通的统称）",
+            "answer": "2 b",
+            "explanation_zh": "德国交通规划常用术语，指低碳环保的综合出行方式。"
+          },
+          {
+            "number": 3,
+            "term": "sich eine Scheibe von jemandem abschneiden",
+            "match": "c. gute Eigenschaften oder erfolgreiche Lösungen von anderen als Vorbild übernehmen.",
+            "meaning_zh": "向某人/某地学习取经，借鉴优点",
+            "answer": "3 c",
+            "explanation_zh": "播客中专门讲解的德语惯用语。"
+          },
+          {
+            "number": 4,
+            "term": "die Strahlkraft",
+            "match": "d. Vorbildwirkung einer Entscheidung, die andere Städte oder Regionen zum Nachahmen inspirieren kann.",
+            "meaning_zh": "辐射力 / 示范效应",
+            "answer": "4 d",
+            "explanation_zh": "播客中专门讲解的词汇，形容柏林若率先推行所带来的榜样作用。"
+          },
+          {
+            "number": 5,
+            "term": "die Autokorrektur",
+            "match": "e. Wortspiel aus „automatisch“ und „Automobil“, das eine notwendige Neubewertung der Rolle des Autos beschreibt.",
+            "meaning_zh": "自动纠错 / 汽车纠偏（双关词）",
+            "answer": "5 e",
+            "explanation_zh": "嘉宾 Anna Baatz 在节目末尾分享的最喜欢的词，引自出行专家 Katja Diehl。"
+          }
+        ]
+      }
+    ]
+  }
+}

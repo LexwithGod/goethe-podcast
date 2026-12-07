@@ -1,0 +1,797 @@
+{
+  "id": "folge-2",
+  "number": 2,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 2: Gerechte Blutspende",
+  "title_zh": "第 2 期：公平的献血制度",
+  "title_en": "Episode 2: Fair Blood Donation",
+  "host": "Linda Achtermann",
+  "guest": "Lukas Hawrylak (Aktivist)",
+  "duration": "00:12:52",
+  "pub_date": "2022-03-22",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/3f/6421efe29a4d15c8b20c8e3f/2c9151522d6cd52843703a80b9c5d2ff.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/gerechte-blutspende_6421efddde04bee02d0e902e",
+  "source_pdf": "skript-kurzbuendig_folge2.pdf",
+  "vocab_source": "curated",
+  "worksheet_source": "official",
+  "added_at": "2026-12-07",
+  "summary_zh": "本期嘉宾是社会活动家 Lukas Hawrylak。他回顾了德国自 1998 年起对同性恋、双性恋男性及跨性别者实施献血限制的历史演变，剖析了 2017 年与 2021 年《输血法》修订后依然存在的结构性歧视，主张以个体风险行为而非性取向作为献血评估标准，并分享了通过请愿推动政治议程与立法改革的实践经验。",
+  "summary_en": "Guest Lukas Hawrylak, an activist advocating for blood donation reform, traces the history of Germany's Transfusion Act since 1998, critiques why the 2017 and 2021 revisions still discriminate against gay, bisexual, and transgender donors, argues for an individual risk-based assessment model as used in the UK, and explains how public petitions can drive political and legislative change.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "1",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐：《简明扼要》——他们正在改变德国]",
+      "en": "[Jingle: kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "2–4",
+      "de": "Hallo bei einer neuen Folge kurz & bündig. Ich bin Linda Achtermann und ich habe auch in dieser Folge jemanden zu Gast, der in Deutschland etwas verändern will.",
+      "zh": "欢迎收听新一期《简明扼要》（kurz & bündig）。我是 Linda Achtermann，本期节目我同样请到了一位希望在德国推动变革的嘉宾。",
+      "en": "Hello and welcome to a new episode of kurz & bündig. I'm Linda Achtermann, and in this episode too I have a guest who wants to change something in Germany."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "6–8",
+      "de": "Wenn ich Ihnen zu schnell sein sollte, pausieren Sie die Folge und nutzen Sie unser Onlineangebot, schauen Sie ins Skript und machen dann mit der Folge weiter, wenn Sie bereit sind.",
+      "zh": "如果我觉得语速对您来说太快了，您可以随时暂停节目，使用我们的线上学习资源、查看逐字稿，准备好后再继续收听。",
+      "en": "If I speak too fast for you, just pause the episode and use our online materials, take a look at the transcript, and then continue with the episode whenever you're ready."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "10–19",
+      "de": "Wir behandeln in dieser Folge ein recht spezielles Thema, nämlich das Thema Blutspende: In Deutschland gibt es, ähnlich wie in anderen europäischen Mitgliedsstaaten, Regelungen, die Menschen mit einer bestimmten sexuellen Orientierung oder Identität nur unter besonderen Umständen erlauben, Blut zu spenden. Zumindest bis zum September 2021. Denn seit diesem Monat gibt es ein neues sogenanntes Transfusionsgesetz, auch dank Aktivisten wie Lukas Hawrylak, der 2020 eine Petition für eine Änderung des Transfusionsgesetzes gestartet hat, die bis dato von rund 70.400 Menschen unterschrieben wurde.",
+      "zh": "本期我们将探讨一个相当特别的话题——献血：在德国，与其他一些欧盟成员国类似，一直存在某些规定，仅允许特定性取向或性别认同的人群在特殊条件下献血。至少在 2021 年 9 月之前是如此。从那个月起，德国出台了所谓的新《输血法》，这在一定程度上也要归功于像 Lukas Hawrylak 这样的社会活动家——他在 2020 年发起了一项要求修订《输血法》的请愿，迄今已获得约 70,400 人的签名支持。",
+      "en": "In this episode we are covering a rather specific topic, namely blood donation: in Germany, much like in other European member states, there are regulations that only allow people with a certain sexual orientation or identity to donate blood under special circumstances. At least until September 2021. Because since that month there has been a new so-called Transfusion Act, also thanks to activists like Lukas Hawrylak, who launched a petition in 2020 to amend the Transfusion Act, which has been signed by around 70,400 people to date."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "21",
+      "de": "Und ich habe ihn jetzt am Telefon: Herzlich willkommen Herr Hawrylak!",
+      "zh": "我现在已经接通了他的电话：热烈欢迎您，Hawrylak 先生！",
+      "en": "And I have him on the phone right now: a warm welcome, Mr. Hawrylak!"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "23–24",
+      "de": "Hallo, hi, ich freue mich dabei zu sein.",
+      "zh": "你好，嗨，很高兴能参加节目。",
+      "en": "Hello, hi, I'm happy to be here."
+    },
+    {
+      "type": "timestamp",
+      "lines": "26",
+      "time": "01:14"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "28–31",
+      "de": "Schön. Dann lassen Sie uns doch mal von vorne beginnen. Also 1998 wurde ja das erste Transfusionsgesetz in Deutschland eingeführt, das generell Schwule und bisexuelle Männer und Transpersonen vom Blutspenden ausschloss. Warum war das so?",
+      "zh": "太好了。那我们从头说起吧。1998 年德国颁布了第一部《输血法》，普遍禁止男同性恋者、双性恋男性以及跨性别者献血。当时为什么会有这样的规定呢？",
+      "en": "Great. Then let's start from the beginning. In 1998, the first Transfusion Act was introduced in Germany, which generally excluded gay and bisexual men as well as trans people from donating blood. Why was that?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "33–40",
+      "de": "Das wurde damals eingeführt als Reaktion auf die AIDS Pandemie, die damals um die Welt gegangen ist. Und die Menschen wussten nicht ganz genau, was ist der Ursprung, wie wird das übertragen? Und man konnte damals datieren, dass die Zahlen unter homosexuellen und bisexuellen Männern deutlich höher war als bei heterosexuellen Menschen. Und das wurde quasi als Vorsichtsmaßnahme damals eingeführt.",
+      "zh": "那项规定当时是作为应对席卷全球的艾滋病大流行而推出的。那时人们还不完全清楚它的起源是什么、究竟是如何传播的。而且当时的统计数据显示，同性恋和双性恋男性群体的感染数字明显高于异性恋人群。于是这项规定当年就作为一种预防性措施被引入了。",
+      "en": "That was introduced back then in response to the AIDS pandemic that was spreading around the world at the time. And people didn't know for sure what the origin was or how it was transmitted. And at that time, data showed that the numbers among homosexual and bisexual men were significantly higher than among heterosexual people. So it was introduced back then as a precautionary measure, so to speak."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "42–44",
+      "de": "Ja, eine Vorsichtsmaßnahme, die relativ lange andauerte. Erst 2017 kam dann eine Änderung. Und jetzt meine Frage an Sie: Was war denn hier die große Kritik?",
+      "zh": "是的，这项预防性措施持续了相当长的时间，直到 2017 年才迎来了一次修改。那么我想问您：当时引发强烈批评的地方是什么呢？",
+      "en": "Yes, a precautionary measure that lasted quite a long time. It wasn't until 2017 that a change came. And now my question to you: what was the major criticism here?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "46–59",
+      "de": "Also 2017 wurde eine Änderung beschlossen, aber auch nur, weil eine Änderung beschlossen werden musste. 2015 hat der Europäische Gerichtshof beurteilt, dass man Menschen nicht mehr komplett von der Blutspende ausschließen darf. Verschiedene Institutionen haben dann beschlossen, okay, wir machen eine neue Blutspenderegel, die Leute nicht komplett ausschließt. Aber sie schließt bisexuelle und homosexuelle Männer und Transpersonen für zwölf Monate aus. Das heißt, in diesen zwölf Monaten auf Sex verzichten, um Blut spenden zu dürfen, was einem de facto weiterhin Verbot gleichgekommen ist. Weiterhin. Und das war auch die große Kritik und der große Kritikpunkt daran, dass das für die meisten Menschen fernab jeglicher Realität ist, wenn man …, dass man zwölf Monate auf Sex verzichten muss, um Blut spenden zu dürfen.",
+      "zh": "2017 年确实通过了一项修改，但也仅仅是因为不得不改。2015 年欧洲法院裁定，不得再彻底禁止某些人群献血。于是各相关机构决定：“好吧，我们制定一条新的献血规则，不再彻底排除这些人。”但新规把双性恋、同性恋男性及跨性别者的暂缓期定为 12 个月。也就是说，必须在这 12 个月内禁欲才能献血，这在事实上依然等同于全面禁止。这就是当时最大的批评所在：为了能够献血而必须禁欲 12 个月，对绝大多数人而言完全脱离现实。",
+      "en": "Well, a change was passed in 2017, but only because a change had to be made. In 2015, the European Court of Justice ruled that people may no longer be completely excluded from donating blood. Various institutions then decided: okay, we'll make a new blood donation rule that doesn't exclude people completely. However, it excluded bisexual and homosexual men and trans people for twelve months. That meant abstaining from sex for those twelve months in order to be allowed to donate blood, which de facto still amounted to a ban. And that was also the major criticism—that for most people it is completely divorced from reality to have to abstain from sex for twelve months just to be allowed to donate blood."
+    },
+    {
+      "type": "timestamp",
+      "lines": "61",
+      "time": "02:42"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "63–64",
+      "de": "Kurze Zwischenfrage: Wie hat man sich denn vorgestellt, dass man das kontrolliert?",
+      "zh": "插问一个小问题：当时人们打算怎么去核查这一点呢？",
+      "en": "Quick follow-up question: how did they imagine controlling that?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "66–72",
+      "de": "Man hat da auf die wahrheitsgemäße Aussage der Spendenden vertraut. Es gab eine ganze Menge Menschen, die weiter Blut gespendet haben und sich nicht ausschließen lassen wollten. Aber man hat damit …, oder man hat damit auch eine Art Meineid begangen, indem man eine Falschaussage gemacht hat. Also man hat sich damit strafbar gemacht.",
+      "zh": "当时只能依赖献血者的如实陈述。有相当多的人不愿被排除在外，依然继续去献血。但这样做其实就相当于做了某种伪证，因为他们作了虚假陈述——也就是说，这实际上已经触犯了刑法。",
+      "en": "They relied on the truthful statement of the donors. There were quite a lot of people who continued to donate blood and didn't want to be excluded. But by doing so, they also committed a kind of perjury by making a false statement. So they actually made themselves liable to prosecution."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "74–81",
+      "de": "Doch im September 2021 wurde das Transfusionsgesetz erneut novelliert. Von diesem Zeitpunkt an durften auch homo- und bisexuelle Männer ohne Einschränkung Blut spenden, aber nur, wenn sie sich seit vier Monaten in einer auf Dauer angelegten Partnerschaft befinden. Alle anderen, also Menschen, die transsexuell sind und oder ein riskantes Sexualverhalten aufweisen, werden für vier Monate zurückgestellt. Das heißt, sie dürfen jetzt nach viermonatiger Abstinenz und nicht wie vorher nach einer zwölfmonatigen Abstinenz Blut spenden. Aber:",
+      "zh": "不过在 2021 年 9 月，《输血法》再次进行了修订。从那时起，同性恋和双性恋男性也可以无限制地献血，但前提是他们必须已处于一段长期稳定的伴侣关系中满四个月。其他所有相关人士——即跨性别者以及/或者具有高风险性行为的人——则会被暂缓四个月。也就是说，他们现在可以在禁欲四个月后献血，而不像以前那样需要禁欲十二个月。然而：",
+      "en": "However, in September 2021, the Transfusion Act was amended once again. From that point on, homosexual and bisexual men were also allowed to donate blood without restriction, but only if they had been in a long-term committed partnership for four months. Everyone else—that is, people who are transgender and/or exhibit risky sexual behavior—are deferred for four months. That means they can now donate blood after four months of abstinence rather than twelve months as before. However:"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "83–92",
+      "de": "Heterosexuelle Menschen, die keine wechselnden Geschlechtspartner*innen haben, die dürfen weiterhin sofort spenden. Sobald aber ein homo- oder bisexueller Mann oder eine Transperson Geschlechtsverkehr hatte, egal ob das geschützt ist, egal ob die Person zum Beispiel Prophylaxemedikamente wie die PrEP nimmt, ist das relativ egal, sie werden weiterhin als Risiko dargestellt und diesen Gruppen wird generell Promiskuität vorgeworfen. Und das ist immer noch eine Diskriminierung. Natürlich ist es ein großer Schritt, aber immer noch die Diskriminierung nicht beseitigt.",
+      "zh": "没有频繁更换性伴侣的异性恋人士依然可以立即献血。但只要一名同性恋或双性恋男性，或者一名跨性别者发生过性行为——无论是否采取了安全措施，无论其是否服用了例如 PrEP 这样的暴露前预防药物——通通不算数，他们依然被贴上“风险群体”的标签，整个群体都被笼统地指责为性生活混乱（Promiskuität）。这依然是一种歧视。当然这是一大进步，但歧视仍未消除。",
+      "en": "Heterosexual people who do not have changing sexual partners are still allowed to donate immediately. As soon as a homosexual or bisexual man or a trans person has had sexual intercourse—regardless of whether it was protected, regardless of whether the person takes preventive medication like PrEP—it basically doesn't matter; they are still portrayed as a risk, and these groups are broadly accused of promiscuity. And that is still discrimination. Of course it's a big step, but the discrimination has still not been eliminated."
+    },
+    {
+      "type": "vocab",
+      "term": "die Promiskuität",
+      "lines": "94–98",
+      "de": "die Promiskuität: kommt aus dem Lateinischen und bezeichnet die Praxis sexueller Kontakte mit relativ häufig wechselnden, verschiedenen Partnern oder parallel mit mehreren Partnern. Das Adjektiv promiskuitiv oder promisk wird auch verwendet für „sexuell freizügig“.",
+      "zh": "【词汇讲解】性滥交 / 多性伴关系（die Promiskuität）：源自拉丁语，指与相对频繁更换的不同伴侣或同时与多名伴侣发生性接触的行为。其形容词 promiskuitiv 或 promisk 也常用来表示“性观念开放/随意的”。",
+      "en": "[Vocabulary Note] Promiscuity (die Promiskuität): comes from Latin and refers to the practice of having sexual contacts with relatively frequently changing partners or with multiple partners simultaneously. The adjective promiskuitiv or promisk is also used to mean \"sexually permissive.\""
+    },
+    {
+      "type": "timestamp",
+      "lines": "100",
+      "time": "04:32"
+    },
+    {
+      "type": "question",
+      "lines": "102",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：在德国有哪些方面必须做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "104–105",
+      "de": "Also Stand nach der Novellierung des Transfusionsgesetzes im September 2021. Was muss da jetzt anders gemacht werden. Was ist da die Kritik?",
+      "zh": "就 2021 年 9 月《输血法》修订后的现状而言，现在还需要做出哪些改变？批评的核心是什么？",
+      "en": "So looking at the situation after the amendment of the Transfusion Act in September 2021: what needs to be done differently now? What is the criticism?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "107–126",
+      "de": "Also, es muss eine Regelung geben, die wirklich diskriminierungsfrei ist. Das heißt, es darf nicht mehr unterschieden werden, ob eine Person homo-, bi- oder heterosexuell ist oder transgeschlechtlich. Leute, die ein Risikoverhalten aufweisen, die wechselnde Geschlechtspartner*innen haben, die müssen zurückgestellt werden. Klar, weil die Sicherheit der Blutspende ist das oberste Gebot. Aber diese Sicherheit kann man sicherstellen. In jedem Fall, wenn eine Person drei Monate zurückrechnend Risikoverhalten hat. Andere Personen, die kein Risikoverhalten haben, dürften sofort Blut spenden. Und solche Regelung gibt es zum Beispiel auch seit diesem Jahr in England, Schottland und Wales, die bei der Blutspende einfach fragen: „Haben Sie wechselnde Geschlechtspartner*innen?“ Wenn ja, werden sie drei Monate zurückgestellt, wenn nicht, dürfen alle sofort spenden. Und das ist komplett diskriminierungsfrei. Und so würde ich mir das in Deutschland auch vorstellen und habe auch die große Hoffnung, dass unter Umständen eine zukünftige Bundesregierung in Deutschland das auch so umsetzt.",
+      "zh": "必须制定一项真正无歧视的规定。也就是说，不应再区分一个人是同性恋、双性恋、异性恋还是跨性别者。具有风险行为、有频繁更换性伴侣的人应当被暂缓献血——这当然没问题，因为血液安全是最高准则。但这种安全性完全可以通过以下方式保障：只要一个人在过去三个月内有高风险行为，就予以暂缓；而没有风险行为的其他人则可以立即献血。比如今年起英格兰、苏格兰和威尔士就已经实行了这样的制度，在献血时只问一个问题：“您是否有多个/更换的性伴侣？”如果回答“是”，就暂缓三个月；如果回答“否”，所有人都可以立即献血。这才是完全无歧视的做法。我希望德国也能如此，并抱有很大希望，未来的德国联邦政府或许能将其付诸实施。",
+      "en": "Well, there has to be a regulation that is genuinely free of discrimination. That means there must no longer be any distinction based on whether a person is homosexual, bisexual, heterosexual, or transgender. People who exhibit risky behavior, who have changing sexual partners, must be deferred. Of course, because the safety of blood donations is the top priority. But that safety can be ensured in every case if a person has had risky behavior going back three months. Other people who do not exhibit risky behavior should be allowed to donate blood immediately. Such a regulation has been in place since this year in England, Scotland, and Wales, for example, where they simply ask during blood donation: \"Do you have changing sexual partners?\" If yes, they are deferred for three months; if no, everyone is allowed to donate immediately. And that is completely free of discrimination. That's how I envision it in Germany too, and I have high hopes that a future German federal government might implement it that way as well."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "128–135",
+      "de": "Zum wissenschaftlichen Hintergrund: Blutspenden werden zwar auf Krankheiten untersucht, trotz spezieller Testverfahren können HIV-Infektionen aber erst spätestens nach vier Monaten sicher ausgeschlossen werden. Eine Blutspende ist allerdings nur höchstens 42 Tage haltbar. Daher kann man eine Spende nicht grundsätzlich vier Monate lang liegen lassen und so etwa auf die Befragung nach der sexuellen Orientierung verzichten, argumentiert die deutsche Ärztekammer.",
+      "zh": "介绍一下科学背景：虽然献出的血液都会接受疾病筛查，但即便采用专门的检测手段，HIV 感染也最晚需要四个月后才能被完全排除。然而一份血液最多只能保存 42 天。因此德国联邦医师协会认为，不能把所有献血一律存放四个月，从而省去对性取向的问询。",
+      "en": "On the scientific background: although blood donations are tested for diseases, even with special testing procedures HIV infections can only be reliably ruled out after four months at the latest. However, a blood donation only keeps for a maximum of 42 days. Therefore, you cannot simply store every donation for four months and dispense with asking about sexual orientation, argues the German Medical Association."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "137–142",
+      "de": "Homo- und bisexuelle Männer stellen auch nach neuesten Untersuchungen mit 61,5 Prozent immer noch die größte Gruppe bei den HIV-Neuinfektionen. Heterosexuelle machen 25 Prozent aus. Interessant ist aber, dass die Zahl der HIV-Neuinfektionen bei homosexuellen Männern in den letzten Jahren rückläufig ist, während sie bei heterosexuellen Männern anstieg.",
+      "zh": "根据最新研究数据，同性恋和双性恋男性在 HIV 新发感染者中仍占最大比例，达 61.5%；异性恋者占 25%。但值得注意的是，近年来同性恋男性的 HIV 新发感染人数呈下降趋势，而异性恋男性的感染人数却在上升。",
+      "en": "According to the latest studies, homosexual and bisexual men still account for the largest group of new HIV infections at 61.5 percent. Heterosexuals make up 25 percent. What is interesting, however, is that the number of new HIV infections among homosexual men has been declining in recent years, while it has risen among heterosexual men."
+    },
+    {
+      "type": "timestamp",
+      "lines": "144",
+      "time": "06:35"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "146–157",
+      "de": "Es gibt auch Länder, die außerhalb der Europäischen Union liegen, die komplett diese Gruppen noch von der Blutspende ausgeschlossen haben. Das gibt es natürlich. Aber ich glaube, damit sollten wir uns nicht messen. Ich glaube, wir … als Zentrum eines der einflussreichsten Länder der Europäischen Union sollten wir immer Vorbildfunktion haben. Auch für andere Länder auf der gesamten Welt und sollten sagen, dass wir Menschen nicht mehr aufgrund ihrer sexuellen Orientierung oder Identität diskriminieren. Und damit sollten wir uns …, das merkt man einfach, mit sehr gutem Beispiel vorangehen und diese Diskriminierung beseitigen.",
+      "zh": "欧盟以外确实还有一些国家至今仍彻底禁止这些群体献血，这种情况当然存在。但我认为我们不该拿他们作参照。作为欧盟最具影响力的核心国家之一，我们应当始终发挥表率作用——包括对全世界其他国家——明确宣示我们不再因性取向或性别认同而歧视任何人。我们应当以身作则、树立良好榜样，彻底消除这种歧视。",
+      "en": "There are also countries outside the European Union that still completely exclude these groups from donating blood. Of course that exists. But I don't think we should measure ourselves against them. I believe that as one of the most influential countries at the heart of the European Union, we should always serve as a role model—for other countries around the world too—and state that we no longer discriminate against people based on their sexual orientation or identity. We should lead by a very good example and eliminate this discrimination."
+    },
+    {
+      "type": "question",
+      "lines": "159–160",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：这些改变应当如何启动并推进？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "162–186",
+      "de": "Also, aktuell ist die Arbeitsgruppe „Blut“ dafür zuständig. Das ist ein Zusammenschluss verschiedener Institutionen, die an diesem Prozess, Blutspenderregeln zu formulieren, beteiligt sind, also an dieser Hämotherapie-Richtlinie, in der quasi Blutspenderegeln drinstehen. Das ist das Bundesgesundheitsministerium, die Bundesärztekammer, das Robert-Koch-Institut, das Paul-Ehrlich-Institut. Die entscheiden, wer Blut spenden darf und welche Regeln es da gibt. Es scheint - also in meiner aktivistischen Arbeit ist der Eindruck entstanden -, dass oftmals sogar diese Institutionen, in die man eigentlich ein sehr hohes Vertrauen hat, wie zum Beispiel die Ärztekammer, da oftmals sich nicht an die Faktenlage halten. Aber es gibt ja andere Länder, wo es anders gemacht wird, und die haben ja kein anderes Blut und auch keine andere medizinische, wissenschaftliche Faktenlage als wir hier. Dass sie da oftmals der Bremsklotz sind, noch sehr ideologisch herangehen und immer noch mit einem Weltbild, was vielleicht auch noch von vor 20, 30 Jahren stammt, deswegen bin ich der festen Überzeugung, dass wenn die sich nicht bewegen wollen, diese Institutionen sich nicht bewegen wollen, dass man denen dann diese Entscheidung abnehmen muss und dann eine politische Entscheidung trifft. Und die kann man dann …, die kann dann der Gesundheitsminister einbringen in den Deutschen Bundestag und dort kann man dann Diskriminierungsfall Blutspenderegeln per Gesetz beschließen.",
+      "zh": "目前负责此事的是“血液”工作组（Arbeitsgruppe „Blut“）。它是由参与制定献血规则——也就是规定献血标准的《血液治疗指南》——的多个机构组成的联合体，成员包括联邦卫生部、德国联邦医师协会、罗伯特·科赫研究所以及保罗·埃尔利希研究所。由他们决定谁能献血以及实行哪些规则。但在我的社会活动实践中，我产生了一个印象：甚至像医师协会这样原本深受公众信赖的机构，在这个问题上也往往并不遵循客观事实。明明其他国家已经采取了不同做法，他们的血液和医学科学事实跟我们这里并无二致。然而这些机构却常常成了“绊脚石/阻力”，仍带着浓厚的意识形态色彩以及二三十年前的老旧观念来处理问题。因此我坚信，如果这些机构不愿做出改变，就必须把决定权从他们手中收回，作出政治决断——由联邦卫生部长向德国联邦议院提交法案，通过立法确立无歧视的献血规则。",
+      "en": "Currently, the \"Blood\" working group is responsible for this. It is a coalition of various institutions involved in formulating blood donation rules—that is, the Hemotherapy Guidelines, which essentially contain the blood donation rules. These are the Federal Ministry of Health, the German Medical Association, the Robert Koch Institute, and the Paul Ehrlich Institute. They decide who is allowed to donate blood and what rules apply. It seems—at least that's the impression I've gained in my activist work—that often even these institutions in which people normally place very high trust, such as the Medical Association, frequently fail to stick to the factual evidence. Yet there are other countries where things are done differently, and they don't have different blood or different medical and scientific facts than we do here. Because they are often the stumbling block, still approaching this very ideologically with a worldview that may date back 20 or 30 years, I am firmly convinced that if these institutions refuse to budge, this decision must be taken out of their hands and made politically. The Health Minister can then introduce it into the German Bundestag, where non-discriminatory blood donation rules can be passed by law."
+    },
+    {
+      "type": "timestamp",
+      "lines": "188",
+      "time": "08:24"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "190–191",
+      "de": "Oder man macht es so wie Sie als Aktivist, startet eine Petition und bringt damit diese Themen auf die politische Agenda, oder?",
+      "zh": "或者像您作为活动家所做的那样，发起一项请愿，把这些议题推上政治议程，对吗？",
+      "en": "Or you do it like you as an activist—launch a petition and thereby put these topics onto the political agenda, right?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "194–199",
+      "de": "Genau, also das ist natürlich immer ein wichtiger Aspekt und das ist auch in meiner aktivistischen Arbeit immer mehr gewachsen, dieses Bewusstsein, dass man auch als Einzelperson relativ viel verändern kann. Natürlich kostet das Zeit, kostet das Energie und es fällt einem nicht alles zu.",
+      "zh": "没错，这当然始终是一个重要方面。在我从事社会活动的过程中，这种意识也越来越强烈：哪怕只是作为普通个人，也能推动相当大的改变。当然，这需要投入时间和精力，一切都不会唾手可得。",
+      "en": "Exactly, that is of course always an important aspect, and in my activist work this awareness has grown more and more—that even as an individual you can change quite a lot. Of course it costs time and energy, and nothing simply falls into your lap."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "201–204",
+      "de": "Vielleicht kann man da mal so einen Weg für die Hörer*innen nachzeichnen, wie so eine Petition geht. Gibt es da jetzt irgendeine Ziel-Zahl, die Sie erreichen wollen von Unterzeichner*innen oder wie geht es damit weiter?",
+      "zh": "或许您可以为听众们梳理一下，请愿究竟是如何运作的？您目前对签名人数有没有某个目标数字，接下来又会如何推进呢？",
+      "en": "Perhaps you could outline for our listeners how such a petition works. Is there a specific target number of signatories you want to reach, or how does it proceed from there?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "206–227",
+      "de": "Also es gibt verschiedene Arten von Petitionen. Es gibt einmal die Petition, die man über den Deutschen Bundestag einbringen kann. Meiner Meinung nach ist das System relativ sperrig. Also Petitionen, die man über den Bundestag einbringt, müssen innerhalb von vier Wochen 50.000 Unterschriften sammeln. Dann beschäftigt sich der Petitionsausschuss damit und der Bundestag auch damit. Das System des Bundestages ist relativ sperrig, relativ kompliziert. Menschen können nicht einfach Petitionen unterschreiben. Es ist immer mit Registrierungslink und hin und zurück. Und die meisten Leute finden dieses Portal einfach wahnsinnig unhandlich. Dann gibt es natürlich noch die andere Art von Petitionen, die außerhalb des Bundestages passieren, die auf Petitionsplattformen passieren, wie zum Beispiel change.org. Und die haben natürlich keine gewisse Kennzahl. Da geht es nur darum, möglichst viele Unterschriften zu sammeln, um dadurch den öffentlichen Druck zu erhöhen, irgendwann mit den Entscheidungsträger*innen in Kontakt zu treten und zu sagen: Wir haben jetzt hier 75.000 Unterschriften oder 100.000 oder 50.000 auch nur 1000 Unterschriften gesammelt und die würden wir gern übergeben, weil den Leuten ist wichtig, dass diese Veränderung zustande kommt.",
+      "zh": "请愿有不同的类型。一种是可以通过德国联邦议院提交的官方请愿。在我看来，这套系统相当繁琐笨重。通过联邦议院提交的请愿必须在四周内征集到 50,000 个签名，随后请愿委员会和联邦议院才会受理讨论。联邦议院的系统相当复杂，人们没法轻松签名，总是要经过注册链接来回折腾，大多数人觉得这个网站非常难用。除此之外还有另一种方式，即在联邦议院之外、通过像 change.org 这样的请愿平台发起请愿。这类平台没有硬性的人数门槛，核心目标就是尽可能多地征集签名，借此加大公众舆论压力，最终与决策者接洽并告诉他们：“我们在这里征集到了 75,000 个、100,000 个、50,000 个哪怕是 1,000 个签名，希望能递交给您，因为民众非常在意促成这项变革。”",
+      "en": "Well, there are different types of petitions. First, there is the petition you can submit through the German Bundestag. In my opinion, that system is rather cumbersome. Petitions submitted via the Bundestag have to collect 50,000 signatures within four weeks; then the Petitions Committee and the Bundestag deal with them. The Bundestag's system is quite cumbersome and complicated. People can't just easily sign petitions; it always involves a registration link and going back and forth, and most people simply find the portal terribly unwieldy. Then, of course, there is the other type of petition that takes place outside the Bundestag, on petition platforms like change.org. Those don't have a fixed threshold, of course. There, it's simply about collecting as many signatures as possible in order to increase public pressure, eventually get in touch with decision-makers, and say: we've collected 75,000 or 100,000 or 50,000—or even just 1,000—signatures here and would like to hand them over, because it matters to people that this change comes about."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "229–231",
+      "de": "Lucas Hawrylaks Petition für eine Änderung des Transfusionsschutzgesetzes läuft auf change.org auch jetzt noch, da sie die grundsätzliche Abschaffung von Diskriminierung bei der Blutspende fordert.",
+      "zh": "Lukas Hawrylak 在 change.org 上要求修订《输血法》的请愿至今仍在进行中，因为该请愿呼吁从根本上废除献血领域的歧视。",
+      "en": "Lukas Hawrylak's petition to amend the Transfusion Act is still running on change.org today, as it calls for the fundamental abolition of discrimination in blood donation."
+    },
+    {
+      "type": "timestamp",
+      "lines": "233",
+      "time": "10:16"
+    },
+    {
+      "type": "question",
+      "lines": "235",
+      "de": "Frage 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：推动这一改变的最大障碍是什么？",
+      "en": "Question 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "237–246",
+      "de": "Das ist zum einen glaube ich, die Tatsache, dass Menschen in Entscheidungspositionen sitzen, vor allem in diesen Institutionen, von denen ich gesprochen habe, die da vermutlich schon seit den 80er Jahren sitzen und vielleicht da auch noch ein sehr veraltetes Bild von Sexualität haben und auch von sexueller Aufklärung und von geschlechtlicher Vielfalt und von sexueller Vielfalt. Und darum nicht wahrhaben wollen, dass das halt einfach zu unserem Leben dazugehört, dass es das immer gab, und das ist wirklich, glaube ich, für mich aktuell, meiner Erkenntnis nach, der größte Stolperstein.",
+      "zh": "我认为一方面在于，坐在决策位置上的人——尤其是我刚才提到的那些机构里的决策者——恐怕从上世纪 80 年代起就在位了，他们对性、性教育以及性别多元与性取向多元或许仍抱着非常陈旧的观念。因此他们不愿承认，多元性本就是我们生活的一部分，而且自古以来一直存在。依我目前的体会来看，这确实是最大的绊脚石。",
+      "en": "On the one hand, I believe it is the fact that people sit in decision-making positions—especially in the institutions I mentioned—who have probably been sitting there since the 1980s and perhaps still hold a very outdated view of sexuality, sex education, gender diversity, and sexual diversity. And because of that, they refuse to accept that this is simply part of our lives and has always existed. Based on my experience so far, I truly believe that is currently the biggest stumbling block."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "248–252",
+      "de": "Auch für Lucas Hawrylak steht der Schutz von Menschen, die letztendlich eine Blutspende bekommen an erster Stelle. Dennoch legen die steigenden Ansteckungszahlen mit HIV besonders unter heterosexuellen Menschen nahe, dass HIV schon lange nicht mehr nur ein Problem der queeren Community ist.",
+      "zh": "对 Lukas Hawrylak 而言，保护最终接受输血的患者同样排在第一位。尽管如此，HIV 感染人数——尤其是在异性恋人群中——不断上升的趋势表明，HIV 早已不再仅仅是酷儿群体面临的问题。",
+      "en": "For Lukas Hawrylak too, protecting the people who ultimately receive a blood donation comes first. Nevertheless, rising HIV infection numbers—especially among heterosexual people—suggest that HIV has long ceased to be solely an issue of the queer community."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "254",
+      "de": "Auf Gleichheit beruht auch die Lieblingsredewendung von Herrn Hawrylak:",
+      "zh": "Hawrylak 先生最喜欢的一句俗语同样基于“人人平等”的理念：",
+      "en": "Mr. Hawrylak's favorite saying is also rooted in equality:"
+    },
+    {
+      "type": "guest",
+      "speaker": "Lukas Hawrylak",
+      "lines": "256–260",
+      "de": "„Es geht den Menschen wie den Leuten.“ Also im Endeffekt sind wir alle gleich und müssen irgendwie …, gehen alle durch irgendwas durch. Und das, das kann man in verschiedenen Kontexten benutzen. Aber eigentlich hat jeder irgendwie sein Päckchen zu tragen.",
+      "zh": "“人之常情，众生皆然。”（直译：“人们的遭遇就跟大伙儿一样。”）意思是说，归根结底我们大家都一样，每个人都难免经历各自的坎坷。这句话可以用在各种语境下——说到底，每个人都有自己要背负的包袱。",
+      "en": "\"People are all in the same boat\" (lit. \"It goes for humans just as it does for folks\"). Basically, in the end we are all the same and all go through something or other. You can use it in various contexts—really, everyone has their own cross to bear."
+    },
+    {
+      "type": "jingle",
+      "lines": "262",
+      "de": "[Break]",
+      "zh": "[音乐间隔]",
+      "en": "[Break]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "264–268",
+      "de": "Kurze Zeit nach unserem Gespräch wurde der Koalitionsvertrag von FDP, SPD und Grünen veröffentlicht. Tatsächlich ist dort auf Seite 120 zu lesen, dass die Ampelkoalition sich auf das Vorhaben geeinigt hat, das Blutspendeverbot für Homo-, bisexuelle Männer und transsexuelle Menschen aufzuheben, zur Not auch per Gesetz.",
+      "zh": "就在我们采访结束不久后，自民党（FDP）、社民党（SPD）和绿党公布了联合执政协议。协议第 120 页确实写明，“交通灯联盟”已达成一致，计划废除针对同性恋、双性恋男性及跨性别者的献血禁令，必要时将通过立法予以落实。",
+      "en": "Shortly after our conversation, the coalition agreement of the FDP, SPD, and Greens was published. Indeed, on page 120 it states that the \"traffic light\" coalition has agreed on the plan to lift the blood donation ban for homosexual and bisexual men as well as transgender people—by law if necessary."
+    },
+    {
+      "type": "jingle",
+      "lines": "270",
+      "de": "[Break]",
+      "zh": "[音乐间隔]",
+      "en": "[Break]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "272–278",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie doch einmal auf die Internetseite des Goethe-Instituts und des Europanetzwerk Deutsch. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig. Ich hoffe, dass Sie Lust haben auch in der nächsten Folge wieder eine spannende Person kennenzulernen und würde mich freuen, wenn wir uns wiederhören. Tschüss!",
+      "zh": "我是 Linda Achtermann，现在轮到您参与了。欢迎访问歌德学院和欧洲德语网络的官网。一如既往，本期节目的逐字稿、词汇表以及练习纸和答案都可以在 www.goethe.de/kurzundbuendig 找到。希望您有兴趣在下一期节目中继续认识一位精彩的人物，期待我们下期再会。再见！",
+      "en": "I'm Linda Achtermann, and now it's your turn. Take a look at the website of the Goethe-Institut and Europanetzwerk Deutsch. As always, the transcript, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig. I hope you're excited to meet another fascinating person in the next episode and I look forward to hearing from you again. Bye!"
+    },
+    {
+      "type": "footnote",
+      "lines": "*",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本逐字稿整理自口语录音，因此可能包含口语表达偏差或语法瑕疵。",
+      "en": "* This transcript is based on the spoken word and may therefore contain minor linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "die Blutspende",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "das freiwillige Abgeben von Blut für medizinische Zwecke",
+      "meaning_zh": "献血，血液捐献",
+      "meaning_en": "blood donation",
+      "quote_de": "Wir behandeln in dieser Folge ein recht spezielles Thema, nämlich das Thema Blutspende."
+    },
+    {
+      "word": "unter besonderen Umständen",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "nur wenn bestimmte, außergewöhnliche Bedingungen erfüllt sind",
+      "meaning_zh": "在特殊情况下，在特定条件下",
+      "meaning_en": "under special circumstances",
+      "quote_de": "Regelungen, die Menschen mit einer bestimmten sexuellen Orientierung oder Identität nur unter besonderen Umständen erlauben, Blut zu spenden.",
+      "example_de": "Unter besonderen Umständen kann die Frist um zwei Wochen verlängert werden.",
+      "example_zh": "在特殊情况下，该期限可以延长两周。",
+      "example_en": "Under special circumstances, the deadline can be extended by two weeks."
+    },
+    {
+      "word": "das Transfusionsgesetz",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-e",
+      "meaning_de": "das Gesetz zur Regelung der Blutspende und der Anwendung von Blutprodukten in Deutschland",
+      "meaning_zh": "《输血法》",
+      "meaning_en": "Transfusion Act",
+      "quote_de": "1998 wurde ja das erste Transfusionsgesetz in Deutschland eingeführt."
+    },
+    {
+      "word": "übertragen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: eine Krankheit oder ein Virus von einem Menschen auf einen anderen weitergeben",
+      "meaning_zh": "传播，传染（疾病、病毒等）",
+      "meaning_en": "to transmit (a disease/virus)",
+      "quote_de": "Und die Menschen wussten nicht ganz genau, was ist der Ursprung, wie wird das übertragen?",
+      "example_de": "Das Virus wird hauptsächlich über Tröpfchen beim Husten oder Niesen übertragen.",
+      "example_zh": "这种病毒主要通过咳嗽或打喷嚏时的飞沫传播。",
+      "example_en": "The virus is mainly transmitted via droplets when coughing or sneezing."
+    },
+    {
+      "word": "datieren",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "zeitlich festlegen oder mit einem Datum versehen (im Podcast auch im Sinne von „zeitlich erfassen / feststellen“)",
+      "meaning_zh": "注明日期，测定年代，确定时间",
+      "meaning_en": "to date, to determine the date of",
+      "quote_de": "Und man konnte damals datieren, dass die Zahlen unter homosexuellen und bisexuellen Männern deutlich höher war.",
+      "example_de": "Bitte unterschreiben und datieren Sie das Formular vor der Abgabe.",
+      "example_zh": "请在提交前在表格上签名并注明日期。",
+      "example_en": "Please sign and date the form before submitting it."
+    },
+    {
+      "word": "die Vorsichtsmaßnahme",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "eine Maßnahme, die vorsorglich getroffen wird, um eine mögliche Gefahr abzuwenden",
+      "meaning_zh": "预防措施，防范举措",
+      "meaning_en": "precautionary measure",
+      "quote_de": "Und das wurde quasi als Vorsichtsmaßnahme damals eingeführt."
+    },
+    {
+      "word": "auf etwas verzichten",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "freiwillig oder gezwungenermaßen auf etwas verzichten, etwas nicht nutzen oder tun",
+      "meaning_zh": "放弃某事，戒除某事",
+      "meaning_en": "to do without, to abstain from something",
+      "quote_de": "Das heißt, in diesen zwölf Monaten auf Sex verzichten, um Blut spenden zu dürfen.",
+      "example_de": "Aus gesundheitlichen Gründen verzichtet er seit einem Jahr komplett auf Alkohol.",
+      "example_zh": "出于健康原因，他已经整整一年完全戒酒了。",
+      "example_en": "For health reasons, he has completely abstained from alcohol for a year."
+    },
+    {
+      "word": "einen Meineid begehen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "unter Eid oder gegenüber einer zuständigen Stelle bewusst eine falsche Aussage machen",
+      "meaning_zh": "作伪证，发假誓",
+      "meaning_en": "to commit perjury",
+      "quote_de": "Oder man hat damit auch eine Art Meineid begangen, indem man eine Falschaussage gemacht hat.",
+      "example_de": "Wer vor Gericht bewusst die Unwahrheit schwört, begeht einen Meineid und macht sich strafbar.",
+      "example_zh": "在法庭上故意宣誓作虚假陈述即构成伪证罪，将承担刑事责任。",
+      "example_en": "Anyone who knowingly swears falsely in court commits perjury and is liable to prosecution."
+    },
+    {
+      "word": "novellieren",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein bestehendes Gesetz überarbeiten, ändern oder ergänzen",
+      "meaning_zh": "修订（法律、条例）",
+      "meaning_en": "to amend, to revise (a law)",
+      "quote_de": "Doch im September 2021 wurde das Transfusionsgesetz erneut novelliert.",
+      "example_de": "Das Parlament hat das Klimaschutzgesetz im vergangenen Sommer umfassend novelliert.",
+      "example_zh": "议会去年夏天对《气候保护法》进行了全面修订。",
+      "example_en": "Parliament extensively amended the Climate Protection Act last summer."
+    },
+    {
+      "word": "zurückstellen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden vorübergehend von etwas ausschließen oder etwas auf einen späteren Zeitpunkt verschieben",
+      "meaning_zh": "暂缓，搁置，延期处理",
+      "meaning_en": "to defer, to postpone, to set aside",
+      "quote_de": "Alle anderen, also Menschen, die transsexuell sind und oder ein riskantes Sexualverhalten aufweisen, werden für vier Monate zurückgestellt.",
+      "example_de": "Nach einer Auslandsreise in ein Risikogebiet werden Blutspender oft für einige Wochen zurückgestellt.",
+      "example_zh": "前往高风险地区出境旅行后，献血者通常会被暂缓献血数周。",
+      "example_en": "After traveling abroad to a risk area, blood donors are often deferred for several weeks."
+    },
+    {
+      "word": "die Abstinenz",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "die völlige Enthaltsamkeit, z. B. von Alkohol oder sexuellen Kontakten",
+      "meaning_zh": "禁欲，戒除，节制",
+      "meaning_en": "abstinence",
+      "quote_de": "Das heißt, sie dürfen jetzt nach viermonatiger Abstinenz und nicht wie vorher nach einer zwölfmonatigen Abstinenz Blut spenden."
+    },
+    {
+      "word": "die Promiskuität",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "sexuelle Kontakte mit häufig wechselnden oder mehreren parallelen Partnern",
+      "meaning_zh": "性滥交，多性伴关系",
+      "meaning_en": "promiscuity",
+      "quote_de": "Sie werden weiterhin als Risiko dargestellt und diesen Gruppen wird generell Promiskuität vorgeworfen."
+    },
+    {
+      "word": "die Diskriminierung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "ungerechte Benachteiligung von Menschen aufgrund bestimmter Merkmale wie Herkunft, Geschlecht oder sexueller Orientierung",
+      "meaning_zh": "歧视，不公正待遇",
+      "meaning_en": "discrimination",
+      "quote_de": "Natürlich ist es ein großer Schritt, aber immer noch die Diskriminierung nicht beseitigt."
+    },
+    {
+      "word": "rückläufig",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "abnehmend, sinkend, kleiner werdend",
+      "meaning_zh": "呈下降趋势的，回落的",
+      "meaning_en": "declining, decreasing",
+      "quote_de": "Interessant ist aber, dass die Zahl der HIV-Neuinfektionen bei homosexuellen Männern in den letzten Jahren rückläufig ist."
+    },
+    {
+      "word": "mit gutem Beispiel vorangehen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich vorbildlich verhalten, damit andere sich daran orientieren",
+      "meaning_zh": "以身作则，树立好榜样",
+      "meaning_en": "to lead by example",
+      "quote_de": "Und damit sollten wir mit sehr gutem Beispiel vorangehen und diese Diskriminierung beseitigen.",
+      "example_de": "Beim Klimaschutz sollten die Industrieländer mit gutem Beispiel vorangehen.",
+      "example_zh": "在气候保护方面，工业国家应当以身作则。",
+      "example_en": "When it comes to climate protection, industrialized countries should lead by example."
+    },
+    {
+      "word": "der Bremsklotz",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "Bremsklötze",
+      "meaning_de": "übertragen: eine Person oder Institution, die Fortschritte oder Reformen behindert",
+      "meaning_zh": "绊脚石，阻力，拖后腿者（本义：刹车片/制动块）",
+      "meaning_en": "stumbling block, drag, brake (figurative)",
+      "quote_de": "Dass sie da oftmals der Bremsklotz sind, noch sehr ideologisch herangehen."
+    },
+    {
+      "word": "etwas auf die Agenda bringen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein Thema in die öffentliche oder politische Diskussion einbringen, sodass darüber beraten wird",
+      "meaning_zh": "把某事提上议事日程",
+      "meaning_en": "to put something on the agenda",
+      "quote_de": "Oder man macht es so wie Sie als Aktivist, startet eine Petition und bringt damit diese Themen auf die politische Agenda, oder?",
+      "example_de": "Mit ihrer Kampagne brachten die Studierenden das Thema bezahlbaren Wohnraum auf die politische Agenda.",
+      "example_zh": "通过这场宣传活动，大学生们把可负担住房议题推上了政治议程。",
+      "example_en": "With their campaign, the students put the issue of affordable housing on the political agenda."
+    },
+    {
+      "word": "sperrig",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "unhandlich, schwerfällig, kompliziert in der Handhabung",
+      "meaning_zh": "笨重的，繁琐的，不便操作的",
+      "meaning_en": "cumbersome, unwieldy",
+      "quote_de": "Das System des Bundestages ist relativ sperrig, relativ kompliziert."
+    },
+    {
+      "word": "der Stolperstein",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "ein unerwartetes oder hartnäckiges Hindernis, an dem ein Vorhaben scheitern kann",
+      "meaning_zh": "绊脚石，障碍",
+      "meaning_en": "stumbling block, obstacle",
+      "quote_de": "Und das ist wirklich, glaube ich, für mich aktuell, meiner Erkenntnis nach, der größte Stolperstein."
+    },
+    {
+      "word": "im Endeffekt",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "schließlich, letzten Endes, im Ergebnis",
+      "meaning_zh": "归根结底，最终，说到底",
+      "meaning_en": "in the end, ultimately",
+      "quote_de": "Also im Endeffekt sind wir alle gleich und gehen alle durch irgendwas durch.",
+      "example_de": "Im Endeffekt müssen alle Beteiligten gemeinsam eine faire Lösung finden.",
+      "example_zh": "归根结底，所有相关方必须共同找到一个公平的解决方案。",
+      "example_en": "In the end, all parties involved have to find a fair solution together."
+    },
+    {
+      "word": "sein Päckchen zu tragen haben",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eigene Sorgen, Probleme oder Belastungen im Leben meistern müssen",
+      "meaning_zh": "各有各的难处，背负着各自的包袱",
+      "meaning_en": "to have one's own cross to bear, to have one's own burdens",
+      "quote_de": "Aber eigentlich hat jeder irgendwie sein Päckchen zu tragen.",
+      "example_de": "Man sieht es ihr nicht an, aber auch sie hat privat ihr Päckchen zu tragen.",
+      "example_zh": "外表虽看不出来，但她在私生活中也背负着自己的难处。",
+      "example_en": "You wouldn't know it to look at her, but she has her own burdens to bear in private."
+    },
+    {
+      "word": "Es geht den Menschen wie den Leuten.",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "alle Menschen haben ähnliche Sorgen, Schwächen und Erfahrungen – niemand ist etwas Besseres",
+      "meaning_zh": "人之常情，众生皆然（人同此心，谁都一样）",
+      "meaning_en": "People are all the same; we're all in the same boat.",
+      "quote_de": "„Es geht den Menschen wie den Leuten.“ Also im Endeffekt sind wir alle gleich.",
+      "example_de": "Mach dir keine Sorgen über den kleinen Fehler – es geht den Menschen wie den Leuten.",
+      "example_zh": "别为那个小失误耿耿于怀——谁都一样，人之常情嘛。",
+      "example_en": "Don't worry about the small mistake—we're all only human."
+    }
+  ],
+  "exercises": {
+    "source_note": "官方 Arbeits- und Lösungsblatt",
+    "sections": [
+      {
+        "title_de": "I. Folgende Wörter wurden mit dem Wortstamm „-SPEND-“ gebildet. Tragen Sie die fehlenden Buchstaben ein. Die angegebene Wortbedeutung hilft Ihnen beim Erraten des Wortes.",
+        "title_zh": "一、构词猜词：以下单词均含词根“-SPEND-”，请根据德语释义补全单词",
+        "type": "cloze",
+        "items": [
+          {
+            "number": 1,
+            "text_de": "_ _ _ _ _ S P E N D _ _ _ _ _ _ _ _ — Eine schriftliche Willenserklärung für den Todesfall. Darin erklärt die ausstellende Person, ob sie mit einer Überlassung sämtlicher oder einiger Organe und Gewebe zu Spendenzwecken einverstanden ist oder eine Entnahme ablehnt.",
+            "answer": "Organspendeausweis",
+            "explanation_zh": "der Organspendeausweis（器官捐献卡）：生前签署的书面意愿声明，注明死后是否同意捐献器官和组织。"
+          },
+          {
+            "number": 2,
+            "text_de": "_ _ _ _ _ S P E N D _ _ — Jemand, der eine Organspende leistet.",
+            "answer": "Organspender",
+            "explanation_zh": "der Organspender（器官捐献者）。"
+          },
+          {
+            "number": 3,
+            "text_de": "S P E N D _ _ _ _ _ _ — Ein gesundes Herz eines hirntoten Menschen, das in einen herzkranken Menschen transplantiert wird.",
+            "answer": "Spenderherz",
+            "explanation_zh": "das Spenderherz（捐献心脏）：从脑死亡者体内移植给心脏病患者的健康心脏。"
+          },
+          {
+            "number": 4,
+            "text_de": "S P E N D _ _ _ _ — großzügig",
+            "answer": "spendabel",
+            "explanation_zh": "spendabel（慷慨的，大方的），与 großzügig 同义。"
+          },
+          {
+            "number": 5,
+            "text_de": "S P E N D _ _ _ _ _ _ — Dose mit einem Schlitz, durch den gespendetes Geld eingeworfen oder gesteckt werden kann.",
+            "answer": "Spendendose",
+            "explanation_zh": "die Spendendose（募捐箱，捐款盒）。"
+          },
+          {
+            "number": 6,
+            "text_de": "_ _ _ _ _ _ S P E N D _ — Spende einer weiblichen Keimzelle, die mit dem Samen des Partners der das Kind austragenden Frau befruchtet wird. Diese Spende ist in Deutschland verboten.",
+            "answer": "Eizellspende",
+            "explanation_zh": "die Eizellspende（卵子捐赠），在德国法律中目前被禁止。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Hören Sie das Telefongespräch mit Lucas Hawrylak. Beantworten Sie dann die Fragen.",
+        "title_zh": "二、听力问答：听取与 Lukas Hawrylak 的电话访谈并回答以下问题",
+        "type": "open",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum wurde 2017 eine Änderung des deutschen Transfusionsgesetzes beschlossen?",
+            "prompt_zh": "为什么德国在 2017 年决定修订《输血法》？",
+            "answer": "Weil das Gesetz von 1998 Schwule, bisexuelle Männer sowie Transpersonen vom Blutspenden ausschloss und diese Diskriminierung 2015 vom Europäischen Gerichtshof verboten wurde.",
+            "explanation_zh": "1998 年的法律全面禁止同性恋、双性恋男性及跨性别者献血，而 2015 年欧洲法院裁定禁止这种全面排除的歧视性做法。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wie hat man in Deutschland auf das Urteil des Europäischen Gerichtshofs reagiert?",
+            "prompt_zh": "德国如何回应欧洲法院的判决？",
+            "answer": "Es wurde eine neue Blutspendenregel eingeführt, nach der bi- und homosexuelle Männer nur dann Blut spenden konnten, wenn sie 12 Monate lang auf Sex verzichten.",
+            "explanation_zh": "德国引入了新规：双性恋和同性恋男性（以及跨性别者）只有在禁欲满 12 个月后才能献血。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Welches Kontrollinstrument wurde eingeführt, um den Verzicht auf Sex nachweisen zu können?",
+            "prompt_zh": "当时引入了什么核查机制来证明献血者确实禁欲了？",
+            "answer": "Es wurde gar kein Kontrollmechanismus eingeführt. Stattdessen hat man die spendenwilligen bi- und homosexuellen Männer gefragt, ob sie in den letzten 12 Monaten Sex hatten.",
+            "explanation_zh": "实际上并未引入任何核查机制，只是依赖献血意愿者的如实自述，询问其过去 12 个月内是否有过性行为。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Warum hat sich dieser Mechanismus nicht bewährt?",
+            "prompt_zh": "为什么这种做法行不通？",
+            "answer": "Weil viele Menschen, die weiter Blut spenden und nicht ausgeschlossen werden wollten, eine Falschaussage gemacht haben, die strafbar ist.",
+            "explanation_zh": "许多希望继续献血、不愿被排除的人不得不作出虚假陈述，而这构成了刑事犯罪（类似伪证）。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Wurde im Zuge der Novellierung des Transfusionsgesetzes vom September 2021 auf Einschränkungen verzichtet?",
+            "prompt_zh": "在 2021 年 9 月《输血法》修订后，是否取消了所有限制？",
+            "answer": "Nein, es gibt immer noch Einschränkungen, und zwar: Homo- und bisexuelle Männer dürfen nur dann Blut spenden, wenn sie sich seit vier Monaten in einer auf Dauer angelegten Partnerschaft befinden. Transsexuelle oder Menschen mit riskantem Sexualverhalten dürfen vier Monate vor der Blutspende keinen Sex haben.",
+            "explanation_zh": "没有。同性恋和双性恋男性仍须处于长期稳定伴侣关系满 4 个月才能无限制献血；跨性别者及有高风险性行为者则须禁欲 4 个月。"
+          },
+          {
+            "number": 6,
+            "prompt_de": "Wird das Gesetz von 2021 soweit akzeptiert? Wenn ja/nein, warum?",
+            "prompt_zh": "2021 年的新法是否已被广泛接受？为什么？",
+            "answer": "Nein, es wird nicht akzeptiert, weil es nicht diskriminierungsfrei ist.",
+            "explanation_zh": "未被接受，因为它依然没有做到无歧视，仍按性取向和性别认同贴上“高风险”和“多性伴”的标签。"
+          },
+          {
+            "number": 7,
+            "prompt_de": "Welche Möglichkeiten gibt es in Deutschland, um gezielt gegen Gesetze vorzugehen?",
+            "prompt_zh": "在德国有哪些途径可以有针对性地推动修改法律？",
+            "answer": "Man kann eine Petition (Aufforderung etwas zu tun bzw. zu lassen) über den Deutschen Bundestag oder über die Plattform für Online-Aktivismus Change.org einbringen.",
+            "explanation_zh": "既可以通过德国联邦议院提交官方请愿（4 周内需满 5 万签名），也可以在 change.org 等在线请愿平台征集签名以施加舆论压力。"
+          },
+          {
+            "number": 8,
+            "prompt_de": "Warum ist es laut Lucas Hawrylak so schwer, das deutsche Transfusionsgesetz zu verändern?",
+            "prompt_zh": "在 Lukas Hawrylak 看来，为什么修改德国《输血法》如此困难？",
+            "answer": "Weil Menschen, die in Entscheidungspositionen sitzen, veraltete Vorstellungen von Sexualität haben.",
+            "explanation_zh": "因为相关机构中掌握决策权的人可能从上世纪 80 年代起就在位，对性与性别多元仍抱有陈旧观念。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Bitte ergänzen Sie den untenstehenden Lückentext durch die passenden Vokabeln aus der Vokabelliste!",
+        "title_zh": "三、选词填空：请从词库中选择合适表达填入空白处（注意动词变位与词形变化）",
+        "type": "cloze",
+        "word_bank": [
+          "auf die Agenda bringen",
+          "Bremsklotz",
+          "datieren",
+          "im Endeffekt",
+          "einen Meineid begehen",
+          "mit gutem Beispiel vorangehen",
+          "sein Päckchen zu tragen haben",
+          "unter besonderen Umständen",
+          "übertragen",
+          "zurückstellen"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Das Coronavirus SARS-CoV-2 wird im normalen gesellschaftlichen Umgang in der Bevölkerung hauptsächlich über virushaltige Partikel _______, die von infizierten Personen vor allem beim Husten und Niesen sowie beim Atmen, Sprechen und Singen freigesetzt werden.",
+            "answer": "übertragen",
+            "explanation_zh": "被动语态 wird übertragen（被传播），指病毒经由飞沫颗粒传播。"
+          },
+          {
+            "number": 2,
+            "text_de": "Wie gefordert habe ich die Unterlagen vollständig ausgefüllt, unterschrieben und _______.",
+            "answer": "datiert",
+            "explanation_zh": "现在完成时第二分词 datiert（注明了日期），与 ausgefüllt、unterschrieben 并列。"
+          },
+          {
+            "number": 3,
+            "text_de": "Die europäische Wirtschaft erholt sich schneller als erwartet von der Corona-Rezession. Die deutsche Wirtschaft allerdings ist in Sachen Konjunkturprognose das Schlusslicht in der gesamten EU und wird somit zum _______ der EU.",
+            "answer": "Bremsklotz",
+            "explanation_zh": "zum Bremsklotz der EU werden（成为欧盟的拖累/绊脚石）。"
+          },
+          {
+            "number": 4,
+            "text_de": "_______ entscheidet jedes Unternehmen selbst, welche Marketingstrategie am besten passt.",
+            "answer": "Im Endeffekt",
+            "explanation_zh": "Im Endeffekt（归根结底，最终），位于句首首字母大写。"
+          },
+          {
+            "number": 5,
+            "text_de": "Beinahe jeder Betrieb _______ in Zeiten des Corona-Virus _______, hofft auf Unterstützung und versucht Wege zu finden, wie man selbst damit fertig werden kann.",
+            "answer": "hat ... sein Päckchen zu tragen",
+            "explanation_zh": "sein Päckchen zu tragen haben（背负各自的难处），动词 hat 位于第二位。"
+          },
+          {
+            "number": 6,
+            "text_de": "70 Prozent der Single-Frauen wandten sich an die Klinik, weil sie eine Beratung wollten hinsichtlich der Frage, wie man den Kinderwunsch am besten _______ und eine Schwangerschaft in die Zukunft verschieben könne.",
+            "answer": "zurückstellen",
+            "explanation_zh": "den Kinderwunsch zurückstellen（将生育愿望暂缓/推迟）。"
+          },
+          {
+            "number": 7,
+            "text_de": "Wir versuchen, wichtige Themen _______ gesellschaftliche _______, indem wir uns für den offenen Dialog einsetzen.",
+            "answer": "auf die ... Agenda zu bringen",
+            "explanation_zh": "versuchen + zu 不定式结构：auf die gesellschaftliche Agenda zu bringen（将重要议题提上社会议程）。"
+          },
+          {
+            "number": 8,
+            "text_de": "_______ gem. § 154 StGB _______, wer vor Gericht oder einer anderen zur Abnahme von Eiden zuständigen Stelle falsch schwört.",
+            "answer": "Einen Meineid ... begeht",
+            "explanation_zh": "法律条文表述：Einen Meineid begeht, wer ...（凡……者，构成伪证罪）。"
+          },
+          {
+            "number": 9,
+            "text_de": "Genauso wie bei der Klimasicherheit muss die EU auch bei ihrem Engagement für freien Handel und offene Märkte _______.",
+            "answer": "mit gutem Beispiel vorangehen",
+            "explanation_zh": "情态动词 muss + 原形动词短语 mit gutem Beispiel vorangehen（以身作则）。"
+          },
+          {
+            "number": 10,
+            "text_de": "_______ können die Quarantäne-Regeln in Absprache mit der Organisationsleitung geändert werden.",
+            "answer": "Unter besonderen Umständen",
+            "explanation_zh": "Unter besonderen Umständen（在特殊情况下），位于句首首字母大写。"
+          }
+        ]
+      }
+    ]
+  }
+}

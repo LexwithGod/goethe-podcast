@@ -1,0 +1,56 @@
+# AGENTS.md — Cross-Device Agent Operating Manual
+
+Any AI coding/assistant agent (Antigravity, Claude Code, Codex, Cursor, etc.) opening this repository on **any device** MUST read this file and `CONTEXT.md` first before making changes.
+
+## 1. Mandatory Git Sync Protocol (Zero-Cost Cross-Device Continuity)
+
+All code, episode data, PDFs, HTML builds, and context changes MUST be tracked and synchronized via Git (`git@github.com:LexwithGod/goethe-podcast.git`, branch `main`):
+
+1. **Before starting any work**:
+   ```bash
+   git pull --rebase origin main
+   ```
+2. **After every meaningful change** (new episode, translation fix, UI feature, preference update, or workflow adjustment):
+   - Run `python3 build.py` to regenerate `episodes.json` and `index.html`.
+   - Update `CONTEXT.md` (and `AGENTS.md` if workflow/preferences changed) so the next session on any machine has 100% up-to-date context without relying on chat history.
+   - Verify JSON validity (`python3 -m json.tool`) and audit completeness.
+   - Commit and push:
+     ```bash
+     git add -A
+     git commit -m "<type>: <concise summary>"
+     git push origin main
+     ```
+3. Never leave unpushed local-only context or uncommitted generated `index.html` changes at the end of a task.
+
+## 2. User Requirements & Quality Standards
+
+- **Podcast**: Goethe-Institut Europanetzwerk Deutsch — *kurz & bündig* (Season 2: *Sie verändern Deutschland*).
+- **Trilingual Parallel Transcript (`blocks`)**:
+  - Preserve **100%** of the German transcript verbatim (never truncate or summarize), including speaker labels (`Linda Achtermann` / guest), `FRAGE 1–3`, `Worterklärung` boxes, `[Zeit: MM:SS]` timestamps, and footnotes.
+  - Provide idiomatic Chinese (`zh`) and natural English (`en`) translations for every block.
+- **Top Sticky Audio Player**:
+  - Every episode must include `audio_url` (direct `.mp3` from the official RSS feed) and clickable transcript timestamps that jump audio playback.
+- **Selection-Based Cross-Language Alignment**:
+  - Selecting or clicking German text in `index.html` must automatically highlight and scroll/match to the corresponding Chinese & English sentences (with floating preview toast).
+- **Vocabulary List (`vocabulary`)**:
+  - Placed at the end of each episode.
+  - Every **noun** must include its article/gender (`der` / `die` / `das`) and plural form.
+  - Every **important verb / verbal idiom** must include a practical **DE + ZH + EN example sentence** in addition to the podcast quote.
+  - Note: Watch out for Season 1 vocabulary PDFs (`folge_0X_vokabelliste_09022024.pdf`) on `goethe.de` — always verify the vocabulary matches Season 2's actual transcript!
+- **Exercises & Answer Keys (`exercises`)**:
+  - Every episode must include exercises (prefer official `Arbeits- und Lösungsblatt` when available; otherwise craft matching B2/C1 MCQ + Cloze Lückentext + Matching exercises) with toggleable answer keys and Chinese explanations.
+
+## 3. Checking for New Episodes (Avoid 403 WAF)
+
+- `https://www.goethe.de/en/spr/sbp/eur/pod.html` blocks raw `curl` with `403 Forbidden`.
+- **Reliable primary source**: Fetch the official RSS feed directly (HTTP 200, no WAF):
+  `https://goethe-institut.stationista.com/feeds/kurz-buendig`
+- Direct PDF assets under `https://www.goethe.de/resources/files/...` download cleanly via HTTP 200 once discovered (via web search or browser / `cua-driver`).
+- Compare discovered episodes against `episodes.json` (`episodes[].number` and `episodes[].title_de`).
+
+## 4. Build & Verify Command
+
+```bash
+python3 build.py
+```
+This automatically merges `data/ep_*.json` in ascending episode order into `episodes.json` and regenerates the standalone `index.html`.

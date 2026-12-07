@@ -1,0 +1,747 @@
+{
+  "id": "folge-10",
+  "number": 10,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 10: Ausbildung garantieren",
+  "title_zh": "第 10 期：保障职业培训",
+  "title_en": "Episode 10: Guaranteeing Vocational Training",
+  "host": "Linda Achtermann",
+  "guest": "Kristof Becker (Bundesjugendsekretär der DGB Jugend)",
+  "duration": "00:13:59",
+  "pub_date": "2022-11-25",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/13/6421efe1a5a093fe7100b813/89a469861742420d2eb6b787851631ca.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/ausbildung-garantieren_6421efe0de04bee02d0e903e",
+  "source_pdf": "skript-kurzbundig_folge10-v1.pdf",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "在第二季最后一期节目中，德国工会联合会青年组织（DGB Jugend）联邦青年书记克里斯托夫·贝克尔（Kristof Becker）探讨了德国职业培训市场的矛盾现状：提供培训的企业比例不足20%，签约人数创新低，但空缺培训岗位却创下63,200个的新高。他详细阐述了通过统筹基金资助实现“职业培训岗位保障”（Ausbildungsplatzgarantie）的诉求，解释了为何许多年轻人会在统计中“漏网”（durchs Raster fallen），并回顾了工会青年组织如何推动这一诉求写入德国联邦政府联合执政协议。",
+  "summary_en": "In the final episode of Season 2, Kristof Becker, Federal Youth Secretary of the German Trade Union Confederation Youth (DGB Jugend), discusses the paradoxical state of Germany's vocational training market: fewer than 20% of companies offer training and new contracts have hit a record low, while unfilled apprenticeships have reached a record high of 63,200. He explains DGB Jugend's demand for a levy-funded apprenticeship guarantee (Ausbildungsplatzgarantie), why many young applicants fall through the cracks of official statistics, and how union youth successfully pushed the guarantee into the federal coalition agreement.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "speaker": "",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐 kurz & bündig —— 他们正在改变德国]",
+      "en": "[Jingle kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–12",
+      "de": "Herzlich willkommen bei einer neuen Folge kurz & bündig. Mein Name ist Linda Achtermann und wie es in der zweiten Staffel unseres Podcasts so üblich ist, treffe ich auch heute jemanden, der in Deutschland etwas verändern will.\nHeute zu Gast ist Kristof Becker, 32 Jahre alt und Bundesjugendsekretär der Jugendorganisation des Deutschen Gewerkschaftsbunds, kurz DGB Jugend. Hinter ihm versammeln sich rund 500.000 junge Gewerkschafterinnen und Gewerkschafter der Mitgliedsgewerkschaften des Deutschen Gewerkschaftsbundes.\nDanke, dass Sie mich hier, im DGB empfangen, Herr Becker.",
+      "zh": "热烈欢迎收听新一期《简明扼要》（kurz & bündig）。我叫琳达·阿赫特曼，按照我们播客第二季的惯例，今天我同样会见到一位想要改变德国的人。\n今天的嘉宾是克里斯托夫·贝克尔，32岁，德国工会联合会青年组织（简称 DGB Jugend）的联邦青年书记。在他背后凝聚着来自德国工会联合会各成员工会的约50万名年轻工会成员。\n感谢您在德国工会联合会接待我，贝克尔先生。",
+      "en": "Welcome to a new episode of kurz & bündig. My name is Linda Achtermann, and as usual in the second season of our podcast, today I am once again meeting someone who wants to change something in Germany.\nToday's guest is Kristof Becker, 32 years old and Federal Youth Secretary of the youth organization of the German Trade Union Confederation, or DGB Jugend for short. Behind him stand around 500,000 young trade unionists from the member unions of the German Trade Union Confederation.\nThank you for welcoming me here at the DGB, Mr. Becker."
+    },
+    {
+      "type": "guest",
+      "speaker": "Kristof Becker",
+      "lines": "13–14",
+      "de": "Guten Morgen.",
+      "zh": "早上好。",
+      "en": "Good morning."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "15–17",
+      "de": "Kommen wir erstmal zu Ihrer Person, vielleicht auch mal so in Ihren eigenen Worten: Was ist denn Ihre Aufgabe als Bundesjugendsekretär der DGB Jugend?",
+      "zh": "我们先来聊聊您本人，或许请您用自己的话介绍一下：作为德国工会联合会青年组织的联邦青年书记，您的职责是什么？",
+      "en": "Let's start with you personally, perhaps in your own words: what is your role as Federal Youth Secretary of DGB Jugend?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Kristof Becker",
+      "lines": "18–32",
+      "de": "Die halbe Million junger Menschen, die sich gewerkschaftlich organisieren, haben Interessen. Und diese Interessen vertreten sie im Betrieb und in der Dienststelle. Ganz konkret: machen Aktionen, streiken, setzen Tarifverträge durch. Aber diese jungen Menschen haben auch politische Interessen, die sie an unseren Gesetzgeber, an die Politik, an die Bundesregierung stellen. Und meine Aufgabe ist es - als DGB Bundesjugendsekretär - diese Interessen der jungen Gewerkschaftsmitglieder gegenüber der Politik zu vertreten, aber auch intern gegen unseren Erwachsenenverband, den DGB.",
+      "zh": "这50万加入工会的年轻人都有自己的利益诉求。他们在企业和公共机构中维护这些利益。具体来说就是：开展行动、罢工、推动集体劳资协议的落实。但这些年轻人也有政治诉求，他们向立法者、向政界、向联邦政府提出这些诉求。作为德国工会联合会联邦青年书记，我的任务就是向政界代表这些年轻工会成员的利益，同时也在内部向我们的成人总联合会——即德国工会联合会（DGB）——表达和争取这些利益。",
+      "en": "The half a million young people who organize in trade unions have interests. And they represent these interests in their companies and public agencies. Concretely: they organize actions, go on strike, and enforce collective bargaining agreements. But these young people also have political interests that they direct toward our legislature, toward politics, and toward the federal government. And my job—as DGB Federal Youth Secretary—is to represent these interests of young union members toward politicians, as well as internally vis-à-vis our adult parent organization, the DGB."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "33–42",
+      "de": "Der Deutsche Gewerkschaftsbund bündelt die Interessen der Mitglieder der insgesamt acht Mitgliedsgewerkschaften, nämlich von: IG Bauen-Agrar-Umwelt (IG BAU), der IG Bergbau, Chemie, Energie (IG BCE), der Eisenbahn- und Verkehrsgewerkschaft (EVG), der Gewerkschaft Erziehung und Wissenschaft (GEW), der IG Metall, Gewerkschaft Nahrung-Genuss und Gaststätten (NGG), der Gewerkschaft der Polizei (GdP) und die Vereinte Dienstleistungsgewerkschaft (ver.di).\nDie zusammengenommene Mitgliedsstärke beziffert der DGB auf rund sechs Millionen Menschen – um die 500.000 davon befinden sich in den Jugendorganisationen der Mitgliedsgewerkschaften.",
+      "zh": "德国工会联合会整合了总共八个成员工会的会员利益，分别是：建筑、农业与环境产业工会（IG BAU）、矿业、化工与能源产业工会（IG BCE）、铁路与交通工会（EVG）、教育与科学工会（GEW）、五金产业工会（IG Metall）、食品、烟酒与餐饮工会（NGG）、警察工会（GdP）以及联合服务行业工会（ver.di）。\n德国工会联合会将合并后的会员总数统计为约600万人，其中约50万人属于各成员工会的青年组织。",
+      "en": "The German Trade Union Confederation pools the interests of the members of its eight member unions in total, namely: the Construction, Agriculture, and Environment Union (IG BAU), the Mining, Chemical, and Energy Industrial Union (IG BCE), the Railway and Transport Union (EVG), the Education and Science Workers' Union (GEW), the Metalworkers' Union (IG Metall), the Food, Beverages, and Catering Union (NGG), the Police Union (GdP), and the United Services Trade Union (ver.di).\nThe DGB puts the combined membership at around six million people—about 500,000 of whom are in the youth organizations of the member unions."
+    },
+    {
+      "type": "timestamp",
+      "lines": "43",
+      "time": "01:19"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "44–45",
+      "de": "Und wie kamen Sie dazu? Das ist ja jetzt keine alltägliche Aufgabe, sage ich mal so!",
+      "zh": "那您是怎么走上这个岗位的呢？我得说，这可不是一份寻常的工作！",
+      "en": "And how did you get into this? It's not exactly an everyday job, I'd say!"
+    },
+    {
+      "type": "guest",
+      "speaker": "Kristof Becker",
+      "lines": "46–61",
+      "de": "Ich bin ganz klassisch mit 16 zu Beginn meiner Ausbildung als Bankkaufmann in die Gewerkschaft eingetreten und wurde dann sehr schnell auch gewerkschaftlich aktiv in meiner Gewerkschaft ver.di und auch in der DGB Jugend vor Ort. Ich habe dann nach dem Ende der Ausbildung noch mal die Möglichkeit bekommen, über ein Stipendium der Hans-Böckler-Stiftung mein Abitur nachzuholen und zu studieren. Und dann gab es die Möglichkeit, dass ich für die Gewerkschaft arbeite, also mein Hobby zum Beruf mache. Das war vor sieben Jahren und in dieser Zeit habe ich auf verschiedenen Ebenen vor Ort und auf Landesebene die Gewerkschaftsjugend vertreten und mit der Gewerkschaftsjugend gemeinsam Politik gemacht. Und vor wenigen Monaten wurde die Stelle vakant und ich hatte die Möglichkeit, mich darauf zu bewerben und wurde gewählt. Das ist ein großes Privileg und da freue ich mich sehr drauf. Gemeinsam mit einer halben Million Menschen Dinge zu gestalten.",
+      "zh": "我的经历非常典型：16岁开始接受银行职员职业培训时，我就加入了工会，随后很快在我的工会 ver.di 以及当地的 DGB 青年组织中积极参与工会活动。培训结束后，我获得了汉斯·伯克勒基金会的奖学金，有机会补考高中毕业文凭并进入大学深造。之后有了为工会工作的机会，也就是把自己的爱好变成了职业。那是七年前的事了，在这期间，我在地方和州级等不同层面上代表工会青年，与工会青年们一起参政议政。几个月前，这个职位出现空缺，我有机会申请并成功当选。这是一份莫大的荣幸，我对此非常期待——与50万人一起塑造未来。",
+      "en": "I joined the union in a very classic way at age 16 at the start of my apprenticeship as a bank clerk, and very quickly became active in my union ver.di as well as in the local DGB Jugend. After finishing my apprenticeship, I got the opportunity through a scholarship from the Hans Böckler Foundation to catch up on my Abitur and go to university. And then there was the opportunity to work for the union—in other words, to turn my hobby into my profession. That was seven years ago, and during that time I represented union youth at various local and state levels and engaged in politics together with them. A few months ago, the position became vacant, I had the chance to apply for it, and I was elected. It's a great privilege and I'm really looking forward to it—shaping things together with half a million people."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "62–65",
+      "de": "Gewählt wurde Kristof Becker vom DGB Bundesjugendausschuss. Dieser setzt sich aus Vertretern der Mitgliedsgewerkschaften und des DGB zusammen und ist neben der Bundesjugendkonferenz, die alle vier Jahre stattfindet, das höchste Gremium in der DGB Jugend.",
+      "zh": "克里斯托夫·贝克尔是由德国工会联合会联邦青年委员会选举产生的。该委员会由各成员工会及德国工会联合会的代表组成，与每四年举行一次的联邦青年代表大会并列为 DGB 青年组织的最高机构。",
+      "en": "Kristof Becker was elected by the DGB Federal Youth Committee. It is made up of representatives from the member unions and the DGB and, alongside the Federal Youth Conference held every four years, is the highest decision-making body within DGB Jugend."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "72–81",
+      "de": "Wir haben ja drei große Fragen in diesem Podcast, die jede und jeder unserer Interviewpartner*innen beantworten muss. Und da Sie vor allem ja die Belange junger Auszubildender vertreten, lassen Sie uns doch heute mal über den Ausbildungsmarkt in Deutschland sprechen. Weil die Situation ist ja Folgende: Zum einen gehen die Zahlen der angebotenen Ausbildungsplätze zurück und sind auf einem Rekordtief. Gleiches gilt auch für die Zahl der abgeschlossenen Ausbildungsverträge. Aber gleichzeitig ist die Zahl der unbesetzten Lehrstellen auf einem Rekordhoch. Expert*innen warnen jetzt vor einem Fachkräftemangel. Und jetzt kommen Sie.",
+      "zh": "我们这档播客有三个核心问题，每一位受访者都必须回答。既然您主要代表年轻职业培训生的权益，那我们今天就来聊聊德国的职业培训市场吧。因为目前的情况是这样的：一方面，提供的培训岗位数量不断下降，跌至历史最低点，签订的职业培训合同数量也是如此；但与此同时，无人填补的空缺培训岗位数量却创下了历史新高。专家们现在正警告可能出现专业技术人才短缺。接下来请您谈谈。",
+      "en": "We have three big questions in this podcast that every single one of our interviewees has to answer. And since you primarily represent the interests of young trainees, let's talk today about the vocational training market in Germany. Because the situation is as follows: on the one hand, the number of apprenticeships offered is declining and at a record low. The same applies to the number of concluded training contracts. Yet at the same time, the number of unfilled training positions is at a record high. Experts are now warning of a shortage of skilled workers. And now it's your turn."
+    },
+    {
+      "type": "timestamp",
+      "lines": "82",
+      "time": "03:58"
+    },
+    {
+      "type": "question",
+      "speaker": "Linda Achtermann",
+      "lines": "83",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：德国必须在哪些方面做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Kristof Becker",
+      "lines": "84–101",
+      "de": "Also wir sehen auf dem Ausbildungsmarkt eine Situation, die wir so noch nie hatten in Deutschland. Wir sehen, dass … - und das schon länger so -, dass keine 20 Prozent aller Betriebe in Deutschland sich überhaupt an der betrieblichen Ausbildung beteiligen. Wir sehen, dass noch nie in der Geschichte der dualen Ausbildung so wenige Ausbildungsverträge abgeschlossen wurden wie in den beiden Corona-Jahren jetzt, und das muss sich ändern! Es müssen sich mehr Betriebe an der Ausbildung beteiligen und wenn die Betriebe den Fachkräftemangel bedauern, dann muss es eben gute Ausbildung geben und dann muss es mehr gute Ausbildung geben, die den Menschen ermöglicht … und ihnen auch eine Perspektive gibt in den jeweiligen Berufen. Deswegen fordern wir als Gewerkschaftsjugend, dass es eine Ausbildungsplatzgarantie gibt, dass jeder junge Mensch die Garantie hat, einen Ausbildungsplatz zu bekommen, wenn er oder sie das möchte. Und selbstverständlich müssen das die Betriebe bezahlen, weil sie profitieren von den Fachkräften.",
+      "zh": "我们在德国的职业培训市场上看到了前所未有的局面。我们看到——而且这种情况已经持续很长时间了——全德国竟然有不到20%的企业参与企业职业培训。我们看到，在双元制职业培训的历史上，从未像这两年新冠疫情期间那样签订过如此之少的培训合同，这种情况必须改变！必须有更多企业参与到培训中来；如果企业抱怨缺乏专业技术人才，那就必须提供优质的职业培训，必须提供更多优质培训，让年轻人能够在各自行业中获得发展机会和前景。因此，我们作为工会青年组织要求设立“职业培训岗位保障”，确保每一位有意愿的年轻人都能获得一个培训岗位。而且理所当然应该由企业来买单，因为最终受益于专业技术人才的正是企业。",
+      "en": "Well, we are seeing a situation on the vocational training market that we have never seen before in Germany. We see—and this has been the case for quite some time—that fewer than 20 percent of all companies in Germany participate in in-company training at all. We see that never before in the history of dual vocational training have so few training contracts been concluded as during these two pandemic years, and that has to change! More companies need to participate in training, and if companies lament the shortage of skilled workers, then there simply has to be good training—and more good training—that enables people and gives them a real perspective in their respective professions. That is why we as union youth demand an apprenticeship guarantee, so that every young person has the guarantee of getting a training place if he or she wants one. And of course, companies must pay for this, because they are the ones who profit from skilled workers."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "102–113",
+      "de": "Die Corona-Pandemie hat der Situation auf dem Ausbildungsmarkt stark zugesetzt. Insgesamt wurden bis zum 30. September 2021 473.100 neue Ausbildungsverträge abgeschlossen. Das sind zwar über 5.000 mehr als 2020, aber 52.000 weniger als noch 2019. Auch das Angebot an Ausbildungsplätzen stieg 2021 im Vergleich zum Vorjahr an, trotzdem standen damit immer noch mehr als 40.000 Lehrstellen weniger als 2019 zur Verfügung.",
+      "zh": "新冠疫情对职业培训市场的形势造成了沉重打击。截至2021年9月30日，德国共签订了473,100份新的职业培训合同。虽然这比2020年增加了5,000多份，但仍比2019年减少了52,000份。尽管2021年提供的培训岗位数量较前一年有所回升，但可供选择的学徒岗位仍比2019年少了40,000多个。",
+      "en": "The corona pandemic hit the vocational training market hard. In total, 473,100 new training contracts were concluded by September 30, 2021. That is over 5,000 more than in 2020, but 52,000 fewer than in 2019. Although the supply of training places also rose in 2021 compared to the previous year, there were still more than 40,000 fewer apprenticeships available than in 2019."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "114–122",
+      "de": "Im deutschen Modell der dualen Berufsausbildung werden Azubis – das ist die Abkürzung für Auszubildende – im Betrieb und der Berufsschule ausgebildet. Die Ausbildung erfolgt also an zwei Lernorten und zeichnet sich zudem durch lernortübergreifende Lernprozesse aus.\nVor allem die Gewerkschaften setzen darauf, dass diese Art der Ausbildung gestärkt werden müsse, um einem drohenden Fachkräftemangel zu begegnen. Doch das Verblüffende: Die Zahl der unbesetzten Ausbildungsstellen erreichte sogar ein neues Rekordniveau von 63.200 Plätzen.",
+      "zh": "在德国的双元制职业培训模式中，职业培训生（Azubis，即 Auszubildende 的简称）同时在企业和职业学校接受培训。也就是说，培训在两个学习场所进行，并且以跨场所联动学习过程为特色。\n尤其是工会方面强调，必须加强这种培训模式，以应对迫在眉睫的专业技术人才短缺。但令人惊讶的是：无人填补的空缺培训岗位数量甚至达到了63,200个的历史新高。",
+      "en": "In the German model of dual vocational training, trainees—Azubis, short for Auszubildende—are trained both in a company and at a vocational school. Training thus takes place at two learning venues and is characterized by cross-venue learning processes.\nTrade unions in particular insist that this form of training must be strengthened to counter a looming shortage of skilled workers. Yet the astonishing part: the number of unfilled training positions actually reached a new record level of 63,200 places."
+    },
+    {
+      "type": "timestamp",
+      "lines": "123",
+      "time": "06:06"
+    },
+    {
+      "type": "vocab",
+      "speaker": "",
+      "term": "verblüffen",
+      "lines": "124–129",
+      "de": "Etwas ist verblüffend, wenn eine vorangegangene Annahme überraschenderweise umgeworfen wird. Hier könnte man meinen, dass bei einer sinkenden Zahl der Ausbildungsplätze auch die Zahl der unbesetzten Ausbildungsplätze sinkt, doch genau das Gegenteil ist der Fall.",
+      "zh": "当某个先前的假设出人意料地被推翻时，就可以说某事是“verblüffend”（令人大吃一惊的）。在这里，人们原本可能会以为，随着培训岗位总数的减少，空缺岗位的数量也会随之下降，但事实却恰恰相反。",
+      "en": "Something is verblüffend (astonishing/baffling) when a previous assumption is surprisingly overturned. Here, one might assume that as the total number of training places decreases, the number of unfilled places would also drop—yet the exact opposite is the case."
+    },
+    {
+      "type": "question",
+      "speaker": "Linda Achtermann",
+      "lines": "130–131",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：如何推动这些改变落地？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "132–135",
+      "de": "Sie haben vor der Bundestagswahl eine umlagefinanzierte Ausbildungsplatzgarantie gefordert. Vielleicht können wir nochmal im Detail den Hörerinnen und Hörern erklären: Was heißt das und warum brauchen wir die Ihrer Ansicht nach?",
+      "zh": "您在联邦议院选举前就曾要求实行由统筹基金资助的“职业培训岗位保障”。也许我们可以再向听众们详细解释一下：这意味着什么？在您看来我们为什么需要它？",
+      "en": "Before the federal election, you demanded a levy-funded apprenticeship guarantee. Perhaps we can explain in detail to our listeners once again: what does that mean, and why do we need it in your view?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Kristof Becker",
+      "lines": "136–158",
+      "de": "Also bisher ist es so, dass nicht jeder junge Mensch eine Ausbildung findet, der eine Ausbildung möchte. Das ist schlimm! Und das bedeutet, dass viele in sogenannten Warteschleifen sind, in einjährigen Maßnahmen - zum Beispiel noch einmal auf die Schule gehen, die keine Ausbildung machen - und warten darauf, im nächsten Jahr einen Ausbildungsplatz zu suchen. Das heißt, es muss mehr betriebliche Ausbildungsplätze geben. Darum geht es. Also mehr betriebliche Ausbildungsplätze, damit junge Menschen eine Perspektive bekommen im Betrieb. Wenn nicht genug Betriebe ausbilden können, aus welchen Gründen auch immer, dann brauchen wir Möglichkeiten, dass Betriebe zusammen ausbilden in einer sogenannten Verbundausbildung zum Beispiel. Oder eben, dass man eine außerbetriebliche Ausbildung macht, in einer Ausbildungswerkstatt zum Beispiel und darüber dann zu seinem Ausbildungsziel kommt.",
+      "zh": "目前的情况是，并不是每一个想接受职业培训的年轻人都能找到培训岗位。这非常糟糕！这意味着许多人陷入了所谓的“等待循环”（过渡期），被迫参加为期一年的过渡措施——例如再去读一年并非职业培训的学校——然后等着明年再去寻找培训岗位。也就是说，必须提供更多的企业内培训岗位，核心就在这里：增加企业培训岗位，让年轻人在企业中看到发展前景。如果无论出于何种原因，没有足够多的企业能够独立开展培训，那么我们就需要创造条件，让企业联合起来开展所谓的“联合培训”（Verbundausbildung）。或者也可以在培训工坊等机构进行企业外职业培训，从而帮助年轻人实现他们的培训目标。",
+      "en": "Well, up to now, not every young person who wants an apprenticeship actually finds one. That is terrible! And it means that many end up in so-called holding loops, in one-year transitional measures—for example, going back to school without doing an apprenticeship—and waiting to search for a training place again the following year. That means there must be more in-company training places. That's what it's all about: more in-company apprenticeships so young people gain a perspective inside a company. If not enough companies can train on their own, for whatever reason, then we need ways for companies to train together in a so-called joint training network (Verbundausbildung), for instance. Or else people can complete external training, for example in a training workshop, and reach their qualification goal that way."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "159–164",
+      "de": "Die Forderung nach einer Ausbildungsplatzgarantie hat sich Herr Becker natürlich nicht alleine ausgedacht. Die Ziele und aktuellen Forderungen der deutschen Gewerkschaftsjugend werden alle vier Jahre auf der Bundesjugendkonferenz mit ehrenamtlichen Delegierten der Mitgliedsgewerkschaften diskutiert, konsolidiert und demokratisch beschlossen. So auch die Forderung nach einer Ausbildungsplatzgarantie.",
+      "zh": "当然，要求设立职业培训岗位保障并不是贝克尔先生一个人想出来的。德国工会青年组织的目标和当前诉求每四年都会在联邦青年代表大会上，由各成员工会的志愿代表们共同讨论、整合，并通过民主方式表决通过。职业培训岗位保障这一诉求正是如此产生的。",
+      "en": "Of course, Mr. Becker didn't come up with the demand for an apprenticeship guarantee all by himself. The goals and current demands of German union youth are discussed, consolidated, and democratically decided every four years at the Federal Youth Conference with volunteer delegates from the member unions. The demand for an apprenticeship guarantee was decided in the same way."
+    },
+    {
+      "type": "timestamp",
+      "lines": "165",
+      "time": "07:50"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "166–170",
+      "de": "Was ich mich noch frage an dieser Stelle: Wie hilft denn eine umlagefinanzierte Ausbildungsplatzgarantie diesen Widerspruch aufzulösen? Oder hilft sie da überhaupt? Von vielen Ausbildungsplätzen, die einfach nicht besetzt werden …, die Zahl steigt und dann trotzdem …, die Leute finden keine gute Ausbildung?",
+      "zh": "在这里我还有一个疑问：统筹基金资助的职业培训岗位保障究竟如何帮助化解这一矛盾呢？或者说它在这方面真的有用吗？一方面有那么多培训岗位招不到人、空缺数量不断上升，可另一方面大家还是找不到好的职业培训？",
+      "en": "What I'm still wondering at this point is: how does a levy-funded apprenticeship guarantee help resolve this contradiction? Or does it even help at all? With so many training places simply going unfilled—a rising number—and yet people still can't find a good apprenticeship?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Kristof Becker",
+      "lines": "171–204",
+      "de": "Also Sie haben natürlich Recht, das sind verschiedene Sphären, die da aus meiner Sicht zusammenlaufen. Das eine ist, wenn in einer Region der Ausbildungsmarkt ausgeglichen sein mag oder da in bestimmten Branchen sehr viele Ausbildungsplätze vorhanden sind, heißt das nicht, dass in Region B das auch so ist. Das ist das eine. Dann gibt es die Situation so, dass viele Ausbildungsplätze in bestimmten Berufen auch oft unbesetzt sind. Wir stellen einmal im Jahr die Qualität der Ausbildung dar, indem wir Auszubildende fragen: Wie ist die Qualität Ihrer Ausbildung? Und da gibt es schon auch ein Verhältnis zueinander. Also die Betriebe, die am schwierigsten Ausbildungsplätze besetzen können, sind oft die Betriebe, die in den Bereichen ausbilden, wo die Ausbildungsqualität auch schlecht ist. Das ist das eine. Zum anderen muss auch sichergestellt werden, es gibt eine freie Berufswahl, die ist in unserem Grundgesetz garantiert. Das bedeutet auch, dass es mehr Ausbildungsplätze geben muss, als es Bewerbende gibt. Das Verfassungsgericht hat einmal festgestellt, dass es 112 Ausbildungsplätze auf 100 Bewerberinnen und Bewerber geben muss.\nAlso das … und zum Schluss will ich auch einmal sagen: Also die Zahl der erfassten Bewerberinnen und Bewerber ist tendenziell immer ein bisschen zu niedrig. Dann man muss sich da bei der Bundesagentur für Arbeit melden, also sich quasi ausbildungssuchend melden, wie man sich arbeitslos oder -suchend meldet. Und das machen viele junge Menschen nicht. Also ich zum Beispiel habe mich mit 16 einfach beworben, war da nie in der Vermittlung und so fallen da viele durchs Raster und sind überhaupt nicht in der Statistik sichtbar.",
+      "zh": "您说得当然没错，在我看来，这是几个不同层面交织在一起的结果。第一，即便某个地区的培训市场看起来供需平衡，或者某些行业有很多培训岗位，也并不意味着B地区也是如此。这是一方面。其次，某些特定职业的培训岗位确实常常空缺。我们每年都会发布一次培训质量报告，向培训生调查：“你们的培训质量如何？”从中可以看出明确的关联：最难招到培训生的企业，往往恰恰集中在培训质量较差的领域。这是一方面。另一方面，还必须保障择业自由，这是写在我们《基本法》里的权利。这也意味着培训岗位的数量必须多于申请者人数。联邦宪法法院曾裁定，每100名申请者应当对应112个培训岗位。\n此外，最后我还想补充一点：被统计在册的申请者人数历来往往偏低。因为人们必须去联邦劳动局登记，也就是像登记失业或求职那样登记自己“正在寻找培训岗位”。但很多年轻人并不会这么做。比如我自己16岁时就是直接投简历申请，从未进入过官方的职业介绍系统，因此很多人就这样“漏网”了，在统计数据中根本看不到他们。",
+      "en": "Well, you're right of course—in my view, several different spheres converge here. First, if the training market in one region happens to be balanced, or if there are lots of training places in certain sectors there, that doesn't mean the same is true in Region B. That's one point. Then there is the fact that many training places in specific professions often remain unfilled. Once a year we assess the quality of training by asking trainees: how is the quality of your training? And there really is a correlation here. The companies that have the hardest time filling their training spots are often those in sectors where the quality of training is also poor. That's one thing. On the other hand, we also have to ensure free choice of profession, which is guaranteed in our Basic Law. That also means there must be more training places than applicants. The Federal Constitutional Court once ruled that there must be 112 training places for every 100 applicants.\nAnd finally, I also want to say: the number of officially recorded applicants always tends to be a bit too low. Because you have to register with the Federal Employment Agency—basically register as seeking an apprenticeship, just as you register as unemployed or job-seeking. And many young people don't do that. Myself, for example, at 16 I simply applied directly, was never in the placement system, and so many people fall through the cracks and aren't visible in the statistics at all."
+    },
+    {
+      "type": "timestamp",
+      "lines": "205",
+      "time": "09:34"
+    },
+    {
+      "type": "vocab",
+      "speaker": "",
+      "term": "durchs Raster fallen",
+      "lines": "206–213",
+      "de": "Durchs Raster fallen ist eine deutsche Redewendung, die verbildlicht, dass es Situationen oder Personen gibt, die nicht von Standardprozessen berücksichtigt werden oder diese absichtlich oder unabsichtlich umgehen. So gibt es das Verfahren, dass sich Menschen beim Arbeitsamt ausbildungssuchend melden können und so in die Statistik aufgenommen werden, viele aber melden sich dort nicht und werden dann auch nicht in der Statistik erfasst.",
+      "zh": "“durchs Raster fallen”（从筛网中漏掉、漏网）是一句德语习语，形象地表示某些情况或人群没有被标准流程所覆盖，或者有意无意地绕过了标准流程。例如，虽然存在到劳动局登记“寻找培训岗位”从而被计入统计的流程，但许多人并未去登记，因此也就没有被纳入统计数据中。",
+      "en": "'Durchs Raster fallen' (to fall through the cracks/grid) is a German idiom illustrating that there are situations or people who are not captured by standard procedures or who intentionally or unintentionally bypass them. For example, although there is a procedure for registering as seeking an apprenticeship at the employment office to be included in statistics, many people do not register there and thus go unrecorded."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "214–219",
+      "de": "Die Forderung nach einer Ausbildungsgarantie hat es in den Koalitionsvertrag der neuen Bundesregierung geschafft. Auf Seite 66 steht dort: „Wir wollen eine Ausbildungsgarantie, die allen Jugendlichen einen Zugang zu einer vollqualifizierenden Berufsausbildung ermöglicht, stets vorrangig im Betrieb.‟ Wie diese genau gestaltet oder finanziert werden soll, bleibt offen.",
+      "zh": "设立职业培训保障的诉求已经成功写入新一届联邦政府的联合执政协议。协议第66页写道：“我们希望建立一项职业培训保障机制，使所有青少年都能获得完整的职业资格培训机会，并且始终优先在企业内进行。”至于该机制具体如何设计以及资金如何筹措，目前仍是未知数。",
+      "en": "The demand for a training guarantee made it into the new federal government's coalition agreement. On page 66 it states: 'We want a training guarantee that gives all young people access to fully qualifying vocational training, always primarily in a company.' Exactly how this is to be structured or financed remains open."
+    },
+    {
+      "type": "question",
+      "speaker": "Linda Achtermann",
+      "lines": "220",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：实现这一改变的最大障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "221",
+      "de": "Ist es der politische Wille, der fehlt?",
+      "zh": "是缺乏政治意愿吗？",
+      "en": "Is it a lack of political will?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Kristof Becker",
+      "lines": "222–239",
+      "de": "Wir freuen uns sehr, dass der Koalitionsvertrag der Ampel eine Ausbildungsplatzgarantie vorsieht. Das ist ein großer Erfolg und es ist ein großer Erfolg der Gewerkschaftsjugend. Wenngleich - das muss man einschränkend sagen - die Frage der Finanzierung und der Zukunftsfonds - ist für uns sehr essentiell - dort keine Erwähnung findet. Und darüber müssen wir weiter kämpfen und streiten mit der Politik. Lange war es so, dass die Politik die Wirtschaft aufgefordert hat, über Selbstverpflichtungen, über Bündnisse mehr Ausbildungsplätze zu schaffen. Das hat leider nicht funktioniert und deswegen begrüßen wir es sehr, dass die Politik jetzt sieht, dass die Politik am Zug ist und handeln muss.",
+      "zh": "我们非常高兴“交通灯”联合执政协议中纳入了职业培训岗位保障。这是一项巨大的成功，也是工会青年组织的巨大成功。不过——必须附加说明的是——资金筹措问题以及对我们而言至关重要的“未来基金”在协议中只字未提。为此，我们必须继续与政界抗争和交涉。长期以来，政界总是呼吁企业界通过自愿承诺或联盟协议来创造更多培训岗位。遗憾的是，这并没有奏效，因此我们非常欢迎政界现在终于意识到，该由政界出手并采取行动了。",
+      "en": "We are very pleased that the 'traffic light' coalition agreement provides for an apprenticeship guarantee. That is a major success, and a major success for union youth. Even though—one has to add as a caveat—the question of financing and the future fund, which is essential to us, is not mentioned there. And we will have to keep fighting and arguing with politicians about that. For a long time, politicians merely urged the business community to create more training places through voluntary commitments and alliances. Unfortunately, that didn't work, and therefore we very much welcome the fact that politicians now realize it is their turn to act."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "240–243",
+      "de": "Dass diese Forderung in der Politik Gehör gefunden hat, ist für Herrn Becker erfreulich, aber nicht überraschend. Über den Sommer 2021 hinweg haben die Mitglieder der DGB Jugend viel dafür getan, um Politikerinnen und Politiker für ihre Belange zu gewinnen:",
+      "zh": "这一诉求能在政界得到倾听，令贝克尔先生感到欣慰，但并不意外。整个2021年夏天，DGB 青年组织的成员们付出了巨大努力，以争取政界人士对他们诉求的支持：",
+      "en": "That this demand found a hearing in politics is gratifying for Mr. Becker, though not surprising. Throughout the summer of 2021, members of DGB Jugend did a great deal to win politicians over to their cause:"
+    },
+    {
+      "type": "timestamp",
+      "lines": "244",
+      "time": "11:26"
+    },
+    {
+      "type": "guest",
+      "speaker": "Kristof Becker",
+      "lines": "245–261",
+      "de": "Wenn sich eine halbe Million Menschen auf den Weg macht, die in den Betrieben und Dienststellen Millionen Menschen erreichen, um gemeinsam eine Sache durchzusetzen - und das haben wir in dieser Frage getan -, dann können wir sehr viel bewegen. Hier auf Bundesebene haben wir Talkrunden gemacht, an denen tausende junge Menschen als Zuschauer und Zuschauerinnen teilgenommen haben. Wir haben Spitzengespräche geführt mit dem Arbeitsminister, mit Politikerinnen, Politikern. Aber ich würde sagen, noch wichtiger waren Gespräche in den Wahlkreisen, wo junge Menschen Kandidierende aller demokratischen Parteien zu sich in den Betrieb eingeladen haben, in den Jugendraum, wo es Gespräche gab zu den einzelnen Forderungen, wo Kandidierende sich ganz konkret zu unseren Forderungen jeweils einzeln positionieren konnten, wo sie den jungen Menschen versprechen konnten, wenn ich gewählt werde, werde ich mich für die Themen der Gewerkschaftsjugend einsetzen.",
+      "zh": "当50万人行动起来，在企业和公共机构中触达数百万人，共同推动一件事——我们在这个问题上正是这么做的——那我们就能撬动巨大的改变。在联邦层面，我们举办了多场访谈讨论会，吸引了数千名年轻人观看参与。我们与联邦劳工部长以及多位政界人士举行了高层会谈。但我认为更重要的是在各个选区开展的对话：年轻人邀请所有民主政党的候选人来到自己的企业、来到青年活动室，就各项具体诉求展开交流，让候选人能够针对我们的每一项要求明确表态，向年轻人承诺：“如果我当选，我将致力于推动工会青年的议题。”",
+      "en": "When half a million people mobilize—reaching millions of people in companies and public agencies—to push a cause through together, and that's what we did on this issue, then we can move mountains. Here at the federal level, we held panel discussions attended by thousands of young people as viewers. We held top-level talks with the Minister of Labor and with politicians. But I would say even more important were the discussions in the constituencies, where young people invited candidates from all democratic parties to their companies and youth rooms, where talks were held on individual demands, where candidates could take a concrete stance on each of our demands individually, and where they could promise young people: 'If I am elected, I will champion the issues of union youth.'"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "262–267",
+      "de": "Die DGB Jugend wurde übrigens wie die Erwachsenenorganisation 1949 gegründet. Nachdem Gewerkschaften von den Nationalsozialisten zerschlagen wurden, geht das Engagement von Gewerkschaften über die Betriebe hinaus. Kern der Organisation ist bis heute vor allem Zusammenhalt und Solidarität. Das spiegelt sich auch in Herr Beckers Motto wider:",
+      "zh": "顺便一提，德国工会联合会青年组织和成人总联合会一样，成立于1949年。在工会曾被纳粹政权摧毁的历史之后，工会的使命早已超越企业本身。直到今天，该组织的核心依然是凝聚力与团结互助。这一点也体现在贝克尔先生的座右铭中：",
+      "en": "Incidentally, DGB Jugend, like the adult organization, was founded in 1949. After trade unions were smashed by the National Socialists, union commitment has extended far beyond the workplace. To this day, the core of the organization is above all cohesion and solidarity. This is also reflected in Mr. Becker's motto:"
+    },
+    {
+      "type": "timestamp",
+      "lines": "268",
+      "time": "12:52"
+    },
+    {
+      "type": "guest",
+      "speaker": "Kristof Becker",
+      "lines": "276–279",
+      "de": "Dass wir gemeinsam mehr erreichen als jeder und jede Einzelne allein. Und das ist etwas, das mir Antrieb gibt, dass wir zusammen unsere Ziele erreichen können.",
+      "zh": "我们齐心协力所能取得的成就，远胜于任何单打独斗的个人。能够携手实现我们的目标，正是激励我前行的动力。",
+      "en": "That together we achieve more than any single individual alone. And that is something that drives me—that together we can reach our goals."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "280–285",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig.\nIch freue mich, wenn wir uns wieder hören - bis bald!",
+      "zh": "我是琳达·阿赫特曼，现在轮到您来思考和行动了。欢迎访问歌德学院网站以及欧洲德语网络（Europanetzwerk Deutsch）。本期节目的文字稿、词汇表以及练习与答案纸一如既往可在 www.goethe.de/kurzundbuendig 获取。\n期待与您再次在节目中相会，下期再见！",
+      "en": "I'm Linda Achtermann, and now it's over to you. Take a look at the website of the Goethe-Institut and the Europanetzwerk Deutsch. As always, the transcript, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig.\nI look forward to hearing from you again—see you soon!"
+    },
+    {
+      "type": "footnote",
+      "speaker": "",
+      "lines": "286–287",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文字稿基于口语录音整理，因此可能包含口语化的语言瑕疵。",
+      "en": "* This transcript is based on the spoken word and may therefore contain minor linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Gewerkschaft",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "Vereinigung von Arbeitnehmerinnen und Arbeitnehmern zur Vertretung ihrer wirtschaftlichen und sozialen Interessen",
+      "meaning_zh": "工会",
+      "meaning_en": "trade union",
+      "quote_de": "Ich bin ganz klassisch mit 16 zu Beginn meiner Ausbildung als Bankkaufmann in die Gewerkschaft eingetreten.",
+      "example_de": "Die Gewerkschaft verhandelt mit den Arbeitgebern über höhere Löhne.",
+      "example_zh": "工会正在与雇主就提高工资进行谈判。",
+      "example_en": "The trade union is negotiating with employers for higher wages."
+    },
+    {
+      "word": "Tarifvertrag",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-(e)s, Tarifverträge",
+      "meaning_de": "Vertrag zwischen Gewerkschaften und Arbeitgebern über Löhne, Arbeitszeiten und Arbeitsbedingungen",
+      "meaning_zh": "集体劳资协议，工资协议",
+      "meaning_en": "collective bargaining agreement",
+      "quote_de": "Ganz konkret: machen Aktionen, streiken, setzen Tarifverträge durch.",
+      "example_de": "Nach langen Verhandlungen haben beide Seiten einen neuen Tarifvertrag unterzeichnet.",
+      "example_zh": "经过漫长的谈判，双方签署了一份新的集体劳资协议。",
+      "example_en": "After long negotiations, both sides signed a new collective bargaining agreement."
+    },
+    {
+      "word": "durchsetzen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas gegen Widerstand erfolgreich verwirklichen oder erreichen",
+      "meaning_zh": "贯彻，落实，力排众议实现",
+      "meaning_en": "to enforce, to push through",
+      "quote_de": "Wenn sich eine halbe Million Menschen auf den Weg macht, um gemeinsam eine Sache durchzusetzen, dann können wir sehr viel bewegen.",
+      "example_de": "Die Beschäftigten konnten ihre Forderung nach flexibleren Arbeitszeiten durchsetzen.",
+      "example_zh": "员工们成功争取到了更灵活工作时间的诉求。",
+      "example_en": "The employees managed to push through their demand for more flexible working hours."
+    },
+    {
+      "word": "bündeln",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mehrere Dinge oder Interessen zusammenfassen und gemeinsam vertreten",
+      "meaning_zh": "整合，汇集，集中",
+      "meaning_en": "to pool, to bundle, to consolidate",
+      "quote_de": "Der Deutsche Gewerkschaftsbund bündelt die Interessen der Mitglieder der insgesamt acht Mitgliedsgewerkschaften.",
+      "example_de": "Die Initiative will die Kräfte verschiedener Umweltverbände bündeln.",
+      "example_zh": "该倡议希望整合各环保协会的力量。",
+      "example_en": "The initiative aims to pool the strengths of various environmental associations."
+    },
+    {
+      "word": "vakant",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "unbesetzt, frei (in Bezug auf eine Arbeitsstelle oder ein Amt)",
+      "meaning_zh": "空缺的，无人担任的",
+      "meaning_en": "vacant, unfilled",
+      "quote_de": "Und vor wenigen Monaten wurde die Stelle vakant und ich hatte die Möglichkeit, mich darauf zu bewerben.",
+      "example_de": "Die Position der Abteilungsleiterin ist seit dem Frühjahr vakant.",
+      "example_zh": "部门主管的职位自今年春天起一直空缺。",
+      "example_en": "The position of department head has been vacant since spring."
+    },
+    {
+      "word": "Gremium",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, Gremien",
+      "meaning_de": "eine Gruppe von Personen, die gemeinsam Entscheidungen trifft oder berät",
+      "meaning_zh": "委员会，决策机构",
+      "meaning_en": "committee, governing body",
+      "quote_de": "Dieser ist neben der Bundesjugendkonferenz das höchste Gremium in der DGB Jugend.",
+      "example_de": "Das zuständige Gremium wird nächste Woche über den Antrag abstimmen.",
+      "example_zh": "相关委员会将于下周对该申请进行表决。",
+      "example_en": "The responsible committee will vote on the application next week."
+    },
+    {
+      "word": "Belang",
+      "pos": "Nomen (m., meist Pl.)",
+      "article": "der",
+      "plural": "-(e)s, -e (meist Pl. die Belange)",
+      "meaning_de": "wichtige Interessen, Angelegenheiten oder Bedürfnisse",
+      "meaning_zh": "利益，诉求，切身事务（常用复数）",
+      "meaning_en": "interests, concerns",
+      "quote_de": "Und da Sie vor allem ja die Belange junger Auszubildender vertreten, lassen Sie uns doch heute mal über den Ausbildungsmarkt sprechen.",
+      "example_de": "Die Politik sollte die Belange junger Familien stärker berücksichtigen.",
+      "example_zh": "政界应当更加重视年轻家庭的切身利益。",
+      "example_en": "Politics should take the interests of young families more strongly into account."
+    },
+    {
+      "word": "Lehrstelle",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "ein Ausbildungsplatz in einem Betrieb (Synonym zu Ausbildungsplatz)",
+      "meaning_zh": "学徒岗位，职业培训岗位",
+      "meaning_en": "apprenticeship position, training place",
+      "quote_de": "Aber gleichzeitig ist die Zahl der unbesetzten Lehrstellen auf einem Rekordhoch.",
+      "example_de": "Viele Handwerksbetriebe finden derzeit keine Bewerber für ihre offenen Lehrstellen.",
+      "example_zh": "许多手工业企业目前找不到申请者来填补空缺的学徒岗位。",
+      "example_en": "Many craft businesses are currently unable to find applicants for their open apprenticeships."
+    },
+    {
+      "word": "Fachkräftemangel",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, ohne Plural",
+      "meaning_de": "Zustand, in dem es nicht genügend qualifizierte Arbeitskräfte für offene Stellen gibt",
+      "meaning_zh": "专业技术人才短缺",
+      "meaning_en": "shortage of skilled workers",
+      "quote_de": "Expert*innen warnen jetzt vor einem Fachkräftemangel.",
+      "example_de": "Um den Fachkräftemangel zu bekämpfen, investiert das Unternehmen stärker in eigene Ausbildung.",
+      "example_zh": "为了应对专业人才短缺，该公司加大了自主培训的投入。",
+      "example_en": "To combat the shortage of skilled workers, the company is investing more in its own training."
+    },
+    {
+      "word": "Ausbildungsplatzgarantie",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "politische Zusage, dass jeder junge Mensch, der eine Ausbildung möchte, auch einen Ausbildungsplatz erhält",
+      "meaning_zh": "职业培训岗位保障",
+      "meaning_en": "apprenticeship guarantee",
+      "quote_de": "Deswegen fordern wir als Gewerkschaftsjugend, dass es eine Ausbildungsplatzgarantie gibt.",
+      "example_de": "Die Gewerkschaften setzen sich seit Jahren für eine gesetzliche Ausbildungsplatzgarantie ein.",
+      "example_zh": "工会多年来一直致力于推动法定的职业培训岗位保障。",
+      "example_en": "Trade unions have been campaigning for a statutory apprenticeship guarantee for years."
+    },
+    {
+      "word": "etwas/jemandem stark zusetzen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden oder etwas stark belasten, schädigen oder negativ beeinflussen",
+      "meaning_zh": "对某人/某事造成沉重打击，使……备受煎熬",
+      "meaning_en": "to take a heavy toll on, to hit hard",
+      "quote_de": "Die Corona-Pandemie hat der Situation auf dem Ausbildungsmarkt stark zugesetzt.",
+      "example_de": "Die steigenden Energiepreise setzen vielen kleinen Betrieben stark zu.",
+      "example_zh": "不断上涨的能源价格给许多小型企业造成了沉重打击。",
+      "example_en": "Rising energy prices are taking a heavy toll on many small businesses."
+    },
+    {
+      "word": "verblüffen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden sehr überraschen, weil etwas ganz anders ist als erwartet",
+      "meaning_zh": "使大吃一惊，使感到出乎意料",
+      "meaning_en": "to astonish, to baffle, to astound",
+      "quote_de": "Doch das Verblüffende: Die Zahl der unbesetzten Ausbildungsstellen erreichte sogar ein neues Rekordniveau.",
+      "example_de": "Das Ergebnis der Studie verblüffte selbst erfahrene Arbeitsmarktexperten.",
+      "example_zh": "这项研究的结果连经验丰富的劳动力市场专家都大吃一惊。",
+      "example_en": "The result of the study astonished even experienced labor market experts."
+    },
+    {
+      "word": "umlagefinanziert",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "finanziert durch Beiträge, die auf mehrere Beteiligte (z. B. Betriebe) verteilt werden",
+      "meaning_zh": "由统筹基金/分摊缴费资助的",
+      "meaning_en": "levy-funded, pay-as-you-go financed",
+      "quote_de": "Sie haben vor der Bundestagswahl eine umlagefinanzierte Ausbildungsplatzgarantie gefordert.",
+      "example_de": "Bei einem umlagefinanzierten Modell zahlen Betriebe, die nicht ausbilden, in einen gemeinsamen Fonds ein.",
+      "example_zh": "在统筹分摊模式下，不开展培训的企业需要向一个共同基金缴费。",
+      "example_en": "In a levy-funded model, companies that do not train pay into a shared fund."
+    },
+    {
+      "word": "Warteschleife",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "übertragen: ein Übergangszustand, in dem man warten muss, bis es eigentlich weitergeht (z. B. bis man einen Ausbildungsplatz findet)",
+      "meaning_zh": "等待循环，过渡等待期（原指飞机盘旋等待降落或电话等待接通）",
+      "meaning_en": "holding pattern, holding loop",
+      "quote_de": "Und das bedeutet, dass viele in sogenannten Warteschleifen sind, in einjährigen Maßnahmen.",
+      "example_de": "Viele Schulabgänger verbringen ein ganzes Jahr in der Warteschleife, bevor sie eine Ausbildung beginnen können.",
+      "example_zh": "许多中学毕业生在开始职业培训之前，不得不在过渡等待期里耗费一整年。",
+      "example_en": "Many school leavers spend an entire year in a holding loop before they can start an apprenticeship."
+    },
+    {
+      "word": "durchs Raster fallen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "von einem System, einer Statistik oder Hilfsmaßnahme nicht erfasst oder übersehen werden",
+      "meaning_zh": "漏网，被统计/制度遗漏",
+      "meaning_en": "to fall through the cracks",
+      "quote_de": "Und so fallen da viele durchs Raster und sind überhaupt nicht in der Statistik sichtbar.",
+      "example_de": "Wer keinen Antrag stellt, fällt bei den staatlichen Hilfsprogrammen oft durchs Raster.",
+      "example_zh": "如果不提交申请，在国家援助项目中往往就会被遗漏。",
+      "example_en": "Those who do not submit an application often fall through the cracks of state support programs."
+    },
+    {
+      "word": "Koalitionsvertrag",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-(e)s, Koalitionsverträge",
+      "meaning_de": "schriftliche Vereinbarung zwischen mehreren politischen Parteien über die gemeinsamen Ziele einer Regierung",
+      "meaning_zh": "联合执政协议",
+      "meaning_en": "coalition agreement",
+      "quote_de": "Die Forderung nach einer Ausbildungsgarantie hat es in den Koalitionsvertrag der neuen Bundesregierung geschafft.",
+      "example_de": "Im Koalitionsvertrag legten die Regierungsparteien ihre wichtigsten Reformprojekte fest.",
+      "example_zh": "执政党在联合执政协议中确立了他们最重要的改革项目。",
+      "example_en": "In the coalition agreement, the governing parties set out their most important reform projects."
+    },
+    {
+      "word": "Selbstverpflichtung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "freiwillige Zusage (z. B. der Wirtschaft), ein bestimmtes Ziel ohne gesetzlichen Zwang zu erreichen",
+      "meaning_zh": "自愿承诺，自我约束",
+      "meaning_en": "voluntary commitment",
+      "quote_de": "Lange war es so, dass die Politik die Wirtschaft aufgefordert hat, über Selbstverpflichtungen mehr Ausbildungsplätze zu schaffen.",
+      "example_de": "Kritiker bezweifeln, dass freiwillige Selbstverpflichtungen der Industrie für den Klimaschutz ausreichen.",
+      "example_zh": "批评者怀疑，工业界的自愿承诺是否足以实现气候保护目标。",
+      "example_en": "Critics doubt that voluntary commitments by industry are sufficient for climate protection."
+    },
+    {
+      "word": "am Zug sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "an der Reihe sein zu handeln oder eine Entscheidung zu treffen (ursprünglich aus dem Schachspiel)",
+      "meaning_zh": "轮到某人出手/采取行动（原指下棋轮到某方走子）",
+      "meaning_en": "to be one's turn to act (the ball is in one's court)",
+      "quote_de": "Deswegen begrüßen wir es sehr, dass die Politik jetzt sieht, dass die Politik am Zug ist und handeln muss.",
+      "example_de": "Nach dem Vorschlag der Gewerkschaften sind nun die Arbeitgeber am Zug.",
+      "example_zh": "工会提出方案之后，现在轮到雇主方面采取行动了。",
+      "example_en": "Following the unions' proposal, the ball is now in the employers' court."
+    },
+    {
+      "word": "Gehör finden",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "aufmerksam angehört und ernst genommen werden",
+      "meaning_zh": "得到倾听，受到重视",
+      "meaning_en": "to find a hearing, to be listened to",
+      "quote_de": "Dass diese Forderung in der Politik Gehör gefunden hat, ist für Herrn Becker erfreulich, aber nicht überraschend.",
+      "example_de": "Mit ihren Protesten fanden die Auszubildenden schließlich Gehör im Parlament.",
+      "example_zh": "通过抗议活动，职业培训生们的声音最终在议会得到了倾听。",
+      "example_en": "Through their protests, the trainees finally found a hearing in parliament."
+    },
+    {
+      "word": "sich für etwas einsetzen",
+      "pos": "Verb (reflexiv)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich aktiv und engagiert für ein Ziel, eine Idee oder andere Menschen starkmachen",
+      "meaning_zh": "致力于，为……而积极奔走",
+      "meaning_en": "to advocate for, to champion, to stand up for",
+      "quote_de": "Wenn ich gewählt werde, werde ich mich für die Themen der Gewerkschaftsjugend einsetzen.",
+      "example_de": "Sie setzt sich seit Jahren ehrenamtlich für bessere Bildungschancen ein.",
+      "example_zh": "多年来她一直以志愿者的身份致力于争取更好的教育机会。",
+      "example_en": "She has been volunteering for years to advocate for better educational opportunities."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听力与阅读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Wie hoch ist laut Kristof Becker der Anteil der Betriebe in Deutschland, die sich überhaupt an der betrieblichen Ausbildung beteiligen?",
+            "prompt_zh": "根据克里斯托夫·贝克尔的说法，全德国参与企业职业培训的企业比例大约是多少？",
+            "options": [
+              "A. Mehr als 50 Prozent aller Betriebe.",
+              "B. Weniger als 20 Prozent aller Betriebe.",
+              "C. Genau 63 Prozent aller Betriebe."
+            ],
+            "answer": "B",
+            "explanation_zh": "贝克尔在回答第一个问题时明确指出：„dass keine 20 Prozent aller Betriebe in Deutschland sich überhaupt an der betrieblichen Ausbildung beteiligen“（全德国参与企业职业培训的企业不到20%）。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Was ist das „Verblüffende“ an der aktuellen Situation auf dem deutschen Ausbildungsmarkt?",
+            "prompt_zh": "当前德国职业培训市场中“令人大吃一惊”（verblüffend）的现象是什么？",
+            "options": [
+              "A. Obwohl das Angebot an Ausbildungsplätzen sinkt, erreicht die Zahl der unbesetzten Lehrstellen gleichzeitig ein Rekordhoch.",
+              "B. Wegen der Corona-Pandemie wollen fast alle Jugendlichen lieber studieren als eine Ausbildung machen.",
+              "C. Alle 63.200 offenen Stellen befinden sich ausschließlich in der Bankenbranche."
+            ],
+            "answer": "A",
+            "explanation_zh": "节目中的词汇解释明确提到：人们原本以为培训岗位总数减少时，空缺岗位也会减少，但事实恰恰相反——空缺岗位数量创下了63,200个的历史新高。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Warum sind laut Kristof Becker viele Ausbildungsplätze in bestimmten Branchen schwer zu besetzen?",
+            "prompt_zh": "根据贝克尔的分析，为什么某些行业的培训岗位特别难招到人？",
+            "options": [
+              "A. Weil es in ganz Deutschland zu wenige Jugendliche gibt.",
+              "B. Weil die Ausbildungsqualität in diesen Bereichen oft schlecht ist und es regionale Unterschiede gibt.",
+              "C. Weil das Verfassungsgericht die freie Berufswahl eingeschränkt hat."
+            ],
+            "answer": "B",
+            "explanation_zh": "贝克尔指出有两个重要因素：一是地区差异（A地区供需平衡不代表B地区也是），二是每年对培训生的调查显示，最难招到人的企业往往培训质量也较差。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Warum fallen viele junge Menschen, die eine Ausbildung suchen, „durchs Raster“ der Statistik?",
+            "prompt_zh": "为什么许多寻找职业培训岗位的年轻人会在统计数据中“漏网”（durchs Raster fallen）？",
+            "options": [
+              "A. Weil die Bundesagentur für Arbeit unter 18-Jährige nicht registriert.",
+              "B. Weil sich viele Jugendliche direkt bewerben und sich nicht bei der Bundesagentur für Arbeit ausbildungssuchend melden.",
+              "C. Weil sie automatisch an einer Hochschule eingeschrieben werden."
+            ],
+            "answer": "B",
+            "explanation_zh": "贝克尔以自己16岁时的经历为例说明：很多年轻人直接投简历申请，没有去联邦劳动局登记“寻找培训岗位”（ausbildungssuchend），因此不会出现在官方统计中。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Was kritisiert Kristof Becker am Koalitionsvertrag der Ampel-Regierung trotz des großen Erfolgs?",
+            "prompt_zh": "尽管取得了巨大成功，贝克尔对“交通灯”政府的联合执政协议仍提出了哪项批评？",
+            "options": [
+              "A. Die Ausbildungsgarantie gilt nur für Betriebe mit mehr als 500 Mitarbeitenden.",
+              "B. Die Frage der Finanzierung und der Zukunftsfonds werden im Koalitionsvertrag nicht erwähnt.",
+              "C. Die DGB Jugend wurde nicht zu Gesprächen eingeladen."
+            ],
+            "answer": "B",
+            "explanation_zh": "贝克尔表示，虽然联合执政协议写入了职业培训岗位保障是一大成功，但对工会青年至关重要的资金筹措问题和“未来基金”（Zukunftsfonds）并未在协议中被提及。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "durchs Raster fallen",
+          "Fachkräftemangel",
+          "Selbstverpflichtungen",
+          "am Zug",
+          "Warteschleifen",
+          "bündelt"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Der Deutsche Gewerkschaftsbund _______ die Interessen von insgesamt acht Mitgliedsgewerkschaften.",
+            "answer": "bündelt",
+            "explanation_zh": "bündeln 意为“整合、汇集”，与 Interessen（利益）搭配表示“汇集各成员工会的利益”。"
+          },
+          {
+            "number": 2,
+            "text_de": "Viele Expert*innen warnen davor, dass der drohende _______ die deutsche Wirtschaft stark belasten wird.",
+            "answer": "Fachkräftemangel",
+            "explanation_zh": "Fachkräftemangel 意为“专业技术人才短缺”，与 drohend（迫在眉睫的）和 warnen vor 搭配。"
+          },
+          {
+            "number": 3,
+            "text_de": "Wenn junge Menschen keinen Ausbildungsplatz finden, landen sie oft in einjährigen _______, ohne eine echte Qualifikation zu erwerben.",
+            "answer": "Warteschleifen",
+            "explanation_zh": "Warteschleife 在此比喻“过渡等待期”，指没找到培训岗位的年轻人被迫参加的一年期过渡措施。"
+          },
+          {
+            "number": 4,
+            "text_de": "Jugendliche, die sich nicht bei der Bundesagentur für Arbeit melden, _______ und tauchen in keiner Statistik auf.",
+            "answer": "durchs Raster fallen",
+            "explanation_zh": "durchs Raster fallen 是固定习语，意为“漏网、未被统计或标准流程覆盖”。注意主语 Jugendlichen 为复数，动词用原形 fallen。"
+          },
+          {
+            "number": 5,
+            "text_de": "Jahrelang hoffte die Politik darauf, dass die Wirtschaft durch freiwillige _______ genügend Lehrstellen schafft.",
+            "answer": "Selbstverpflichtungen",
+            "explanation_zh": "Selbstverpflichtung 意为“自愿承诺”，贝克尔指出单靠企业界的自愿承诺并未奏效。"
+          },
+          {
+            "number": 6,
+            "text_de": "Da freiwillige Bündnisse nicht gereicht haben, ist nun endlich die Politik _______ und muss verbindliche Regeln schaffen.",
+            "answer": "am Zug",
+            "explanation_zh": "am Zug sein 是习语，意为“轮到某方采取行动”。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Begriffe und Redewendungen zuordnen",
+        "title_zh": "第三部分：术语与习语配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "etwas/jemandem stark zusetzen",
+            "match": "eine Situation oder Person stark belasten bzw. schädigen",
+            "meaning_zh": "对……造成沉重打击",
+            "answer": "etwas/jemandem stark zusetzen → eine Situation oder Person stark belasten bzw. schädigen",
+            "explanation_zh": "原文例句：Die Corona-Pandemie hat der Situation auf dem Ausbildungsmarkt stark zugesetzt."
+          },
+          {
+            "number": 2,
+            "term": "Gehör finden",
+            "match": "mit seinen Anliegen ernst genommen und angehört werden",
+            "meaning_zh": "得到倾听、受到重视",
+            "answer": "Gehör finden → mit seinen Anliegen ernst genommen und angehört werden",
+            "explanation_zh": "原文例句：Dass diese Forderung in der Politik Gehör gefunden hat, ist für Herrn Becker erfreulich."
+          },
+          {
+            "number": 3,
+            "term": "vakant",
+            "match": "derzeit nicht besetzt (eine Stelle oder ein Amt)",
+            "meaning_zh": "（职位）空缺的",
+            "answer": "vakant → derzeit nicht besetzt (eine Stelle oder ein Amt)",
+            "explanation_zh": "原文例句：Vor wenigen Monaten wurde die Stelle vakant."
+          },
+          {
+            "number": 4,
+            "term": "verblüffen",
+            "match": "durch ein unerwartetes Gegenteil sehr überraschen",
+            "meaning_zh": "使大吃一惊、出人意料",
+            "answer": "verblüffen → durch ein unerwartetes Gegenteil sehr überraschen",
+            "explanation_zh": "节目中专门解释了 verblüffen：当先前的假设被出人意料地推翻时使用。"
+          },
+          {
+            "number": 5,
+            "term": "die Belange (Pl.)",
+            "match": "wichtige Interessen und Angelegenheiten einer Gruppe",
+            "meaning_zh": "利益、诉求、切身事务",
+            "answer": "die Belange (Pl.) → wichtige Interessen und Angelegenheiten einer Gruppe",
+            "explanation_zh": "原文例句：die Belange junger Auszubildender vertreten（代表年轻培训生的利益）。"
+          }
+        ]
+      }
+    ]
+  }
+}

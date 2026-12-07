@@ -1,0 +1,782 @@
+{
+  "id": "folge-1",
+  "number": 1,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 1: Gegen Hass",
+  "title_zh": "第 1 期：反对仇恨",
+  "title_en": "Episode 1: Against Hate",
+  "host": "Linda Achtermann",
+  "guest": "Josephine Ballon (Head of Legal, HateAid)",
+  "duration": "00:12:35",
+  "pub_date": "2022-02-22",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/7e/6421f6e82f4f465c5d0e1c7e/76d418cfd0f6ecf0d8574e27997d57c8.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/gegen-hass_6421efddde04bee02d0e902c",
+  "source_pdf": "skript-kurzbuendig_folge1-v1.pdf",
+  "vocab_source": "curated",
+  "worksheet_source": "official",
+  "added_at": "2026-12-07",
+  "summary_zh": "本期嘉宾是反网络暴力咨询机构 HateAid 法律部负责人 Josephine Ballon。她探讨了德国“数字暴力”对个人与社会公共讨论造成的寒蝉效应、受害者的维权路径与报案取证的重要性、反仇恨犯罪法仍存在的执法与立法缺口，以及匿名性、跨国平台责任和欧盟《数字服务法》（DSA）的监管前景。",
+  "summary_en": "Guest Josephine Ballon, Head of Legal at HateAid, discusses the societal impact of digital violence in Germany, why filing police reports matters for building evidence, remaining gaps in hate-crime legislation and law enforcement, online anonymity vs. accountability, cross-border platform regulation under the EU Digital Services Act, and civil legal support for victims.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "1",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐：《简明扼要》——他们正在改变德国]",
+      "en": "[Jingle: kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "3–6",
+      "de": "Und damit herzlich willkommen zu unserer ersten Folge der neuen Staffel kurz & bündig mit mir, Linda Achtermann. Schön, dass Sie auch in dieser Staffel wieder mit dabei sind. Unsere neuen Folgen laufen unter dem Motto „Sie verändern Deutschland“. Doch was heißt das?",
+      "zh": "热烈欢迎收听新一季《简明扼要》（kurz & bündig）的第一期节目，我是主持人 Linda Achtermann。很高兴您在这一季依然陪伴我们。我们新一季的主题是“他们正在改变德国”（Sie verändern Deutschland）。不过，这具体意味着什么呢？",
+      "en": "And with that, a warm welcome to the first episode of our new season of kurz & bündig with me, Linda Achtermann. It's great to have you with us again for this season. Our new episodes run under the motto \"They Are Changing Germany.\" But what does that mean?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "8–12",
+      "de": "Wir treffen in dieser Staffel Menschen, die etwas in Deutschland verändern wollen. Jedem Gast stellen wir die gleichen Fragen: Was muss für Sie in Deutschland anders gemacht werden? Wie können diese Veränderungen auf den Weg gebracht werden und was ist das größte Hindernis für diese Veränderung in Deutschland?",
+      "zh": "在这一季里，我们将采访一些希望在德国推动变革的人。我们会向每一位嘉宾提出相同的三个问题：在您看来，德国有哪些方面必须做出改变？这些改变应当如何启动推进？而在德国推动这一改变的最大障碍又是什么？",
+      "en": "In this season, we meet people who want to change something in Germany. We ask every guest the same questions: What needs to be done differently in Germany, in your view? How can these changes be set in motion, and what is the biggest obstacle to this change in Germany?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "14–15",
+      "de": "Außerdem sind unsere Folgen in dieser Staffel garantiert kompakter. Wir beschränken uns auf 15 Minuten pro Episode.",
+      "zh": "此外，这一季的节目保证更加精炼紧凑。我们把每期时长控制在 15 分钟以内。",
+      "en": "In addition, our episodes this season are guaranteed to be more compact. We are limiting ourselves to 15 minutes per episode."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "17–20",
+      "de": "Was wir in dieser Staffel natürlich weiterhin für Sie vorbereiten und bereitstellen, sind das Skript und ein Arbeitsblatt inklusive Lösungen zu jeder Folge. Zusätzlich finden Sie unter www.goethe.de/kurzundbuendig zur neuen Staffel auch noch pro Folge eine Vokabelliste.",
+      "zh": "当然，这一季我们依然会为您准备并提供每期节目的逐字稿以及附带参考答案的练习纸。此外，您还可以在 www.goethe.de/kurzundbuendig 上找到新一季每期节目的词汇表。",
+      "en": "What we will of course continue to prepare and provide for you this season are the transcript and a worksheet including answer keys for every episode. Additionally, at www.goethe.de/kurzundbuendig, you will also find a vocabulary list for each episode of the new season."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "22–28",
+      "de": "Und was uns auch erhalten geblieben ist, sind unsere Worterklärungen in den Folgen. Sollten Sie also dieses Geräusch hören, [TON WORTERKLÄRUNG] dann habe ich eine weiterführende Erklärung zu einem Wort oder einer Formulierung für Sie vorbereitet.",
+      "zh": "另外，我们在节目中保留了词汇讲解环节。所以如果您听到这个提示音——[词汇讲解提示音]——就说明我为您准备了某个词语或表达的延伸解释。",
+      "en": "And something else we have kept are our vocabulary explanations during the episodes. So if you hear this sound, [VOCABULARY EXPLANATION SOUND], then I have prepared an additional explanation of a word or phrase for you."
+    },
+    {
+      "type": "timestamp",
+      "lines": "30",
+      "time": "01:27"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "32–35",
+      "de": "Doch kommen wir zu unserem ersten Gast: Josephine Ballon. Sie ist seit 2018 Rechtsanwältin und seit Ende 2019 Head of Legal bei der Organisation HateAid. Was diese Organisation zu verändern versucht, das erzählt sie uns in der heutigen Folge. Herzlich willkommen, Frau Ballon.",
+      "zh": "现在让我们有请第一期嘉宾：Josephine Ballon。她自 2018 年起担任执业律师，并自 2019 年底起出任 HateAid 机构的法律部负责人（Head of Legal）。该机构正试图改变什么，她将在今天的节目中为我们讲述。热烈欢迎您，Ballon 女士。",
+      "en": "Now let's turn to our first guest: Josephine Ballon. She has been a licensed attorney since 2018 and Head of Legal at the organization HateAid since the end of 2019. In today's episode, she tells us what this organization is trying to change. Welcome, Ms. Ballon."
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "37–38",
+      "de": "Hallo!",
+      "zh": "你好！",
+      "en": "Hello!"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "40",
+      "de": "So, wir können direkt mit unserer ersten Frage starten. Und zwar:",
+      "zh": "好的，我们可以直接进入第一个问题。那就是：",
+      "en": "So, we can jump straight into our first question. Namely:"
+    },
+    {
+      "type": "question",
+      "lines": "43",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：在德国有哪些方面必须做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "45–57",
+      "de": "HateAid ist eine Beratungsstelle für Betroffene von digitaler Gewalt. Das heißt, unser Ziel ist es, die Situation von Betroffenen von digitaler Gewalt in Deutschland zu verändern. Digitale Gewalt ist kein Problem, was nur Einzelne betrifft. Digitale Gewalt ist ein Problem, was uns alle angeht, was uns als Gesellschaft etwas angeht, denn sie wird schon seit vielen Jahren strategisch genutzt im Internet, um Menschen mundtot zu machen. Und das sind vor allem Menschen, die marginalisierten Gruppen angehören. Das sind Aktivist*innen, das sind Journalist*innen, das sind Politiker*innen, vor allem auch auf kommunaler Ebene, die völlig ungeschützt sich im Netz bewegen und zur Zielscheibe werden und leider sich auch immer mehr zurückziehen.",
+      "zh": "HateAid 是一家面向数字暴力受害者的咨询机构。也就是说，我们的目标是改善德国数字暴力受害者的处境。数字暴力并不仅仅是个别人士面临的问题，它是一个关乎我们所有人、关乎整个社会的问题，因为多年来它在互联网上一直被有策略地用来让人噤声。首当其冲的是属于边缘群体的群体，还有活动家、记者、政治人物——尤其是基层市政层面的政界人士——他们在网络上毫无保护地暴露在外，沦为攻击靶子，遗憾的是也因此越来越多地退出了公共空间。",
+      "en": "HateAid is a counseling center for people affected by digital violence. That means our goal is to change the situation of victims of digital violence in Germany. Digital violence is not a problem that only affects individuals. Digital violence is a problem that concerns all of us, that concerns us as a society, because for many years it has been used strategically on the internet to silence people. And above all, those are people belonging to marginalized groups. They are activists, journalists, politicians—especially at the local municipal level—who move online completely unprotected, become targets, and unfortunately withdraw more and more."
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "59–66",
+      "de": "Und das ist genau das Problem. Es geht bei digitaler Gewalt nicht nur um die einzelne Person, die angegriffen wird. Das ist schon schlimm genug, dass die allein gelassen wird, sondern es geht auch um die Mitlesenden, um diejenigen, die sich zurückziehen. Wir wissen, dass es bereits über die Hälfte der Internetnutzenden in Deutschland betrifft, die sich nicht mehr trauen, im Netz auch ihre politische Meinung zu sagen, weil sie Angst haben, selbst auch angegriffen zu werden.",
+      "zh": "而这恰恰就是问题所在。数字暴力影响的不仅仅是遭受攻击的个体——让受害者孤立无援本身就已经够糟糕了——它还影响着旁观阅读的人，影响着那些选择退缩的人。我们知道，在德国已经有超过一半的网民不敢在网上表达自己的政治观点，因为他们害怕自己也会成为被攻击的目标。",
+      "en": "And that is precisely the problem. Digital violence isn't just about the single person who is attacked—it's already bad enough that they are left alone—it's also about the readers looking on, those who pull back. We know that this already affects over half of internet users in Germany, who no longer dare to express their political opinions online because they are afraid of being attacked themselves."
+    },
+    {
+      "type": "timestamp",
+      "lines": "68",
+      "time": "03:01"
+    },
+    {
+      "type": "vocab",
+      "term": "Digitale Gewalt",
+      "lines": "72–81",
+      "de": "Digitale Gewalt: Die Organisation HateAid nutzt diesen Begriff bewusst in Abgrenzung zum Wort Hate Speech, das noch weit verbreiteter ist. Warum? Der Begriff „Digitale Gewalt“ umfasst mehr als Hasskommentare in sozialen Netzwerken. Dazu gehört auch: Morddrohungen per E-mail, der Missbrauch persönlicher Daten wie Handynummern, Adressen und Namen, die Erstellung von Fakeprofilen oder auch die Fälschung von Bildmaterial - also im Grunde all solche Praktiken, die Menschen unter Druck setzen können.",
+      "zh": "【词汇讲解】数字暴力（Digitale Gewalt）：HateAid 机构有意使用这一概念，以区别于流传更广的“仇恨言论”（Hate Speech）一词。为什么呢？因为“数字暴力”涵盖的范围远不止社交网络上的仇恨评论，还包括：通过电子邮件发送死亡威胁、滥用手机号、住址和姓名等个人数据、伪造虚假账号或篡改影像资料——本质上涵盖所有可能对他人施加压力的网络侵害行为。",
+      "en": "[Vocabulary Note] Digital Violence (Digitale Gewalt): The organization HateAid deliberately uses this term to distinguish it from the much more widespread term \"Hate Speech.\" Why? The term \"digital violence\" encompasses more than hate comments on social networks. It also includes death threats via email, the misuse of personal data such as mobile phone numbers, addresses, and names, the creation of fake profiles, or the falsification of images—essentially all practices that can put people under pressure."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "83–85",
+      "de": "Und jetzt haben Sie es schon ein bisschen umrissen. Was ist denn da das grundsätzliche Problem? Was haben denn jetzt Opfer überhaupt für eine Handhabe, wenn ihnen digitale Gewalt widerfährt?",
+      "zh": "您刚才已经大致勾勒了背景。那么这里最根本的问题是什么呢？当受害者遭遇数字暴力时，他们手头究竟有哪些应对手段？",
+      "en": "And you've already outlined it a bit. What is the fundamental problem there? What recourse do victims actually have when they experience digital violence?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "87–96",
+      "de": "Wenn ihnen digitale Gewalt auf Online-Plattformen, vor allem auch in sozialen Netzwerken widerfährt, dann gibt es natürlich in erster Linie erst mal die Bestrebungen, das Ganze zu entfernen, das heißt zu löschen. Man kann dann entsprechende Beiträge bei dem sozialen Netzwerk melden und dann verlangen, dass eben dort eine Löschung vorgenommen wird. Leider ist das auch sehr, ja, willkürlich gehandhabt, sodass man da natürlich keine Garantie für bieten kann, dass das dann auch passiert. Es gibt die Möglichkeit, außerdem natürlich über eine Strafanzeige nachzudenken.",
+      "zh": "如果他们在网络平台——尤其是社交网络上——遭遇了数字暴力，那么第一步自然是设法将相关内容移除，也就是删除。受害者可以向社交平台举报相关帖子并要求删帖。遗憾的是，平台对此的处理非常随意，因此完全无法保证帖子真的会被删除。除此之外，当然还可以考虑提起刑事报案。",
+      "en": "When they experience digital violence on online platforms, especially on social networks, the first effort is naturally to have the content removed—that is, deleted. You can report the relevant posts to the social network and demand that they be deleted. Unfortunately, this is handled very arbitrarily, so there is of course no guarantee that it will actually happen. Beyond that, there is also the option of considering filing a criminal complaint."
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "98–110",
+      "de": "Davon sollte man sich nicht unbedingt erhoffen, dass das dann alles sehr schnell geht. Aber es ist wichtig, dass eben trotz auch vielleicht früherer frustrierender Erfahrungen mit Strafanzeigen, die nichts gebracht haben, Betroffene diese Möglichkeit in Erwägung ziehen. Weil nur, wenn diese Fälle auch in den Akten der Strafverfolgungsbehörden landen, haben wir die Möglichkeit, auch eine, ja, Evidenz aufzuzeigen und zu sagen, wir haben es hier mit einem Problem zu tun, was ganz, ganz viele Leute betrifft, wo wir wirklich was machen müssen. Andernfalls geraten wir in Situationen, wie es uns leider häufiger passiert, dass gesagt wird: Ja, schön und gut, digitale Gewalt ist ja offensichtlich gerade sehr in Mode, aber wozu sollen wir als zum Beispiel Staatsanwaltschaft oder Polizei uns auch fortbilden, wenn wir doch gar keine Strafanzeigen bekommen.",
+      "zh": "对此倒不必指望一切会进展得非常迅速。但即便过去可能有过报案无果的挫败经历，受害者仍然需要考虑走报案这条路，这一点至关重要。因为只有当这些案件真正进入执法机关的卷宗里，我们才有可能拿出确凿的证据（Evidenz），向外界表明：我们面对的是一个波及极其广泛人群的问题，必须采取切实行动。否则就会陷入我们很遗憾经常遇到的局面——有人会说：“好吧，数字暴力眼下显然是个热门话题，但既然我们压根没收到报案，那检察院或警察局又何必专门去接受相关培训呢？”",
+      "en": "One shouldn't necessarily expect that everything will move very quickly. However, it is important that—even despite possibly frustrating past experiences with criminal complaints that led nowhere—those affected still consider this option. Because only when these cases actually end up in the files of law enforcement authorities do we have the chance to demonstrate real evidence and say: we are dealing with a problem that affects a great many people and where we truly must act. Otherwise, we end up in situations that unfortunately happen to us quite often, where people say: \"Well, fine, digital violence is obviously a trendy topic right now, but why should we as prosecutors or police undergo further training if we aren't receiving any criminal complaints at all?\""
+    },
+    {
+      "type": "timestamp",
+      "lines": "112",
+      "time": "05:03"
+    },
+    {
+      "type": "vocab",
+      "term": "die Evidenz",
+      "lines": "114–118",
+      "de": "die Evidenz: Evidenz ist ein anderes Wort für eine unumstößliche und in diesem Fall belegbare Tatsache. Es geht hier darum mit der Einreichung von Strafanzeigen in Zahlen deutlich zu machen, wie groß das Problem digitaler Gewalt ist.",
+      "zh": "【词汇讲解】确凿证据 / 实证（die Evidenz）：Evidenz 指无可辩驳的事实，在此语境下指有据可查的实证。这里的意思是通过提交刑事报案，用统计数字直观地证明数字暴力问题的严重规模。",
+      "en": "[Vocabulary Note] Evidence (die Evidenz): \"Evidenz\" is another word for an indisputable—and in this case demonstrable—fact. Here it refers to filing criminal complaints to clearly show in numbers just how large the problem of digital violence is."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "120",
+      "de": "Kommen wir mal zu unserer zweiten Frage, die ja sehr weit gefasst heißt:",
+      "zh": "下面我们来到第二个问题，这个问题的范围相当宽泛：",
+      "en": "Let's move on to our second question, which is framed quite broadly:"
+    },
+    {
+      "type": "question",
+      "lines": "123–124",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：这些改变应当如何启动并推进？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "126–132",
+      "de": "Das Wichtigste ist, dass wir als Gesellschaft das nicht einfach hinnehmen, wenn Menschen digitale Gewalt widerfährt. Wir messen da mit zweierlei Maß im analogen und im online Leben, was leider unserer Lebensrealität gar nicht mehr gerecht wird, weil das online Leben längst ein Bestandteil geworden ist von dem, was wir alle als echtes Leben bezeichnen.",
+      "zh": "最重要的是，作为整个社会，我们绝不能对他人遭受数字暴力习以为常、逆来顺受。我们在线下现实生活与线上网络生活之间采取了双重标准，而这遗憾地早已不符合我们的生活现实，因为线上生活早已成为我们所有人所称的“真实生活”的一部分。",
+      "en": "The most important thing is that we as a society do not simply accept it when people suffer digital violence. We apply a double standard between offline and online life, which unfortunately no longer reflects our lived reality, because online life has long since become an integral part of what we all call real life."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "134–135",
+      "de": "Letztes Jahr ist ja das Gesetz gegen Hasskriminalität in Kraft getreten. Reicht das nicht aus?",
+      "zh": "去年《反仇恨犯罪法》已经正式生效了。这还不够吗？",
+      "en": "Last year, the law against hate crime came into force. Isn't that enough?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "137–157",
+      "de": "Es hat sich viel getan im letzten Jahr, das ist ganz richtig und das erkennen wir auch an und das begrüßen wir auch ausdrücklich. Einige dieser Anpassungen im Strafrecht könnte man auch als sehr weitgehend bezeichnen. Das ist sicherlich richtig. Wir sehen aber, dass dadurch auch wichtige Strafbarkeitslücken geschlossen wurden. Zum Beispiel die Androhung einer Vergewaltigung ist jetzt strafbar, die öffentliche Billigung von Straftaten, auch wenn diese als solche noch gar nicht begangen wurden, ist jetzt strafbar. Wir haben so oft gesehen, dass ja hypothetische Straftaten im Netz bejubelt wurden, weil man eben wusste, ja, irgendwie gibt es eine Strafbarkeitslücke und die machen wir uns jetzt hier zunutze, um ungestraft digitale Gewalt verbreiten zu können. Was diese, diese Gesetzentwürfe allerdings noch nicht regeln und wo wir auch weiterhin Handlungsbedarf auch der neuen Regierung dann sehen, ist tatsächlich der Bereich der Beleidigungsdelikte, der Verleumdung, das heißt das Verbreiten von Lügen über Menschen, die Diffamierung von Menschen im Netz. Das wurde durch diese Gesetzesentwürfe oder durch diese Gesetzesvorhaben nur teilweise angefasst. Und wir sehen da vor allem einen erheblichen Bedarf, die Durchsetzung des Rechts zu verbessern.",
+      "zh": "去年确实取得了很多进展，这点完全没错，我们也予以认可并明确表示欢迎。刑法中的一些修订甚至可以说相当深远，这无疑是对的。但我们也看到，这些修订确实填补了重要的刑事处罚漏洞。例如，威胁实施强奸现在已构成犯罪；公开赞同犯罪行为——即便该犯罪尚未实际发生——如今也要承担刑事责任。我们以前太常看到有人在网上为假想的犯罪行为欢呼喝彩，因为他们清楚法律存在漏洞，于是趁机加以利用，得以肆无忌惮地传播数字暴力而不受惩罚。不过，这些法律草案尚未解决、且我们认为新一届政府仍需采取行动的领域，实际上在于侮辱罪、诽谤罪（即编造传播关于他人的谎言）以及网络中伤。此前的立法方案只触及了其中一部分。此外，我们认为最迫切的还是大幅提升法律的执行力度。",
+      "en": "A lot has happened over the past year, that's completely true, and we acknowledge and explicitly welcome that. Some of these adjustments to criminal law could even be described as very far-reaching. That's certainly true. However, we also see that important loopholes in criminal liability were closed as a result. For example, threatening rape is now a criminal offense, and publicly approving of crimes—even if those crimes have not yet been committed—is now punishable. We saw so often that hypothetical crimes were celebrated online because people knew there was a legal loophole and exploited it to spread digital violence with impunity. What these bills still do not adequately regulate, however—and where we continue to see a need for action by the new government—is actually the area of insult offenses, defamation (meaning spreading lies about people), and the vilification of people online. That was only partially addressed by those legislative initiatives. Above all, we see a considerable need to improve law enforcement."
+    },
+    {
+      "type": "timestamp",
+      "lines": "159",
+      "time": "07:04"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "161",
+      "de": "Damit kommen wir auch schon zu unserem dritten Fragenblock.",
+      "zh": "那么我们现在就进入第三个问题板块。",
+      "en": "And with that, we have already arrived at our third block of questions."
+    },
+    {
+      "type": "question",
+      "lines": "164",
+      "de": "Frage 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：推动这一改变的最大障碍是什么？",
+      "en": "Question 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "166–168",
+      "de": "Also bei allem, was Sie jetzt gesagt haben, habe ich mich die ganze Zeit gefragt, ist vielleicht bei der Verfolgung von digitaler Gewalt die Anonymität im Netz das größte Hindernis?",
+      "zh": "听了您刚才说的一切，我一直在想：在追责数字暴力时，网络匿名性是不是最大的障碍？",
+      "en": "With everything you've just said, I've been wondering the whole time: when it comes to prosecuting digital violence, is anonymity on the internet perhaps the biggest obstacle?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "170–180",
+      "de": "Die Anonymität im Netz ist sicherlich ein großer Faktor. Ich möchte da jetzt auch bitte nicht missverstanden werden. Wir vertreten nicht die Ansicht, dass es eine Klarnamenpflicht im Netz geben sollte. Es ist für uns alle wichtig, dass man sich anonym oder von mir aus auch pseudonymisiert im Netz bewegen kann, aber ich vergleiche die Situation gern mit dem Straßenverkehr. Ich kann mit meinem Auto auf der Straße rumfahren und keiner kennt mich. Keiner interessiert sich dafür, wer ich bin. Wenn ich aber einen Menschen überfahre, wenn ich einen Unfall baue, dann kann die Polizei mich über mein Kennzeichen, sofern es denn notiert wurde, identifizieren.",
+      "zh": "网络匿名性确实是一个重要因素。不过在这里请不要误解我的意思：我们并不主张在网络上实行强制实名制。对我们所有人来说，能够在网上匿名或者化名活动都很重要；但我喜欢把这种情况比作道路交通。我可以开着车在马路上行驶，没人认识我，也没人在乎我是谁。可一旦我撞了人、出了事故，只要有人记下了车牌号，警方就能通过车牌查明我的身份。",
+      "en": "Anonymity on the internet is certainly a major factor. Please don't misunderstand me here, though. We do not advocate for a mandatory real-name policy online. It is important for all of us to be able to move online anonymously or pseudonymously, but I like to compare the situation to road traffic. I can drive around on the street in my car and nobody knows me. Nobody cares who I am. However, if I run someone over or cause an accident, then the police can identify me via my license plate, provided someone noted it down."
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "182–190",
+      "de": "Wir müssen natürlich auch berücksichtigen, dass wir es mit einer besonderen Situation zu tun haben. In dem Sinne, dass wir natürlich die Online-Plattform noch als dritten Player hier ja involvieren müssen. Die haben nämlich häufig ihren Sitz im Ausland. Die sitzen auf den Daten, die man braucht, um Menschen zu identifizieren und die sitzen ja genau dann eben auch am längeren Hebel und können leider auch die Kooperation zu häufig verweigern. Dafür braucht es in meinen Augen auch gesamteuropäisch eine gesetzliche Grundlage, um das zu lösen.",
+      "zh": "当然我们也必须考虑到，眼下的情况有其特殊性——也就是说，我们还必须把网络平台作为第三方参与方纳入考量。这些平台的总部往往设在海外，手里掌握着识别涉事人员身份所需的数据，也正因如此掌握着主动权，遗憾的是它们经常可以拒绝配合调查。在我看来，要解决这个问题，需要在全欧洲层面建立统一的法律基础。",
+      "en": "Of course, we also have to take into account that we are dealing with a special situation—in the sense that we have to involve the online platform as a third player here. They are frequently headquartered abroad. They sit on the data needed to identify people, which puts them in the stronger position, and unfortunately they can refuse to cooperate all too often. In my view, we need a pan-European legal basis to solve this."
+    },
+    {
+      "type": "timestamp",
+      "lines": "192",
+      "time": "08:29"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "194–196",
+      "de": "Gibt es denn europäische Vorbilder aus Nachbarstaaten, an denen wir uns orientieren können, oder sind wir in Deutschland relativ gut und vielleicht sogar in einer Vorreiterrolle aufgestellt?",
+      "zh": "那么在欧洲邻国中，有没有值得我们借鉴的榜样？还是说德国在这方面已经做得相对不错，甚至处于领先示范地位？",
+      "en": "Are there European role models from neighboring countries that we can look to, or are we in Germany relatively well positioned—perhaps even playing a pioneering role?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "198–219",
+      "de": "Deutschland ist mit dem Netzwerkdurchsetzungsgesetz schon tatsächlich ja in einer Vorreiterrolle, das kann man so sagen. Da geht es natürlich in erster Linie darum, dass illegale Inhalte aus dem Netz auch entfernt werden und soziale Netzwerke erreichbar sind für Betroffene und auch für die Behörden zum Beispiel. Insgesamt kann man sagen, dass sich aber auf europäischer Ebene da auch was tut. Also es gibt einige Länder, die dann nachgezogen sind mit einer entsprechenden Gesetzgebung und es wird auch gerade auf europäischer Ebene ein Gesamtkonzept verhandelt, der sogenannte Digital Services Act ist der Arbeitstitel bisher. Der wird gerade verhandelt und da werden wir versuchen …, und da setzen wir uns natürlich auch dafür ein, dass die Betroffenenrechte da auch Gehör finden. Eine …, ja einen Weg zu finden, Online-Plattformen europaweit zu regulieren. Genau das ist eine Debatte, die momentan noch sehr stark auch von Data Privacy-Fragen geprägt ist, wo wir leider noch vermissen, dass eben auch tatsächlich die Erreichbarkeit von sozialen Netzwerken für Betroffene auch sichergestellt ist, dass die Entfernung von Inhalten dort durchgesetzt werden kann. Aber, ja, das ist natürlich auch noch alles in der Verhandlung. Deswegen können wir da noch nichts abschließend sagen.",
+      "zh": "凭借《网络执行法》（NetzDG），德国确实处于领先示范地位，完全可以这么说。这部法律首要关注的是将非法内容从网络上移除，并确保受害者以及执法机构等能够联系到社交网络平台。总体来看，欧洲层面也在发生积极变化。一些国家陆续跟进出台了类似立法，而且欧洲层面目前也正在磋商一项整体方案，目前的暂定名称是《数字服务法》（Digital Services Act）。这项法案正在谈判中，我们也在积极争取让受害者权益的声音被听见，探索在全欧洲范围内监管网络平台的路径。不过目前这场讨论在很大程度上仍由数据隐私（Data Privacy）议题主导，遗憾的是，我们尚未看到其中切实保障受害者能够联系到社交平台、并确保违法内容能被强制移除的机制。当然，这一切目前都仍在磋商之中，因此还无法下定论。",
+      "en": "With the Network Enforcement Act (NetzDG), Germany really is in a pioneering role—you can certainly say that. Primarily, it's about ensuring that illegal content is removed from the internet and that social networks are reachable for victims as well as for authorities, for example. Overall, however, things are also moving at the European level. Several countries have followed suit with corresponding legislation, and a comprehensive framework is currently being negotiated at the European level—its working title so far is the Digital Services Act. It's being negotiated right now, and we are pushing to make sure that victims' rights are heard there too—to find a way to regulate online platforms Europe-wide. Right now, that debate is still very heavily shaped by data privacy issues, and we unfortunately still miss concrete guarantees that social networks are genuinely reachable for victims and that content removal can be enforced there. But of course, all of that is still under negotiation, so we can't say anything conclusive yet."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "221–227",
+      "de": "Die Organisation HateAid hilft Betroffenen digitaler Gewalt und setzt sich dafür ein, die Gesetzgebung auf nationaler und internationaler Ebene zu beeinflussen. Frau Ballon erzählte uns, dass die meisten Strafanzeigen oft im Sande verlaufen, weil entweder der Straftatbestand nicht ausreichend erfüllt ist oder die Täter nicht ausfindig gemacht werden können. Falls eine Strafanzeige scheitert, ist es möglich zivilrechtlich gegen die Täter oder die Plattformen vorzugehen.",
+      "zh": "HateAid 机构致力于帮助数字暴力受害者，并努力在德国国内及国际层面推动立法进程。Ballon 女士告诉我们，大多数刑事报案往往不了了之，要么是因为尚未充分构成法定犯罪要件，要么是因为无法查明施暴者身份。如果刑事报案受阻，受害者也可以通过民事诉讼途径起诉施暴者或网络平台。",
+      "en": "The organization HateAid helps victims of digital violence and works to influence legislation at both the national and international levels. Ms. Ballon told us that most criminal complaints often come to nothing, either because the legal elements of an offense are not sufficiently met or because the perpetrators cannot be tracked down. If a criminal complaint fails, it is possible to take civil legal action against the perpetrators or the platforms."
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "229–239",
+      "de": "Das ist allerdings sehr, sehr schwierig. Man braucht meistens anwaltliche Unterstützung dafür. Man braucht die Möglichkeit, erstmal auch zum Beispiel Gerichtskosten vorzuschießen, das ist natürlich auch finanziell belastend - kann sich teilweise auf ein paar Tausend Euro belaufen - das Kostenrisiko, was man da eingeht, und es dauert alles sehr lange. Deswegen unterstützen wir die Betroffenen da auch ganz explizit. Wir nehmen ihnen das Kostenrisiko ab und versuchen ihnen abzunehmen, was wir können. Wir vermitteln ihnen spezialisierte Kooperationskanzleien, um ihnen diesen Weg auch zu ermöglichen.",
+      "zh": "不过这条路非常非常艰难。通常需要律师协助，而且必须有能力先垫付比如诉讼费之类的开支，这自然会带来沉重的经济负担——所承担的诉讼费用风险有时高达数千欧元——而且整个流程耗时长久。正因如此，我们在这个环节明确为受害者提供支持。我们替他们承担诉讼费用风险，尽我们所能为他们分担压力，并为他们对接专业合作律所，帮助他们真正走通这条维权之路。",
+      "en": "However, that is very, very difficult. You usually need legal representation for it. You also need the means to advance court costs, for example, which is naturally a financial burden—the cost risk you take on can sometimes amount to several thousand euros—and everything takes a very long time. That's why we explicitly support those affected in this area. We take the financial risk off their shoulders and try to relieve them of whatever we can. We connect them with specialized partner law firms to make this path possible for them."
+    },
+    {
+      "type": "timestamp",
+      "lines": "241",
+      "time": "11:01"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "243–247",
+      "de": "Beim Thema Digitale Gewalt steht uns als Gesellschaft also noch eine lange Reise bevor. Organisationen wie HateAid helfen Opfern und wollen die Gesellschaft für einen verantwortungsvollen Umgang mit unseren digitalen Möglichkeiten sensibilisieren. Dazu gehört auch, einen Diskurs anzustoßen, in dem deutlich wird: Es gibt Handlungsbedarf.",
+      "zh": "由此可见，在应对数字暴力这一议题上，我们整个社会依然任重道远。像 HateAid 这样的机构不仅帮助受害者，还希望唤起全社会对负责任地使用数字技术的意识。其中也包括发起公共讨论，让人们清楚地认识到：我们必须采取行动。",
+      "en": "When it comes to digital violence, we as a society still have a long journey ahead of us. Organizations like HateAid help victims and aim to raise society's awareness for a responsible use of our digital possibilities. That also includes sparking a public discourse that makes one thing clear: there is a need for action."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "249",
+      "de": "Das Lieblingssprichwort von Frau Ballon passt perfekt dazu:",
+      "zh": "Ballon 女士最喜欢的一句谚语正好契合这个主题：",
+      "en": "Ms. Ballon's favorite proverb fits this perfectly:"
+    },
+    {
+      "type": "guest",
+      "speaker": "Josephine Ballon",
+      "lines": "251–254",
+      "de": "Da beißt die Maus keinen Faden ab. Das heißt, da muss man jetzt einfach mit leben. Das ist jetzt die Realität und da muss man jetzt einfach mit umgehen und sich dem stellen. Das mag ich sehr gerne.",
+      "zh": "“铁板钉钉，无可回避。”（直译：“老鼠也咬不断这根线。”）意思是，这就是眼下必须面对的现实，我们只能接受它、应对它并直面它。我非常喜欢这句话。",
+      "en": "\"There's no getting around it\" (lit. \"The mouse won't bite off a thread there\"). That means you simply have to live with it now. That is the reality now, and you simply have to deal with it and face it. I really like that saying."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "256–262",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie doch einmal auf die Internetseite des Goethe-Instituts und des Europanetzwerk Deutsch. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig. Ich hoffe, dass Ihnen unser neues Format gefallen hat und dass Sie Lust haben, auch in der nächsten Folge wieder eine spannende Person kennenzulernen. Tschüss!",
+      "zh": "我是 Linda Achtermann，现在轮到您参与了。欢迎访问歌德学院和欧洲德语网络的官网。一如既往，本期节目的逐字稿、词汇表以及练习纸和答案都可以在 www.goethe.de/kurzundbuendig 找到。希望您喜欢我们的全新节目形式，并期待在下一期节目中继续认识一位精彩的人物。再见！",
+      "en": "I'm Linda Achtermann, and now it's your turn. Take a look at the website of the Goethe-Institut and Europanetzwerk Deutsch. As always, the transcript, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig. I hope you enjoyed our new format and that you're excited to meet another fascinating person in the next episode. Bye!"
+    },
+    {
+      "type": "footnote",
+      "lines": "*",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本逐字稿整理自口语录音，因此可能包含口语表达偏差或语法瑕疵。",
+      "en": "* This transcript is based on the spoken word and may therefore contain minor linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "die digitale Gewalt",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "Gewaltformen im Internet, z. B. Hasskommentare, Morddrohungen, Datenmissbrauch oder Fakeprofile",
+      "meaning_zh": "数字暴力，网络暴力",
+      "meaning_en": "digital violence, online abuse",
+      "quote_de": "HateAid ist eine Beratungsstelle für Betroffene von digitaler Gewalt."
+    },
+    {
+      "word": "der/die Betroffene",
+      "pos": "Nomen (m./f.)",
+      "article": "der/die",
+      "plural": "-n",
+      "meaning_de": "eine Person, die von einem negativen Ereignis oder einer Tat unmittelbar getroffen ist",
+      "meaning_zh": "当事人，受害者，受影响者",
+      "meaning_en": "affected person, victim",
+      "quote_de": "Unser Ziel ist es, die Situation von Betroffenen von digitaler Gewalt in Deutschland zu verändern."
+    },
+    {
+      "word": "jemanden mundtot machen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden durch Druck oder Einschüchterung daran hindern, seine Meinung zu äußern",
+      "meaning_zh": "使某人噤声，堵住某人的嘴",
+      "meaning_en": "to silence someone, to gag someone",
+      "quote_de": "Denn sie wird schon seit vielen Jahren strategisch genutzt im Internet, um Menschen mundtot zu machen.",
+      "example_de": "Durch gezielte Drohungen versuchen manche Gruppen, kritische Journalistinnen mundtot zu machen.",
+      "example_zh": "一些群体试图通过有针对性的威胁让持批评立场的女记者噤声。",
+      "example_en": "Through targeted threats, some groups try to silence critical journalists."
+    },
+    {
+      "word": "die Zielscheibe",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "hier: jemand, der zum Ziel von Angriffen, Spott oder Hass wird",
+      "meaning_zh": "靶子，众矢之的，攻击目标",
+      "meaning_en": "target (of attacks or ridicule)",
+      "quote_de": "Politiker*innen, vor allem auch auf kommunaler Ebene, die völlig ungeschützt sich im Netz bewegen und zur Zielscheibe werden."
+    },
+    {
+      "word": "die Handhabe",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "Möglichkeit oder rechtliches Mittel, um gegen etwas vorzugehen",
+      "meaning_zh": "应对手段，法律依据，抓手",
+      "meaning_en": "recourse, legal handle, means of action",
+      "quote_de": "Was haben denn jetzt Opfer überhaupt für eine Handhabe, wenn ihnen digitale Gewalt widerfährt?"
+    },
+    {
+      "word": "die Bestrebung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "das Bemühen oder Streben nach einem bestimmten Ziel",
+      "meaning_zh": "努力，企图，动向",
+      "meaning_en": "endeavor, effort, aspiration",
+      "quote_de": "Dann gibt es natürlich in erster Linie erst mal die Bestrebungen, das Ganze zu entfernen, das heißt zu löschen."
+    },
+    {
+      "word": "willkürlich",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "nach eigenem Belieben, ohne klare Regeln oder nachvollziehbare Begründung",
+      "meaning_zh": "任意的，随意的，武断的",
+      "meaning_en": "arbitrary",
+      "quote_de": "Leider ist das auch sehr, ja, willkürlich gehandhabt, sodass man da natürlich keine Garantie für bieten kann."
+    },
+    {
+      "word": "die Strafanzeige",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "die offizielle Meldung einer möglichen Straftat bei der Polizei oder Staatsanwaltschaft",
+      "meaning_zh": "刑事报案，控告",
+      "meaning_en": "criminal complaint, police report",
+      "quote_de": "Es gibt die Möglichkeit, außerdem natürlich über eine Strafanzeige nachzudenken."
+    },
+    {
+      "word": "etwas in Erwägung ziehen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "über eine Möglichkeit ernsthaft nachdenken, etwas in Betracht ziehen",
+      "meaning_zh": "考虑某事，将某事纳入考量",
+      "meaning_en": "to take something into consideration, to consider",
+      "quote_de": "Aber es ist wichtig, dass Betroffene diese Möglichkeit in Erwägung ziehen.",
+      "example_de": "Nach dem Vorfall zog das Unternehmen ernsthaft in Erwägung, rechtliche Schritte einzuleiten.",
+      "example_zh": "事件发生后，该公司认真考虑采取法律行动。",
+      "example_en": "After the incident, the company seriously considered taking legal action."
+    },
+    {
+      "word": "die Evidenz",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "unumstößliche, belegbare Tatsache; empirischer Nachweis",
+      "meaning_zh": "确凿证据，实证",
+      "meaning_en": "evidence, empirical proof",
+      "quote_de": "Weil nur, wenn diese Fälle auch in den Akten der Strafverfolgungsbehörden landen, haben wir die Möglichkeit, auch eine Evidenz aufzuzeigen."
+    },
+    {
+      "word": "mit zweierlei Maß messen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "gleiche Sachverhalte unterschiedlich und ungerecht bewerten",
+      "meaning_zh": "采取双重标准，厚此薄彼",
+      "meaning_en": "to apply a double standard",
+      "quote_de": "Wir messen da mit zweierlei Maß im analogen und im online Leben.",
+      "example_de": "Kritiker werfen der Behörde vor, bei der Bewertung von Verstößen mit zweierlei Maß zu messen.",
+      "example_zh": "批评者指责该机构在评估违规行为时采取双重标准。",
+      "example_en": "Critics accuse the authority of applying a double standard when evaluating violations."
+    },
+    {
+      "word": "die Strafbarkeitslücke",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "ein Bereich im Strafrecht, in dem ein schädliches Verhalten bislang nicht strafbar ist",
+      "meaning_zh": "刑事处罚漏洞，法律空白",
+      "meaning_en": "loophole in criminal liability",
+      "quote_de": "Wir sehen aber, dass dadurch auch wichtige Strafbarkeitslücken geschlossen wurden."
+    },
+    {
+      "word": "die Verleumdung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "das bewusste Verbreiten unwahrer Tatsachen, um dem Ruf einer Person zu schaden",
+      "meaning_zh": "诽谤，恶意中伤",
+      "meaning_en": "defamation, slander",
+      "quote_de": "Was diese Gesetzentwürfe allerdings noch nicht regeln, ist tatsächlich der Bereich der Beleidigungsdelikte, der Verleumdung."
+    },
+    {
+      "word": "das Hindernis",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-se",
+      "meaning_de": "etwas, das ein Vorhaben erschwert oder verhindert",
+      "meaning_zh": "障碍，阻力",
+      "meaning_en": "obstacle, barrier",
+      "quote_de": "Was ist das größte Hindernis bei dieser Veränderung?"
+    },
+    {
+      "word": "die Klarnamenpflicht",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "die gesetzliche Verpflichtung, im Internet unter dem eigenen bürgerlichen Namen aufzutreten",
+      "meaning_zh": "网络实名制义务",
+      "meaning_en": "mandatory real-name policy",
+      "quote_de": "Wir vertreten nicht die Ansicht, dass es eine Klarnamenpflicht im Netz geben sollte."
+    },
+    {
+      "word": "am längeren Hebel sitzen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "in einer Auseinandersetzung die größere Macht oder die bessere Verhandlungsposition haben",
+      "meaning_zh": "掌握主动权，处于优势地位",
+      "meaning_en": "to hold the upper hand, to have the leverage",
+      "quote_de": "Die sitzen auf den Daten, die man braucht, um Menschen zu identifizieren und die sitzen ja genau dann eben auch am längeren Hebel.",
+      "example_de": "Bei den Tarifverhandlungen sitzen die großen Konzerne oft am längeren Hebel.",
+      "example_zh": "在劳资谈判中，大型企业集团往往掌握着主动权。",
+      "example_en": "In collective bargaining negotiations, large corporations often hold the upper hand."
+    },
+    {
+      "word": "die Vorreiterrolle",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "die Position als Pionier, der als Erster neue Wege geht und anderen als Beispiel dient",
+      "meaning_zh": "领先示范作用，先锋角色",
+      "meaning_en": "pioneering role, leading role",
+      "quote_de": "Deutschland ist mit dem Netzwerkdurchsetzungsgesetz schon tatsächlich in einer Vorreiterrolle."
+    },
+    {
+      "word": "im Sande verlaufen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ohne Ergebnis bleiben, allmählich scheitern oder ergebnislos enden",
+      "meaning_zh": "不了了之，无果而终",
+      "meaning_en": "to come to nothing, to fizzle out",
+      "quote_de": "Frau Ballon erzählte uns, dass die meisten Strafanzeigen oft im Sande verlaufen.",
+      "example_de": "Trotz großer Ankündigungen verlief die Reform am Ende im Sande.",
+      "example_zh": "尽管当初大张旗鼓地宣布，这项改革最终还是不了了之。",
+      "example_en": "Despite big announcements, the reform ultimately came to nothing."
+    },
+    {
+      "word": "anwaltlich",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "durch einen Rechtsanwalt oder eine Rechtsanwältin erfolgend",
+      "meaning_zh": "律师的，法律代理的",
+      "meaning_en": "legal, by a lawyer",
+      "quote_de": "Man braucht meistens anwaltliche Unterstützung dafür."
+    },
+    {
+      "word": "vorschießen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Geld vorab auslegen oder bezahlen, das später zurückgezahlt wird",
+      "meaning_zh": "垫付，预付",
+      "meaning_en": "to advance (money/costs)",
+      "quote_de": "Man braucht die Möglichkeit, erstmal auch zum Beispiel Gerichtskosten vorzuschießen.",
+      "example_de": "Die Organisation schießt die Anwaltskosten vor, damit Betroffene klagen können.",
+      "example_zh": "该机构垫付律师费，以便受害者能够提起诉讼。",
+      "example_en": "The organization advances the legal fees so that victims can file a lawsuit."
+    },
+    {
+      "word": "der Diskurs",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "eine öffentliche, tiefgehende Diskussion über ein gesellschaftlich relevantes Thema",
+      "meaning_zh": "公共讨论，话语，论述",
+      "meaning_en": "discourse, public debate",
+      "quote_de": "Dazu gehört auch, einen Diskurs anzustoßen, in dem deutlich wird: Es gibt Handlungsbedarf."
+    },
+    {
+      "word": "Da beißt die Maus keinen Faden ab.",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine Tatsache steht unabänderlich fest und lässt sich nicht leugnen oder ändern",
+      "meaning_zh": "铁板钉钉，无可回避（直译：老鼠也咬不断这根线）",
+      "meaning_en": "There's no getting around it; that's an undeniable fact.",
+      "quote_de": "Da beißt die Maus keinen Faden ab. Das heißt, da muss man jetzt einfach mit leben.",
+      "example_de": "Ohne mehr Investitionen in die Bildung geht es nicht – da beißt die Maus keinen Faden ab.",
+      "example_zh": "不增加教育投入是不行的——这一点铁板钉钉、无可回避。",
+      "example_en": "We can't manage without more investment in education—there's no getting around it."
+    }
+  ],
+  "exercises": {
+    "source_note": "官方 Arbeits- und Lösungsblatt",
+    "sections": [
+      {
+        "title_de": "I. Was wird im Podcast gesagt? Bitte kreuzen Sie die richtige Antwort an. Mehrere Lösungen können möglich sein.",
+        "title_zh": "一、听力理解：请勾选正确选项（可能不止一个正确答案）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Ziel von HateAid ist es,",
+            "prompt_zh": "HateAid 的目标是：",
+            "options": [
+              "Betroffene von digitaler Gewalt zu beraten.",
+              "Situation von Betroffenen von digitaler Gewalt zu verbessern.",
+              "Betroffene von digitaler Gewalt zu verbessern."
+            ],
+            "answer": "Situation von Betroffenen von digitaler Gewalt zu verbessern.",
+            "explanation_zh": "Ballon 在回答问题 1 时明确表示：„unser Ziel ist es, die Situation von Betroffenen von digitaler Gewalt in Deutschland zu verändern.“（目标是改善德国数字暴力受害者的处境）。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Betroffene von digitaler Gewalt",
+            "prompt_zh": "数字暴力的受害者：",
+            "options": [
+              "können sich gar nicht wehren.",
+              "können sich wehren.",
+              "können eine Strafanzeige stellen."
+            ],
+            "answer": "können sich wehren. / können eine Strafanzeige stellen.",
+            "explanation_zh": "官方答案为后两项：受害者并非束手无策，他们可以举报要求删帖、提出刑事报案（Strafanzeige stellen），必要时还可提起民事诉讼。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Strafbar",
+            "prompt_zh": "构成刑事犯罪的是：",
+            "options": [
+              "sind in Deutschland alle Delikte im Bereich von digitaler Gewalt.",
+              "sind in Deutschland viele Delikte im Bereich von digitaler Gewalt.",
+              "sind in Deutschland alle Delikte im Bereich der Verleumdung."
+            ],
+            "answer": "sind in Deutschland viele Delikte im Bereich von digitaler Gewalt.",
+            "explanation_zh": "虽然《反仇恨犯罪法》填补了许多刑法漏洞，但在侮辱、诽谤等领域仍未完全覆盖，因此是“许多”而非“全部”数字暴力行为在德国已构成犯罪。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Es ist schwer, die digitale Gewalt zu verfolgen, weil",
+            "prompt_zh": "追责数字暴力之所以困难，是因为：",
+            "options": [
+              "die Nutzer anonym sind.",
+              "die Betroffenen anonym sind.",
+              "die Betreiber von Online-Plattformen anonym sind."
+            ],
+            "answer": "die Nutzer anonym sind.",
+            "explanation_zh": "用户可以在网上匿名或化名活动，且海外平台往往拒绝配合提供识别身份所需的数据。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Die Rechte der Betroffenen",
+            "prompt_zh": "受害者的权利：",
+            "options": [
+              "sind in allen EU-Ländern einheitlich geregelt.",
+              "sind je nach EU-Land unterschiedlich geregelt.",
+              "sind in Deutschland relativ gut geregelt."
+            ],
+            "answer": "sind je nach EU-Land unterschiedlich geregelt. / sind in Deutschland relativ gut geregelt.",
+            "explanation_zh": "官方答案为后两项：欧盟尚未完成统一的《数字服务法》立法，各国规定不一；而德国凭借《网络执行法》处于相对领先地位。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Bitte ergänzen Sie den untenstehenden Lückentext durch die passenden Vokabeln aus der Vokabelliste!",
+        "title_zh": "二、选词填空：请从词库中选出合适词汇填入空白处（注意词形变化）",
+        "type": "cloze",
+        "word_bank": [
+          "anwaltliche",
+          "Bestrebungen",
+          "Betroffene",
+          "Diskurs",
+          "Erwägung",
+          "Hebel",
+          "Hindernis",
+          "Vorreiterrolle",
+          "vorschießen",
+          "Zielscheibe"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Wenn einzelne Menschen nicht mehr ihre Meinung sagen können, trifft das die ganze Gesellschaft: Eine gesunde Demokratie funktioniert nur, wenn sich alle im Netz sicher fühlen, am öffentlichen _______ teilzunehmen.",
+            "answer": "Diskurs",
+            "explanation_zh": "am öffentlichen Diskurs teilnehmen（参与公共讨论）。"
+          },
+          {
+            "number": 2,
+            "text_de": "Zur _______ von Hass im Netz werden oft Menschen, die als „anders“ wahrgenommen werden; sei es wegen ihrer Überzeugungen, Hautfarbe, sexuellen Orientierung oder anderen Faktoren.",
+            "answer": "Zielscheibe",
+            "explanation_zh": "zur Zielscheibe von Hass werden（成为网络仇恨的靶子）。"
+          },
+          {
+            "number": 3,
+            "text_de": "Seit einigen Jahren wenden sich zunehmend Frauen und Mädchen an die Fachberatungsstellen, wenn sie von „digitaler Gewalt“ oder „Cybergewalt“ betroffen sind. Aber: Ein großes _______ stellt die desolate finanzielle Situation der meisten Beratungsstellen dar. Die Ausstattung der Beratungsstellen ist Aufgabe der Länder und Kommunen und hier wird seit Jahren eher eingespart als aufgestockt.",
+            "answer": "Hindernis",
+            "explanation_zh": "ein großes Hindernis darstellen（构成一大障碍）。"
+          },
+          {
+            "number": 4,
+            "text_de": "HateAid ist eine unabhängige und überparteiliche gemeinnützige Organisation, die Betroffenen von digitaler Gewalt hilft. Mit ihrem Prozessfinanzierungsfonds haben sie eine _______ in Deutschland, denn dieser funktioniert nach dem Solidaritätsprinzip: Die erfolgreich eingeklagten Schmerzensgelder spenden die Betroffenen an den Fonds zurück und helfen damit den nächsten Betroffenen, ein Gerichtsverfahren zu finanzieren.",
+            "answer": "Vorreiterrolle",
+            "explanation_zh": "eine Vorreiterrolle haben（发挥领先示范作用）。"
+          },
+          {
+            "number": 5,
+            "text_de": "Die Organisation HateAid rät grundsätzlich allen Opfern von digitaler Gewalt auch eine Strafanzeige in _______ zu ziehen. Falls sich _______ für eine Zivilklage entscheiden, _______ HateAid in geeigneten Fällen u.a. die Kosten für eine _______ Beratung und Vertretung _______.",
+            "answer": "Erwägung / Betroffene / schießt ... vor / anwaltliche",
+            "explanation_zh": "四空依次为：in Erwägung ziehen（考虑）、Betroffene（受害者）、schießt ... vor（可分动词 vorschießen，垫付）、anwaltliche（律师的）。"
+          },
+          {
+            "number": 6,
+            "text_de": "Private Firmen, die Öffentlichkeit auf ihren geschlossenen Plattformen stattfinden lassen, sitzen am längeren _______, denn: Ja, sie müssen jetzt weltweit löschen, aber sie und ihre Algorithmen entscheiden, welche Inhalte ähnlich genug sind, um ebenfalls gelöscht oder nicht gelöscht zu werden.",
+            "answer": "Hebel",
+            "explanation_zh": "am längeren Hebel sitzen（掌握主动权）。"
+          },
+          {
+            "number": 7,
+            "text_de": "Bezüglich der Anonymität von Nutzer*innen im Internet bestehen insbesondere staatliche _______ zur Änderung und Überwachung. Diese stoßen jedoch regelmäßig auf großen Widerstand, etwa bei Vertreter*innen von (digitalen) Menschenrechten, rechtspolitischen Initiativen und Expert*innen.",
+            "answer": "Bestrebungen",
+            "explanation_zh": "staatliche Bestrebungen（国家层面的动向/企图）。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Verbinden Sie die aus dem Englischen entlehnten Fachbegriffe mit den deutschen Erläuterungen.",
+        "title_zh": "三、术语匹配：将源自英语的网络暴力专业术语与德语释义连线",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "Cybergrooming",
+            "match": "c. gezielte sexuelle Belästigung von Kindern und Jugendlichen im Internet.",
+            "meaning_zh": "网络诱拐（针对未成年人的网络性骚扰/诱骗）",
+            "answer": "1 c",
+            "explanation_zh": "Cybergrooming 指成年人在网上蓄意接近并对儿童或青少年实施性骚扰/性诱骗。"
+          },
+          {
+            "number": 2,
+            "term": "Cyberharassment",
+            "match": "g. Nutzen des Internets, um unaufgefordert in Interaktion mit einer Person zu treten, oft auch um Beleidigungen, Beschimpfungen und Drohungen auszusprechen.",
+            "meaning_zh": "网络骚扰（未经允许反复接触并进行侮辱、谩骂或威胁）",
+            "answer": "2 g",
+            "explanation_zh": "Cyberharassment 指利用互联网主动骚扰他人，常伴有侮辱、辱骂与威胁。"
+          },
+          {
+            "number": 3,
+            "term": "Cybermobbing",
+            "match": "a. systematisches Schikanieren und Quälen von Personen über einen längeren Zeitraum unter Verwendung digitaler Medien.",
+            "meaning_zh": "网络霸凌（长期系统性地通过数字媒介欺凌折磨他人）",
+            "answer": "3 a",
+            "explanation_zh": "Cybermobbing 强调较长时期内、系统性地借助数字媒体欺凌和折磨受害者。"
+          },
+          {
+            "number": 4,
+            "term": "Cyberstalking",
+            "match": "e. das Nachstellen, Belästigen, Einschüchtern und Bedrohen einer Person mittels digitaler Medien und technischer Hilfsmittel.",
+            "meaning_zh": "网络跟踪（借助数字与技术手段尾随、纠缠、恐吓他人）",
+            "answer": "4 e",
+            "explanation_zh": "Cyberstalking 对应德语 Nachstellen（跟踪缠扰），即通过技术手段持续监视与恐吓。"
+          },
+          {
+            "number": 5,
+            "term": "Doxing",
+            "match": "b. das internetbasierte Zusammentragen persönlicher Daten und die anschließende Veröffentlichung dieser Daten mit dem Ziel, die Betroffenen bloßzustellen oder einzuschüchtern.",
+            "meaning_zh": "人肉搜索 / 开盒（搜集并公开他人隐私数据以羞辱或恐吓）",
+            "answer": "5 b",
+            "explanation_zh": "Doxing 源自 docs（文档），指搜集并曝光受害者住址、电话等个人隐私信息。"
+          },
+          {
+            "number": 6,
+            "term": "Hatespeech",
+            "match": "f. eine Form des Cyberharassment, mit dem gezielt Menschen oder bestimmte Gruppen angegriffen und abgewertet werden. Hatespeech ruft zu Hass und Gewalt auf und ist eng verwoben mit Sexismus, sexualisierter Gewalt und Rassismus.",
+            "meaning_zh": "仇恨言论（蓄意攻击贬低特定个人或群体、煽动仇恨与暴力）",
+            "answer": "6 f",
+            "explanation_zh": "Hatespeech 常与性别歧视、种族主义交织，煽动仇恨与暴力。"
+          },
+          {
+            "number": 7,
+            "term": "Sexting",
+            "match": "h. das digitale Verschicken oder Austauschen freiwillig erstellter intimer Fotos von sich selbst.",
+            "meaning_zh": "色情短信 / 私密照发送（通过数字渠道发送自愿拍摄的私密照片）",
+            "answer": "7 h",
+            "explanation_zh": "Sexting 是 sex 与 texting 的合成词，指通过电子设备发送或交换自拍私密影像。"
+          },
+          {
+            "number": 8,
+            "term": "Shitstorm",
+            "match": "d. das lawinenartige Auftreten negativer, diskreditierender oder beleidigender Kommentare in sozialen Netzwerken und Kommentarspalten.",
+            "meaning_zh": "网络风暴 / 舆论围攻（社交网络评论区雪崩式爆发的负面与侮辱性评论）",
+            "answer": "8 d",
+            "explanation_zh": "Shitstorm 在德语媒体中极常用，指针对某人或某机构雪崩般爆发的网络抨击浪潮。"
+          }
+        ]
+      }
+    ]
+  }
+}

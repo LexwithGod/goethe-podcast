@@ -1,0 +1,747 @@
+{
+  "id": "folge-5",
+  "number": 5,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 5: Deutsche Wälder helfen",
+  "title_zh": "第 5 期：助力德国森林",
+  "title_en": "Episode 5: Helping German Forests",
+  "host": "Linda Achtermann",
+  "guest": "Boris Kohnke",
+  "duration": "00:14:10",
+  "pub_date": "2022-06-27",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/4f/6421efe226ed30b9c301ee4f/93f55eeba2106052316ee10bdf8468ec.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/deutsche-waelder-helfen_6421efdede04bee02d0e9034",
+  "source_pdf": "skript-miniwaelder_folge5.pdf",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "目前德国森林面积约为1100万公顷，占国土总面积的约32%，在吸收二氧化碳、应对气候变化方面发挥着至关重要的作用。公益协会“公民森林”（Citizen Forest e.V.）希望通过发动普通市民积极参与，并采用日本植物生态学家宫胁昭发明的“宫胁造林法”，在城乡空闲地块上种植生长迅速、不受商业采伐的迷你森林。联合创始人鲍里斯·科恩克（Boris Kohnke）在本期节目中分享了协会的理念、实践方式以及所面临的审批与法律障碍。",
+  "summary_en": "Germany's forests currently cover around 11 million hectares—roughly 32 percent of the country's total area—playing a vital role in absorbing CO2 and combating climate change. The organization Citizen Forest e.V. aims to expand forested areas through civic engagement, planting fast-growing, non-commercial 'Mini Forests' using the Miyawaki method on unused plots even within cities. Co-founder Boris Kohnke explains how their planting events work, why they focus on empowering local communities, and what legal and bureaucratic hurdles stand in the way.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐：《简明德语》——他们在改变德国]",
+      "en": "[Jingle: kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–7",
+      "de": "Hallo zu einer neuen Folge kurz und bündig. Ich bin Linda Achtermann und ich spreche auch heute für Sie mit jemandem, der etwas in Deutschland verändern will. Und damit geht es auch im weitesten Sinne um ein Thema, was gerade uns Deutschen sehr am Herzen liegt.",
+      "zh": "欢迎收听新一期《简明德语》。我是琳达·阿赫特曼，今天我依然将为您采访一位想要在德国推动变革的人士。从广义上来说，本期涉及的也是一个令我们德国人尤为牵挂的话题。",
+      "en": "Hello and welcome to a new episode of kurz & bündig. I am Linda Achtermann, and today I am once again speaking with someone who wants to change something in Germany. In the broadest sense, this also concerns a topic that is especially close to our hearts as Germans."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "8–13",
+      "de": "Wir sprechen heute über das Thema Wald, denn im Kampf gegen den Klimawandel müssen wir uns auch um den deutschen Forst Gedanken machen. Und das in zweierlei Hinsicht: Zum einen geht es darum, den jetzigen Bestand zu schützen, und zum anderen ist die Neubepflanzung einer Fläche mit Bäumen eine der effizientesten Methoden, um CO2 zu binden.",
+      "zh": "今天我们要谈论的话题是森林，因为在应对气候变化的斗争中，我们也必须关注德国的林地。这体现在两个方面：一方面要保护现有的森林资源，另一方面，在土地上重新植树造林是固定二氧化碳最高效的方法之一。",
+      "en": "Today we are talking about the topic of forests, because in the fight against climate change we also need to think about German woodlands. And this in two respects: on the one hand, it is about protecting existing forest stock, and on the other hand, replanting an area with trees is one of the most efficient methods for binding CO2."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "14–20",
+      "de": "Derzeit umfasst der deutsche Wald zirka elf Millionen Hektar, was ungefähr 32 Prozent der Gesamtfläche der Bundesrepublik ausmacht. Und wenn es nach Organisationen wie Citizen Forest geht, soll das noch sehr viel mehr werden. Vor allem mit dem Engagement von Bürgerinnen und Bürgern. Wie das aussieht und wie das funktionieren kann, das erzählt uns einer der Mitbegründer von Citizen Forest e.V., Boris Kohnke. Hallo, Herr Kohnke!",
+      "zh": "目前德国的森林面积约为1100万公顷，约占德意志联邦共和国国土总面积的32%。如果按照“公民森林”（Citizen Forest）这类组织的设想，森林面积还应该大大增加，尤其是借助广大市民的积极参与。具体是怎么做的、又如何运作呢？“公民森林”注册协会的联合创始人之一鲍里斯·科恩克将为我们讲述。您好，科恩克先生！",
+      "en": "Currently, German forests cover approximately eleven million hectares, which accounts for about 32 percent of the total area of the Federal Republic. And if organizations like Citizen Forest have their way, that should become much more—above all through the commitment of citizens. One of the co-founders of Citizen Forest e.V., Boris Kohnke, will tell us what that looks like and how it can work. Hello, Mr. Kohnke!"
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "21–22",
+      "de": "Hallo.",
+      "zh": "您好。",
+      "en": "Hello."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "23–32",
+      "de": "Herzlich willkommen! Ich glaube, bevor wir jetzt zu unseren Fragen kommen, die wir sowieso immer all unseren Interviewpartner*innen stellen in diesem Podcast, sollten wir erstmal uns ein bisschen vor Augen führen, wie Projekte Ihres Vereins denn aussehen können. Und zum Glück gibt es da ja gerade sehr aktuelle Beispiele. So wie ich das gelesen habe, haben Sie gerade erst im September mehrere sogenannte Mini Forests um Hamburg herum angelegt. Ist das so richtig?",
+      "zh": "热烈欢迎您！在进入我们每期播客都会向所有受访嘉宾提出的固定问题之前，我觉得我们应该先了解一下贵协会的项目具体是什么样的。幸运的是，眼下就有非常新的实例。据我读到的报道，您刚刚在九月份于汉堡周边营造了好几片所谓的“迷你森林”（Mini Forests），是这样吗？",
+      "en": "Welcome! Before we get to the questions that we always ask all our interviewees in this podcast anyway, I think we should first get a picture of what your association's projects can look like. And fortunately, there are very recent examples right now. As I read, you just planted several so-called Mini Forests around Hamburg in September. Is that right?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "33–49",
+      "de": "Das ist so richtig. Mini Forests aber auch nur, weil die Grundstücke relativ klein waren oder wir noch keine Genehmigung für großflächige Aufforstung haben. Wir machen auch größere Flächen, aber grundsätzlich: Wie sieht so eine Aktion aus? Bei uns kommen immer relativ viele Menschen zusammen, weil es ist relativ einfach, Menschen zu finden, die aktiv etwas gegen den Klimawandel tun wollen, die einen Spaten in die Hand nehmen möchten, die Bäume pflanzen möchten. Die Aktion ist auch immer mit einem netten Rahmen bei uns umgeben. Es gibt auch immer ein bisschen Beiprogramm, Verpflegung. Das Ganze soll natürlich auch Spaß machen. Sich nur einzuschränken und für den Umweltschutz zu arbeiten ist eine Sache, da kriegt man irgendwann nicht mehr so viele Leute zusammen. Also grundsätzlich haben wir je nach Fläche zwischen 50 und 150 Menschen, die mit uns zusammen viele kleine Löcher in die Erde buddeln, kleine Setzlinge einpflanzen und danach haben wir dann unsere Tiny Forests, unseren kleinen Wald.",
+      "zh": "没错。之所以叫“迷你森林”，只是因为那些地块相对较小，或者我们还没有拿到大面积造林的许可。我们也会做更大的地块，但总体来说，这样一场植树活动是什么样的呢？我们每次都会聚集相当多的人，因为要找到愿意积极行动对抗气候变化、愿意拿起铁锹去种树的人其实相对容易。而且我们的活动总是配有轻松愉快的氛围，还会有一些配套活动和餐食供应。整件事当然也要有趣才行。如果环保只意味着自我克制、苦哈哈地干活，久而久之就很难召集到那么多人了。所以基本上根据地块大小，我们会有50到150人一起在土里挖出许多小坑，种下小树苗，之后我们就拥有了属于自己的“微型森林”，我们的小树林。",
+      "en": "That is correct. Mini Forests only because the plots were relatively small or we don't yet have permits for large-scale reforestation. We do larger areas too, but basically: what does such an event look like? Quite a lot of people always come together with us, because it's relatively easy to find people who want to actively do something against climate change, who want to pick up a spade and plant trees. The event is also always surrounded by a nice setting with us—there's always a bit of a side program and refreshments. The whole thing is supposed to be fun, of course. Simply restricting oneself and working for environmental protection is one thing, and eventually you won't get as many people together for that. So basically, depending on the area, we have between 50 and 150 people who dig lots of little holes in the ground with us, plant small saplings, and afterward we have our Tiny Forests, our little woodland."
+    },
+    {
+      "type": "timestamp",
+      "lines": "50",
+      "time": "02:31"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "51–56",
+      "de": "Und wie manch andere Wälder von Citizen Forest e.V. wurde die Fläche am Ortsrand von Bönningstedt bei Hamburg nach der sogenannten Miyawaki-Methode bepflanzt. Diese geht auf den gleichnamigen japanischen Pflanzensoziologen, Akira Miyawaki, zurück und hat zum Vorteil, dass Wälder, die in dieser Art wachsen, besonders schnell wachsen.",
+      "zh": "与“公民森林”协会的其他一些林地一样，汉堡附近伯宁施泰特镇边缘的这片土地采用了所谓的“宫胁法”进行种植。这种方法源自同名的日本植物社会学家宫胁昭（Akira Miyawaki），其优势在于以这种方式培育的森林生长速度特别快。",
+      "en": "And like several other forests by Citizen Forest e.V., the plot on the outskirts of Bönningstedt near Hamburg was planted using the so-called Miyawaki method. This goes back to the Japanese plant sociologist of the same name, Akira Miyawaki, and has the advantage that forests grown this way grow particularly fast."
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "57–74",
+      "de": "Unseren Verein gibt es erst seit 2019. Unsere erste Fläche ist zeitgleich mit einer klassischen Aufforstung ein paar Hundert Meter weiter gepflanzt worden und da kann man das sehr schön sehen. Unsere Bäume sind ungefähr vier Meter auf der Fläche groß, die größten auf der klassischen Aufforstungsfläche sind dann auch nicht mehr als zwei Meter. Die Miyawaki-Methode ist im Prinzip was relativ Einfaches. Man guckt sich die Vegetation in der Umgebung an: Was würde dann natürlicherweise wachsen? Und pflanzt das genauso, wie die Natur das im Verlauf von 20, 30, 50 Jahren machen würde, wenn man sie sich selbst überlassen würde. Das ist der eine Aspekt, der zweite Aspekt ist, man bereitet den Boden vor und ergänzt spezifisch das, was dem Boden an dem Standort fehlt, damit die Bäume wachsen können.",
+      "zh": "我们协会2019年才成立。我们的第一块林地与几百米外的一片传统造林区是同一时间种下的，两相对比看得非常清楚：我们地块上的树已经长到大约四米高了，而传统造林区里最高的树也不过两米。宫胁法原理上其实相对简单：观察周边的原生植被，看看这里自然状态下原本会长些什么，然后就按照大自然在无人干预的情况下花二三五十年自然演替出的群落结构直接进行密植。这是一个方面；第二个方面是对土壤进行预处理，有针对性地补充该地块土壤所缺乏的养分，让树木能够茁壮成长。",
+      "en": "Our association has only existed since 2019. Our first plot was planted at the same time as a conventional reforestation site a few hundred meters away, and you can see the difference very clearly there. Our trees are about four meters tall on our plot, while the tallest ones on the conventional reforestation site are no more than two meters. The Miyawaki method is actually relatively simple in principle. You look at the vegetation in the surrounding area: what would grow here naturally? And you plant it in the exact same way nature would over the course of 20, 30, or 50 years if left to itself. That is one aspect; the second aspect is that you prepare the soil and specifically supplement what the soil at that location is lacking so that the trees can grow."
+    },
+    {
+      "type": "question",
+      "lines": "75",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：德国有哪些地方必须做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "76–78",
+      "de": "Und wenn Ihr Verein jetzt erst 2019 gegründet wurde - Sie sind einer der Mitbegründer -, dann hat diese Frage wahrscheinlich genau was mit dem Gründungsgrund Ihres Vereins zu tun, oder?",
+      "zh": "既然贵协会2019年才成立——而您是联合创始人之一——那么这个问题想必正好与您创立协会的初衷息息相关吧？",
+      "en": "And since your association was only founded in 2019—and you are one of the co-founders—this question probably has a lot to do with the very reason your association was founded, right?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "79–89",
+      "de": "Genau. Das muss man sogar noch ein bisschen ausdehnen: Was muss in Deutschland anders gemacht werden? Da würde ich Deutschland streichen und weltweit einsetzen. Es muss etwas dagegen getan werden, dass das Klima sich verändert auf unserem Planeten, sonst entziehen wir uns hier relativ kurzfristig die Lebensgrundlage. Wird wahrscheinlich die Welt nicht weiter betreffen, aber die Menschheit wird es betreffen. Und wenn wir eine Aussicht haben wollen, die nächsten 100 Jahre perspektivisch noch zu überleben, müssen wir irgendwas gegen den Klimawandel machen.",
+      "zh": "没错。甚至还得把范围再扩大一点：“德国有哪些地方必须做出改变？”我会把“德国”划掉，换成“全世界”。我们必须采取行动阻止地球气候变化，否则在相对较短的时间内，我们就会毁掉自己的生存根基。地球本身大概不会因此怎么样，但受影响的将是人类。如果我们希望在未来100年里依然有生存下去的前景，就必须采取行动应对气候变化。",
+      "en": "Exactly. You even have to expand that a bit: 'What needs to be done differently in Germany?' I would cross out Germany and put in 'worldwide'. Something must be done about the fact that the climate is changing on our planet, otherwise we will destroy our own basis of existence here in the relatively short term. It probably won't bother the Earth much, but it will affect humanity. And if we want to have a prospect of still surviving over the next 100 years, we have to do something against climate change."
+    },
+    {
+      "type": "timestamp",
+      "lines": "90",
+      "time": "04:13"
+    },
+    {
+      "type": "vocab",
+      "term": "ausdehnen",
+      "lines": "91–95",
+      "de": "Ausdehnen ist ein Verb und beschreibt, dass Dinge wachsen und größer werden. Hier benutzt der Gesprächspartner das Wort im übertragenen Sinne und ist dafür, dass wir nicht nur danach fragen, was sich in Deutschland ändern muss, sondern weltweit.",
+      "zh": "“ausdehnen”是一个动词，表示事物扩展、变大。在这里，受访嘉宾使用的是它的引申义，主张我们不应只问德国需要改变什么，而应该将视野扩展到全世界。",
+      "en": "'Ausdehnen' is a verb describing things growing and expanding. Here, the interviewee uses the word figuratively, advocating that we should not only ask what needs to change in Germany, but worldwide."
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "96–123",
+      "de": "Deswegen, was muss anders gemacht werden? Es müssen die Klimaschutzziele mehr in den Fokus gestellt werden, nicht nur deutschlandweit, sondern weltweit. Sonst haben wir einfach keine Grundlage für das Leben. Die Enkel und unsere Urenkel haben nichts mehr, wo sie darauf leben können. Das ist auch der direkte Grund, warum wir diesen Verein gegründet haben. Ich habe den Verein mit … die Idee des Vereins mit jemand anders aus meinem Ort zusammen entwickelt. Der hat ein Buch gelesen, das nennt sich Drawdown. Das sind die 100 effizientesten Methoden gegen den Klimawandel zusammengefasst und wenn man die durchgeht, dann findet man unter den ersten 15 - ich glaube, an Stelle 7 oder 8 - findet man Aufforstung. Alles was da vorkommt, sind Sachen, die kann man nicht lokal machen. Ich kann nicht für weltweit bessere Bildung sorgen. Ich kann die Solarenergie nicht vorantreiben, außer mir Solarzellen aufs Dach zu legen. Aber die eine Stelle, wo man es machen kann, ist: Ich kann Bäume einpflanzen. Das ist das erste, was funktioniert. Und dann haben wir uns überlegt, wie kriegen wir Konzepte hin, dass wir dieses Bäumepflanzen möglichst effizient - erst mal in Deutschland und dann Europa und dann wahrscheinlich auch weltweit - versuchen mit einer bestimmten Art und Weise voranzutreiben.",
+      "zh": "因此，必须做出什么改变呢？气候保护目标必须被置于更核心的位置，不仅是在全德国，而且是在全世界。否则我们根本就没有生存的基础，我们的子孙后代将无处安身。这也正是我们创立这个协会的直接原因。我与当地的另一位朋友共同构想了这个协会的理念。他读了一本叫《反转地球暖化》（Drawdown）的书，里面总结了应对气候变化的100种最高效方法。逐一翻看时，你会发现在前15名里——我记得是第7还是第8位——就是“植树造林”。榜单里其他项目大多无法在本地凭个人之力完成：我无法推动全球教育改善，我也无法大规模推进太阳能，顶多在自家屋顶装几块光伏板。但唯独有一件事是你可以亲手去做的：种树。这是第一件切实可行的事。于是我们开始思考，如何设计出一套方案，以某种特定方式尽可能高效地推动植树造林——先在德国，再到欧洲，之后或许推广到全世界。",
+      "en": "Therefore, what needs to be done differently? Climate protection goals must be put more into focus, not just across Germany, but worldwide. Otherwise, we simply have no basis for life. Our grandchildren and great-grandchildren will have nothing left to live on. That is also the direct reason why we founded this association. I developed the idea for the association together with someone else from my town. He read a book called 'Drawdown', which summarizes the 100 most efficient methods against climate change, and when you go through them, you find reforestation among the top 15—I think at number 7 or 8. Everything else listed there are things you can't do locally. I can't provide better education worldwide. I can't push solar energy forward, except by putting solar panels on my roof. But the one place where you can do it is: I can plant trees. That's the first thing that works. And then we thought about how to create concepts to push this tree-planting forward as efficiently as possible in a specific way—first in Germany, then in Europe, and then probably worldwide."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "124–125",
+      "de": "Und da sind Sie dann darauf gekommen zu sagen, wir machen das lokal mit dem Einbezug von Bürgerinnen und Bürgern.",
+      "zh": "于是您就想到了，在本地发动广大市民共同参与来做这件事。",
+      "en": "And that's how you came up with the idea of doing it locally with the involvement of citizens."
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "126–141",
+      "de": "Genau das ist der … der Unterschied zu vielen, vielen anderen Aufforstungsvereinen. Aufforsten machen wir seit Hunderten von Jahren und es gibt auch kleine Aufforstungsvereine noch und nöcher, die sich im Allgemeinen eigentlich immer erstmal eine Fläche besorgen. Die kaufen sich ein Grundstück mit Schwellen, pflanzen da dann irgendwas an, haben dann irgendwann einen Wald. Das führt dazu, dass ich jedes Jahr ein kleines Stück Wald mehr hab. Damit werden wir den Klimawandel nicht stoppen können. Da müssen wir uns nichts vormachen. Wir mit unseren in jetzt knapp drei Jahren geschaffenen acht Flächen insgesamt werden wir den Klimawandel nicht stoppen können. Das Ganze wird nur was, [wenn wir] andere Menschen davon überzeugen, dass sie sowas auch machen. Und das ist der Unterschied zu anderen Aufforstungsvereinen, wir versuchen die Menschen lokal zu motivieren, Bäume zu pflanzen.",
+      "zh": "这正是我们与许许多多其他造林协会的不同之处。人类造林已经有几百年历史了，大大小小的造林协会更是不计其数，它们通常都是先去弄一块地，费劲买下一块土地，在上面种点树，过些年就有了一片林子。这样做的结果是每年多出一小块森林，但这根本无法阻止气候变化，我们不要自欺欺人。光靠我们自己在近三年里营造的这八块林地，也同样阻挡不了气候变化。这件事只有在我们说服更多人也去这么做时才能真正起作用。这就是我们与其他造林协会的区别：我们致力于激励当地民众亲手去种树。",
+      "en": "That is precisely the difference from many, many other reforestation associations. We have been reforesting for hundreds of years, and there are countless small reforestation associations that generally always start by acquiring a plot of land. They buy a piece of land with hurdles, plant something there, and eventually have a forest. That results in having a small piece of forest more each year. We won't be able to stop climate change that way—let's not kid ourselves. With our eight plots created in almost three years, we won't be able to stop climate change either. The whole thing will only succeed if we convince other people to do something like this too. And that's the difference from other reforestation associations: we try to motivate people locally to plant trees."
+    },
+    {
+      "type": "timestamp",
+      "lines": "142",
+      "time": "06:36"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "143–145",
+      "de": "Und was Deutschland braucht, ist nicht nur Wald, sondern Wald, der explizit als solcher bestehen bleibt und nicht wirtschaftlich genutzt wird - auch dafür steht Citizen Forest e.V.",
+      "zh": "而德国需要的不仅仅是森林，而是明确作为自然森林保留下来、不用于商业开发的森林——这也是“公民森林”协会所坚持的理念。",
+      "en": "And what Germany needs is not just forest, but forest that explicitly remains as such and is not used commercially—Citizen Forest e.V. stands for that as well."
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "154–163",
+      "de": "Das ist grundsätzlich so in Deutschland. Wenn Sie in den Wald gehen, dann haben Sie 98, 99 Prozent keinen Wald vor sich. Das sind Plantagen. Das sind ganz häufig Monokulturplantagen. Das ändert sich gerade so ein bisschen. Richtige Urwälder gibt es nur ganz wenige. Und das ist nichts, wo man durchgehen kann, wo man viel Licht und Luft hat. Das, was gerne als Wald gefilmt wird, das ist wirklich ein Urwald. Da kommen Sie durchs Unterholz nicht durch, da bleiben Sie nach drei Metern drin stecken und kommen nicht weiter.",
+      "zh": "在德国基本就是这种情况。当你走进所谓的森林，其实98%到99%看到的都不是真正的森林，而是人工林场，很多时候甚至是单一树种种植园。目前这种情况正在略微改变。真正的原始森林少之又少。而且原始森林可不是那种光线充足、通风开阔、可以随意漫步的地方——电影里常拍的那种真正的原始森林，林下灌木丛密得根本穿不过去，走三米就会被卡住，寸步难行。",
+      "en": "That's generally the case in Germany. When you go into the woods, 98 to 99 percent of the time you don't actually have a forest in front of you. Those are plantations—very often monoculture plantations. That is starting to change a little bit right now. True primeval forests are very rare. And that's not somewhere you can just stroll through with lots of light and air. What is often filmed as a forest is a real primeval forest: you can't get through the undergrowth, you get stuck after three meters and can't go any further."
+    },
+    {
+      "type": "question",
+      "lines": "164–165",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：如何推动这些变革落地？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "166–170",
+      "de": "Wie sind denn Ihre Erfahrungen da, andere Gruppen woanders zu bilden? Also reagieren Leute erstmal generell sehr schnell positiv auf diese Idee und sagen: „Ja, ich habe Lust, das hier auch vor Ort umzusetzen und ich helfe euch dabei“? Oder wie ist das in Ihrer Praxis? Wie gehen Sie da auf Leute zu?",
+      "zh": "您在其他地方组建新团队方面有什么经验？人们起初普遍都会很快对这个想法做出积极反应、说“是的，我有兴趣在本地也推行这个项目，我来帮你们”吗？还是说在实践中另有情况？您通常是如何接触和动员大家的？",
+      "en": "What are your experiences with forming other groups elsewhere? Do people generally react very quickly and positively to this idea and say, 'Yes, I'd love to implement this locally here too and help you with it'? Or how is it in practice? How do you approach people?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "171–195",
+      "de": "Es ist ganz einfach, Menschen zu finden. Es gibt unheimlich viele motivierte Menschen, die irgendwas tun wollen. Wo es ein bisschen schwieriger wird, ist, wenn es dann weiter geht: Die Schaufel in die Hand nehmen, Loch graben, Setzlinge reinsetzen. Das kann sich doch jeder vorstellen, dass da eine ganze Menge andere Sachen mit dran hängen. Da wird es dann schwieriger. Das ist einmal so Deutschland spezifisch: Genehmigung, rechtliche Probleme, die man da … da in dem Bereich dann hat. Ein bisschen engagieren muss man sich schon. Das ist ein bisschen mehr, als nur den Baum in die Erde pflanzen. Es muss vor Ort immer - ich sag mal - ein kleines Orga-Team geben, also mindestens ein, zwei, drei Personen, die sich auch darum kümmern: Wie baue ich einen Zaun um so eine Pflanzfläche? Wenn ich keinen Zaun um eine Pflanzfläche baue, dann habe ich ganz schnell irgendwo Kaninchen, Rehe und die fressen mir die ganzen kleinen Setzlinge ab. Also es ist ein bisschen … ein bisschen mehr als das reine Bäume pflanzen. Das Bäume pflanzen, das ist … da kommen ganze Familien bei uns an. Da muss man eher die Menschen bremsen, dass das nicht zu viele werden. Es ist eher schwieriger, da so konkret jemanden zu finden, der denn das Projektmanagement lokal macht.",
+      "zh": "找人其实非常容易，有非常多充满干劲、想做点实事的人。稍微困难一点的是后续环节：拿起铲子挖坑种树苗，大家都能想象，但背后还牵涉到一大堆其他事务，到这里就变难了。首先是德国特有的情况：审批许可以及相关的法律问题。确实需要投入不少精力，绝不只是把树种进土里那么简单。当地必须有一个小型组织团队——至少一两三个人——来操心这些事，比如怎么给植树区围上栅栏？如果不围栅栏，很快就会有野兔、狍子跑来把小树苗啃光。所以这比单纯种树要复杂一些。说到实际种树那天，经常是拖家带口地来，我们反倒得控制人数，免得人太多。真正难找的，是愿意在当地具体负责项目管理的人。",
+      "en": "It is very easy to find people. There are an incredible number of motivated people who want to do something. Where it gets a bit harder is when it goes further: picking up a shovel, digging a hole, putting saplings in—everyone can imagine that, but a whole lot of other things come attached to it. That's where it gets tougher. First, there's something very German-specific: permits and legal issues you face in that area. You really do have to put in some commitment. It's a bit more than just putting a tree in the ground. There always has to be a small local organizing team—at least one, two, or three people who also take care of things like: how do I build a fence around a planting site? If I don't build a fence around a planting site, I'll very quickly have rabbits and deer coming in and eating all the little saplings. So it's a bit more than just planting trees. For the tree planting itself, whole families show up—we actually have to hold people back so there aren't too many. What's harder is finding someone specifically to handle the local project management."
+    },
+    {
+      "type": "timestamp",
+      "lines": "196",
+      "time": "08:45"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "197–199",
+      "de": "Genau das würde ich mir nämlich auch schwierig vorstellen, weil bevor man den Zaun baut, muss man ja vielleicht auch erst mal eine Fläche finden, wo man einen Zaun bauen kann, oder?",
+      "zh": "我也正觉得这点会很难，因为在建栅栏之前，你恐怕首先得找到一块能建栅栏的地皮吧？",
+      "en": "That's exactly what I would imagine to be difficult too, because before you build the fence, you probably first have to find a plot of land where you can build a fence, right?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "200–211",
+      "de": "Genau das. Das ist auch noch Teil des Konzepts, was ein bisschen anders ist als bei anderen Aufforstungsinitiativen. Wir kaufen die Flächen nicht. Wenn uns jemand eine Fläche schenkt, dann geht sie in unser Eigentum über. Dann machen wir auch damit was. Das ist toll. Aber es geht grundsätzlich auch mit kommunalen Flächen und selbst in Städten, wenn man sich da umguckt. Es gibt immer so - ich nenn die immer gerne hässliche Entlein - so eine kleine Ecke, wo sich nur der Müll ansammelt, wo die städtischen Arbeiter hin müssen, alle zwei bis drei Wochen Rasenmähen und die Müll einsammeln, die auch nicht wirklich genutzt wird. Die finden Sie auch in ganz schicken Stadtteilen, auch in Neubaugebieten.",
+      "zh": "正是如此。这也是我们理念中与其他造林倡议略有不同的一部分：我们不买地。如果有人捐赠地块，土地会转入协会名下，我们也会好好利用，那当然很棒。但原则上市政公共用地也完全可行，哪怕是在城市里，只要留心观察，总能找到一些——我喜欢称之为“丑小鸭”的——小角落，平时只堆着垃圾，市政工人每两三周就得去割一次草、捡一次垃圾，实际上并没有被真正利用起来。即使在非常高档的城区或新建住宅区，也能找到这样的角落。",
+      "en": "Exactly that. That is also part of the concept that is a bit different from other reforestation initiatives. We don't buy the land. If someone donates a plot to us, it becomes our property, and then we do something with it—that's great. But in principle it also works with municipal land, and even in cities if you look around. There are always—I like to call them 'ugly ducklings'—little corners where only trash accumulates, where municipal workers have to go every two to three weeks to mow the lawn and pick up litter, which aren't really used. You can find those even in very upscale neighborhoods and new housing developments."
+    },
+    {
+      "type": "vocab",
+      "term": "Das hässliche Entlein",
+      "lines": "212–217",
+      "de": "Das hässliche Entlein ist eine Redewendung, die Menschen, Gegenstände oder wie hier, Flächen als hässliches Entlein bezeichnet, wenn sie vernachlässigt werden. Und es ist der Titel eines Märchens des dänischen Schriftstellers Hans Christian Andersen.",
+      "zh": "“丑小鸭”（Das hässliche Entlein）是一个习语，用来形容遭到忽视冷落的人、物或（如此处的）地块；它同时也是丹麦作家汉斯·克里斯蒂安·安徒生著名童话的篇名。",
+      "en": "'The ugly duckling' ('Das hässliche Entlein') is an idiom used to describe people, objects, or—as here—plots of land that are neglected. It is also the title of a fairy tale by Danish author Hans Christian Andersen."
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "218–241",
+      "de": "Und da können wir mit der Miyawaki-Methode … dann kommen wir wieder zum Anfang, zu Tiny zurück. Da geht dann wirklich nur Tiny Forest und nur mit dieser Methode das speziell. Da können wir anfangen ab 60 Quadratmeter sowas zu pflanzen. Wir haben es praktisch 2019 gemacht, den kleinsten Miyawakiwald Deutschlands gepflanzt, der wächst und gedeiht jetzt auch wunderbar. Ein bisschen größer würden wir es schon anlegen wollen. Also idealerweise sind so 100, 150, 200 Quadratmeter, dann sieht man auch ein bisschen was von diesem kleinen Waldstück. Aber solche Flächen finden sich eigentlich überall. So … das sind öffentliche Flächen, die gehören der öffentlichen Hand. Da ranzukommen, da haben Sie eine etwas längere Zeitschiene. Das ist … das ist das Problem. Wenn Sie es kaufen, ja, klar. Wenn Sie da rankommen wollen, müssen Sie das über die Politik machen. Das heißt, Sie müssen erst mal die lokalen Politiker davon überzeugen, dass der Klimawandel was Ernstes ist und dass man dagegen [etwas] tun muss. Und da rennen wir zurzeit wirklich offene Türen ein. Aber dann haben Sie den Standardentscheidungsprozess da hinten dran und das dauert halt relativ lange.",
+      "zh": "而在这种地方，我们就可以用宫胁法——这就又回到了开头提到的“微型”（Tiny）概念。这种地块确实只能种微型森林，而且特别适合用这种方法，从60平方米起我们就能开始种植。我们2019年就实践过，种下了全德国最小的一片宫胁森林，现在长得郁郁葱葱、非常茂盛。不过我们还是希望规模稍微大一点，理想情况是100、150、200平方米，这样这片小树林看起来也更有规模。但这类地块其实随处可见，它们都是属于政府的公共用地。想要拿到这些地块，时间周期会比较长，这就是问题所在。如果自己买地那当然快，但要获取公共用地就必须走政治途径，也就是说你得先说服当地政界人士，气候变化是严肃的问题，必须采取行动。目前在这点上我们其实一拍即合、几乎毫无阻力，但接下来还得走标准的行政审批流程，这就耗时相当长了。",
+      "en": "And there, with the Miyawaki method... that brings us back to the beginning, back to 'Tiny'. Only a Tiny Forest works there, and specifically only with this method. We can start planting something like that from 60 square meters upward. We practically did it in 2019, planting Germany's smallest Miyawaki forest, which is now growing and thriving wonderfully. We would like to make them a bit larger—ideally around 100, 150, or 200 square meters, so you can actually see something of this little patch of woodland. But such plots can be found practically everywhere. They are public plots belonging to the public sector. Getting access to them involves a somewhat longer timeline—that's the problem. If you buy it, sure, that's straightforward. If you want to get public land, you have to go through politics. That means you first have to convince local politicians that climate change is serious and something must be done about it. And right now we're really pushing on open doors there. But then you have the standard decision-making process behind it, and that simply takes quite a long time."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "242",
+      "de": "Sind wir da vielleicht schon bei unserer dritten Frage:",
+      "zh": "这么说，我们或许已经谈到第三个问题了：",
+      "en": "Perhaps that already brings us to our third question:"
+    },
+    {
+      "type": "question",
+      "lines": "243",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：推动这一变革的最大障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "244–245",
+      "de": "Sind es die langen Entscheidungswege dahin, diese Flächen zu erschließen?",
+      "zh": "最大的障碍是获取和开发这些地块所经历的漫长决策流程吗？",
+      "en": "Is it the long decision-making pathways to open up these plots of land?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "246",
+      "time": "11:00"
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "247–261",
+      "de": "Ja, das ist ein Teil des … des Hindernisses, das andere sind die rechtlichen Rahmenbedingungen, die man in Deutschland hat, um irgendwas aufzuforsten. Das ist ganz klar darauf zugeschnitten: Ich möchte meinen Forst wirtschaftlich nutzen. Ich möchte eine große Fläche bepflanzen, die in 50 Jahren wieder ernten. Im Bundesnaturschutzgesetz, in Landesnaturschutzgesetzen sieht man ganz deutlich, da tauchen solche Aktionen wie wir gar nicht auf, die hin und wieder mal hier 400 Quadratmeter, da 2000 Quadratmeter Wald bepflanzen. Dafür sind die Gesetze einfach nicht gemacht. Also einmal … die gesetzliche Grundlage passt nicht so ganz, die Behörden müssen sich aber trotzdem daran halten, die Genehmigungsbehörden auch. Das heißt, wir sind immer so ein bisschen zwischen den Stühlen und die Genehmigungsbehörden wissen mit uns manchmal auch nicht so genau, was anzufangen.",
+      "zh": "是的，这是障碍的一部分；另一部分是德国关于植树造林的法律框架条件。现行法规完全是针对商业林业量身定制的：我要经济开发我的林地，我要种一大片林子，50年后再采伐收获。在《联邦自然保护法》以及各州的自然保护法中看得很清楚，像我们这种时不时在这儿种400平方米、在那儿种2000平方米小树林的活动，法律条文里压根没提到。这些法律本来就不是为此制定的。所以一方面法律依据不太适配，但政府部门和审批机构又必须照章办事。这就导致我们总处于一种左右为难的夹缝中，审批部门有时也不知道该怎么处理我们的申请。",
+      "en": "Yes, that is part of the obstacle; the other part is the legal framework we have in Germany for reforesting anything. It is clearly tailored to: 'I want to use my forest commercially. I want to plant a large area and harvest it again in 50 years.' In the Federal Nature Conservation Act and state nature conservation laws, you can see very clearly that initiatives like ours—planting 400 square meters of forest here, 2,000 square meters there—don't even appear. The laws simply weren't made for that. So on the one hand, the legal basis doesn't quite fit, yet the authorities and permitting agencies still have to abide by it. That means we are always somewhat caught between two stools, and the permitting authorities sometimes don't quite know what to do with us."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "262–264",
+      "de": "Citizen Forest e.V. ist noch am Anfang der eigenen Mission, Forst in Deutschland und weltweit anders zu denken als bisher und das eben auch als Mitmach-Projekt zum Anfassen.",
+      "zh": "“公民森林”协会目前还处于自身使命的起步阶段——他们希望以全新的方式重新思考德国乃至全世界的森林，并将其打造成一个触手可及的全民参与项目。",
+      "en": "Citizen Forest e.V. is still at the beginning of its mission to rethink forestry in Germany and worldwide—and to do so as a hands-on participatory project."
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "265–283",
+      "de": "Was wir mittel- und langfristig machen wollen, ist, unsere Idee in ganz viele Köpfe einzupflanzen, dass das Aufforsten zu einem normalen Bestandteil des gesellschaftlichen Lebens wird, so wie man in seinem Sportverein zum Yoga geht, zum Fußball geht, mit seinen Freunden ins Kino geht. So wollen wir das Aufforsten in Deutschland etablieren. Dass es in jeder Gemeinde, in jeder Kommune Menschen gibt, die sich regelmäßig treffen, einmal im Jahr, alle zwei Jahre einmal, und irgendwo ein kleines Stück Wald anpflanzen. Das ist das große Ziel unseres Vereins, dass wir so etwas flächendeckend in Deutschland und Europa begründen.",
+      "zh": "我们中长期想要做的，是把我们的理念“种”进无数人的脑海里，让植树造林成为社会生活的寻常一部分——就像人们去体育俱乐部练瑜伽、踢足球、和朋友去看电影一样。我们就是想这样在德国普及植树造林，让每一个乡镇、每一个社区都有人定期聚在一起，每年一次或每两年一次，在某个地方种下一小片森林。这就是我们协会的宏大目标：在德国和欧洲全面建立起这样的传统。",
+      "en": "What we want to do in the medium and long term is plant our idea into as many minds as possible, so that reforestation becomes a normal part of social life—just like going to yoga or soccer at your sports club, or going to the cinema with friends. That's how we want to establish reforestation in Germany: so that in every municipality, in every community, there are people who meet regularly, once a year or once every two years, and plant a small patch of forest somewhere. That is our association's big goal: to establish this nationwide across Germany and Europe."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "284–287",
+      "de": "Das Interesse an dem Verein nimmt nicht ab und es kommen immer neue Menschen dazu. Wie erfolgreich diese Idee wird, ist noch ungewiss. Aber für Boris Kohnke ist auch mit seiner Lieblingsredewendung klar, dass es ihm lieber ist, anzupacken als abzuwarten:",
+      "zh": "人们对这个协会的兴趣有增无减，不断有新成员加入。这一理念最终能取得多大成功尚属未知。但正如鲍里斯·科恩克最喜欢的名言所体现的那样，对他而言，撸起袖子干总比坐等强：",
+      "en": "Interest in the association shows no signs of waning, and new people keep joining. How successful this idea will become is still uncertain. But as his favorite saying shows, for Boris Kohnke it is clear that he prefers taking action over waiting:"
+    },
+    {
+      "type": "timestamp",
+      "lines": "288",
+      "time": "12:50"
+    },
+    {
+      "type": "guest",
+      "speaker": "Boris Kohnke",
+      "lines": "289–296",
+      "de": "Ich glaube, das stammt von Kurt Tucholsky: „Irgendwas ist immer.“ Das merkt man an den Pflanzaktionen, die man sich am Anfang ganz einfach vorstellt. Und bei jeder Pflanzaktion kommt irgendwo eine neue Herausforderung. Und das ist irgendwie wieder ein bisschen anders als vorher. Aber das macht das Leben auch spannend, [dass] die Herausforderung ganz anders ist, man sich anpassen muss und dann irgendwie wieder anders pflanzen muss.",
+      "zh": "我想这句话出自库尔特·图霍尔斯基（Kurt Tucholsky）：“总会有这样那样的问题。”在植树活动中就能深切体会到这点——一开始你以为很简单，但每次植树都会冒出意想不到的新挑战，每次又和上一次不太一样。不过这也正是生活精彩的地方：挑战各不相同，你必须随机应变，然后想办法换一种方式继续种树。",
+      "en": "I believe this comes from Kurt Tucholsky: 'There's always something.' You notice that during the planting events, which you initially imagine to be quite simple. And at every planting event, a new challenge pops up somewhere, and it's somehow a bit different from before. But that's also what makes life exciting—that the challenge is completely different, you have to adapt, and then plant in a slightly different way again."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "297–301",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig.",
+      "zh": "我是琳达·阿赫特曼，现在轮到您参与了。欢迎访问歌德学院和欧洲德语网络的网站。与往常一样，您可以在 www.goethe.de/kurzundbuendig 获取本期节目的文稿、词汇表以及练习与答案。",
+      "en": "I am Linda Achtermann, and now it's your turn. Take a look around the website of the Goethe-Institut and the Europanetzwerk Deutsch. As always, the script, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "302–304",
+      "de": "Ich hoffe, dass Sie Lust haben, auch in der nächsten Folge wieder eine spannende Person kennenzulernen und würde mich freuen, wenn wir uns wiederhören - Tschüss!",
+      "zh": "希望您有兴趣在下一期节目中再次认识一位精彩的人物，期待我们下期再会——再见！",
+      "en": "I hope you're looking forward to getting to know another fascinating person in the next episode, and I'd be delighted to have you tune in again—bye!"
+    },
+    {
+      "type": "footnote",
+      "lines": "305–306",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文字稿基于口语录音整理，因此可能包含口语表达或语法上的不规范之处。",
+      "en": "* The script is based on spoken language and may therefore contain linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Forst",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "ein planmäßig bewirtschafteter Wald",
+      "meaning_zh": "林地，人工经营的森林",
+      "meaning_en": "managed forest, woodland",
+      "quote_de": "… denn im Kampf gegen den Klimawandel müssen wir uns auch um den deutschen Forst Gedanken machen."
+    },
+    {
+      "word": "Bestand",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "Bestände",
+      "meaning_de": "die vorhandene Menge an etwas (hier: der vorhandene Wald)",
+      "meaning_zh": "存量，现有资源（此处指现有林木）",
+      "meaning_en": "stock, existing supply (here: existing forest)",
+      "quote_de": "Zum einen geht es darum, den jetzigen Bestand zu schützen …"
+    },
+    {
+      "word": "binden",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: einen chemischen Stoff (wie CO2) aufnehmen und dauerhaft speichern",
+      "meaning_zh": "（化学/生态）固定，吸收储存（二氧化碳）",
+      "meaning_en": "to bind, to capture / sequester (CO2)",
+      "quote_de": "… und zum anderen ist die Neubepflanzung einer Fläche mit Bäumen eine der effizientesten Methoden, um CO2 zu binden.",
+      "example_de": "Gesunde Wälder und Moore können riesige Mengen Kohlenstoff langfristig binden.",
+      "example_zh": "健康的森林和泥炭地能够长期固定大量的碳。",
+      "example_en": "Healthy forests and peatlands can sequester huge amounts of carbon over the long term."
+    },
+    {
+      "word": "sich etwas vor Augen führen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich etwas deutlich vorstellen oder bewusst machen",
+      "meaning_zh": "清晰地想象，使……浮现在眼前，充分意识到",
+      "meaning_en": "to visualize, to picture clearly, to bring to mind",
+      "quote_de": "… sollten wir erstmal uns ein bisschen vor Augen führen, wie Projekte Ihres Vereins denn aussehen können.",
+      "example_de": "Man muss sich vor Augen führen, welche Folgen der Klimawandel für zukünftige Generationen hat.",
+      "example_zh": "我们必须清楚地意识到气候变化对子孙后代会带来怎样的后果。",
+      "example_en": "One has to picture clearly what consequences climate change will have for future generations."
+    },
+    {
+      "word": "Aufforstung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "das planmäßige Anpflanzen von Bäumen, um neuen Wald entstehen zu lassen",
+      "meaning_zh": "植树造林，重新造林",
+      "meaning_en": "reforestation, afforestation",
+      "quote_de": "Mini Forests aber auch nur, weil die Grundstücke relativ klein waren oder wir noch keine Genehmigung für großflächige Aufforstung haben."
+    },
+    {
+      "word": "Setzling",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "eine junge Pflanze oder ein junger Baum, der zum Einpflanzen bestimmt ist",
+      "meaning_zh": "树苗，幼苗",
+      "meaning_en": "sapling, seedling",
+      "quote_de": "… die mit uns zusammen viele kleine Löcher in die Erde buddeln, kleine Setzlinge einpflanzen …"
+    },
+    {
+      "word": "ausdehnen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas größer machen oder auf einen weiteren Bereich erweitern",
+      "meaning_zh": "扩展，扩大，延伸",
+      "meaning_en": "to expand, to extend",
+      "quote_de": "Das muss man sogar noch ein bisschen ausdehnen: Was muss in Deutschland anders gemacht werden?",
+      "example_de": "Die Organisation möchte ihr Projekt im nächsten Jahr auf ganz Europa ausdehnen.",
+      "example_zh": "该组织希望明年将项目扩展到全欧洲。",
+      "example_en": "The organization wants to expand its project to all of Europe next year."
+    },
+    {
+      "word": "entziehen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemandem etwas wegnehmen, sodass es nicht mehr zur Verfügung steht",
+      "meaning_zh": "剥夺，抽走，使失去",
+      "meaning_en": "to deprive of, to take away",
+      "quote_de": "… sonst entziehen wir uns hier relativ kurzfristig die Lebensgrundlage.",
+      "example_de": "Durch die Verschmutzung der Flüsse entziehen wir vielen Tierarten ihren Lebensraum.",
+      "example_zh": "污染河流会剥夺许多动物物种的栖息地。",
+      "example_en": "By polluting rivers, we deprive many animal species of their habitat."
+    },
+    {
+      "word": "Lebensgrundlage",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "die wesentlichen Voraussetzungen, die für das Leben und Überleben nötig sind",
+      "meaning_zh": "生存基础，生计根基",
+      "meaning_en": "basis of life, livelihood",
+      "quote_de": "… sonst entziehen wir uns hier relativ kurzfristig die Lebensgrundlage."
+    },
+    {
+      "word": "noch und nöcher",
+      "pos": "Redewendung (umgangssprachlich)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "in sehr großer Menge, überreichlich, unzählig",
+      "meaning_zh": "不计其数，多得数不清，比比皆是",
+      "meaning_en": "galore, in abundance, countless",
+      "quote_de": "… und es gibt auch kleine Aufforstungsvereine noch und nöcher …",
+      "example_de": "Auf dem Flohmarkt gab es alte Bücher und Schallplatten noch und nöcher.",
+      "example_zh": "跳蚤市场上的旧书和黑胶唱片多得数不清。",
+      "example_en": "At the flea market, there were old books and vinyl records galore."
+    },
+    {
+      "word": "sich etwas vormachen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich selbst täuschen; die Realität beschönigen (oft verneint)",
+      "meaning_zh": "自欺欺人，骗自己",
+      "meaning_en": "to kid oneself, to delude oneself",
+      "quote_de": "Damit werden wir den Klimawandel nicht stoppen können. Da müssen wir uns nichts vormachen.",
+      "example_de": "Wir dürfen uns nichts vormachen: Die Energiewende erfordert große Anstrengungen.",
+      "example_zh": "我们不能自欺欺人：能源转型需要付出巨大努力。",
+      "example_en": "We mustn't kid ourselves: the energy transition requires major efforts."
+    },
+    {
+      "word": "Monokulturplantage",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "eine große Anbaufläche, auf der nur eine einzige Pflanzen- oder Baumart angebaut wird",
+      "meaning_zh": "单一作物/单一树种种植园",
+      "meaning_en": "monoculture plantation",
+      "quote_de": "Das sind Plantagen. Das sind ganz häufig Monokulturplantagen."
+    },
+    {
+      "word": "Urwald",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "Urwälder",
+      "meaning_de": "ein ursprünglicher, vom Menschen unberührter, dicht gewachsener Wald",
+      "meaning_zh": "原始森林",
+      "meaning_en": "primeval forest, virgin forest",
+      "quote_de": "Richtige Urwälder gibt es nur ganz wenige."
+    },
+    {
+      "word": "Unterholz",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "ohne Plural",
+      "meaning_de": "niedrige Büsche, Sträucher und junge Bäume, die unter den hohen Bäumen im Wald wachsen",
+      "meaning_zh": "林下灌木丛，林下植被",
+      "meaning_en": "undergrowth, underbrush",
+      "quote_de": "Da kommen Sie durchs Unterholz nicht durch, da bleiben Sie nach drei Metern drin stecken und kommen nicht weiter."
+    },
+    {
+      "word": "das hässliche Entlein",
+      "pos": "Redewendung",
+      "article": "das",
+      "plural": "",
+      "meaning_de": "eine vernachlässigte, unscheinbare Person, Sache oder Fläche (nach dem Märchen von H. C. Andersen)",
+      "meaning_zh": "丑小鸭（比喻遭冷落、不起眼但具潜力的人、物或地块）",
+      "meaning_en": "the ugly duckling",
+      "quote_de": "Es gibt immer so - ich nenn die immer gerne hässliche Entlein - so eine kleine Ecke, wo sich nur der Müll ansammelt …"
+    },
+    {
+      "word": "wachsen und gedeihen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich prächtig, gesund und erfolgreich entwickeln",
+      "meaning_zh": "茁壮成长，欣欣向荣",
+      "meaning_en": "to grow and thrive",
+      "quote_de": "… den kleinsten Miyawakiwald Deutschlands gepflanzt, der wächst und gedeiht jetzt auch wunderbar.",
+      "example_de": "Dank des warmen Regens wachsen und gedeihen die Pflanzen im Garten prächtig.",
+      "example_zh": "多亏了温暖的雨水，花园里的植物长得郁郁葱葱。",
+      "example_en": "Thanks to the warm rain, the plants in the garden are growing and thriving splendidly."
+    },
+    {
+      "word": "offene Türen einrennen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit einem Vorschlag oder Anliegen sofort auf Zustimmung stoßen, ohne Widerstand zu finden",
+      "meaning_zh": "一拍即合，毫无阻力（对方原本就赞同）",
+      "meaning_en": "to push on an open door, to preach to the converted",
+      "quote_de": "Und da rennen wir zurzeit wirklich offene Türen ein.",
+      "example_de": "Mit der Idee für mehr Fahrradwege hat sie im Stadtrat offene Türen eingerannt.",
+      "example_zh": "她提出增设自行车道的建议，在市议会立刻得到了热烈响应。",
+      "example_en": "With her idea for more bike lanes, she pushed on an open door in the city council."
+    },
+    {
+      "word": "Rahmenbedingungen",
+      "pos": "Nomen (Pl.)",
+      "article": "die (Pl.)",
+      "plural": "Rahmenbedingungen",
+      "meaning_de": "die allgemeinen rechtlichen, wirtschaftlichen oder politischen Voraussetzungen für etwas",
+      "meaning_zh": "框架条件，基本前提环境",
+      "meaning_en": "framework conditions, general conditions",
+      "quote_de": "… das andere sind die rechtlichen Rahmenbedingungen, die man in Deutschland hat, um irgendwas aufzuforsten."
+    },
+    {
+      "word": "zwischen den Stühlen sitzen / sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "in eine schwierige, unklare Lage zwischen zwei Seiten oder Regelungen geraten",
+      "meaning_zh": "处于两难夹缝之中，两边不靠",
+      "meaning_en": "to fall between two stools, to be caught in the middle",
+      "quote_de": "Das heißt, wir sind immer so ein bisschen zwischen den Stühlen und die Genehmigungsbehörden wissen mit uns manchmal auch nicht so genau, was anzufangen.",
+      "example_de": "Weil keine Abteilung sich zuständig fühlte, saß das Projekt monatelang zwischen den Stühlen.",
+      "example_zh": "因为没有部门觉得自己该负责，这个项目好几个月都处于两不管的夹缝中。",
+      "example_en": "Because no department felt responsible, the project fell between two stools for months."
+    },
+    {
+      "word": "flächendeckend",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "das gesamte Gebiet oder Land umfassend, überall verbreitet",
+      "meaning_zh": "全面覆盖的，遍及各地的",
+      "meaning_en": "nationwide, comprehensive, across the board",
+      "quote_de": "Das ist das große Ziel unseres Vereins, dass wir so etwas flächendeckend in Deutschland und Europa begründen."
+    },
+    {
+      "word": "anpacken",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "tatkräftig mitarbeiten, ein Problem aktiv in Angriff nehmen",
+      "meaning_zh": "动手实干，积极投入解决",
+      "meaning_en": "to pitch in, to tackle actively",
+      "quote_de": "Aber für Boris Kohnke ist auch mit seiner Lieblingsredewendung klar, dass es ihm lieber ist, anzupacken als abzuwarten …",
+      "example_de": "Statt nur zu klagen, sollten wir alle gemeinsam anpacken und den Park sauber halten.",
+      "example_zh": "与其一味抱怨，我们不如大家一起动手，保持公园整洁。",
+      "example_en": "Instead of just complaining, we should all pitch in together and keep the park clean."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听力与阅读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Welchen besonderen Vorteil hat die Miyawaki-Methode laut Boris Kohnke?",
+            "prompt_zh": "根据鲍里斯·科恩克的介绍，宫胁造林法有什么特别的优势？",
+            "options": [
+              "A) Die Bäume wachsen deutlich schneller als bei einer klassischen Aufforstung.",
+              "B) Man benötigt dafür ausschließlich riesige Flächen außerhalb von Städten.",
+              "C) Die gepflanzten Bäume können bereits nach fünf Jahren wirtschaftlich geerntet werden."
+            ],
+            "answer": "A",
+            "explanation_zh": "科恩克举例说明，2019年同时种下的两块地，采用宫胁法的树已长到约4米，而传统造林区最高的树不超过2米，且该方法适合60平方米起的小地块。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wodurch unterscheidet sich Citizen Forest e.V. von vielen anderen Aufforstungsvereinen?",
+            "prompt_zh": "“公民森林”协会与许多其他造林协会的主要区别是什么？",
+            "options": [
+              "A) Der Verein kauft systematisch große Plantagen, um Holz zu verkaufen.",
+              "B) Der Verein kauft in der Regel keine Flächen, sondern will Menschen lokal motivieren, selbst Bäume zu pflanzen.",
+              "C) Der Verein arbeitet ausschließlich mit professionellen Förstern ohne Freiwillige."
+            ],
+            "answer": "B",
+            "explanation_zh": "科恩克强调，协会通常不买地，而是希望发动并激励当地市民亲手植树，让更多人效仿，因为仅靠协会自己的几块地无法阻止气候变化。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Was beschreibt Boris Kohnke als größere Herausforderung bei den lokalen Pflanzprojekten?",
+            "prompt_zh": "鲍里斯·科恩克认为在当地开展植树项目时，哪方面更具挑战性？",
+            "options": [
+              "A) Freiwillige zu finden, die am Pflanztag einen Spaten in die Hand nehmen.",
+              "B) Ein kleines Organisationsteam zu finden, das sich um Projektmanagement, Zäune und Genehmigungen kümmert.",
+              "C) Genügend Kinder und Familien für das Beiprogramm zu begeistern."
+            ],
+            "answer": "B",
+            "explanation_zh": "他表示种树当天来帮忙的市民和家庭非常多（甚至要控制人数），真正难找的是负责前期审批、围栅栏防动物啃食及项目管理的小型组织团队。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Was meint Boris Kohnke mit dem Ausdruck „hässliche Entlein“?",
+            "prompt_zh": "鲍里斯·科恩克口中的“丑小鸭”（hässliche Entlein）指的是什么？",
+            "options": [
+              "A) Kleine, vernachlässigte städtische Flächen, die kaum genutzt werden und auf denen sich oft Müll ansammelt.",
+              "B) Alte, kranke Bäume in Monokulturplantagen, die gefällt werden müssen.",
+              "C) Behörden, die keine Genehmigungen für neue Wälder erteilen wollen."
+            ],
+            "answer": "A",
+            "explanation_zh": "他把城市里（甚至高档社区和新建区里）无人利用、常堆垃圾、需市政定期割草清理的闲置角落称作“丑小鸭”，非常适合改造成微型森林。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Warum gerät Citizen Forest e.V. bei Genehmigungsbehörden oft „zwischen den Stühlen“?",
+            "prompt_zh": "为什么“公民森林”协会在审批部门那里常常处于“夹缝之中”（zwischen den Stühlen）？",
+            "options": [
+              "A) Weil lokale Politiker den Klimawandel grundsätzlich leugnen.",
+              "B) Weil die deutschen Naturschutzgesetze auf große wirtschaftliche Forstflächen zugeschnitten sind und kleine nicht-kommerzielle Pflanzaktionen kaum berücksichtigen.",
+              "C) Weil das Pflanzen von Bäumen in Deutschland generell verboten ist."
+            ],
+            "answer": "B",
+            "explanation_zh": "科恩克指出，德国联邦和各州自然保护法是针对50年后采伐的大型商业林业制定的，并未涵盖400至2000平方米的非商业性迷你造林，导致审批部门无所适从。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "Aufforstung",
+          "ausdehnen",
+          "binden",
+          "flächendeckend",
+          "Lebensgrundlage",
+          "Setzlinge"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Bäume zu pflanzen gehört zu den effizientesten Methoden, um CO2 langfristig zu _______.",
+            "answer": "binden",
+            "explanation_zh": "CO2 binden 是固定搭配，意为“固定/吸收二氧化碳”。"
+          },
+          {
+            "number": 2,
+            "text_de": "Wenn wir nichts gegen den Klimawandel unternehmen, zerstören wir unsere eigene _______.",
+            "answer": "Lebensgrundlage",
+            "explanation_zh": "die Lebensgrundlage（生存基础）符合“不应对气候变化就会毁掉人类自身生存根基”的语境。"
+          },
+          {
+            "number": 3,
+            "text_de": "Im Buch „Drawdown“ landet die _______ unter den 15 wirksamsten Maßnahmen gegen die Erderwärmung.",
+            "answer": "Aufforstung",
+            "explanation_zh": "die Aufforstung（植树造林）在《Drawdown》一书中排名前15（第7或第8位）。"
+          },
+          {
+            "number": 4,
+            "text_de": "Um die jungen _______ vor Kaninchen und Rehen zu schützen, muss rund um die Pflanzfläche ein Zaun gebaut werden.",
+            "answer": "Setzlinge",
+            "explanation_zh": "die Setzlinge（树苗、幼苗）是复数第四格，对应“保护小树苗不被野兔和狍子啃食”。"
+          },
+          {
+            "number": 5,
+            "text_de": "Die Frage nach notwendigen Veränderungen sollte man laut Kohnke nicht auf Deutschland beschränken, sondern weltweit _______.",
+            "answer": "ausdehnen",
+            "explanation_zh": "weltweit ausdehnen 意为“扩展到全世界”，与前文 beschränken（局限于）形成对比。"
+          },
+          {
+            "number": 6,
+            "text_de": "Citizen Forest e.V. verfolgt das Ziel, regelmäßige Bürger-Pflanzaktionen _______ in Deutschland und Europa zu etablieren.",
+            "answer": "flächendeckend",
+            "explanation_zh": "flächendeckend（全面覆盖地、遍及各地地）表示在德国和欧洲各个社区普遍推广。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Redewendungen und Begriffe zuordnen",
+        "title_zh": "第三部分：固定表达与概念配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "offene Türen einrennen",
+            "match": "mit einem Vorschlag sofort auf Zustimmung stoßen",
+            "meaning_zh": "一拍即合，毫无阻力地获得赞同",
+            "answer": "mit einem Vorschlag sofort auf Zustimmung stoßen",
+            "explanation_zh": "字面意思是“撞开本来就开着的门”，比喻提议立刻得到对方支持。"
+          },
+          {
+            "number": 2,
+            "term": "sich nichts vormachen",
+            "match": "die Realität ehrlich betrachten und sich nicht selbst täuschen",
+            "meaning_zh": "不自欺欺人，清醒面对现实",
+            "answer": "die Realität ehrlich betrachten und sich nicht selbst täuschen",
+            "explanation_zh": "表示实事求是，不抱不切实际的幻想。"
+          },
+          {
+            "number": 3,
+            "term": "zwischen den Stühlen sein",
+            "match": "in einer unklaren, schwierigen Position zwischen bestehenden Regeln stecken",
+            "meaning_zh": "处于两难夹缝之中，无所适从",
+            "answer": "in einer unklaren, schwierigen Position zwischen bestehenden Regeln stecken",
+            "explanation_zh": "此处指迷你造林项目不符合传统商业林业法规，令协会与审批部门都陷入尴尬境地。"
+          },
+          {
+            "number": 4,
+            "term": "noch und nöcher",
+            "match": "in sehr großer Zahl, überreichlich",
+            "meaning_zh": "不计其数，多得数不清",
+            "answer": "in sehr großer Zahl, überreichlich",
+            "explanation_zh": "口语习语，强调数量极多。"
+          },
+          {
+            "number": 5,
+            "term": "wachsen und gedeihen",
+            "match": "sich gesund, kräftig und erfolgreich entwickeln",
+            "meaning_zh": "茁壮成长，郁郁葱葱",
+            "answer": "sich gesund, kräftig und erfolgreich entwickeln",
+            "explanation_zh": "固定双词搭配，常用来形容植物或事业生机勃勃地发展。"
+          }
+        ]
+      }
+    ]
+  }
+}

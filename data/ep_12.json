@@ -1,0 +1,752 @@
+{
+  "id": "folge-12",
+  "number": 12,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 12: Barrierefreiheit",
+  "title_zh": "第 12 期：无障碍环境",
+  "title_en": "Episode 12: Accessibility",
+  "host": "Linda Achtermann",
+  "guest": "Raúl Krauthausen (Aktivist & Mitbegründer von Sozialheld*innen)",
+  "duration": "00:15:27",
+  "pub_date": "2023-05-04",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/c0/645369482b31b4946906cdc0/502415ab4405cbfdb87f9381a6e69147.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/barrierefreiheit_6453666eaf15031542059271",
+  "source_pdf": "kub_12_barrierefreiheit_skript_final-v1.pdf",
+  "vocab_source": "official",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "德国著名无障碍倡议者、“社会英雄”（Sozialheld*innen）协会联合创始人、联邦十字勋章获得者劳尔·克劳特豪森（Raúl Krauthausen）在本期节目中深入剖析了德国的无障碍现状。他直言德国在欧洲仅处于中下游水平：私营企业至今没有法定的无障碍义务，特殊教育学校（Förderschulen）仍在扩建而非推进融合教育，而将于2025年生效的《无障碍强化法》仅覆盖数字产品与自助机器，甚至允许银行把无障碍取款机放在轮椅无法进入的网点内。他呼吁通过具有约束力的法律以及残障人士在政界、商界和媒体中的真正代表权来推动变革。",
+  "summary_en": "Raúl Krauthausen—one of Germany's best-known disability rights activists, co-founder of Sozialheld*innen, and recipient of the Federal Cross of Merit—takes a critical look at accessibility in Germany. He argues that Germany ranks in the lower midfield in Europe: private businesses are still not legally obligated to be accessible, segregated special schools (Förderschulen) are being expanded rather than phased out in favor of inclusive education, and the Accessibility Strengthening Act taking effect in 2025 covers only digital products and self-service machines. He calls for binding legislation and genuine representation of people with disabilities in politics, business, and the media.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "speaker": "",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig – Sie verändern Deutschland]",
+      "zh": "[片头音乐 kurz & bündig —— 他们正在改变德国]",
+      "en": "[Jingle kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–16",
+      "de": "Herzlich willkommen zu einer neuen Folge kurz & bündig. Mein Name ist Linda Achtermann und ich freue mich, dass Sie wieder mit dabei sind. Auch in den kommenden Folgen stellen wir unter dem Titel „Sie verändern Deutschland“ Menschen und Initiativen vor, die etwas in Deutschland anders machen wollen. Wie immer wird es begleitend zu den Folgen auch Arbeits- und Lösungsblätter sowie Vokabellisten geben. Und auch einer weiteren Tradition bleiben wir treu: In jeder Folge stellen wir unseren Interviewpartnern immer die gleichen drei Hauptfragen: Was muss in Deutschland anders gemacht werden? Wie können diese Veränderungen auf den Weg gebracht werden? Und was ist das größte Hindernis bei dieser Veränderung?\nIn dieser Folge geht es um das Thema Barrierefreiheit in Deutschland. Ein Wort, was wir direkt zu Beginn einmal erklären wollen:",
+      "zh": "热烈欢迎收听新一期《简明扼要》（kurz & bündig）。我叫琳达·阿赫特曼，很高兴您再次收听。在接下来的节目中，我们依然会在“他们正在改变德国”的主题下，为您介绍致力于在德国推动变革的人物与倡议组织。一如既往，每期节目都会配套提供练习与答案纸以及词汇表。此外，我们还将延续另一项传统：每期节目都会向受访嘉宾提出相同的三个核心问题：德国必须在哪些方面做出改变？如何推动这些改变落地？实现这一改变的最大障碍是什么？\n本期节目聚焦德国的“无障碍环境”（Barrierefreiheit）议题。我们在节目一开始就先解释一下这个词：",
+      "en": "Welcome to a new episode of kurz & bündig. My name is Linda Achtermann and I am glad you are joining us again. In the upcoming episodes as well, under the title 'They Are Changing Germany,' we will introduce people and initiatives aiming to do things differently in Germany. As always, each episode will be accompanied by worksheets with answer keys as well as vocabulary lists. And we will remain true to another tradition: in every episode, we ask our interviewees the same three main questions: What needs to be done differently in Germany? How can these changes be set in motion? And what is the biggest obstacle to this change?\nThis episode is about the topic of accessibility (Barrierefreiheit) in Germany—a word we want to explain right at the beginning:"
+    },
+    {
+      "type": "vocab",
+      "speaker": "",
+      "term": "[die] Barrierefreiheit",
+      "lines": "17–22",
+      "de": "Mit dem Ausdruck „barrierefrei“ wird die umfassende Zugänglichkeit und uneingeschränkte Nutzungschance aller Lebensbereiche – zum Beispiel eines Produktes, einer Dienstleistung oder eines Gebäudes – für alle Menschen beschrieben. So definiert es das gemeinnützige Onlineportal Enable me.",
+      "zh": "“barrierefrei”（无障碍的）这一表述指的是所有生活领域——例如某项产品、某项服务或某座建筑——对所有人都具备全面的可及性和不受限制的使用机会。公益在线平台 Enable me 正是如此定义的。",
+      "en": "The term 'barrierefrei' (accessible/barrier-free) describes the comprehensive accessibility and unrestricted usability of all areas of life—for example a product, a service, or a building—for all people. That is how the non-profit online portal Enable Me defines it."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "23–44",
+      "de": "Einer der bekanntesten Aktivisten Deutschlands bei diesem Thema ist Raúl Krauthausen. Er selbst hat Osteogenesis imperfecta, eine erhebliche Erkrankung, die die Knochenbildung stört und damit die Knochen extrem brüchig macht. Er ist kleinwüchsig und nutzt einen Rollstuhl. Doch das ist nur ein Teil, denn Krauthausen ist Aktivist durch und durch, hat einen Podcast, hält Fachvorträge, betreibt einen Blog, einen Social-Media-Kanal und verwirklicht mit dem Verein Sozialheld*innen Projekte rund um das Thema Barrierefreiheit.\nFür seine Arbeit als Sozialheld erhielt Krauthausen 2013 sogar das Bundesverdienstkreuz. Ich selbst bin 2016 auf den Verein aufmerksam geworden, als er für seinen Aufzug-Störungsmelder mit dem Deutschen Mobilitätspreis ausgezeichnet wurde. Dabei handelt es sich um eine interaktive Karte, die Störungsmeldungen an Aufzügen in beispielsweise U- und S-Bahnstationen sichtbar macht.\nUnd so kommt es, dass wir bei dieser Folge mit einer Tradition brechen, denn Raúl Krauthausen und ich kennen uns bereits und duzen uns.",
+      "zh": "在这一领域，德国最著名的活动家之一便是劳尔·克劳特豪森（Raúl Krauthausen）。他本人患有成骨不全症（俗称脆骨病），这是一种严重的疾病，会干扰骨骼形成，使骨骼极其脆弱。他身材矮小，日常使用轮椅。但这只是他身份的一部分，因为克劳特豪森是一位彻头彻尾的行动派：他制作播客、举办专业讲座、运营博客和社交媒体频道，并与“社会英雄”（Sozialheld*innen）协会共同落实围绕无障碍环境的各类项目。\n凭借在“社会英雄”协会的杰出工作，克劳特豪森甚至在2013年荣获了德国联邦十字勋章。我本人是在2016年注意到这个协会的，当时他们凭借“电梯故障播报地图”荣获了德国出行奖。那是一张交互式地图，可以直观显示例如地铁站和轻轨站内电梯的故障信息。\n也正因为如此，本期节目我们将打破一项传统：因为劳尔·克劳特豪森和我早已相识，我们彼此用“你”（du）称呼。",
+      "en": "One of Germany's best-known activists on this issue is Raúl Krauthausen. He himself has osteogenesis imperfecta, a serious condition that disrupts bone formation and makes bones extremely brittle. He is of short stature and uses a wheelchair. Yet that is only part of the story, for Krauthausen is an activist through and through: he hosts a podcast, gives specialist lectures, runs a blog and a social media channel, and carries out projects around accessibility with the association Sozialheld*innen.\nFor his work with Sozialheld*innen, Krauthausen even received the Federal Cross of Merit in 2013. I myself first became aware of the association in 2016 when it was awarded the German Mobility Prize for its elevator outage tracker—an interactive map that displays outage reports for elevators in U-Bahn and S-Bahn stations, for example.\nAnd so it happens that in this episode we are breaking with a tradition, because Raúl Krauthausen and I already know each other and are on first-name terms (using 'du')."
+    },
+    {
+      "type": "timestamp",
+      "lines": "45",
+      "time": "02:25"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "46",
+      "de": "So, also ich wäre bereit. Na gut?",
+      "zh": "好啦，我已经准备好了。开始吧？",
+      "en": "So, I'm ready. All good?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "47–48",
+      "de": "Na gut. Wenn ich schon mal da bin. Ja.",
+      "zh": "好吧，既然人都已经来了。开始吧。",
+      "en": "Alright. Since I'm already here. Yes."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "49",
+      "de": "Schön, dass du da bist. Hallo!",
+      "zh": "很高兴你能来。你好！",
+      "en": "So glad you're here. Hello!"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "50–51",
+      "de": "Danke für die Einladung.",
+      "zh": "谢谢邀请。",
+      "en": "Thanks for the invitation."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "52–54",
+      "de": "Wir haben ja drei Fragen, die wir allen unseren Gästen in diesem Podcast stellen. Und ich würde gerne die erste Frage jetzt mit dir besprechen. Und zwar:",
+      "zh": "我们这档播客有三个问题要问每一位嘉宾。现在我想先和你探讨第一个问题，那就是：",
+      "en": "We have three questions that we ask all our guests on this podcast. And I would like to discuss the first question with you now, namely:"
+    },
+    {
+      "type": "question",
+      "speaker": "Linda Achtermann",
+      "lines": "55–56",
+      "de": "FRAGE 1: Was muss denn in Deutschland anders gemacht werden? Wenn wir über Barrierefreiheit sprechen?",
+      "zh": "问题 1：谈到无障碍环境，德国必须在哪些方面做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany when we talk about accessibility?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "64–78",
+      "de": "Deutschland hat ja die merkwürdige Eigenart, dass wir immer den Anspruch haben, Weltmeister in allem sein zu wollen. Und wenn wir das nicht sind, dann sind wir zumindest die Moral-Polizei und wollen dann der Welt erzählen, was moralisch richtig ist oder menschenrechtlich richtig. Was die Deutschen nicht so gerne hören, ist, wo sie selber Defizite haben. Und innerhalb Europas ist Deutschland eher hinteres Mittelfeld, was Barrierefreiheit angeht. Also es gibt Länder wie Österreich oder Großbritannien oder auch die skandinavischen Länder, die schon seit Jahren die Privatwirtschaft beispielsweise verpflichtet haben, barrierefrei zu sein. In Deutschland gibt es noch nicht einmal diese Verpflichtung. Das heißt, McDonald kann nach wie vor eine Filiale eröffnen, ohne barrierefrei zu sein. Und in anderen Ländern ist das schon verboten. Und davon gibt es ganz viele andere Beispiele auch.",
+      "zh": "德国有一种奇怪的习性，那就是我们总想着事事争当世界冠军；就算不是世界冠军，也至少要当“道德警察”，喜欢向全世界说教什么在道德上是正确的、什么在人权上是正确的。德国人最不爱听的，就是自己到底在哪些地方存在不足。就无障碍环境而言，德国在欧洲其实只处于中游偏后的位置。例如奥地利、英国以及北欧国家，多年前就已经立法要求私营企业必须做到无障碍。而在德国，甚至连这项义务都还没有。也就是说，麦当劳至今依然可以开一家不具备无障碍设施的门店，而在其他国家这早就被禁止了。类似的例子还有很多很多。",
+      "en": "Germany has this peculiar trait of always claiming we want to be world champions in everything. And when we aren't, we are at least the moral police, eager to tell the world what is morally right or right in terms of human rights. What Germans don't like hearing is where they themselves have deficits. And within Europe, Germany is rather in the lower midfield when it comes to accessibility. There are countries like Austria, Great Britain, or the Scandinavian countries that have legally obligated the private sector to be accessible for years. In Germany, that obligation doesn't even exist yet. That means McDonald's can still open a branch without being accessible—something already prohibited in other countries. And there are plenty of other examples like that."
+    },
+    {
+      "type": "timestamp",
+      "lines": "79",
+      "time": "03:45"
+    },
+    {
+      "type": "vocab",
+      "speaker": "",
+      "term": "[die] Mehrheitsgesellschaft",
+      "lines": "80–89",
+      "de": "Der Begriff Mehrheitsgesellschaft findet häufig in politischen Debatten Verwendung und ist jetzt auch hier wichtig. Er bedeutet, dass es einen überwiegenden Teil der deutschen Gesellschaft gibt, der eine eigene kulturelle Norm besitzt und sich auch in anderen Punkten von bestimmten Minderheiten unterscheidet. Hier will Raúl Krauthausen sagen, dass die Mehrheit der Menschen ohne Behinderung Regelungen so treffen, dass es einem Teil der Mehrheitsgesellschaft gut tut. Was aber für andere Gruppen wichtig wäre, um nicht benachteiligt zu werden, findet keine Beachtung.",
+      "zh": "“Mehrheitsgesellschaft”（主流社会、多数群体社会）这一概念常用于政治辩论中，在这里也非常重要。它指德国社会中占绝大多数的那一部分群体，他们拥有自身特定的文化规范，并在其他方面区别于特定少数群体。在这里，劳尔·克劳特豪森想表达的是：占多数的非残障人士在制定规则时，只考虑让主流社会中的一部分人感到舒适便利，而对其他群体免受歧视所必需的举措却置若罔闻。",
+      "en": "The term 'Mehrheitsgesellschaft' (majority society) is frequently used in political debates and is important here as well. It means that there is a predominant part of German society that holds its own cultural norms and also differs in other respects from certain minorities. Here, Raúl Krauthausen wants to say that the majority of people without disabilities make rules in a way that benefits part of the majority society, while what would be important for other groups to avoid disadvantage receives no attention."
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "90–106",
+      "de": "Was Deutschland besser machen könnte, wäre die gemeinsame Beschulung von Kindern mit und ohne Behinderung. In Italien wurde in den Achtzigerjahren bereits die Förderschule abgeschafft für Kinder mit Behinderung. In Deutschland werden sie sogar ausgebaut. Und wir argumentieren das immer mit Schutz. Wir sagen immer, die Kinder mit Behinderungen sind an einer Förderschule besser versorgt. Aber in Wirklichkeit sagen wir, die Mehrheitsgesellschaft hat keine Lust darauf, sich mit dem Thema Behinderung, Barrierefreiheit und Inklusion auseinanderzusetzen, und [wir] schützen eher die Mehrheitsgesellschaft, als dass wir die Menschen mit Behinderung wirklich schützen. Oder schonen besser gesagt.",
+      "zh": "德国本可以做得更好的一点，是让残障儿童与非残障儿童共同就学。意大利早在20世纪80年代就取消了专门针对残障儿童的特殊教育学校（Förderschule），而德国甚至还在扩建这类学校。我们总是以“保护”为由替这种做法辩护，总说残障儿童在特教学校能得到更好的照顾。但实际上，我们潜台词是主流社会根本懒得去面对残障、无障碍和融合教育这些议题；我们真正保护的——或者更准确地说是“迁就、免予打扰”的——其实是主流社会，而不是残障人士。",
+      "en": "What Germany could do better is the joint schooling of children with and without disabilities. In Italy, special schools (Förderschulen) for children with disabilities were already abolished in the 1980s. In Germany, they are actually being expanded. And we always argue this in terms of protection: we always say children with disabilities are better cared for at a special school. In reality, however, we are saying that majority society has no desire to engage with the topics of disability, accessibility, and inclusion, and we are protecting—or rather, sparing—majority society rather than truly protecting people with disabilities."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "107–117",
+      "de": "In Deutschland gibt es seit 2002 das Behindertengleichstellungsgesetz. Erst 2016 wurde es reformiert. Das Gesetz soll die UN-Behindertenrechtskonvention sowie das Benachteiligungsverbot im Grundgesetz umsetzen und so verpflichtet es alle „Träger öffentlicher Gewalt“ auf Bundesebene, die Vorgaben der Barrierefreiheit einzuhalten. Das Gesetz sieht zum Beispiel vor, dass Neu-, Um- und Erweiterungsbauten, die im Eigentum des Bundes stehen, barrierefrei gestaltet werden müssen. Und dass Webseiten und mobile Anwendungen von Stellen des Bundes barrierefrei sein müssen. Auf Landesebene wird die Barrierefreiheit durch Landesgleichstellungsgesetze geregelt, die sich weitestgehend am Bundesgesetz orientieren.",
+      "zh": "德国自2002年起就颁布了《残障人士平等法》，直到2016年才进行过一次修订。该法律旨在落实《联合国残疾人权利公约》以及德国《基本法》中的禁止歧视原则，因此规定联邦层面的所有“公权力机构”都必须遵守无障碍标准。例如，该法规定归联邦所有的新建、改建和扩建建筑必须进行无障碍设计，联邦机构的网站和移动应用程序也必须实现无障碍。在各联邦州层面，无障碍事宜则由各州的平等法加以规范，这些州法在很大程度上参照联邦法律制定。",
+      "en": "Germany has had the Act on Equal Opportunities for Persons with Disabilities since 2002; it was only reformed in 2016. The act is intended to implement the UN Convention on the Rights of Persons with Disabilities as well as the prohibition of discrimination in the Basic Law, and thus obligates all 'holders of public authority' at the federal level to comply with accessibility requirements. For example, the law stipulates that new buildings, renovations, and extensions owned by the federal government must be designed to be accessible, and that websites and mobile applications of federal agencies must be accessible. At the state level, accessibility is governed by state equality laws, which largely follow the federal law."
+    },
+    {
+      "type": "timestamp",
+      "lines": "118",
+      "time": "05:50"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "119–125",
+      "de": "In welchen Bereichen in Deutschland ist denn nach deiner Meinung in den letzten Jahren am meisten passiert? Weil du hast gerade schon gesagt, wir haben diese Verpflichtung noch nicht für die Privatwirtschaft. Es gibt ja jetzt dieses „Barrierefreiheits-Stärkungsgesetz“, das erst 2025 in Kraft tritt. Und da habe ich das so gelesen, dass dann die Privatwirtschaft dazu verpflichtet wird, Dienstleistungen und auch Neubauten und so weiter barrierefrei zu gestalten. Ist das richtig?",
+      "zh": "在你看来，近几年德国在哪些领域进展最大呢？因为你刚才提到，我们还没有对私营企业规定这种义务。不过现在不是有一部将于2025年生效的《无障碍强化法》吗？我读到的资料说，届时私营企业将被要求在服务、新建建筑等方面实现无障碍。是这样吗？",
+      "en": "In which areas in Germany do you think the most has happened in recent years? Because you just said we don't yet have this obligation for the private sector. There is now this 'Accessibility Strengthening Act' that enters into force in 2025. And I read that the private sector will then be obligated to make services and also new buildings and so forth accessible. Is that right?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "126–160",
+      "de": "Nee, das ist leider nicht richtig. Das „Barrierefreiheits-Stärkungsgesetz“ verdient den Namen nicht, weil es sich hierbei nur um digitale Produkte und Dienstleistungen handelt. Das bedeutet: Webseiten und Apps. Und Automaten, Fahrkartenautomaten zum Beispiel oder Bankautomaten. Und der letzte Bankautomat, der barrierefrei werden muss, muss 2038 barrierefrei sein. Das heißt, wir haben so lange Übergangszeiten, dass wir schon auch die Frage stellen können: Wie kann man innerhalb von 15 Jahren aus der Kohle aussteigen, aber wir können nicht früher barrierefreie Bankautomaten herstellen? Und wer weiß, ob wir 2038 überhaupt noch Bankautomaten brauchen? Das ist ja noch eine ganz andere Frage. Und dadurch, dass wir nur Automaten und Websites und Apps meinen, ist es zum Beispiel so absurd, dass der Bankautomat nach wie vor in einer Filiale stehen darf, die nicht rollstuhlgerecht ist. Aber für blinde Menschen ist der Automat dann zugänglich, weil es geht ja nur um den Automaten, es geht ja nicht um das Haus drumrum und das ist so absurd. Und dann gibt es auch interessanterweise Leute … Jurist*innen sind sich da nicht ganz einig, ob eine Elektroladesäule ein Automat ist oder nicht. Also, wenn ich jetzt mein Elektroauto aufladen möchte als Mensch mit Behinderung, dann muss die [Ladesäule] eigentlich nach dem „Barrierefreiheits-Stärkungsgesetz“ barrierefrei sein. Jetzt gibt es aber andere Juristen, die sagen: Elektroladesäulen sind aber keine Automaten, sondern Ladesäulen. Und ehrlich gesagt, das liegt einfach daran, weil man eben sich so auf dieses eine Nischenthema beschränkt hat, anstatt zu sagen, alles muss barrierefrei sein. So machen es andere Länder. Ich kann in den USA McDonald verklagen, wenn das Menü nicht in Brailleschrift zur Verfügung steht, also für blinde Menschen.",
+      "zh": "不，遗憾的是并不是这样。《无障碍强化法》根本名不副实，因为它只涵盖数字产品和数字服务，也就是网站和手机应用，再加上自助机器，比如自动售票机或自动取款机。而且最后一台必须实现无障碍的自动取款机的截止期限竟然是2038年！也就是说，过渡期长到我们完全可以反问：为什么我们能在15年内完成退煤，却不能更早制造出无障碍自动取款机？而且谁知道到了2038年我们还需要不需要取款机呢？这又是另一个问题了。正因为该法只针对机器、网站和应用程序，结果荒谬到什么程度呢：一台自动取款机依然可以摆放在一家轮椅根本进不去的银行网点里！虽然这台机器对视障人士是无障碍的，因为法律只管机器本身，不管机器外面的房子——这简直太荒唐了。而且有意思的是，法学家们甚至在争论电动车充电桩到底算不算“自动机器”。也就是说，如果我作为残障人士想给我的电动车充电，按《无障碍强化法》充电桩本该是无障碍的，但另一些法学家却说：电动车充电桩不是自动机器，而是充电桩。说白了，这一切只是因为立法者把自己局限在了这么一个小众细分的范围里，而不是干脆规定“所有领域都必须无障碍”。其他国家就是这么做的。在美国，如果麦当劳没有为盲人提供盲文菜单，我都可以把他们告上法庭。",
+      "en": "No, unfortunately that is not right. The 'Accessibility Strengthening Act' doesn't deserve its name, because it only covers digital products and services—that means websites and apps, plus self-service machines like ticket machines or ATMs. And the last ATM that has to become accessible only has to be accessible by 2038. That means we have such long transition periods that we can rightly ask: how can we phase out coal within 15 years, yet we can't produce accessible ATMs sooner? And who knows whether we'll even still need ATMs in 2038? That's a whole other question. And because we only mean machines, websites, and apps, it leads to the absurdity that an ATM may still stand inside a bank branch that is not wheelchair-accessible! For blind people the machine is then accessible, because it's only about the machine, not the building around it—and that is so absurd. And interestingly, legal experts don't even agree on whether an EV charging station counts as a self-service machine or not. So if I as a person with a disability want to charge my electric car, the charger ought to be accessible under the Accessibility Strengthening Act—yet other lawyers say: EV chargers aren't machines, they're charging stations. Honestly, that's simply because they restricted themselves to this narrow niche topic instead of saying: everything must be accessible. That's how other countries do it. In the US, I can sue McDonald's if the menu isn't available in Braille for blind people."
+    },
+    {
+      "type": "timestamp",
+      "lines": "161",
+      "time": "08:12"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "162–165",
+      "de": "Ich habe hier auf meinem Zettel Fragen natürlich vorbereitet und jetzt kommt mir das total blöd vor zu fragen, was fehlt denn noch? Weil sich das so anhört, als könnten wir auch darüber mehrere Stunden sprechen, was noch fehlt, oder?",
+      "zh": "我手头的纸条上当然提前准备了问题，但现在问“还缺什么”让我觉得简直太蠢了——因为听起来关于“还缺什么”我们完全可以聊上好几个小时，对吧？",
+      "en": "Of course I prepared questions on my notes here, and now it feels totally silly to ask: what is still missing? Because it sounds like we could talk for hours about what's still missing, right?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "166–184",
+      "de": "Ja, man muss schon sagen, der öffentliche Personennahverkehr ist barrierefreier geworden als damals, als ich Kind war. So, die Busse haben in Berlin alle eine Rampe. Viele U-Bahn-Stationen haben Aufzüge, aber immer noch nicht alle. Obwohl sie 2022 den letzten Aufzug hätten bauen müssen, sind immer noch viele Stationen nicht barrierefrei. Und jetzt sagt Berlin: „Naja, wird wohl doch eher 2030.” Und gut, wir sind auf dem Weg, ja. Kann man sagen: „Okay, ist jetzt nicht so schlimm.” Ist aber deswegen schlimm, weil jetzt können die Menschen mit Behinderung zwar von A nach B, aber eben immer noch nicht in die Gebäude rein, weil sie nicht barrierefrei sind. Und was wir quasi machen müssen – und zwar relativ schnell, weil da sind andere Länder wirklich schon zehn Jahre weiter, Österreich zum Beispiel –, wäre dafür zu sorgen, dass die Privatwirtschaft verpflichtet wird, Rampen oder Aufzüge zu bauen.",
+      "zh": "是的，必须承认，公共交通确实比我小时候更加无障碍了。比如柏林的公交车现在全都有坡道，很多地铁站也装了电梯——但依然不是全部。尽管原定2022年就必须建完最后一部电梯，但现在仍有许多站点没有实现无障碍。如今柏林方面又改口说：“好吧，大概得等到2030年了。”好吧，我们确实在进步，有人可能会说“那也没那么糟”。但之所以依然糟糕，是因为现在残障人士虽然能从A点到达B点，却依然进不去目的地的大楼，因为建筑本身不是无障碍的。所以我们真正必须做的——而且必须尽快做，因为像奥地利这样的国家在这方面已经领先我们整整十年了——就是确保以法律形式要求私营企业修建坡道或安装电梯。",
+      "en": "Yes, one does have to say that local public transport has become more accessible than back when I was a child. All buses in Berlin have a ramp; many U-Bahn stations have elevators, though still not all of them. Even though they were supposed to have built the last elevator by 2022, many stations are still not accessible. And now Berlin says: 'Well, it'll probably be more like 2030.' Okay, we're on our way, yes—one might say, 'Well, it's not that bad.' Yet it is bad because now people with disabilities can get from A to B, but still can't get inside the buildings because they aren't accessible. And what we really have to do—and fairly quickly, because other countries like Austria are truly ten years ahead here—is make sure the private sector is obligated to build ramps or elevators."
+    },
+    {
+      "type": "timestamp",
+      "lines": "185",
+      "time": "09:27"
+    },
+    {
+      "type": "question",
+      "speaker": "Linda Achtermann",
+      "lines": "186–187",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：如何推动这些改变落地？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "188–213",
+      "de": "Ja, also wir brauchen sicherlich mehr Repräsentation von behinderten Menschen. Das gilt dann nicht nur in der Politik, sondern auch in der Privatwirtschaft. Das gilt aber auch in der Kunst und in der Kultur, im Fernsehen. Und wir brauchen insgesamt mehr Sichtbarkeit von Menschen mit Behinderung. 10 % unserer Gesellschaft hat eine Behinderung. Aber nicht jeder Zehnte in unserem Freundeskreis ist behindert. Und wir erfahren relativ wenig über Menschen mit Behinderung. Und wenn, dann nur aus den Medien. Und in den Medien werden dann Zerrbilder dargestellt. Weil auch in den Redaktionen kaum Menschen mit Behinderung sitzen. Und als wir jetzt die Corona-Pandemie hatten beispielsweise, da haben viele Politiker*innen dann Schutzkonzepte und Maßnahmen entwickelt, was Impfungen angeht oder Masken und keine Ahnung was. Und die sind immer davon ausgegangen, dass die behinderten Menschen eh alle in einem Heim wohnen, weil die das halt so gelernt haben. Aber es gibt sehr, sehr, sehr, sehr viele Menschen mit Behinderung, wahrscheinlich sogar die Mehrheit, die nicht in einem Heim wohnen und die auch Schutz verdienen und brauchen. Und die wurden aber medial gar nicht repräsentiert. Und das heißt, wir brauchen sowohl in der Politik als auch in Verwaltungen als auch natürlich da, wo Entscheidungen getroffen werden, viel mehr Menschen mit Behinderung, die mitentscheiden, nicht nur denen zugehört wird, weil das ist dann oft auch einfach so eine Alibibeteiligung, sondern die auch mitentscheiden dürfen.",
+      "zh": "是的，我们肯定需要提高残障人士的代表性。这不仅适用于政界，也适用于私营企业、艺术文化界以及电视领域。总体而言，我们需要让残障人士拥有更高的“可见度”。我们社会中有10%的人身患残障，但在我们的朋友圈里，并非每十个人中就有一位残障人士。我们对残障人士了解甚少，即便有所了解，往往也只来自媒体；而媒体呈现的又常常是扭曲的刻板印象，因为在媒体编辑部里同样几乎没有残障人士的身影。举个例子，在新冠疫情期间，许多政治家制定了关于疫苗接种、口罩等方面的防护方案和措施，但他们理所当然地假设所有残障人士都住在护理院里，因为他们一直以来就是这么被灌输的。可实际上，有非常非常多的残障人士——很可能甚至是大多数——并不住在护理院里，他们同样值得并需要保护，却在媒体中毫无存在感。这意味着，无论是在政界、行政机关，还是在一切做出决策的地方，我们都需要更多残障人士能够真正参与决策——不只是“被倾听”（那往往只是走过场的“门面式参与”），而是真正拥有共同决定权。",
+      "en": "Yes, we certainly need more representation of disabled people—not only in politics, but also in the private sector, as well as in art, culture, and television. Overall, we need greater visibility of people with disabilities. Ten percent of our society has a disability, yet not every tenth person in our circle of friends is disabled. We learn relatively little about people with disabilities, and if we do, only from the media—where distorted images are portrayed, because there are barely any people with disabilities sitting in editorial offices either. During the corona pandemic, for instance, many politicians developed protection concepts and measures regarding vaccinations or masks and whatnot, and they always assumed that all disabled people live in care homes anyway, because that's what they had been taught. Yet there are very, very many people with disabilities—probably even the majority—who do not live in a care home and who also deserve and need protection, but they were not represented in the media at all. That means we need far more people with disabilities in politics, in public administration, and of course wherever decisions are made—people who don't just get listened to, which is often merely token participation, but who are actually allowed to co-decide."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "214–221",
+      "de": "Ich würde gerne über Öffentlichkeitsarbeit, die wir dafür ja auch brauchen, sprechen wollen, weil ich auch auf meiner Recherche für die Folge auf die Bundesinitiative „Barrierefreiheit” gestoßen bin, die von der Bundesregierung angestoßen wurde. Und da sollen auch Gesetze mitentwickelt werden in dieser Initiative. Aber vor allen Dingen soll es auch darum gehen, eine Kampagne zu fahren, mit Plakatierung, mit Spots. Und da habe ich mich gefragt: Ist das der richtige Weg? Was hältst du von solchen Bundesinitiativen?",
+      "zh": "我想聊聊为此也需要的公关宣传工作。因为我在为本期节目做调研时，了解到了联邦政府发起的“无障碍联邦倡议”。据说该倡议也会参与制定相关法律，但最主要的是开展宣传活动，比如张贴海报、播放广告短片。于是我就在想：这真的是正确的道路吗？你怎么看待这类联邦倡议？",
+      "en": "I would like to talk about public relations, which we also need for this, because during my research for this episode I came across the federal initiative 'Accessibility' launched by the federal government. Laws are also supposed to be co-developed within this initiative, but above all it's about running a campaign with posters and commercials. So I asked myself: is that the right way? What do you think of such federal initiatives?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "222–228",
+      "de": "Ich liebe diese Frage, weil sie genau den Finger in die Wunde legt. Wenn Bundesregierungen solche Sachen machen, Initiativen, dann kommen die ganz oft nicht darüber hinaus, als zu sagen: „Wir müssen als Vorbild vorangehen, wir müssen Leuchtturmprojekte schaffen, wir müssen überzeugen, wir müssen die Barrieren in den Köpfen senken, wir müssen aufklären, wir müssen informieren.”",
+      "zh": "我太喜欢这个问题了，因为它正好切中要害。每当联邦政府搞这类倡议时，往往最终只是停留在喊口号：“我们要以身作则，我们要打造灯塔示范项目，我们要以理服人，我们要消除人们头脑中的障碍，我们要启蒙、要宣传。”",
+      "en": "I love this question because it puts its finger right on the sore spot. When federal governments launch such initiatives, they very often never get beyond saying: 'We have to lead by example, we have to create lighthouse projects, we have to persuade, we have to lower the barriers in people's minds, we have to educate, we have to inform.'"
+    },
+    {
+      "type": "vocab",
+      "speaker": "",
+      "term": "[das] Leuchtturmprojekt",
+      "lines": "229–236",
+      "de": "Mit dem Begriff Leuchtturmprojekt wird ein Vorhaben bezeichnet, das eine Signalwirkung für zahlreiche Folgevorhaben haben soll, also wie ein Leuchtturm weithin strahlen soll. Hier wären das herausragende Projekte zum Thema Inklusion und Barrierefreiheit. Raúl Krauthausens Kritik daran ist, dass Leuchtturmprojekte oft nicht die erhoffte Strahlwirkung haben und eben keine Folgeprojekte nach sich ziehen.",
+      "zh": "“Leuchtturmprojekt”（灯塔项目、示范项目）指旨在为大量后续项目发挥示范引领作用的项目，就像灯塔一样光芒四射。在这里指围绕包容与无障碍主题的标杆项目。劳尔·克劳特豪森对此的批评在于：灯塔项目往往并没有产生预期的辐射效应，也没有带动后续项目的跟进。",
+      "en": "The term 'Leuchtturmprojekt' (lighthouse/flagship project) refers to a project meant to have a signaling effect for numerous follow-up projects—shining far and wide like a lighthouse. Here, that would mean standout projects on inclusion and accessibility. Raúl Krauthausen's criticism is that lighthouse projects often fail to achieve the hoped-for radiance and do not lead to follow-up projects."
+    },
+    {
+      "type": "timestamp",
+      "lines": "237",
+      "time": "12:23"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "238–260",
+      "de": "Und das machen wir seit, keine Ahnung, Hunderten von Jahren. Dass behinderte Menschen irgendwie Rechte haben und brauchen, ist ja irgendwie klar. Was wir mit diesen Initiativen einfach immer machen, sind Stellvertreterdebatten führen. Also wir behaupten, wir müssen da draußen und die Leute erst aufklären, bevor wir irgendwelche Gesetze machen, bevor wir irgendjemanden verpflichten, barrierefrei zu sein. Aber wir wissen aus der Geschichte, dass Männer in Führungspositionen auch nicht Frauen angestellt haben, weil sie bekehrt wurden durch einen Werbespot. Und Nazis werden auch nicht zu Nicht-Nazis, weil sie eine Broschüre gelesen haben, sondern die Veränderung findet nur durch die Begegnung statt. Und die Begegnung funktioniert nur, wenn Barrierefreiheit gegeben ist. Das heißt, wir müssen erst die Gesetze schaffen, erst die Rahmenbedingungen schaffen und die Verpflichtung auch schaffen, damit man sich da nicht mehr rausreden kann. Und dann, wenn wir einander begegnen, ja, dann werden wir uns zanken, natürlich.",
+      "zh": "而这种话我们已经说了不知几百年了。残障人士拥有并且需要权利，这本来就是不言自明的。我们搞这些倡议，其实总是在进行“替代性辩论”（转移焦点的争论）——我们声称在立法或强制要求任何人实现无障碍之前，得先去向公众科普教育。但历史告诉我们，身居领导岗位的男性从来不是因为看了一则广告短片被感化才开始雇佣女性的；纳粹分子也不会因为读了一本宣传册就变成反纳粹人士。真正的改变只能通过人与人的真实相遇来实现，而相遇只有在具备无障碍环境的前提下才有可能发生。也就是说，我们必须先制定法律、先创造制度框架并明确法律义务，让任何人都无法再找借口推诿。然后，当我们真正相遇时，当然免不了会产生摩擦和争吵——这很自然。",
+      "en": "And we've been doing that for, I don't know, hundreds of years. That disabled people have and need rights is pretty obvious. What we always end up doing with these initiatives is holding proxy debates. We claim we first have to educate people out there before we pass any laws or obligate anyone to be accessible. Yet we know from history that men in leadership positions didn't hire women because they were converted by a commercial. And Nazis don't turn into non-Nazis because they read a brochure; rather, change only happens through genuine encounter. And encounter only works when accessibility is in place. That means we first have to create the laws, create the framework conditions, and establish the obligation so nobody can talk their way out of it anymore. And then, when we encounter one another—yes, we will bicker and argue, of course."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "261–262",
+      "de": "Aber was würdest du denn auf die dritte Frage antworten, die ich an dich habe:",
+      "zh": "那对于我要问你的第三个问题，你会怎么回答呢：",
+      "en": "So how would you answer the third question I have for you:"
+    },
+    {
+      "type": "question",
+      "speaker": "Linda Achtermann",
+      "lines": "263",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：实现这一改变的最大障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "264–266",
+      "de": "Es sind fehlende Verpflichtungen, es sind fehlende Gesetze und fehlende Repräsentation.",
+      "zh": "是缺乏强制性义务、缺乏法律保障，以及缺乏代表性。",
+      "en": "It is the lack of obligations, the lack of laws, and the lack of representation."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "267–270",
+      "de": "Dann bleibt eigentlich nur noch meine letzte Frage, nämlich die nach deinem Lieblingssprichwort oder Lieblingswort, Lieblingsredewendung im Deutschen. Immer auch gern im Zusammenhang mit deiner Arbeit, aber auch einfach, was dir so gefällt.",
+      "zh": "那么现在就只剩下我最后一个问题了：你最喜欢的德语谚语、词汇或习语是什么？可以和你的工作相关，也可以仅仅是你个人喜欢的词。",
+      "en": "Then really only my last question remains, namely about your favorite proverb, word, or idiom in German—gladly in connection with your work, or just anything you happen to like."
+    },
+    {
+      "type": "timestamp",
+      "lines": "271",
+      "time": "13:54"
+    },
+    {
+      "type": "guest",
+      "speaker": "Raúl Krauthausen",
+      "lines": "272–289",
+      "de": "Ich mag ja Wörter und ich mag die deutsche Sprache sehr. Einfach weil man Hauptwörter aneinanderreihen kann und sie ergeben einfach einen neuen Sinn. Und es gibt dann oft Wörter, die es in anderen Sprachen gar nicht gibt. Und die gibt es aber natürlich auch im Englischen, die es im Deutschen nicht gibt. Also ich fange jetzt mal mit dem deutschen Wort an, das ich sehr mag. Das ist „Fremdscham”. Also sich für jemand anderen zu schämen. Das gibt es im Englischen nicht. Gleichzeitig gibt es aber im Deutschen nicht das englische Wort „underwhelming”, also „unterwältigend”.",
+      "zh": "我非常喜欢词汇，也很喜欢德语——仅仅因为可以把名词一个个串联起来，就能组合出全新的含义。而且德语里常常有一些其他语言根本没有的词；当然英语里也有德语没有的词。那我就先说一个我非常喜欢的德语词吧，那就是“Fremdscham”（替别人感到尴尬/社死），英语里就没有这个词。与此同时，德语里也没有英语的“underwhelming”（令人大失所望的），直译过来就是“unterwältigend”。",
+      "en": "I really love words and I really love the German language—simply because you can string nouns together and they just create a new meaning. And there are often words that don't exist in other languages at all—though of course English also has words that don't exist in German. So I'll start with the German word I really like: 'Fremdscham'—feeling embarrassed on someone else's behalf. That doesn't exist in English. At the same time, German doesn't have the English word 'underwhelming'—literally 'unterwältigend.'"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "290–297",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig.\nIch hoffe, dass Sie Lust haben, auch in der nächsten Folge wieder eine spannende Person kennenzulernen, und würde mich freuen, wenn wir uns wiederhören. Tschüss.",
+      "zh": "我是琳达·阿赫特曼，现在轮到您来思考和行动了。欢迎访问歌德学院网站以及欧洲德语网络（Europanetzwerk Deutsch）。本期节目的文字稿、词汇表以及练习与答案纸一如既往可在 www.goethe.de/kurzundbuendig 获取。\n希望您在下一期节目中依然有兴趣认识另一位精彩人物，期待与您再次相会，拜拜！",
+      "en": "I'm Linda Achtermann, and now it's over to you. Take a look at the website of the Goethe-Institut and the Europanetzwerk Deutsch. As always, the transcript, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig.\nI hope you're keen to meet another fascinating person in the next episode and I look forward to hearing from you again. Bye!"
+    },
+    {
+      "type": "footnote",
+      "speaker": "",
+      "lines": "298–299",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文字稿基于口语录音整理，因此可能包含口语化的语言瑕疵。",
+      "en": "* This transcript is based on the spoken word and may therefore contain minor linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Zugänglichkeit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "die Erreichbarkeit eines Ortes, eines Gebäudes",
+      "meaning_zh": "可及性，可达性，无障碍通达度",
+      "meaning_en": "accessibility",
+      "quote_de": "Mit dem Ausdruck „barrierefrei“ wird die umfassende Zugänglichkeit und uneingeschränkte Nutzungschance aller Lebensbereiche für alle Menschen beschrieben."
+    },
+    {
+      "word": "Aktivist / Aktivistin",
+      "pos": "Nomen (m./f.)",
+      "article": "der/die",
+      "plural": "-en, -en / -, -nen",
+      "meaning_de": "besonders politisch aktive Person",
+      "meaning_zh": "活动家，积极分子，倡议者",
+      "meaning_en": "activist",
+      "quote_de": "Einer der bekanntesten Aktivisten Deutschlands bei diesem Thema ist Raúl Krauthausen."
+    },
+    {
+      "word": "brüchig",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas, das leicht bricht",
+      "meaning_zh": "易碎的，脆弱的",
+      "meaning_en": "brittle, fragile",
+      "quote_de": "Eine Erkrankung, die die Knochenbildung stört und damit die Knochen extrem brüchig macht."
+    },
+    {
+      "word": "Rollstuhl",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-s, Rollstühle",
+      "meaning_de": "ein Stuhl mit drei oder vier Rädern für Kranke oder Menschen mit Behinderung",
+      "meaning_zh": "轮椅",
+      "meaning_en": "wheelchair",
+      "quote_de": "Er ist kleinwüchsig und nutzt einen Rollstuhl."
+    },
+    {
+      "word": "verwirklichen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "realisieren",
+      "meaning_zh": "实现，落实，付诸实践",
+      "meaning_en": "to realize, to implement, to put into practice",
+      "quote_de": "Er verwirklicht mit dem Verein Sozialheld*innen Projekte rund um das Thema Barrierefreiheit.",
+      "example_de": "Mit Hilfe vieler Ehrenamtlicher konnte der Verein das inklusive Kulturprojekt endlich verwirklichen.",
+      "example_zh": "在众多志愿者的帮助下，协会终于落实了这个包容性文化项目。",
+      "example_en": "With the help of many volunteers, the association was finally able to realize the inclusive cultural project."
+    },
+    {
+      "word": "Bundesverdienstkreuz",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-es, -e",
+      "meaning_de": "ein Orden der Bundesrepublik Deutschland",
+      "meaning_zh": "德意志联邦共和国功绩勋章（联邦十字勋章）",
+      "meaning_en": "Federal Cross of Merit",
+      "quote_de": "Für seine Arbeit als Sozialheld erhielt Krauthausen 2013 sogar das Bundesverdienstkreuz."
+    },
+    {
+      "word": "Eigenart",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "eine spezifische, besondere Art",
+      "meaning_zh": "特性，习性，独特之处",
+      "meaning_en": "peculiarity, characteristic trait",
+      "quote_de": "Deutschland hat ja die merkwürdige Eigenart, dass wir immer den Anspruch haben, Weltmeister in allem sein zu wollen."
+    },
+    {
+      "word": "Moral",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "die Gesamtheit von ethisch-sittlichen Normen, Grundsätzen, Werten, die das Verhalten zwischen den Menschen einer Gesellschaft regulieren und von ihr akzeptiert werden",
+      "meaning_zh": "道德，伦理规范",
+      "meaning_en": "morality, ethics",
+      "quote_de": "Und wenn wir das nicht sind, dann sind wir zumindest die Moral-Polizei und wollen dann der Welt erzählen, was moralisch richtig ist oder menschenrechtlich richtig."
+    },
+    {
+      "word": "Defizit",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e",
+      "meaning_de": "ein Mangel",
+      "meaning_zh": "不足，缺陷，赤字",
+      "meaning_en": "deficit, shortcoming",
+      "quote_de": "Was die Deutschen nicht so gerne hören, ist, wo sie selber Defizite haben."
+    },
+    {
+      "word": "Privatwirtschaft",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "alle Unternehmen, die nicht öffentlich oder staatlich sind und sich durch Privateigentum finanzieren",
+      "meaning_zh": "私营经济，私营部门，私营企业",
+      "meaning_en": "private sector",
+      "quote_de": "Es gibt Länder, die schon seit Jahren die Privatwirtschaft verpflichtet haben, barrierefrei zu sein."
+    },
+    {
+      "word": "Behinderung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "eine Einschränkung der körperlichen oder psychischen Funktionen, Fähigkeiten oder der Gesundheit eines Menschen",
+      "meaning_zh": "残障，残疾",
+      "meaning_en": "disability",
+      "quote_de": "Hier will Raúl Krauthausen sagen, dass die Mehrheit der Menschen ohne Behinderung Regelungen so treffen, dass es einem Teil der Mehrheitsgesellschaft gut tut."
+    },
+    {
+      "word": "Beschulung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "die organisierte Bildung in Schulen",
+      "meaning_zh": "学校教育，就学安排",
+      "meaning_en": "schooling",
+      "quote_de": "Was Deutschland besser machen könnte, wäre die gemeinsame Beschulung von Kindern mit und ohne Behinderung."
+    },
+    {
+      "word": "Förderschule",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "eine Schule für Kinder, die körperliche, geistige oder seelische Schwächen haben oder sonstige Formen von Behinderungen wie z. B. eine Lernbehinderung",
+      "meaning_zh": "特殊教育学校（特教学校）",
+      "meaning_en": "special needs school",
+      "quote_de": "In Italien wurde in den Achtzigerjahren bereits die Förderschule abgeschafft für Kinder mit Behinderung."
+    },
+    {
+      "word": "abschaffen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "aufheben",
+      "meaning_zh": "废除，取消",
+      "meaning_en": "to abolish, to do away with",
+      "quote_de": "In Italien wurde in den Achtzigerjahren bereits die Förderschule abgeschafft für Kinder mit Behinderung.",
+      "example_de": "Viele Bildungsexperten fordern, getrennte Schulsysteme schrittweise abzuschaffen.",
+      "example_zh": "许多教育专家呼吁逐步取消分轨制学校体系。",
+      "example_en": "Many education experts demand gradually abolishing segregated school systems."
+    },
+    {
+      "word": "Inklusion",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "die gleichberechtigte Teilnahme am gesellschaftlichen Leben",
+      "meaning_zh": "社会融合，包容（平等参与社会生活）",
+      "meaning_en": "inclusion",
+      "quote_de": "Aber in Wirklichkeit sagen wir, die Mehrheitsgesellschaft hat keine Lust darauf, sich mit dem Thema Behinderung, Barrierefreiheit und Inklusion auseinanderzusetzen."
+    },
+    {
+      "word": "schonen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "nicht strapazieren, vorsichtig behandeln",
+      "meaning_zh": "爱护，迁就，免予打扰/劳累",
+      "meaning_en": "to spare, to treat gently, to protect from strain",
+      "quote_de": "Wir schützen eher die Mehrheitsgesellschaft, als dass wir die Menschen mit Behinderung wirklich schützen. Oder schonen besser gesagt.",
+      "example_de": "Nach der Knieoperation muss er sein Bein noch einige Wochen lang schonen.",
+      "example_zh": "膝盖手术后，他还需要休养保护腿部几周。",
+      "example_en": "After the knee surgery, he still has to take it easy on his leg for a few weeks."
+    },
+    {
+      "word": "Behindertengleichstellungsgesetz",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-es, -e",
+      "meaning_de": "ein Gesetz zur rechtlichen und sozialen Gleichstellung von Menschen mit und ohne Behinderung",
+      "meaning_zh": "《残障人士平等法》",
+      "meaning_en": "Act on Equal Opportunities for Persons with Disabilities",
+      "quote_de": "In Deutschland gibt es seit 2002 das Behindertengleichstellungsgesetz."
+    },
+    {
+      "word": "Benachteiligungsverbot",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-es, -e",
+      "meaning_de": "das Verbot, jemanden zu benachteiligen, also schlechter zu behandeln",
+      "meaning_zh": "禁止歧视原则，反不平等待遇禁令",
+      "meaning_en": "prohibition of discrimination/disadvantage",
+      "quote_de": "Das Gesetz soll die UN-Behindertenrechtskonvention sowie das Benachteiligungsverbot im Grundgesetz umsetzen."
+    },
+    {
+      "word": "absurd",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ohne Sinn und Verstand",
+      "meaning_zh": "荒谬的，荒唐的",
+      "meaning_en": "absurd",
+      "quote_de": "Es ist absurd, dass der Bankautomat nach wie vor in einer Filiale stehen darf, die nicht rollstuhlgerecht ist."
+    },
+    {
+      "word": "rollstuhlgerecht",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit einem Rollstuhl ohne Einschränkung benutzbar",
+      "meaning_zh": "适合轮椅通行的，轮椅无障碍的",
+      "meaning_en": "wheelchair-accessible",
+      "quote_de": "Es ist absurd, dass der Bankautomat nach wie vor in einer Filiale stehen darf, die nicht rollstuhlgerecht ist."
+    },
+    {
+      "word": "Brailleschrift",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "Blindenschrift",
+      "meaning_zh": "布莱叶盲文，盲文",
+      "meaning_en": "Braille",
+      "quote_de": "Ich kann in den USA McDonald's verklagen, wenn das Menü nicht in Brailleschrift zur Verfügung steht, also für blinde Menschen."
+    },
+    {
+      "word": "Rampe",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "eine Fläche z. B. an Bussen oder Gebäuden, um den Zutritt für Rollstühle oder Kinderwagen zu ermöglichen",
+      "meaning_zh": "无障碍坡道，斜坡",
+      "meaning_en": "ramp",
+      "quote_de": "Die Busse haben in Berlin alle eine Rampe."
+    },
+    {
+      "word": "Sichtbarkeit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "hier: man muss Menschen mit Behinderung öfter auch sehen, z. B. in den Medien",
+      "meaning_zh": "可见度，曝光度，社会存在感",
+      "meaning_en": "visibility",
+      "quote_de": "Wir brauchen insgesamt mehr Sichtbarkeit von Menschen mit Behinderung."
+    },
+    {
+      "word": "Zerrbild",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-es, -er",
+      "meaning_de": "eine Darstellung von jemandem oder etwas, die die Wirklichkeit nicht richtig darstellt",
+      "meaning_zh": "歪曲的形象，扭曲的刻板印象",
+      "meaning_en": "distorted image, caricature",
+      "quote_de": "In den Medien werden dann Zerrbilder dargestellt."
+    },
+    {
+      "word": "Kampagne",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "gemeinschaftliche Aktion für oder gegen jemanden oder etwas",
+      "meaning_zh": "宣传活动，社会运动",
+      "meaning_en": "campaign",
+      "quote_de": "Aber vor allen Dingen soll es auch darum gehen, eine Kampagne zu fahren, mit Plakatierung, mit Spots."
+    },
+    {
+      "word": "sich zanken",
+      "pos": "Verb (reflexiv)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich mit jemandem streiten",
+      "meaning_zh": "争吵，拌嘴，产生摩擦",
+      "meaning_en": "to bicker, to argue, to quarrel",
+      "quote_de": "Wenn wir einander begegnen, ja, dann werden wir uns zanken, natürlich.",
+      "example_de": "In einer guten Diskussion darf man sich ruhig einmal zanken, solange man respektvoll bleibt.",
+      "example_zh": "在一场好的讨论中，只要保持尊重，彼此争辩拌嘴也完全无妨。",
+      "example_en": "In a good discussion, it's totally fine to bicker a bit as long as everyone stays respectful."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听力与阅读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Wie bewertet Raúl Krauthausen Deutschlands Position im europäischen Vergleich beim Thema Barrierefreiheit?",
+            "prompt_zh": "劳尔·克劳特豪森如何评价德国在欧洲无障碍环境方面的水平？",
+            "options": [
+              "A. Deutschland ist Weltmeister und Vorbild für Österreich und Skandinavien.",
+              "B. Deutschland liegt eher im hinteren Mittelfeld, weil es bisher keine Verpflichtung für die Privatwirtschaft gibt.",
+              "C. Deutschland liegt auf dem ersten Platz, weil das Behindertengleichstellungsgesetz alle Restaurants einschließt."
+            ],
+            "answer": "B",
+            "explanation_zh": "克劳特豪森明确指出，德国在欧洲仅处于中游偏后（hinteres Mittelfeld），因为奥地利、英国和北欧国家早已规定私营企业必须实现无障碍，而德国至今尚无此义务。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Was kritisiert Raúl Krauthausen am „Barrierefreiheits-Stärkungsgesetz“, das 2025 in Kraft tritt?",
+            "prompt_zh": "克劳特豪森对将于2025年生效的《无障碍强化法》提出了什么批评？",
+            "options": [
+              "A. Es gilt nur für Schulen und Universitäten, aber nicht für Behörden.",
+              "B. Es betrifft nur digitale Produkte, Dienste und Automaten – mit sehr langen Übergangszeiten bis 2038 – und nicht die Gebäude drumherum.",
+              "C. Es verpflichtet alle Banken sofort ab 2025, ihre Filialen komplett neu zu bauen."
+            ],
+            "answer": "B",
+            "explanation_zh": "他批评该法名不副实，只涵盖网站、App和自助机器（且取款机过渡期长达2038年），不管建筑本身，导致可能出现无障碍取款机放在轮椅进不去的网点里的荒谬现象。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Welche Kritik äußert Krauthausen an der deutschen Praxis mit Förderschulen?",
+            "prompt_zh": "克劳特豪森对德国保留并扩建特殊教育学校（Förderschulen）的做法提出了什么批评？",
+            "options": [
+              "A. Er meint, dass in Wirklichkeit eher die Mehrheitsgesellschaft geschont wird, statt gemeinsame Beschulung und Inklusion umzusetzen.",
+              "B. Er findet, Deutschland sollte noch mehr Förderschulen bauen, wie es Italien getan hat.",
+              "C. Er kritisiert, dass es in Deutschland keine Lehrkräfte für Förderschulen gibt."
+            ],
+            "answer": "A",
+            "explanation_zh": "他指出意大利早在80年代就取消了特教学校，而德国还在扩建，表面上说为了保护残障儿童，实际上是在迁就（schonen）不愿面对残障和融合议题的主流社会。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Warum wurden laut Krauthausen während der Corona-Pandemie viele Menschen mit Behinderung bei Schutzkonzepten übersehen?",
+            "prompt_zh": "根据克劳特豪森的说法，为什么新冠疫情期间许多残障人士在防护方案中被忽视了？",
+            "options": [
+              "A. Weil es in Deutschland weniger als 1 Prozent Menschen mit Behinderung gibt.",
+              "B. Weil Politiker*innen davon ausgingen, dass fast alle behinderten Menschen in Heimen leben, da sie medial und politisch kaum repräsentiert sind.",
+              "C. Weil Menschen mit Behinderung keine Masken tragen durften."
+            ],
+            "answer": "B",
+            "explanation_zh": "他指出残障人士占总人口10%，但因在媒体编辑部和政界缺乏代表性，政客们想当然地认为残障人士都住在护理院，忽视了大量居家生活的残障群体。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Warum hält Raúl Krauthausen reine Aufklärungskampagnen und „Leuchtturmprojekte“ für nicht ausreichend?",
+            "prompt_zh": "为什么劳尔·克劳特豪森认为单纯的宣传科普活动和“灯塔项目”远远不够？",
+            "options": [
+              "A. Weil echte gesellschaftliche Veränderung nur durch reale Begegnung entsteht – und dafür braucht es zuerst verbindliche Gesetze und Barrierefreiheit.",
+              "B. Weil Plakate und Werbespots gesetzlich verboten sind.",
+              "C. Weil er findet, dass Gesetze erst nach Abschluss der Kampagnen diskutiert werden sollten."
+            ],
+            "answer": "A",
+            "explanation_zh": "他认为仅靠广告和宣传册无法改变观念，真正的改变源于人与人的真实相遇（Begegnung），而相遇的前提是先通过法律和义务建立起无障碍环境。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "rollstuhlgerecht",
+          "Zerrbilder",
+          "Privatwirtschaft",
+          "abschaffen",
+          "Sichtbarkeit",
+          "verwirklicht"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Mit dem Verein Sozialheld*innen _______ Raúl Krauthausen zahlreiche Projekte rund um das Thema Barrierefreiheit.",
+            "answer": "verwirklicht",
+            "explanation_zh": "verwirklichen 意为“实现、落实”，主语为第三人称单数，故填 verwirklicht。"
+          },
+          {
+            "number": 2,
+            "text_de": "In Ländern wie Österreich ist auch die _______ gesetzlich verpflichtet, Geschäfte und Dienstleistungen barrierefrei anzubieten.",
+            "answer": "Privatwirtschaft",
+            "explanation_zh": "Privatwirtschaft 意为“私营经济、私营企业”，文中多次强调德国缺乏对私营企业的无障碍强制义务。"
+          },
+          {
+            "number": 3,
+            "text_de": "Italien konnte die Förderschule bereits in den 1980er-Jahren _______ und auf gemeinsame Beschulung setzen.",
+            "answer": "abschaffen",
+            "explanation_zh": "abschaffen 意为“废除、取消”，情态动词 konnte 后接动词原形。"
+          },
+          {
+            "number": 4,
+            "text_de": "Es ist absurd, wenn ein moderner Bankautomat in einer Filiale steht, die gar nicht _______ ist.",
+            "answer": "rollstuhlgerecht",
+            "explanation_zh": "rollstuhlgerecht 意为“适合轮椅通行的、轮椅无障碍的”。"
+          },
+          {
+            "number": 5,
+            "text_de": "Da kaum behinderte Journalist*innen in Redaktionen arbeiten, entstehen in den Medien oft einseitige _______.",
+            "answer": "Zerrbilder",
+            "explanation_zh": "Zerrbild（复数 Zerrbilder）意为“扭曲的形象、刻板印象”。"
+          },
+          {
+            "number": 6,
+            "text_de": "Für echte Inklusion brauchen wir mehr _______ und politische Repräsentation von Menschen mit Behinderung.",
+            "answer": "Sichtbarkeit",
+            "explanation_zh": "Sichtbarkeit 意为“可见度、社会存在感”，不可数名词。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Begriffe und Redewendungen zuordnen",
+        "title_zh": "第三部分：术语与习语配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "das Leuchtturmprojekt",
+            "match": "ein herausragendes Vorhaben, das als Vorbild Signalwirkung für Folgeprojekte haben soll",
+            "meaning_zh": "灯塔项目、示范标杆项目",
+            "answer": "das Leuchtturmprojekt → ein herausragendes Vorhaben, das als Vorbild Signalwirkung für Folgeprojekte haben soll",
+            "explanation_zh": "节目中有专门词汇框解释该词，克劳特豪森批评许多灯塔项目并未真正带动后续项目。"
+          },
+          {
+            "number": 2,
+            "term": "die Brailleschrift",
+            "match": "eine tastbare Schrift für blinde und stark sehbehinderte Menschen",
+            "meaning_zh": "布莱叶盲文",
+            "answer": "die Brailleschrift → eine tastbare Schrift für blinde und stark sehbehinderte Menschen",
+            "explanation_zh": "原文例句：Ich kann in den USA McDonald's verklagen, wenn das Menü nicht in Brailleschrift zur Verfügung steht."
+          },
+          {
+            "number": 3,
+            "term": "schonen",
+            "match": "jemanden oder etwas nicht strapazieren und vor Belastung bewahren",
+            "meaning_zh": "爱护、迁就、免予打扰",
+            "answer": "schonen → jemanden oder etwas nicht strapazieren und vor Belastung bewahren",
+            "explanation_zh": "原文例句：Wir schützen eher die Mehrheitsgesellschaft ... Oder schonen besser gesagt."
+          },
+          {
+            "number": 4,
+            "term": "das Defizit",
+            "match": "ein Mangel oder ein Bereich, in dem etwas fehlt",
+            "meaning_zh": "不足、缺陷",
+            "answer": "das Defizit → ein Mangel oder ein Bereich, in dem etwas fehlt",
+            "explanation_zh": "原文例句：Was die Deutschen nicht so gerne hören, ist, wo sie selber Defizite haben."
+          },
+          {
+            "number": 5,
+            "term": "sich zanken",
+            "match": "sich im direkten Kontakt miteinander streiten oder reiben",
+            "meaning_zh": "争吵、拌嘴",
+            "answer": "sich zanken → sich im direkten Kontakt miteinander streiten oder reiben",
+            "explanation_zh": "原文例句：Und dann, wenn wir einander begegnen, ja, dann werden wir uns zanken, natürlich."
+          }
+        ]
+      }
+    ]
+  }
+}

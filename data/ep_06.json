@@ -1,0 +1,803 @@
+{
+  "id": "folge-6",
+  "number": 6,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 6: Pflegenot lindern",
+  "title_zh": "第 6 期：缓解护理危机",
+  "title_en": "Episode 6: Alleviating the Nursing Shortage",
+  "host": "Linda Achtermann",
+  "guest": "Nina Böhmer",
+  "duration": "00:13:09",
+  "pub_date": "2022-07-25",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/1a/6421efe14fd034dc8505761a/cff19a6d182c434c9378f2e31b4722fe.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/pflegenot-lindern_6421efdede04bee02d0e9036",
+  "source_pdf": "skript-pflegenot-lindern_folge6-v1.pdf",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "据德国护理委员会统计，德国目前约缺少20万名护理人员，到2030年缺口可能扩大至50万人。护士兼社会活动家妮娜·伯默（Nina Böhmer）因2020年疫情初期一篇引发强烈共鸣的脸书帖子走入公众视野，随后出版书籍、频频登上脱口秀并与时任卫生部长会面，揭露德国医院和护理体系的深层弊端。在本期访谈中，她剖析了人员短缺、按病种付费制度（Fallpauschalen）、护理学徒高退学率以及一次性奖金无法解决结构性问题等核心议题。",
+  "summary_en": "According to the German Nursing Council, Germany currently faces a shortage of around 200,000 nursing staff—a figure expected to reach 500,000 by 2030. Nurse and activist Nina Böhmer drew nationwide attention with a viral Facebook post in March 2020, followed by a book, numerous talk show appearances, and a meeting with the Federal Minister of Health. In this interview, she sheds light on chronic understaffing, the economic pressures of flat-rate hospital billing (Fallpauschalen), high dropout rates among nursing trainees, and why sustainable structural reforms are needed rather than fleeting applause or one-off bonuses.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig - Sie verändern Deutschland]",
+      "zh": "[片头音乐：《简明德语》——他们在改变德国]",
+      "en": "[Jingle: kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–7",
+      "de": "Hallo und herzlich willkommen zu einer neuen Folge kurz und bündig. Ich bin Linda Achtermann und ich freue mich, dass Sie auch heute Lust haben, mit mir jemanden kennenzulernen, der in Deutschland etwas verändern möchte.",
+      "zh": "您好，热烈欢迎收听新一期《简明德语》。我是琳达·阿赫特曼，很高兴今天您依然有兴趣和我一起认识一位希望在德国推动变革的人士。",
+      "en": "Hello and welcome to a new episode of kurz & bündig. I am Linda Achtermann, and I am glad that today you are once again eager to get to know someone with me who wants to change something in Germany."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "8–12",
+      "de": "Zum Zeitpunkt der Aufnahme befinden wir uns direkt in der vierten Welle der Corona-Pandemie. Nach einer entspannten Phase ist die Lage wieder sehr ernst. Die Zahl der Intensivbetten wird knapp und nicht nur das medizinische Personal deutscher Kliniken arbeitet an der Belastungsgrenze und darüber hinaus, wieder einmal.",
+      "zh": "录制本期节目时，我们正处于新冠疫情第四波的中心。在经历了一段相对缓和的时期后，形势再次变得非常严峻。重症监护病床日趋紧张，不仅是德国医院的医护人员，众多相关从业者又一次在承受极限乃至超负荷状态下工作。",
+      "en": "At the time of recording, we are right in the middle of the fourth wave of the coronavirus pandemic. After a relaxed phase, the situation is very serious again. Intensive care beds are becoming scarce, and not only the medical staff in German clinics are working at and beyond their limits once again."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "13–23",
+      "de": "Die Situation erinnert stark an die erste Pandemiewelle im März 2020. Damals gab es eine große Welle der Solidarität. Vielerorts traten die Menschen während des ersten Lockdowns auf ihre Balkone und applaudierten den Ärzten und Ärztinnen, Pflegerinnen und Pflegern. Doch das reicht natürlich nicht, findet auch Nina Böhmer. Die 29-jährige Krankenpflegerin machte ihrem Ärger in einem Facebook-Post im März 2020 Luft, den über 91.000 Menschen liketen und unzählige teilten. Was darauf folgte, waren zig Talkshow-Auftritte, ein Besuch im Gesundheitsministerium und ein Buch mit dem Titel: „Euren Applaus könnt ihr euch sonst wohin stecken“.",
+      "zh": "眼下的局面让人强烈联想到2020年3月的第一波疫情。当时社会上曾涌起一股巨大的团结浪潮：首次封控期间，许多地方的人们走上阳台，为医生和护理人员鼓掌致敬。然而这显然远远不够，妮娜·伯默也这样认为。这位29岁的护士在2020年3月发了一篇脸书帖子宣泄心中的愤懑，收获了超过9.1万次点赞和无数次转发。随之而来的是数十场脱口秀节目邀约、一次前往联邦卫生部的会面，以及一本名为《你们的掌声还是自己留着吧》（直译：你们可以把掌声塞到别处去）的书。",
+      "en": "The situation is strongly reminiscent of the first wave of the pandemic in March 2020. Back then, there was a huge wave of solidarity. In many places, people stepped onto their balconies during the first lockdown and applauded doctors and nurses. Yet that is obviously not enough, as Nina Böhmer also believes. The 29-year-old nurse vented her anger in a March 2020 Facebook post that was liked by over 91,000 people and shared countless times. What followed were umpteen talk show appearances, a visit to the Ministry of Health, and a book titled: 'You Can Stick Your Applause Where the Sun Don't Shine'."
+    },
+    {
+      "type": "timestamp",
+      "lines": "24",
+      "time": "01:16"
+    },
+    {
+      "type": "vocab",
+      "term": "zig",
+      "lines": "25–28",
+      "de": "Zig ist ein Pronom, das in der deutschen Sprache anstelle einer nicht genau bekannten, aber als sehr hoch angesehenen Zahl genutzt wird.",
+      "zh": "“zig”在德语口语中用作不定数词/代词，用来代替一个不确切但被认为非常庞大的数字（相当于汉语的“几十、无数、好些个”）。",
+      "en": "'Zig' is an indefinite quantifier used in German in place of an unspecified number considered to be very high (comparable to 'umpteen' or 'dozens of')."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "31–32",
+      "de": "Heute ist sie hier und ich freue mich sehr, dass wir mit ihr sprechen können. Hallo, Frau Böhmer!",
+      "zh": "今天她来到了我们的节目现场，我非常高兴能与她对话。您好，伯默女士！",
+      "en": "Today she is here, and I am very pleased that we can speak with her. Hello, Ms. Böhmer!"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "33–34",
+      "de": "Hallo!",
+      "zh": "您好！",
+      "en": "Hello!"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "35–38",
+      "de": "Sie sind gelernte Krankenpflegerin und kennen den Klinikalltag in Berlin, man könnte sagen, in- und auswendig. Wir befinden uns jetzt in der vierten Pandemiewelle. Was hat sich denn seit 2020 im März auf den Stationen verändert? Wie ist denn die Situation?",
+      "zh": "您是受过专业培训的注册护士，对柏林医院的日常工作可谓了如指掌。我们现在正处于第四波疫情中。自2020年3月以来，各病房的情况发生了哪些变化？现状如何？",
+      "en": "You are a trained nurse and know everyday hospital life in Berlin inside and out, one could say. We are now in the fourth wave of the pandemic. What has changed on the wards since March 2020? What is the situation like?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "39–47",
+      "de": "Also eigentlich hat sich gar nicht so viel verändert, außer dass wir mittlerweile Schutzkleidung haben. Wir hatten ja am Anfang der Pandemie leider teilweise ohne Schutzkleidung arbeiten müssen, weil es keine Masken gab und keine Schutzkittel und auch Handschuhe geklaut wurden und Desinfektionsmittel, was natürlich nicht so schön war. Ansonsten ist eigentlich alles wie bisher. Also der Personalmangel ist immer noch ziemlich verschärft sozusagen. Wir haben kaum Personal, alle sind erschöpft, frustriert.",
+      "zh": "其实并没有发生太大变化，除了我们现在总算有了防护服。疫情初期我们很遗憾一度不得不在没有防护装备的情况下工作，因为既没有口罩也没有防护服，甚至手套和消毒液都被偷走了，这当然很糟糕。除此之外，一切其实还是老样子。人员短缺依然相当严峻。我们人手严重不足，所有人都精疲力竭、深感挫败。",
+      "en": "Well, actually not that much has changed, except that we now have protective gear. At the beginning of the pandemic, we unfortunately had to work partly without protective gear because there were no masks and no protective gowns, and gloves and disinfectant were also stolen, which obviously wasn't great. Otherwise, everything is pretty much as before. The staff shortage is still quite severe, so to speak. We barely have any staff; everyone is exhausted and frustrated."
+    },
+    {
+      "type": "timestamp",
+      "lines": "48",
+      "time": "02:16"
+    },
+    {
+      "type": "question",
+      "lines": "49",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：德国有哪些地方必须做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "50–55",
+      "de": "Also wir Pflegekräfte können die Arbeit nicht so verrichten, wie wir sie gerne machen wollen würden. Man wird den Patienten nicht gerecht, man macht so husch, husch, schnell alles, nur das Nötigste und Wichtigste nicht vergessen. Und darunter leiden natürlich die Patienten und wir halten das weder fachlich noch emotional aus.",
+      "zh": "我们护理人员无法按照自己理想中的专业水准去完成工作。我们没法真正照顾好每一位病人，一切都只能匆匆忙忙、草草了事，只求别漏掉最基本、最要紧的事项。受害的自然是病人，而我们无论在专业上还是情感上也都承受不住。",
+      "en": "Well, we nurses cannot perform our work the way we would like to do it. You can't do justice to the patients; you do everything in a rush, quick, quick, just making sure not to forget the bare necessities and most important things. And of course the patients suffer from that, and we can't bear it either professionally or emotionally."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "56–61",
+      "de": "In unserer alternden Gesellschaft steigt der Bedarf an Pflegekräften, was zu einem sogenannten Pflegenotstand führt. Laut dem deutschen Pflegerat fehlen aktuell bereits ca. 200.000 Pflegekräfte. 500.000 werden es bis 2030 sein, wenn sich nichts ändert. Das ist nicht nur für die Patienten gefährlich, sondern erschwert auch die Arbeit des Pflegepersonals, das kennt Frau Böhmer auch aus ihrem Berufsalltag:",
+      "zh": "在我们日益老龄化的社会中，对护理人员的需求不断攀升，从而引发了所谓的“护理危机”。据德国护理委员会统计，目前全国已经缺少约20万名护理人员；如果不做出改变，到2030年缺口将达到50万人。这不仅对患者构成危险，也大大增加了护理人员的工作难度，伯默女士在自己的日常工作中对此深有体会：",
+      "en": "In our aging society, the demand for nursing staff is rising, leading to a so-called nursing crisis. According to the German Nursing Council, there is currently already a shortage of around 200,000 nurses. By 2030, it will be 500,000 if nothing changes. This is not only dangerous for patients, it also makes the work of nursing staff much harder, as Ms. Böhmer knows from her own everyday work:"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "72–89",
+      "de": "Also man kann schon sagen, im Frühdienst, je nachdem natürlich, wie groß die Station ist, sind es schon so ca. 13 bis 15 Patienten auf eine Pflegefachkraft. Und das ist natürlich total viel. Man muss ja dann auch im Frühdienst zum Beispiel bei jedem den Blutdruck messen und die Temperatur und fragen, wie es denen geht. Dann kommt vielleicht noch Verbandswechsel dazu und die Visite, die man mit dem Arzt machen muss. Dann werden Patienten entlassen, neue werden aufgenommen und ja, da kommt natürlich einiges zusammen. Und dann gibt es natürlich auch mal Notfälle oder andere Dinge, die natürlich nicht geplant sind, die man natürlich auch nicht einplanen kann. Wenn es jemandem plötzlich doch wieder schlechter geht und dann ja, kommt man schon ins Schaukeln. Also man schafft oft nicht alles oder man hat irgendwie das Gefühl, man muss sich zerteilen. Also wir Pflegekräfte wünschen uns eigentlich, dass uns mehr Anerkennung entgegengebracht wird und Wertschätzung, und ich denke auch, die Gesellschaft sollte sich fragen, was ihnen eine gute Pflege wert ist.",
+      "zh": "可以说在早班时段，视病房规模而定，一名专业护士大概就要照看13到15名病人，这显然实在太多了。早班时你得给每个病人量血压、测体温、询问身体状况，可能还要换药，还得陪同医生查房。接着有病人办理出院，又有新病人入院，所有这些事情全都堆到了一起。除此之外，难免还会遇到突发急救或其他不在计划内、根本无法预先安排的状况，比如某个病人病情突然恶化，这时候人就会彻底忙乱起来、应接不暇。很多时候根本忙不过来，总觉得自己恨不得分身成好几个。其实我们护理人员真心希望得到更多的认可和尊重，而且我也认为，整个社会都应该扪心自问：优质的护理服务在大家心中究竟值多少分量的重视。",
+      "en": "Well, you can definitely say that on the morning shift—depending on how large the ward is, of course—there are about 13 to 15 patients per qualified nurse. And that is obviously way too many. On the morning shift, for example, you have to take everyone's blood pressure and temperature and ask how they're doing. Then maybe changing dressings comes on top of that, plus rounds with the doctor. Then patients are discharged, new ones are admitted, and yes, quite a lot piles up. And then of course there are emergencies or other unplanned things that you simply can't schedule in advance. When someone suddenly takes a turn for the worse, you really start to lose your footing. Often you just can't manage everything, or you feel like you have to split yourself in two. So what we nurses really wish for is to be shown more recognition and appreciation, and I also think society should ask itself what good nursing care is worth to them."
+    },
+    {
+      "type": "timestamp",
+      "lines": "90",
+      "time": "04:11"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "91–99",
+      "de": "Seit einer gesetzlichen Änderung 2004 werden medizinische Behandlungen in deutschen Krankenhäusern nach festgelegten Fallpauschalen abgerechnet: Für eine Blinddarmentfernung bekommt eine Klinik aktuell ca. 2.350 Euro von den Krankenkassen, eine Lebertransplantation bringt etwa 32.000 Euro. Kostet die Behandlung mehr, muss das Krankenhaus aus eigener Tasche draufzahlen, ist sie günstiger, darf es den Gewinn behalten. Dadurch entsteht ein ökonomischer Druck, den besonders die privaten Krankenhäuser zu spüren bekommen.",
+      "zh": "自2004年的一项法律修订以来，德国医院的医疗诊治开始按照固定的“按病种定额付费”（Fallpauschalen）标准结算：例如目前每做一例阑尾切除术，医院可从医保机构获得约2350欧元，每例肝移植约为32000欧元。如果实际治疗费用超出定额，医院就得自掏腰包贴补；如果成本更低，医院则可以把结余作为利润留存。这就制造了巨大的经济压力，私立医院对此感受尤为明显。",
+      "en": "Since a legal change in 2004, medical treatments in German hospitals have been billed according to fixed flat rates per case (Fallpauschalen): for an appendectomy, a clinic currently receives around 2,350 euros from health insurance funds, while a liver transplant brings in about 32,000 euros. If the treatment costs more, the hospital has to pay the difference out of its own pocket; if it is cheaper, it gets to keep the profit. This creates economic pressure that private hospitals in particular feel acutely."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "100–104",
+      "de": "38 Prozent aller Krankenhäuser in Deutschland sind mittlerweile privatisiert, und müssen durch Einsparungen Gewinne abwerfen. Am besten lässt es sich am Personal sparen, weshalb oftmals zu wenige Pflegekräfte eingesetzt werden. Gewerkschaften fordern daher die Abschaffung der Fallpauschalen.",
+      "zh": "如今德国已有38%的医院实现了私有化，必须通过削减开支来创造利润。而最容易省钱的地方就是人力成本，因此医院往往配置过少的护理人员。正因如此，各大工会呼吁废除按病种定额付费制度。",
+      "en": "38 percent of all hospitals in Germany are now privatized and have to generate profits through cost savings. The easiest place to cut costs is on staffing, which is why too few nurses are often deployed. Trade unions are therefore demanding the abolition of the flat-rate billing system."
+    },
+    {
+      "type": "timestamp",
+      "lines": "105",
+      "time": "05:03"
+    },
+    {
+      "type": "question",
+      "lines": "112–113",
+      "de": "FRAGE 2: Wie können diese Veränderungen auf den Weg gebracht werden?",
+      "zh": "问题 2：如何推动这些变革落地？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "114–116",
+      "de": "Der Koalitionsvertrag der Bundesregierung unter Olaf Scholz sieht eine Milliarde Euro Bonuszahlung für medizinisches Personal vor. Ist mehr Geld die Lösung?",
+      "zh": "奥拉夫·朔尔茨领导的联邦政府在联合执政协议中规划了10亿欧元用于向医护人员发放奖金。多发钱能解决问题吗？",
+      "en": "The coalition agreement of the federal government under Olaf Scholz provides for a one-billion-euro bonus payment for medical staff. Is more money the solution?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "117–126",
+      "de": "Ja, also eine Milliarde ist natürlich eine Menge Geld, muss man schon sagen. Da war ich auch sehr, sehr erstaunt, als ich das gehört habe. Im Endeffekt sollen es dann, glaube ich, 3000 Euro für jeden sein, oder beziehungsweise so richtig definiert ist ja noch nicht, wer was genau bekommen soll. Und Prämien sind auch immer schön und die motivieren auch und ich denke, viele nehmen die auch dankend an, doch das Problem ist, ja, es löst ja einfach dieses ganze große Problem im Gesundheitssystem nicht. Man würde schon gerne was Nachhaltiges haben.",
+      "zh": "确实，10亿欧元当然是一大笔钱，这点必须承认，我听到这个消息时也非常惊讶。最终算下来我记得大概是每人3000欧元，不过究竟谁能领到多少目前还没有完全明确界定。奖金当然总是好事，也能起到激励作用，我想很多人也会欣然接受；但问题在于，它根本解决不了医疗体系中这个庞大的根本性难题。大家更希望看到可持续的长远举措。",
+      "en": "Yes, well, one billion is of course a lot of money, you have to admit. I was also very, very surprised when I heard that. In the end, I think it's supposed to be 3,000 euros per person, or rather it hasn't really been clearly defined yet who is supposed to get what exactly. And bonuses are always nice and motivating, and I think many people gratefully accept them, yet the problem is that it simply doesn't solve this whole massive problem in the healthcare system. You'd really like to have something sustainable."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "127–128",
+      "de": "Sie wünschen sich also strukturelle Änderungen. Sind die denn durch Gesetzesänderung zu erreichen? Was meinen Sie?",
+      "zh": "也就是说您希望的是结构性变革。您认为这可以通过修改法律来实现吗？",
+      "en": "So you want structural changes. Can those be achieved through legislative reform? What do you think?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "129–133",
+      "de": "Also Gesetzesänderungen wären schon schön, damit man einfach die … die Grundvoraussetzung sozusagen hat, um was zu ändern, weil so ist ja jetzt nicht so viel passiert, auch wenn man streikt oder mit Gewerkschaften, die haben ja auch nur eine bestimmte …",
+      "zh": "修改法律当然很好，这样至少具备了推动改变的基本前提，因为仅靠目前这样其实并没有太大改观，即便组织罢工或者依靠工会，它们也只有有限的……",
+      "en": "Well, legislative changes would definitely be good, so that you simply have the basic prerequisite, so to speak, to change something, because as things stand not much has happened, even when you go on strike or work with unions, they only have a certain..."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "134",
+      "de": "Einen gewissen Einflussbereich.",
+      "zh": "一定的影响范围。",
+      "en": "A certain sphere of influence."
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "135–141",
+      "de": "Ja, genau, richtig. Danke. Und ja, es wäre natürlich schön, wenn die Arbeitsbedingungen verbessert werden würden. Das könnte man zum Beispiel durch bessere Bezahlung möglich machen, flexiblere Arbeitszeiten sind auch wichtig und natürlich muss der Personalschlüssel angehoben werden und das wird wahrscheinlich ziemlich viel Geld kosten.",
+      "zh": "对，没错，谢谢您接话。是的，如果工作条件能够得到改善当然最好不过。比如可以通过提高薪酬、提供更灵活的工作时间来实现，而且当然必须提高护患配置比例（人手配比）——而这恐怕需要投入相当可观的资金。",
+      "en": "Yes, exactly, right. Thank you. And yes, it would of course be great if working conditions were improved. That could be made possible, for example, through better pay; more flexible working hours are also important, and of course the staffing ratio has to be raised, and that will probably cost quite a lot of money."
+    },
+    {
+      "type": "timestamp",
+      "lines": "142",
+      "time": "06:27"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "143–154",
+      "de": "Nachdem Frau Böhmers Buch erschienen ist, wurde sie in viele Talkshows eingeladen und hat auch den damaligen Gesundheitsminister, Jens Spahn, zum Gespräch getroffen. Bei der Einschätzung, ob das Gespräch etwas gebracht hat, bleibt Frau Böhmer skeptisch.",
+      "zh": "在伯默女士的书出版后，她受邀参加了多档脱口秀节目，还会见了时任联邦卫生部长延斯·施潘（Jens Spahn）。对于那次会谈是否带来了实际成效，伯默女士仍持怀疑态度。",
+      "en": "After Ms. Böhmer's book was published, she was invited onto many talk shows and also met the then-Minister of Health, Jens Spahn, for a discussion. When assessing whether the meeting achieved anything, Ms. Böhmer remains skeptical."
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "155–159",
+      "de": "Also das Gespräch an sich war natürlich sehr nett. Das Problem ist halt nur, dass natürlich nicht viel passiert ist seitdem. Und deswegen fragt man sich natürlich, war das jetzt wirklich ein aufrichtiges Treffen?",
+      "zh": "会谈本身的气氛当然很友好。问题只在于，那之后并没有真正发生什么实质性改变。所以人们自然会问：那次会面究竟是出于真心诚意吗？",
+      "en": "Well, the conversation itself was very pleasant, of course. The only problem is that not much has happened since then. And that's why you naturally wonder: was that really a sincere meeting?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "160–164",
+      "de": "Sie selbst haben diesen Beruf bereits mit 16 Jahren eingeschlagen, und das tun leider immer weniger Menschen in Deutschland. Die Pflege hat ein Nachwuchsproblem. Auch eine Reform der Pflegeausbildung im letzten Jahr hat daran nichts geändert. Wie können mehr junge Menschen für den Beruf begeistert werden?",
+      "zh": "您自己在16岁时就选择了这个职业，而遗憾的是，如今德国这么做的年轻人越来越少。护理行业面临后继乏人的问题，即便去年实施了护理职业培训改革也未能扭转这一局面。怎样才能吸引更多年轻人投身这一行业？",
+      "en": "You yourself entered this profession at the age of 16, and unfortunately fewer and fewer people in Germany are doing so. Nursing has a recruitment problem. Even a reform of nursing training last year has not changed that. How can more young people be inspired to take up this profession?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "165–177",
+      "de": "Also das Problem ist, glaube ich … - also es kommen ja schon immer wieder Leute nach, also junge Leute, die sich auch dafür entscheiden, die Ausbildung anzufangen. Oft ist es aber auch so, dass sie dann so ins kalte Wasser geschmissen werden, weil natürlich Personalmangel herrscht, herrscht natürlich auch Praxisanleiter-Mangel, wenn man das so sagen kann. Und viele Auszubildende werden dann schon am Anfang so extrem mit eingespannt und müssen schon oft Sachen machen, die sie vielleicht noch gar nicht theoretisch gelernt haben und die werden dann abgeschreckt. Und das ist natürlich nicht so schön. Also man darf auf jeden Fall die Auszubildenden nicht im Stich lassen.",
+      "zh": "我觉得问题在于……其实一直还是有新人加入的，有年轻人决定开始护理培训。但很多时候，他们一上来就被“直接扔进冷水里”硬扛，因为既然人手短缺，临床带教导师（Praxisanleiter）自然也紧缺。许多学徒从一开始就被极度压榨着顶岗干活，经常不得不去做一些他们在理论上可能还没学过的操作，结果就被吓退了。这当然非常不好。无论如何，绝对不能把学徒们丢在一边不管。",
+      "en": "Well, the problem is, I think... there actually are still people coming in, young people who decide to start the training. Often, however, they get thrown straight in at the deep end, because since there is a staff shortage, there is naturally also a shortage of clinical instructors, if you can put it that way. And many trainees are heavily roped into work right from the start and often have to do things they may not even have learned in theory yet, and then they get scared off. And that's obviously not good. So you definitely must not leave trainees in the lurch."
+    },
+    {
+      "type": "timestamp",
+      "lines": "178",
+      "time": "07:53"
+    },
+    {
+      "type": "vocab",
+      "term": "abschrecken",
+      "lines": "179–184",
+      "de": "Von etwas abgeschreckt zu sein bedeutet, dass man sich von einer Absicht, etwas zu tun, abbringen lässt. Das Wort wird im Deutschen auch benutzt, um in der Metallherstellung oder beim Kochen zu beschreiben, dass erhitzte Rohstoffe schlagartig abgekühlt werden.",
+      "zh": "“von etwas abgeschreckt sein”（被某事吓退）指因畏惧或受挫而打消原本做某事的念头。该词在德语中也用于金属加工（淬火）或烹饪中，指将加热后的食材（如煮鸡蛋）骤然过冷水冷却。",
+      "en": "To be 'abgeschreckt' (deterred/scared off) by something means being dissuaded from an intention to do something. In German, the word is also used in metallurgy or cooking to describe rapidly chilling heated materials (e.g., quenching metal or rinsing boiled eggs in cold water)."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "185–204",
+      "de": "2020 wurden die Ausbildungswege der Kranken-, Alten-, und Kinderkrankenpflege zu einer generalistischen Pflegeausbildung zusammengelegt. Erst im dritten Ausbildungsjahr suchen sich die Azubis jetzt eine Spezialisierung aus. Mit der Reform wurde außerdem das Schulgeld abgeschafft und neue Pflegestudiengänge geschaffen. Was bleibt, sind die Probleme, die Nina Böhmer beschreibt: Viele Pflegeschüler arbeiten in den Kliniken wie ausgebildetes Personal und werden dort mit Aufgaben konfrontiert, denen sie noch nicht gewachsen sind. Auch das Lehrpersonal ist überfordert, die Betreuung in den Praxisstationen oft schlecht. Dementsprechend hoch ist auch die Abbruchquote, die seit Beginn der Pandemie nochmals gestiegen ist: 28 Prozent aller Pflegeazubis beenden ihre Ausbildung nicht. Für bessere Arbeits- und Ausbildungsbedingungen braucht es also einen grundlegenden Wandel des Pflegesystems. Kommen wir nun zu unserer letzten Frage:",
+      "zh": "2020年，德国将普通护理、老年护理和儿童护理三条培训路径合并为“通识护理职业培训”（generalistische Pflegeausbildung），学徒直到第三学年才选择专业方向。这项改革还取消了学费，并增设了新的护理学本科专业。然而，妮娜·伯默所描述的问题依然存在：许多护校学生在医院里被当作正式护士使用，被迫面对自己尚无力胜任的任务；教学与带教人员同样不堪重负，临床科室的指导往往很差。由此导致的退学率居高不下，自疫情爆发以来甚至进一步攀升：28%的护理学徒未能完成学业。因此，要改善工作与培训条件，必须对护理体系进行根本性变革。下面进入我们的最后一个问题：",
+      "en": "In 2020, the training paths for general nursing, geriatric care, and pediatric nursing were merged into a generalist nursing training program. Trainees now only choose a specialization in their third year. The reform also abolished tuition fees and created new nursing degree programs. What remains are the problems Nina Böhmer describes: many nursing students work in clinics like fully trained staff and are confronted with tasks they are not yet equipped to handle. Teaching staff are also overwhelmed, and supervision on practical wards is often poor. Consequently, the dropout rate is high and has risen even further since the start of the pandemic: 28 percent of all nursing trainees do not finish their training. Better working and training conditions therefore require a fundamental overhaul of the nursing system. Now let's come to our final question:"
+    },
+    {
+      "type": "timestamp",
+      "lines": "205",
+      "time": "09:06"
+    },
+    {
+      "type": "question",
+      "lines": "206",
+      "de": "FRAGE 3: Was ist das größte Hindernis bei dieser Veränderung?",
+      "zh": "问题 3：推动这一变革的最大障碍是什么？",
+      "en": "QUESTION 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "207–210",
+      "de": "Ja, heute klatscht eigentlich niemand mehr auf dem Balkon, obwohl die Pflegekräfte ja immer noch unter höchsten Belastungen wichtige Arbeit leisten. Die Solidarität und das Interesse sind anscheinend ziemlich schnelllebig und liegt vielleicht genau da auch das Problem?",
+      "zh": "是的，如今几乎已经没有人在阳台上鼓掌了，尽管护理人员依然承受着极高负荷、从事着至关重要的工作。社会的团结与关注似乎转瞬即逝，问题是否恰恰就出在这里？",
+      "en": "Yes, today practically nobody is clapping on their balconies anymore, even though nurses are still doing vital work under extreme pressure. Solidarity and interest appear to be quite short-lived—is that perhaps precisely where the problem lies?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "211–229",
+      "de": "Man sieht es ja auch mit allen anderen Themen. Da kommt ein Thema auf, dann sind alle schockiert oder reden alle da drüber und auf einmal kommt wieder was anderes und dann vergisst man das wieder. Und so war es natürlich auch mit uns und Corona. Da war Corona, man hat uns gebraucht und war uns dann natürlich auch dankbar und wir machen das gerne, aber dann kam der Sommer wieder. Corona hat ein bisschen abgenommen, hat nicht mehr so gewütet und man hat uns wieder vergessen und das war uns allen irgendwie klar. Ist natürlich schade, weil, wie gesagt, Gesundheit, Pflegekräfte, das brauchen wir alle das ganze Jahr über. Man bricht sich ja nicht nur ein Bein im Winter, oder, also ja … Und die Gesellschaft sollte sich schon überlegen, was ist es mir wert, und ich glaube viele wissen das auch und viele schätzen uns auch. Und es sind ja nicht alle, die uns ignorieren oder so, aber auch die Politik, finde ich, sollte uns Respekt entgegenbringen und uns auch den Rücken stärken, weil nur ein gutes, starkes Gesundheitssystem bringt uns auch halt durch so eine Pandemie. Und ich glaube auch nicht, dass es die letzte Pandemie gewesen ist.",
+      "zh": "在其他所有社会议题上也能看到这种现象：一个话题冒出来，所有人都感到震惊、纷纷议论，紧接着突然又冒出别的事件，大家就把之前的事忘在脑后了。我们和新冠疫情也是如此。疫情来袭时，大家需要我们，自然也感激我们，我们也乐意付出；可夏天一到，疫情稍有缓和、没那么肆虐了，人们就又把我们忘了，其实我们心里早就有数。这当然很遗憾，因为正如我所说，健康和护理人员是我们所有人一年四季都离不开的——人总不会只在冬天摔断腿吧。社会确实应该认真思考，这些对自己究竟有多重要。我相信很多人心里明白，也很珍视我们，并不是所有人都在忽视我们；但我觉得政界同样应该给予我们尊重、为我们撑腰，因为只有健全强大的医疗体系才能带领我们渡过这样的疫情危机。而且我也不认为这会是最后一次大流行病。",
+      "en": "You see it with all other topics too. A topic comes up, everyone is shocked or talking about it, and suddenly something else comes along and people forget about it again. And of course it was the same with us and Corona. Corona was there, people needed us and were grateful to us—and we gladly do our job—but then summer came around again. Corona subsided a bit, wasn't raging as fiercely anymore, and people forgot about us again, which we all somehow expected. It's a shame, of course, because as I said, we all need health and nurses all year round. You don't only break your leg in winter, right? And society really should think about what it's worth to them, and I believe many people know that and appreciate us too. It's not everyone who ignores us, of course, but politics too, I think, should show us respect and have our backs, because only a good, strong healthcare system can get us through a pandemic like this. And I don't believe this will have been the last pandemic either."
+    },
+    {
+      "type": "timestamp",
+      "lines": "235",
+      "time": "10:27"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "236",
+      "de": "Welche Rolle spielt überhaupt die Pandemie bei dem Pflegenotstand?",
+      "zh": "在这场护理危机中，疫情究竟扮演了怎样的角色？",
+      "en": "What role does the pandemic actually play in the nursing crisis?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "237–256",
+      "de": "Auch als es Corona noch nicht gab, war es halt so mit der Grippe, mit der Influenza, da war das ja genauso. Da gab es auch Spitzenzeiten, wo Kliniken teilweise überlastet waren und so. Man brauche nur mal „Grippewelle 2017“ googeln. Dann findet man da auch viele Artikel, wo Notaufnahmen geschlossen wurden, Betten gekürzt und alles. Also es war halt kein Geheimnis, es ist irgendwie wahrscheinlich nur niemandem so richtig aufgefallen, weil die Grippe hat schon so zum normalen Leben gehört. Corona war jetzt was Neues. Da fällt einem das mehr auf. Nur ich finde es schade, weil viele Wissenschaftler haben ja gewarnt, dass es vielleicht so kommen wird. Einige Politiker haben nicht so darauf gehört, dann sind natürlich die Pflegekräfte müde schon von den letzten Corona-Wellen - sage ich mal in Anführungsstrichen - und irgendwann hat man halt auch seine eigene Grenze erreicht. Und Corona soll natürlich aber auch nicht der einzige Maßstab bleiben. Ich meine, die ganzen OPs müssen verschoben werden, dann kommen noch andere Erkrankungen dazu und deswegen, ja, es ist halt auch nicht nur Corona geschuldet. Es war halt [schon] vorher so, jetzt sieht man es halt nur mehr.",
+      "zh": "其实在新冠出现之前，每逢流感季也完全一样，同样会有医院局部超负荷运转的高峰期。只要上网搜一下“2017年流感潮”（Grippewelle 2017），就能找到大量关于急诊室关闭、病床削减的报道。所以这根本不是什么秘密，只是以前大概没引起大家真正注意，因为流感早已成了日常生活的一部分；而新冠是新事物，才更引人注目。只是我觉得很遗憾，许多科学家早就发出过预警，但一些政客并没有真正听进去；加上护理人员经历了前面几波疫情早已身心俱疲，总有一天会触及个人承受的极限。当然，新冠也不该成为唯一的衡量标准——想想看，那么多手术被迫推迟，还有各种其他疾病叠加在一起，所以现状绝不仅仅是新冠造成的。问题早就存在了，只不过现在被更清晰地暴露了出来。",
+      "en": "Even before Corona existed, it was just the same with the flu, with influenza. There were peak times back then too when hospitals were partially overloaded and so on. You only need to Google 'flu wave 2017', and you'll find lots of articles about emergency rooms being closed, beds being cut, and everything. So it was no secret; it probably just wasn't really noticed by anyone because the flu had already become part of normal life. Corona was something new, so people noticed it more. I just find it a shame because many scientists had warned that it might come to this. Some politicians didn't really listen, and then of course the nurses are already exhausted from the previous Corona waves—in quotation marks—and at some point you simply reach your own limit. And Corona shouldn't remain the only benchmark either. I mean, all those surgeries have to be postponed, and then other illnesses come on top of that, so yes, it's not solely due to Corona. It was already like this before; people just see it more clearly now."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "257–261",
+      "de": "Nina Böhmer ist nicht die einzige Krankenpflegerin und Aktivistin, die die Zustände im Kranken- und Pflegebetrieb anprangert, aber sie liebt ihren Beruf und ist bereit, für bessere Bedingungen einzustehen und zwar jetzt, denn von Aufschub hält sie nichts, das beweist auch ihr Lieblingssprichwort:",
+      "zh": "妮娜·伯默并不是唯一一位揭露医院和护理行业现状的护士与社会活动家，但她深爱自己的职业，并愿意挺身而出争取更好的条件——而且就在当下，因为她最反感拖延推诿，这一点从她最喜欢的格言中就能看出来：",
+      "en": "Nina Böhmer is not the only nurse and activist speaking out against conditions in hospitals and nursing care, yet she loves her profession and is ready to stand up for better conditions—and to do so right now, because she has no patience for procrastination, as her favorite saying proves:"
+    },
+    {
+      "type": "timestamp",
+      "lines": "262",
+      "time": "11:43"
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "263–266",
+      "de": "Ja, das Leben ist zu kurz für irgendwann, zum Beispiel. Ja, man soll halt immer das Leben genießen, weil es kommt halt nie zurück, also niemand gibt einem die Zeit zurück.",
+      "zh": "比如这句：“人生苦短，别总等‘改天’。”是的，人应该随时珍惜和享受生活，因为逝去的时光一去不返，没人能把时间还给你。",
+      "en": "Yes, 'Life is too short for someday,' for example. Yes, you should always enjoy life, because it never comes back—nobody gives you your time back."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "267",
+      "de": "Also die Zeit nutzen, die man bekommt.",
+      "zh": "也就是说，要珍惜并善用自己拥有的每一寸时光。",
+      "en": "So make the most of the time you are given."
+    },
+    {
+      "type": "guest",
+      "speaker": "Nina Böhmer",
+      "lines": "268–269",
+      "de": "Genau.",
+      "zh": "没错。",
+      "en": "Exactly."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "276–280",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts und dem Europanetzwerk Deutsch um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es, wie immer, unter www.goethe.de/kurzundbuendig.",
+      "zh": "我是琳达·阿赫特曼，现在轮到您参与了。欢迎访问歌德学院和欧洲德语网络的网站。与往常一样，您可以在 www.goethe.de/kurzundbuendig 获取本期节目的文稿、词汇表以及练习与答案。",
+      "en": "I am Linda Achtermann, and now it's your turn. Take a look around the website of the Goethe-Institut and the Europanetzwerk Deutsch. As always, the script, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "281–283",
+      "de": "Ich hoffe, dass Sie Lust haben, auch in der nächsten Folge wieder eine spannende Person kennenzulernen und würde mich freuen, wenn wir uns wiederhören. Bis bald!",
+      "zh": "希望您有兴趣在下一期节目中再次认识一位精彩的人物，期待我们下期再会。回头见！",
+      "en": "I hope you're looking forward to getting to know another fascinating person in the next episode, and I'd be delighted to have you tune in again. See you soon!"
+    },
+    {
+      "type": "footnote",
+      "lines": "284–285",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文字稿基于口语录音整理，因此可能包含口语表达或语法上的不规范之处。",
+      "en": "* The script is based on spoken language and may therefore contain linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "lindern",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Schmerzen, Not oder Belastungen abschwächen und erträglicher machen",
+      "meaning_zh": "缓解，减轻（痛苦、困境等）",
+      "meaning_en": "to alleviate, to relieve, to ease",
+      "quote_de": "Skript zur 6. Folge: Pflegenot lindern",
+      "example_de": "Die neue Reform soll den Personalmangel in den Krankenhäusern spürbar lindern.",
+      "example_zh": "新改革旨在显著缓解医院的人手短缺问题。",
+      "example_en": "The new reform is meant to noticeably alleviate the staff shortage in hospitals."
+    },
+    {
+      "word": "Belastungsgrenze",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "der Punkt, bis zu dem ein Mensch oder System Druck und Stress gerade noch aushalten kann",
+      "meaning_zh": "承受极限，负荷上限",
+      "meaning_en": "breaking point, limit of endurance",
+      "quote_de": "… und nicht nur das medizinische Personal deutscher Kliniken arbeitet an der Belastungsgrenze und darüber hinaus, wieder einmal."
+    },
+    {
+      "word": "seinem Ärger Luft machen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "seiner Wut oder Frustration offen Ausdruck verleihen",
+      "meaning_zh": "宣泄怒气，发泄不满",
+      "meaning_en": "to vent one's anger / frustration",
+      "quote_de": "Die 29-jährige Krankenpflegerin machte ihrem Ärger in einem Facebook-Post im März 2020 Luft …",
+      "example_de": "Nach dem ständigen Stress machte er in einem Brief an die Leitung seinem Ärger Luft.",
+      "example_zh": "在持续的压力之后，他给管理层写信宣泄了自己的不满。",
+      "example_en": "After the constant stress, he vented his anger in a letter to management."
+    },
+    {
+      "word": "zig",
+      "pos": "Indefinitpronomen / Zahlwort (umgangssprachlich)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine unbestimmt große Anzahl, Dutzende",
+      "meaning_zh": "几十个，数不清的，好些个",
+      "meaning_en": "umpteen, dozens of",
+      "quote_de": "Was darauf folgte, waren zig Talkshow-Auftritte, ein Besuch im Gesundheitsministerium und ein Buch …"
+    },
+    {
+      "word": "etwas in- und auswendig kennen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas bis ins kleinste Detail sehr genau kennen",
+      "meaning_zh": "对某事了如指掌，滚瓜烂熟",
+      "meaning_en": "to know something inside and out",
+      "quote_de": "Sie sind gelernte Krankenpflegerin und kennen den Klinikalltag in Berlin, man könnte sagen, in- und auswendig.",
+      "example_de": "Sie arbeitet seit zwanzig Jahren in dieser Abteilung und kennt alle Abläufe in- und auswendig.",
+      "example_zh": "她在这个部门工作了二十年，对所有流程了如指掌。",
+      "example_en": "She has worked in this department for twenty years and knows all the procedures inside and out."
+    },
+    {
+      "word": "jemandem / einer Sache gerecht werden",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "die Erwartungen, Bedürfnisse oder Anforderungen von jemandem oder etwas angemessen erfüllen",
+      "meaning_zh": "不负……的期望，妥善照料/满足……的需求",
+      "meaning_en": "to do justice to someone/something, to meet expectations",
+      "quote_de": "Man wird den Patienten nicht gerecht, man macht so husch, husch, schnell alles …",
+      "example_de": "Mit so wenig Zeit kann eine Lehrkraft nicht allen Schülerinnen und Schülern gerecht werden.",
+      "example_zh": "时间这么少，老师无法顾及到每一位学生的需求。",
+      "example_en": "With so little time, a teacher cannot do justice to all students."
+    },
+    {
+      "word": "Pflegenotstand",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "Pflegenotstände (meist Sg.)",
+      "meaning_de": "ein gravierender Mangel an Pflegekräften und Pflegeplätzen im Gesundheitswesen",
+      "meaning_zh": "护理危机，护理人员严重短缺状况",
+      "meaning_en": "nursing crisis, acute shortage of nursing care",
+      "quote_de": "In unserer alternden Gesellschaft steigt der Bedarf an Pflegekräften, was zu einem sogenannten Pflegenotstand führt."
+    },
+    {
+      "word": "ins Schaukeln / Schwimmen kommen",
+      "pos": "Verb / Redewendung (umgangssprachlich)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "die Kontrolle oder den Überblick verlieren, unter Zeitdruck geraten",
+      "meaning_zh": "手忙脚乱，阵脚大乱，应接不暇",
+      "meaning_en": "to lose one's footing, to get overwhelmed",
+      "quote_de": "Wenn es jemandem plötzlich doch wieder schlechter geht und dann ja, kommt man schon ins Schaukeln.",
+      "example_de": "Wenn zwei Kollegen gleichzeitig krank werden, kommt unser ganzes Team sofort ins Schaukeln.",
+      "example_zh": "如果两位同事同时请病假，我们整个团队立刻就会手忙脚乱。",
+      "example_en": "If two colleagues call in sick at the same time, our whole team immediately loses its footing."
+    },
+    {
+      "word": "Fallpauschale",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "ein festgelegter Pauschalbetrag, den Krankenhäuser pro Behandlungsfall von den Krankenkassen erhalten",
+      "meaning_zh": "（医保）按病种定额付费标准（DRG）",
+      "meaning_en": "flat rate per case, diagnosis-related group (DRG) payment",
+      "quote_de": "Seit einer gesetzlichen Änderung 2004 werden medizinische Behandlungen in deutschen Krankenhäusern nach festgelegten Fallpauschalen abgerechnet …"
+    },
+    {
+      "word": "Gewinne abwerfen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "finanziellen Ertrag oder Profit einbringen",
+      "meaning_zh": "产生利润，带来收益",
+      "meaning_en": "to yield profits, to generate returns",
+      "quote_de": "38 Prozent aller Krankenhäuser in Deutschland sind mittlerweile privatisiert, und müssen durch Einsparungen Gewinne abwerfen.",
+      "example_de": "Kritiker betonen, dass Krankenhäuser der Gesundheit dienen und keine hohen Gewinne abwerfen sollten.",
+      "example_zh": "批评者强调，医院应当服务于健康，而不是用来赚取高额利润。",
+      "example_en": "Critics emphasize that hospitals should serve health rather than generate high profits."
+    },
+    {
+      "word": "Personalschlüssel",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-",
+      "meaning_de": "das festgelegte Verhältnis zwischen der Anzahl der Mitarbeitenden und der zu betreuenden Personen (z. B. Patienten)",
+      "meaning_zh": "人员配置比例，护患比",
+      "meaning_en": "staffing ratio, nurse-to-patient ratio",
+      "quote_de": "… und natürlich muss der Personalschlüssel angehoben werden und das wird wahrscheinlich ziemlich viel Geld kosten."
+    },
+    {
+      "word": "einen Beruf einschlagen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich für einen bestimmten Berufsweg entscheiden und diesen beginnen",
+      "meaning_zh": "选择并踏上某条职业道路",
+      "meaning_en": "to pursue / enter a profession or career path",
+      "quote_de": "Sie selbst haben diesen Beruf bereits mit 16 Jahren eingeschlagen, und das tun leider immer weniger Menschen in Deutschland.",
+      "example_de": "Nach dem Abitur hat er eine handwerkliche Laufbahn eingeschlagen.",
+      "example_zh": "高中毕业后，他选择了手工业职业道路。",
+      "example_en": "After graduating from high school, he pursued a career in the skilled trades."
+    },
+    {
+      "word": "ins kalte Wasser geworfen / geschmissen werden",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ohne ausreichende Vorbereitung oder Einarbeitung mit einer schwierigen Aufgabe konfrontiert werden",
+      "meaning_zh": "毫无准备就被推上前线，一上来就硬着头皮独自面对难题",
+      "meaning_en": "to be thrown in at the deep end",
+      "quote_de": "Oft ist es aber auch so, dass sie dann so ins kalte Wasser geschmissen werden …",
+      "example_de": "An meinem ersten Arbeitstag wurde ich direkt ins kalte Wasser geworfen und musste die Präsentation allein halten.",
+      "example_zh": "上班第一天我就被直接推上前线，不得不独自做报告。",
+      "example_en": "On my very first day at work, I was thrown straight in at the deep end and had to give the presentation alone."
+    },
+    {
+      "word": "abschrecken",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden durch negative Erfahrungen oder Drohungen von einer Absicht abbringen",
+      "meaning_zh": "吓退，使望而却步；（烹饪/冶金）骤冷，过冷水",
+      "meaning_en": "to deter, to scare off; (cooking) to shock/rinse in cold water",
+      "quote_de": "… und müssen schon oft Sachen machen, die sie vielleicht noch gar nicht theoretisch gelernt haben und die werden dann abgeschreckt.",
+      "example_de": "Schlechte Arbeitsbedingungen und niedrige Löhne schrecken viele junge Bewerberinnen ab.",
+      "example_zh": "恶劣的工作条件和低薪吓退了许多年轻求职者。",
+      "example_en": "Poor working conditions and low wages deter many young applicants."
+    },
+    {
+      "word": "jemanden im Stich lassen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemandem in einer schwierigen Lage nicht helfen, jemanden allein lassen",
+      "meaning_zh": "把某人丢下不管，袖手旁观，抛弃",
+      "meaning_en": "to leave someone in the lurch, to abandon someone",
+      "quote_de": "Also man darf auf jeden Fall die Auszubildenden nicht im Stich lassen.",
+      "example_de": "Gute Freunde lassen einander in Krisenzeiten niemals im Stich.",
+      "example_zh": "好朋友在危难时刻绝不会丢下彼此不管。",
+      "example_en": "Good friends never leave each other in the lurch in times of crisis."
+    },
+    {
+      "word": "einer Aufgabe gewachsen sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "die nötigen Fähigkeiten und Kräfte besitzen, um eine Aufgabe zu bewältigen",
+      "meaning_zh": "能够胜任某项任务",
+      "meaning_en": "to be up to a task, to be equal to a challenge",
+      "quote_de": "Viele Pflegeschüler arbeiten in den Kliniken wie ausgebildetes Personal und werden dort mit Aufgaben konfrontiert, denen sie noch nicht gewachsen sind.",
+      "example_de": "Nach der intensiven Fortbildung fühlt sie sich den neuen Herausforderungen vollkommen gewachsen.",
+      "example_zh": "经过强化进修后，她觉得自己完全能够胜任新的挑战。",
+      "example_en": "After the intensive training course, she feels completely up to the new challenges."
+    },
+    {
+      "word": "Abbruchquote",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "der prozentuale Anteil der Personen, die eine Ausbildung oder ein Studium vorzeitig beenden",
+      "meaning_zh": "辍学率，中途退出率",
+      "meaning_en": "dropout rate",
+      "quote_de": "Dementsprechend hoch ist auch die Abbruchquote, die seit Beginn der Pandemie nochmals gestiegen ist: 28 Prozent aller Pflegeazubis beenden ihre Ausbildung nicht."
+    },
+    {
+      "word": "schnelllebig",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich rasch verändernd, nur von kurzer Dauer",
+      "meaning_zh": "快节奏的，转瞬即逝的，变化飞快的",
+      "meaning_en": "fast-paced, short-lived, fleeting",
+      "quote_de": "Die Solidarität und das Interesse sind anscheinend ziemlich schnelllebig …"
+    },
+    {
+      "word": "jemandem den Rücken stärken",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden moralisch oder praktisch unterstützen und ermutigen",
+      "meaning_zh": "为某人撑腰，大力支持某人",
+      "meaning_en": "to have someone's back, to back someone up",
+      "quote_de": "… aber auch die Politik, finde ich, sollte uns Respekt entgegenbringen und uns auch den Rücken stärken …",
+      "example_de": "In schwierigen Verhandlungen ist es wichtig, dass die Kolleginnen einem den Rücken stärken.",
+      "example_zh": "在艰难的谈判中，同事们为自己撑腰非常重要。",
+      "example_en": "In difficult negotiations, it is important that your colleagues have your back."
+    },
+    {
+      "word": "anprangern",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Missstände oder Ungerechtigkeiten öffentlich und scharf kritisieren",
+      "meaning_zh": "公开抨击，揭露批判（弊端、不公）",
+      "meaning_en": "to denounce, to publicly criticize, to call out",
+      "quote_de": "Nina Böhmer ist nicht die einzige Krankenpflegerin und Aktivistin, die die Zustände im Kranken- und Pflegebetrieb anprangert …",
+      "example_de": "Menschenrechtsorganisationen prangern seit Jahren die schlechten Arbeitsbedingungen in der Textilindustrie an.",
+      "example_zh": "人权组织多年来一直公开抨击纺织行业恶劣的劳动条件。",
+      "example_en": "Human rights organizations have been denouncing poor working conditions in the textile industry for years."
+    },
+    {
+      "word": "Aufschub",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "Aufschübe (meist Sg.)",
+      "meaning_de": "das Verschieben einer Handlung oder Entscheidung auf einen späteren Zeitpunkt",
+      "meaning_zh": "推迟，拖延，延期",
+      "meaning_en": "postponement, delay, procrastination",
+      "quote_de": "… und ist bereit, für bessere Bedingungen einzustehen und zwar jetzt, denn von Aufschub hält sie nichts …"
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听力与阅读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Was hat sich laut Nina Böhmer seit März 2020 auf den Krankenhausstationen hauptsächlich verbessert?",
+            "prompt_zh": "根据妮娜·伯默的说法，自2020年3月以来医院病房主要在哪个方面有所改善？",
+            "options": [
+              "A) Der Personalmangel wurde weitgehend behoben.",
+              "B) Es steht mittlerweile Schutzkleidung wie Masken und Schutzkittel zur Verfügung.",
+              "C) Pflegekräfte betreuen im Frühdienst nur noch halb so viele Patienten."
+            ],
+            "answer": "B",
+            "explanation_zh": "伯默明确表示，除了现在终于有了防护服（Schutzkleidung）之外，其他一切几乎没变，人手短缺依然非常严峻。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Warum fordern Gewerkschaften die Abschaffung der Fallpauschalen?",
+            "prompt_zh": "为什么工会要求废除按病种定额付费制度（Fallpauschalen）？",
+            "options": [
+              "A) Weil dieses System ökonomischen Druck erzeugt und besonders private Kliniken dazu verleitet, am Pflegepersonal zu sparen.",
+              "B) Weil Krankenhäuser dadurch keine Operationen mehr durchführen dürfen.",
+              "C) Weil gesetzliche Krankenkassen dadurch pleitegehen."
+            ],
+            "answer": "A",
+            "explanation_zh": "按病种定额付费让医院面临盈利与成本压力，私有化医院（占38%）往往通过削减护理人员来省钱创收，导致人手严重不足。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Wie bewertet Nina Böhmer die geplante Bonuszahlung von einer Milliarde Euro für das medizinische Personal?",
+            "prompt_zh": "妮娜·伯默如何评价政府计划向医护人员发放10亿欧元奖金的举措？",
+            "options": [
+              "A) Sie lehnt Prämien grundsätzlich ab, weil niemand sie annehmen möchte.",
+              "B) Sie hält die Prämie für die endgültige Lösung des Pflegenotstands.",
+              "C) Sie findet Prämien zwar erfreulich und motivierend, aber nicht nachhaltig genug, um die strukturellen Probleme zu lösen."
+            ],
+            "answer": "C",
+            "explanation_zh": "她表示奖金固然让人高兴并有激励作用，但无法解决医疗系统的根本性难题，需要的是提高薪酬、灵活工时和提升护患比等可持续的结构性改革。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Warum brechen laut Podcast 28 Prozent der Pflegeazubis ihre Ausbildung ab?",
+            "prompt_zh": "根据播客内容，为什么有28%的护理学徒中途放弃培训？",
+            "options": [
+              "A) Weil das Schulgeld nach der Reform 2020 stark erhöht wurde.",
+              "B) Weil sie aufgrund von Personal- und Praxisanleitermangel oft überfordert sind und schlecht betreut werden.",
+              "C) Weil sie sich schon im ersten Ausbildungsjahr spezialisieren müssen."
+            ],
+            "answer": "B",
+            "explanation_zh": "虽然2020年改革取消了学费并推迟到第三年选方向，但由于医院缺人和缺少临床带教，学徒一上来就被当成正式工顶岗、缺乏指导而被吓退。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Welche Rolle spielt die Corona-Pandemie laut Nina Böhmer beim Pflegenotstand?",
+            "prompt_zh": "在妮娜·伯默看来，新冠疫情在护理危机中起到了什么作用？",
+            "options": [
+              "A) Der Pflegenotstand entstand erst im März 2020 durch Corona.",
+              "B) Die Probleme bestanden bereits vorher (z. B. während der Grippewelle 2017), sind durch Corona aber deutlicher sichtbar geworden.",
+              "C) Seit Beginn der Pandemie werden keine anderen Erkrankungen mehr behandelt."
+            ],
+            "answer": "B",
+            "explanation_zh": "她指出早在2017年流感潮时医院就曾超负荷运转、急诊关闭、病床削减，护理危机并非单纯由新冠引发，只是疫情让原有问题更加暴露无遗。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "Abbruchquote",
+          "abschrecken",
+          "anprangern",
+          "Belastungsgrenze",
+          "Fallpauschalen",
+          "Personalschlüssel"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Während der vierten Corona-Welle arbeitet das Klinikpersonal erneut an seiner _______ und darüber hinaus.",
+            "answer": "Belastungsgrenze",
+            "explanation_zh": "an seiner Belastungsgrenze arbeiten 意为“在承受极限状态下工作”。"
+          },
+          {
+            "number": 2,
+            "text_de": "Seit 2004 werden Krankenhausbehandlungen in Deutschland nach festgelegten _______ abgerechnet.",
+            "answer": "Fallpauschalen",
+            "explanation_zh": "nach festgelegten Fallpauschalen abrechnen 意为“按照固定的按病种定额付费标准结算”。"
+          },
+          {
+            "number": 3,
+            "text_de": "Um die Arbeitsbedingungen nachhaltig zu verbessern, muss vor allem der _______ angehoben werden.",
+            "answer": "Personalschlüssel",
+            "explanation_zh": "den Personalschlüssel anheben 意为“提高人员配置比例/护患比”。"
+          },
+          {
+            "number": 4,
+            "text_de": "Wenn Auszubildende Aufgaben übernehmen müssen, die sie noch nicht gelernt haben, kann sie das stark _______.",
+            "answer": "abschrecken",
+            "explanation_zh": "abschrecken（吓退、使望而却步），与情态动词 kann 搭配使用动词原形。"
+          },
+          {
+            "number": 5,
+            "text_de": "Aufgrund mangelnder Betreuung auf den Praxisstationen liegt die _______ unter Pflegeazubis bei 28 Prozent.",
+            "answer": "Abbruchquote",
+            "explanation_zh": "die Abbruchquote（辍学率/中途退出率）与后文“28 Prozent”数据直接对应。"
+          },
+          {
+            "number": 6,
+            "text_de": "Immer mehr Pflegekräfte gehen an die Öffentlichkeit, um die Missstände im Gesundheitssystem zu _______.",
+            "answer": "anprangern",
+            "explanation_zh": "Missstände anprangern 是典型 C1 搭配，意为“公开抨击/揭露弊端”。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Redewendungen und Begriffe zuordnen",
+        "title_zh": "第三部分：固定表达与概念配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "seinem Ärger Luft machen",
+            "match": "seiner Wut und Frustration offen Ausdruck verleihen",
+            "meaning_zh": "宣泄怒气，发泄不满",
+            "answer": "seiner Wut und Frustration offen Ausdruck verleihen",
+            "explanation_zh": "妮娜·伯默在2020年3月通过脸书发帖公开表达了对仅有掌声却无实质改善的不满。"
+          },
+          {
+            "number": 2,
+            "term": "ins kalte Wasser geschmissen werden",
+            "match": "ohne ausreichende Vorbereitung eine schwierige Aufgabe bewältigen müssen",
+            "meaning_zh": "毫无准备就被推上前线硬扛",
+            "answer": "ohne ausreichende Vorbereitung eine schwierige Aufgabe bewältigen müssen",
+            "explanation_zh": "形象比喻新人未经充分指导就被直接投入高压实战。"
+          },
+          {
+            "number": 3,
+            "term": "jemanden im Stich lassen",
+            "match": "jemandem in einer schwierigen Situation nicht beistehen",
+            "meaning_zh": "把某人丢下不管，袖手旁观",
+            "answer": "jemandem in einer schwierigen Situation nicht beistehen",
+            "explanation_zh": "文中强调绝不能把护理学徒丢在一边不管。"
+          },
+          {
+            "number": 4,
+            "term": "jemandem den Rücken stärken",
+            "match": "jemanden tatkräftig oder moralisch unterstützen",
+            "meaning_zh": "为某人撑腰，给予有力支持",
+            "answer": "jemanden tatkräftig oder moralisch unterstützen",
+            "explanation_zh": "伯默呼吁政界不仅要尊重护理人员，更要切实为他们撑腰。"
+          },
+          {
+            "number": 5,
+            "term": "einer Aufgabe gewachsen sein",
+            "match": "die nötigen Fähigkeiten besitzen, um eine Herausforderung zu meistern",
+            "meaning_zh": "能够胜任某项任务或挑战",
+            "answer": "die nötigen Fähigkeiten besitzen, um eine Herausforderung zu meistern",
+            "explanation_zh": "常用搭配为 einer Sache / Aufgabe (nicht) gewachsen sein。"
+          }
+        ]
+      }
+    ]
+  }
+}

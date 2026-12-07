@@ -1,0 +1,17 @@
+# macOS & OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor / IDE temporary files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local scratch / temporary exports
+tmp/
+*.tmp

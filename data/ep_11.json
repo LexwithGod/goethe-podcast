@@ -1,0 +1,806 @@
+{
+  "id": "folge-11",
+  "number": 11,
+  "season_motto": "Sie verändern Deutschland",
+  "title_de": "Folge 11: Bundestag verkleinern",
+  "title_zh": "第 11 期：缩减联邦议院规模",
+  "title_en": "Episode 11: Downsizing the Bundestag",
+  "host": "Linda Achtermann",
+  "guest": "Prof. Dr. Joachim Behnke (Politikwissenschaftler, Zeppelin Universität)",
+  "duration": "00:13:21",
+  "pub_date": "2023-03-07",
+  "audio_url": "https://goethe-institut.stationista.com/fd/63ef5908f5fbcd3a7b578efd/audio/ff/6421efe1138573b7b30393ff/44879f2b8347a17dc5193e50aa570100.mp3",
+  "episode_link": "https://kurz-buendig.stationista.com/bundestag-verkleinern_6421efe0de04bee02d0e9040",
+  "source_pdf": "kub_11_bundestag_final-v1.pdf",
+  "vocab_source": "official",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-07",
+  "summary_zh": "德国第20届联邦议院共有736名议员，是全球规模最大的自由选举产生的国家议会，远超《联邦选举法》规定的598个基准席位。齐柏林大学政治学教授、联邦政府选举法改革专家委员会成员约阿希姆·本克（Joachim Behnke）深入浅出地解析了德国“个性化比例代表制”下超额席位（Überhangmandate）和平衡席位（Ausgleichsmandate）的形成机制，解释了政党多元化如何导致议会不断膨胀，并对比了“交通灯”执政联盟的改革方案与联盟党提出的“沟渠选举制”方案。",
+  "summary_en": "With 736 members, the 20th German Bundestag is the largest freely elected national parliamentary chamber in the world—far exceeding the statutory baseline of 598 seats. Joachim Behnke, professor of political science at Zeppelin University and member of the federal government's electoral reform commission, explains how overhang seats (Überhangmandate) and leveling seats (Ausgleichsmandate) arise under Germany's personalized proportional representation system, why party-system pluralization has driven parliamentary bloat, and how the traffic-light coalition's reform proposal compares to the CDU/CSU's parallel voting proposal.",
+  "blocks": [
+    {
+      "type": "jingle",
+      "speaker": "",
+      "lines": "3",
+      "de": "[Jingle kurz & bündig – Sie verändern Deutschland]",
+      "zh": "[片头音乐 kurz & bündig —— 他们正在改变德国]",
+      "en": "[Jingle kurz & bündig – They Are Changing Germany]"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "4–22",
+      "de": "Hallo und willkommen zu einer neuen Ausgabe von kurz & bündig. Mein Name ist Linda Achtermann und ich freue mich, dass Sie wieder mit dabei sind. In dieser Folge soll es um ein Reformvorhaben gehen, das verhindern soll, dass der Deutsche Bundestag weiter immer größer wird. Denn das ist derzeit der Fall. Der erste Bundestag, der 1949 gewählt wurde, hatte 402 Sitze. Der aktuelle Bundestag der 20. Wahlperiode hingegen zählt ganze 736 Sitze. Damit hat Deutschland die weltweit größte, frei gewählte nationale Parlamentskammer. Und die Tendenz scheint steigend zu sein, wenn keine Reform beschlossen wird.\nDeswegen gibt es eine Expertenkommission der Bundesregierung, die sich genau mit diesem Thema beschäftigt. Sie trägt den Namen „Kommission zur Reform des Wahlrechts und zur Modernisierung der Parlamentsarbeit des Bundestags” und unser heutiger Gast ist Teil dieser Kommission. Joachim Behnke ist Professor für Politikwissenschaften an der Zeppelin Universität in Friedrichshafen. Und er bringt heute etwas Licht in die doch teilweise etwas komplizierte Wahlrechtssituation. Herzlich willkommen!",
+      "zh": "大家好，欢迎收听新一期《简明扼要》（kurz & bündig）。我叫琳达·阿赫特曼，很高兴您再次收听。本期节目将聚焦一项旨在防止德国联邦议院继续不断膨胀的改革计划。因为目前联邦议院确实越来越庞大：1949年选出的第一届联邦议院只有402个席位，而如今第20届联邦议院竟拥有整整736个席位。德国由此拥有了全世界规模最大的自由选举产生的国家议会。而且如果不通过改革，这一规模似乎还将继续扩大。\n为此，联邦政府设立了一个专门研究该议题的专家委员会，名为“联邦议院选举法改革与议会工作现代化委员会”，我们今天的嘉宾正是该委员会的成员。约阿希姆·本克是腓特烈港齐柏林大学的政治学教授。今天，他将为我们厘清这一颇为复杂的选举法现状。热烈欢迎！",
+      "en": "Hello and welcome to a new edition of kurz & bündig. My name is Linda Achtermann and I am glad you are tuning in again. This episode focuses on a reform project aimed at preventing the German Bundestag from growing even larger. Because that is currently the case. The first Bundestag, elected in 1949, had 402 seats. The current Bundestag of the 20th legislative period, by contrast, counts a full 736 seats. That gives Germany the world's largest freely elected national parliamentary chamber—and the trend appears to be rising if no reform is enacted.\nThat is why there is an expert commission of the federal government dedicated precisely to this issue. It is called the 'Commission for the Reform of Electoral Law and the Modernization of the Parliamentary Work of the Bundestag,' and our guest today is part of this commission. Joachim Behnke is a professor of political science at Zeppelin University in Friedrichshafen. Today he will shed some light on this rather complicated electoral law situation. A warm welcome!"
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "23–24",
+      "de": "Ja, Guten Tag, Frau Achtermann.",
+      "zh": "您好，阿赫特曼女士。",
+      "en": "Yes, hello, Ms. Achtermann."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "25–35",
+      "de": "Wie bereits zu Beginn erwähnt, ist der aktuelle Bundestag der 20. Wahlperiode die größte frei gewählte Parlamentskammer der Welt. Dabei ist das per Gesetz gar nicht so vorgesehen. Nach § 1 Abs. 1 Satz 1 des Bundeswahlgesetzes sollte die Gesamtzahl der Abgeordneten 598 zählen – derzeit sind es aber 138 Abgeordnete mehr. Doch wie kommt diese Diskrepanz zustande?\nMitverantwortlich dafür ist das deutsche personalisierte Verhältniswahlrecht, wobei mit der Erststimme eine Person und mit der Zweitstimme die Partei gewählt wird. Gibt es hier ein Ungleichgewicht, soll das mit Überhang- und Ausgleichsmandaten ausbalanciert werden.",
+      "zh": "正如开头所提到的，目前的第20届联邦议院是世界上规模最大的自由选举议会。然而法律原本并非如此规定。根据《联邦选举法》第1条第1款第1句，议员总数应为598人——但目前却多出了138名议员。这种差距究竟是如何产生的呢？\n其中一个重要原因是德国的“个性化比例代表制”：选民用第一票选出候选人个人，用第二票选出政党。如果两者之间出现失衡，就需要通过“超额席位”（Überhangmandate）和“平衡席位”（Ausgleichsmandate）加以平衡。",
+      "en": "As mentioned at the outset, the current Bundestag of the 20th legislative period is the largest freely elected parliamentary chamber in the world. Yet that is not actually what the law intends. Under Section 1, Paragraph 1, Sentence 1 of the Federal Elections Act, the total number of members should be 598—currently, however, there are 138 more members. So how does this discrepancy come about?\nPartly responsible is Germany's personalized proportional representation system, in which the first vote elects a person and the second vote elects a party. If an imbalance arises here, it is meant to be balanced out with overhang and leveling seats."
+    },
+    {
+      "type": "timestamp",
+      "lines": "36",
+      "time": "02:03"
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "37–51",
+      "de": "Die Überhangmandate entstehen, wenn sie [die Parteien] in einem Bundesland mehr Direktmandate erhalten, als ihnen dort eigentlich nach den Zweitstimmen zustehen würden. Grundsätzlich haben wir ein Verhältniswahlsystem, das heißt, jede Partei würde an und für sich so viel Sitze bekommen sollen, wie ihr relativ gesehen proportional zu den Zweitstimmen zustehen. Wenn sie aber eben mehr Direktmandate bekommen in diesen Bundesländern, als ihnen dort zustehen, dann entstehen diese Überhangmandate. Das wird aufaddiert über alle Bundesländer. Da kommt dann durchaus eine erkleckliche Zahl zusammen. Und damit keine Partei dadurch bevorzugt wird, erhalten die anderen Parteien Ausgleichsmandate, so dass am Schluss wieder der Proporz zwischen den Parteien im Verhältnis zu den Zweitstimmen hergestellt worden ist.",
+      "zh": "当某个政党在一个联邦州获得的直接选区席位（直选席位）超过了按第二票比例本应分得的席位时，就会产生“超额席位”。从根本上说，我们实行的是比例代表制，也就是说，每个政党原则上应当获得与其第二票得票比例相对应的席位。但如果它们在这些联邦州赢得的直选席位超过了其应得席位，就会产生超额席位。把所有联邦州的超额席位累加起来，就会形成一个相当可观的数字。为了不让任何政党因此占便宜，其他政党就会获得“平衡席位”，从而最终重新恢复各政党之间按照第二票比例分配席位的平衡。",
+      "en": "Overhang seats arise when parties win more direct constituency seats in a federal state than they would actually be entitled to there based on their second votes. Fundamentally, we have a proportional representation system, which means each party is in principle supposed to receive as many seats as correspond proportionally to its second votes. However, if they win more direct seats in these federal states than they are entitled to there, these overhang seats arise. This is added up across all federal states, resulting in quite a considerable number. And so that no party is unfairly favored as a result, the other parties receive leveling seats, so that in the end proportionality among the parties in relation to the second votes is restored."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "52–56",
+      "de": "Doch das erklärt noch nicht, warum der Bundestag immer größer wird. Entscheidend für diese Entwicklung ist die Pluralisierung des Parteiensystems, also dass auch in Deutschland die Volksparteien immer kleinere Gewinne einfahren.",
+      "zh": "但这还不足以解释为什么联邦议院会越来越大。推动这一演变的关键在于政党体系的多元化，也就是说，在德国，传统大型国民政党的得票率也在不断缩小。",
+      "en": "Yet that alone does not explain why the Bundestag keeps getting larger. Crucial to this development is the pluralization of the party system—meaning that in Germany, too, the major catch-all parties are winning ever smaller shares of the vote."
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "57–70",
+      "de": "Wenn Sie früher die Direktmandate gewonnen haben oder fast alle Direktmandate gewonnen haben, dann waren Sie in der Regel eine sehr große Partei, die über 40 %, 45 %, möglicherweise 50 % der Zweitstimmen hatte. Die Direktmandate machen ja die Hälfte der Mandate aus, die wir vergeben. Das heißt, wenn Sie früher mit 45 % der Stimmen alle Direktmandate gewonnen hätten, dann haben Sie nur sehr, sehr, sehr wenige Überhangmandate gewonnen. Wenn Sie dagegen jetzt mit 30 % der Stimmen alle Direktmandate gewinnen – und das ist sehr wohl möglich –, dann erhalten Sie mit 30 % der Stimmen sozusagen 50 % der Mandate, und damit sind Sie um 2/3 dort mit diesem Bundesland überrepräsentiert.",
+      "zh": "在过去，如果你赢得了所有或几乎所有的直选席位，那你通常是一个非常大的政党，第二票得票率能超过40%、45%，甚至50%。直选席位占我们分配的总席位的一半。也就是说，过去即便你凭借45%的选票赢得了全部直选席位，产生的超额席位也极其有限。但相反，如果现在你只凭30%的选票就赢得了全部直选席位——而这是完全可能的——那么你就相当于用30%的选票拿到了50%的席位，这样一来，你在这个联邦州的席位就超额代表了三分之二。",
+      "en": "In the past, if you won the direct seats, or almost all of them, you were usually a very large party with over 40%, 45%, possibly 50% of the second votes. Direct seats make up half of the seats we allocate. That means if in the past you won all direct seats with 45% of the vote, you only generated very, very few overhang seats. Today, by contrast, if you win all direct seats with 30% of the vote—and that is entirely possible—then with 30% of the vote you effectively receive 50% of the seats, which means you are overrepresented by two-thirds in that federal state."
+    },
+    {
+      "type": "vocab",
+      "speaker": "",
+      "term": "überrepräsentiert",
+      "lines": "71–76",
+      "de": "Überrepräsentiert ist ein Adjektiv. Es beschreibt, dass etwas oder jemand zu viel Beachtung bekommt oder zu stark an etwas teilhat, als es ihm eigentlich zusteht. Hier bedeutet es, dass bestimmte Parteien aufgrund der aktuell bestehenden Regelungen zu viele Sitze im Parlament erhalten, als ihnen eigentlich zustehen würden.",
+      "zh": "“überrepräsentiert”（代表过度的、超额代表的）是一个形容词，用来形容某人或某事获得了超出其实际应得比例的关注或参与度。在这里，它指某些政党由于现行规定而在议会中获得了多于其实际应得数量的席位。",
+      "en": "'Überrepräsentiert' (overrepresented) is an adjective. It describes that something or someone receives more attention or participates more strongly in something than they are actually entitled to. Here it means that certain parties receive more seats in parliament under current rules than they would actually be entitled to."
+    },
+    {
+      "type": "timestamp",
+      "lines": "77",
+      "time": "03:57"
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "78–93",
+      "de": "Und das ist natürlich schon sehr, sehr wesentlich. Das würde im Prinzip ein Bundestag von 1000 Sitzen entsprechen, wenn das in jedem Bundesland im gleichen Maße auftreten würde. Und der Grund, warum das inzwischen möglich ist, warum Sie mit 30 % der Stimmen immer noch fast alle Direktmandate gewinnen können, das liegt daran, dass das Parteiensystem immer größer geworden ist. Das heißt, wir haben immer mehr Parteien bekommen und die Stimmen verteilen sich immer gleichmäßiger unter den Parteien. Früher wäre das gar nicht möglich gewesen, mit 30 % der Stimmen alle Direktmandate zu gewinnen … in einem Drei-Parteien-System. Dann hätten Sie wahrscheinlich fast gar keins bekommen. Aber inzwischen können Sie mit 30 % eben so weit vor allen anderen Parteien liegen, dass Sie trotzdem immer noch alle Direktmandate gewinnen. Und dann kommt es zu dieser Überrepräsentation.",
+      "zh": "这一点当然非常非常关键。如果每个联邦州都出现同等程度的情况，从理论上讲联邦议院甚至可能膨胀到1000个席位。而如今之所以会出现这种情况——之所以仅凭30%的选票仍然能赢得几乎所有直选席位——是因为政党体系变得越来越庞大。也就是说，我们有了越来越多的政党，选票在各党之间的分布也越来越分散均匀。在过去的三党制格局下，靠30%的选票赢得全部直选席位是根本不可能的，你甚至可能一个都拿不到。但如今，30%的得票率就已经足以大幅领先其他所有政党，从而依然包揽所有直选席位。于是就出现了这种超额代表的现象。",
+      "en": "And that is of course very, very significant. In principle, that would correspond to a Bundestag of 1,000 seats if it occurred to the same extent in every federal state. And the reason why this has become possible—why you can still win almost all direct seats with 30% of the vote—is that the party system has grown larger and larger. That means we have more and more parties, and votes are distributed ever more evenly among them. In the past, it would have been completely impossible to win all direct seats with 30% of the vote in a three-party system—you probably wouldn't have won almost any. Today, however, 30% can put you so far ahead of all other parties that you still win all direct seats. And that leads to this overrepresentation."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "94–103",
+      "de": "Doch was jetzt? Dass Reformbedarf besteht, ist klar. Bereits 2020 verabschiedete der Bundestag unter Angela Merkel und der Großen Koalition aus SPD und CDU und CSU ein Gesetz, das den Bundestag auf lange Sicht verkleinern sollte. Es sieht unter anderem vor, die Anzahl der Wahlkreise von 299 auf 280 zu reduzieren. Expert*innen gehen nicht davon aus, dass eine solche Änderung das gewünschte Ergebnis bringen würde. Auch deswegen gibt es die von der Ampelkoalition eingesetzte Expertenkommission, in der auch Herr Behnke mitgewirkt hat.",
+      "zh": "那现在该怎么办呢？改革的必要性显而易见。早在2020年，在安格拉·默克尔以及由社民党、基民盟和基社盟组成的大联合政府领导下，联邦议院就通过了一项旨在长期缩减议会规模的法律，其中包括将选区数量从299个减少到280个。但专家们并不认为这样的调整能够达到预期效果。这也正是“交通灯”执政联盟设立专家委员会的原因之一，本克先生也参与了该委员会的工作。",
+      "en": "So what now? That there is a need for reform is clear. Back in 2020, under Angela Merkel and the Grand Coalition of SPD, CDU, and CSU, the Bundestag passed a law intended to downsize the Bundestag in the long run. Among other things, it provides for reducing the number of constituencies from 299 to 280. Experts do not expect such a change to deliver the desired result. That is also why the traffic-light coalition established the expert commission in which Mr. Behnke participated."
+    },
+    {
+      "type": "timestamp",
+      "lines": "104",
+      "time": "05:18"
+    },
+    {
+      "type": "question",
+      "speaker": "Linda Achtermann",
+      "lines": "105",
+      "de": "FRAGE 1: Was muss in Deutschland anders gemacht werden?",
+      "zh": "问题 1：德国必须在哪些方面做出改变？",
+      "en": "QUESTION 1: What needs to be done differently in Germany?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "106–107",
+      "de": "Und in Bezug auf die Wahlrechtsreform? Gibt es da jetzt nur noch den Weg in die Veränderung? Also muss das jetzt passieren?",
+      "zh": "具体到选举法改革呢？现在是不是只剩下改革这一条路了？也就是说，现在必须采取行动了吗？",
+      "en": "And regarding electoral reform? Is change now the only way forward? So does this have to happen now?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "108–118",
+      "de": "Ja, wenn Sie wollen, dass die Dinge sich ändern, dann müssen Sie logischerweise was tun. Es gibt ja dieses schöne Bonmot von Lichtenberg. Es heißt nicht, dass die Dinge besser werden, wenn sie sich ändern. Aber wenn sie besser werden sollen, müssen sie sich ändern. Und genau das gilt natürlich hier. Also wenn Sie das als Problem betrachten – und meiner Meinung nach spricht vieles dafür, dass es ein Problem ist, ein schwerwiegendes Problem sogar –, dann bleibt Ihnen ja gar nichts anderes übrig, als in irgendeiner Form eine Reform anzustreben, die dieses Problem beseitigt.",
+      "zh": "是的，如果你想让事情发生变化，按逻辑就必须采取行动。利希滕贝格有一句非常精妙的名言：“改变并不意味着事情一定会变好；但如果要让事情变好，就必须改变。”这句话在这里再适用不过了。所以，如果你把这视为一个问题——在我看来有充分理由认为这确实是一个问题，甚至是一个非常严重的问题——那么你就别无选择，只能以某种形式推动改革，以消除这一问题。",
+      "en": "Yes, if you want things to change, you logically have to do something. There is that wonderful bon mot by Lichtenberg: it does not follow that things get better when they change, but if they are to get better, they must change. And that of course applies right here. So if you regard this as a problem—and in my view there is strong evidence that it is a problem, a serious problem indeed—then you have no choice but to pursue some form of reform that eliminates this problem."
+    },
+    {
+      "type": "vocab",
+      "speaker": "",
+      "term": "[das] Bonmot",
+      "lines": "119–124",
+      "de": "Ein Bonmot ist eine Entlehnung aus dem Französischen, was wortwörtlich „gutes Wort“ bedeutet und im Grunde einen auf die Situation sehr passenden Ausdruck bezeichnet. An dieser Stelle passt für Herr Behnke der zitierte Ausspruch von Lichtenberg perfekt zur Situation und ist damit ein Bonmot.",
+      "zh": "“Bonmot”（妙语、警句）是一个来自法语的外来词，字面意思是“好话”，通常指非常契合当下情境的精辟言辞。在这里，对本克先生而言，所引用的利希滕贝格名言完美契合当前局面，因此堪称一句 Bonmot。",
+      "en": "A 'Bonmot' is a loanword from French literally meaning 'good word,' essentially referring to a witty saying or remark very fitting for a situation. Here, for Mr. Behnke, the quoted aphorism by Lichtenberg fits the situation perfectly and is thus a bon mot."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "125–129",
+      "de": "Warum ist denn ein großes Parlament überhaupt ein Problem? Also jetzt mal abgesehen von dem finanziellen Aufwand, den es ja bedeutet, immer mehr Abgeordnete auch zu finanzieren und die Belastung für die Steuerzahler und Steuerzahlerinnen. Was heißt das dann auch für die Parlamentsarbeit? Wird die dadurch auch behindert?",
+      "zh": "那议会规模庞大究竟为什么会成为一个问题呢？除了供养越来越多议员所带来的财政开支以及纳税人的负担之外，这对议会本身的工作又意味着什么？议会工作也会因此受阻吗？",
+      "en": "Why is a large parliament a problem in the first place? Leaving aside the financial expense of funding ever more members of parliament and the burden on taxpayers—what does it mean for parliamentary work itself? Is that hindered by it as well?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "136–155",
+      "de": "Also erst mal ganz kurz trotzdem noch mal zum finanziellen Aufwand. Ich finde, das wird auch immer ein bisschen runtergespielt. Das ist natürlich schon ein Problem. Natürlich sollte uns die Demokratie jeden Betrag wert sein, den sie benötigt. Aber wenn wir wesentlich mehr Geld dafür ausgeben, als nötig ist, ohne die Qualität zu verbessern, dann ist das natürlich schlichtweg eine Verschwendung von Steuermitteln. Und das ist natürlich schon durchaus eine schwerwiegende Tatsache. Abgesehen davon aber gilt in der Tat, dass wir gar nicht davon ausgehen, dass der Bundestag dadurch besser wird oder auch nur gleich gut arbeitet. Sondern wir gehen davon aus, dass er tendenziell sogar schlechter arbeitet. Dadurch, dass er so groß wird. Weil Sie brauchen mehr Mitglieder in den Ausschüssen. Es gibt natürlich viel mehr Verwaltungsarbeit, um die alle zu koordinieren, um die alle mit entsprechenden Dokumenten, Unterlagen zu versorgen. Der Abstimmungsbedarf wird natürlich viel, viel höher. Das heißt die Qualität, also auch die parlamentarische Qualität wird nicht besser, sondern sie wird tendenziell sogar schlechter.",
+      "zh": "首先我还是想简短地再提一下财政开支。我觉得这个问题一直有点被淡化了。这当然是个问题。诚然，民主运作所必需的任何花费都是值得的；但如果我们在没有提高质量的情况下，花掉远超实际需要的钱，那显然就是纯粹浪费纳税人的钱。这本身就是一个相当严峻的事实。除此之外，事实上我们也完全不认为联邦议院规模扩大后工作会做得更好，甚至连保持同等水平都做不到——相反，我们认为它的运作效率往往还会变差。正是因为它变得过于庞大：各个委员会需要容纳更多成员，协调所有人以及向他们分发相关文件和资料所需的行政工作量大幅增加，彼此协调沟通的需求也变得高得多。也就是说，议会工作的质量不仅不会提高，反而趋于下降。",
+      "en": "Well, first let me briefly come back to the financial expense anyway. I think that is always downplayed a bit too much. Of course it is a problem. Naturally, democracy should be worth whatever amount it actually requires. But if we spend significantly more money on it than necessary without improving its quality, then that is simply a waste of taxpayer funds. And that is certainly a serious fact. Beyond that, however, it is indeed true that we do not expect the Bundestag to work better, or even just as well, as a result. Rather, we assume it tends to work even worse because it becomes so large. You need more members in the committees; there is far more administrative work to coordinate everyone and supply them with the relevant documents and materials; the need for coordination becomes much, much higher. In other words, parliamentary quality does not improve—it tends to deteriorate."
+    },
+    {
+      "type": "question",
+      "speaker": "Linda Achtermann",
+      "lines": "156–157",
+      "de": "FRAGE 2: Wie können diese Veränderungen denn auf den Weg gebracht werden?",
+      "zh": "问题 2：如何推动这些改革落地呢？",
+      "en": "QUESTION 2: How can these changes be set in motion?"
+    },
+    {
+      "type": "timestamp",
+      "lines": "158",
+      "time": "07:33"
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "159–182",
+      "de": "Faktisch haben wir jetzt nur eine Lösung vorliegen, nämlich die der Ampelkoalition. Es gibt einen zweiten, in Anführungsstrichen „Lösungsvorschlag“ der Union. Das ist allerdings ein Lösungsvorschlag, der ein gänzlich anderes Wahlsystem vorschlägt. Ein Grabenwahlsystem. Das wäre gar kein Verhältniswahlsystem. Darum würde ich das jetzt nicht als Lösungsvorschlag des vorliegenden Problems betrachten. Der geht eigentlich auch nicht auf den Auftrag dieser Kommission ein. Der Vorschlag der Kommission sieht im Wesentlichen eigentlich ganz einfach vor, dass Überhangmandate schlichtweg nicht mehr vergeben werden. Also sprich, wenn Sie in einem Bundesland zum Beispiel Anspruch auf 30 Mandate hätten, im Verhältnis zu Ihren Zweitstimmen, würden aber 35 Direktmandate gewinnen, dann erhalten Sie trotzdem nur 30 Mandate. Das heißt, fünf dieser sozusagen Direktmandate oder das, was ursprüngliche Direktmandate gewesen wären, werden eben nicht mehr vergeben. Und Sie vergeben die 30 Mandate an die Gewinner einer relativen Mehrheit im Wahlkreis von den 35, die Sie insgesamt haben, die die besten Ergebnisse dort erzielt haben.",
+      "zh": "实际上，我们目前面前只有一个真正的解决方案，那就是“交通灯”执政联盟的方案。联盟党也提出了第二个加引号的所谓“解决方案”，但那个方案实际上主张彻底改换一种完全不同的选举制度——即“沟渠选举制”（并行制），那根本就不再是比例代表制了。因此我不会把它视作解决当前问题的方案，它其实也不符合本委员会的既定任务。委员会的方案核心其实非常简单：干脆不再授予超额席位。也就是说，举例而言，如果你在某个联邦州按第二票比例本应获得30个席位，却赢得了35个直选席位，那你最终依然只能拿到30个席位。这意味着其中5个原本的直选席位将不再分配，而这30个席位则会从你赢得的35名选区相对多数胜出者中，分配给得票率最高的前30位。",
+      "en": "In practice, we currently have only one real solution on the table, namely that of the traffic-light coalition. There is a second 'solution proposal,' in quotation marks, from the CDU/CSU. However, that proposal suggests an entirely different electoral system—a parallel voting system (Grabenwahlsystem). That would not be a proportional representation system at all. Therefore, I would not regard it as a solution to the problem at hand; it doesn't really address the commission's mandate either. The commission's proposal is essentially quite simple: overhang seats are simply no longer awarded. That is, if you are entitled to 30 seats in a federal state based on your second votes, but win 35 direct constituency seats, you still only receive 30 seats. Five of those would-be direct seats are simply not allocated, and you award the 30 seats to the top 30 performers among the 35 constituency plurality winners you had overall."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "183–185",
+      "de": "Dieser Vorschlag sieht anders als das 2020 verabschiedete Gesetz keine Verkleinerung der Wahlkreise vor. Die Zahl der 299 Wahlkreise würde bestehen bleiben, aber die Überhangmandate würden gestrichen werden.",
+      "zh": "与2020年通过的法律不同，这一方案并不打算缩减选区数量。299个选区的总数将保持不变，但超额席位将被取消。",
+      "en": "Unlike the law passed in 2020, this proposal does not envisage reducing the number of constituencies. The number of 299 constituencies would remain intact, while overhang seats would be eliminated."
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "186–192",
+      "de": "Das heißt, es gäbe Wahlkreise erst mal, in denen zumindest nicht derjenige den Wahlkreis vertritt, der dort die relative Mehrheit an Erststimmen gewonnen hat. Der Vorschlag der Ampelkoalition sieht momentan noch vor, dass es dann da eine Art Nachrücker-Regelung gibt, dass jemand anderes diesen Wahlkreis dann vertritt, der mit Hilfe einer Ersatzstimme bestimmt wird.",
+      "zh": "也就是说，首先会出现这样一些选区：代表该选区进入议会的，至少不再是在当地赢得第一票相对多数的那位候选人。“交通灯”联盟的方案目前还设想了一种递补规则，即通过某种替补选票机制，由另一位候选人来代表该选区。",
+      "en": "That means there would be constituencies where, at least initially, the constituency is not represented by the person who won the relative majority of first votes there. The traffic-light coalition's proposal currently still includes a kind of replacement rule, whereby someone else represents that constituency, determined with the help of a backup vote."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "193–196",
+      "de": "Für die Expertenkommission ein viel geeigneteres Mittel, um ein weiteres Anwachsen des Parlaments zu verhindern. Doch das sehen nicht alle so. So wie Herr Behnke bereits erwähnte, sträuben sich besonders CDU und CSU gegen die Reformvorhaben.",
+      "zh": "在专家委员会看来，这是防止议会继续膨胀的更为有效的手段。但并非所有人都认同这一点。正如本克先生刚才提到的，基民盟（CDU）和基社盟（CSU）尤其抵制这项改革计划。",
+      "en": "For the expert commission, this is a much more suitable means of preventing the parliament from growing further. Yet not everyone agrees. As Mr. Behnke already mentioned, the CDU and CSU in particular are resisting these reform plans."
+    },
+    {
+      "type": "timestamp",
+      "lines": "197",
+      "time": "09:25"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "198–202",
+      "de": "Denn ein Wegfallen der Überhangmandate würde die CDU und CSU nach eigener Aussage benachteiligen. Auf den ersten Blick nicht ganz abwegig, denn gerade Parteien, die besonders viele Direktmandate gewinnen, profitieren von der aktuellen Regelung. Eine Alternative sieht Behnke im Vorschlag der Union trotzdem nicht.",
+      "zh": "因为按照基民盟和基社盟自己的说法，取消超额席位会对他们不利。乍一看这种说法并非全无道理，因为恰恰是赢得大量直选席位的政党从现行规则中获益最多。尽管如此，本克仍然不认为联盟党的方案是可行的替代选择。",
+      "en": "Because, according to the CDU and CSU themselves, abolishing overhang seats would put them at a disadvantage. At first glance not entirely implausible, since it is precisely parties that win particularly many direct seats that benefit from the current rules. Nevertheless, Behnke does not see an alternative in the Union's proposal."
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "203–218",
+      "de": "Das wäre ein Grabenwahlsystem, was bedeuten würde, wir würden schlichtweg die Direktmandate gar nicht mehr verrechnen mit den Listenmandaten. Die Hälfte würde alle Mandate als Direktmandate vergeben, die andere eben proportional. Das hätte aber zur Konsequenz, dass zum Beispiel der Sitzanteil der FDP und der Parteien, die fast keine Direktmandate gewinnen, halbiert würde, während diejenigen, die viele Direktmandate gewinnen, sogar noch mehr Sitze erhalten würden als bisher … möglicherweise. Und das wäre ein völlig anderes System. Das, glaube ich, wird auch nicht wirklich ernsthaft erwogen von irgendeiner Seite.",
+      "zh": "那将是一种“沟渠选举制”（并行制），意味着我们干脆不再把直选席位与政党名单席位进行折算。一半席位全部按直选分配，另一半则按比例分配。但这样做的后果是，比如自民党（FDP）以及几乎拿不到直选席位的政党，其议席份额将会腰斩；而那些赢得大量直选席位的政党，甚至可能比现在获得更多席位。那将是一种彻底不同的选举制度。我认为，没有任何一方真正在认真考虑这种方案。",
+      "en": "That would be a parallel voting system, which would mean we simply stop offsetting direct seats against party-list seats altogether. Half of all seats would be awarded as direct seats, the other half proportionally. The consequence, however, would be that the seat share of the FDP and other parties that win almost no direct seats would be cut in half, while those that win many direct seats might receive even more seats than before. And that would be a completely different system. I don't think that is really being seriously considered by any side."
+    },
+    {
+      "type": "question",
+      "speaker": "Linda Achtermann",
+      "lines": "219",
+      "de": "Frage 3: Was ist das größte Hindernis bei der Veränderung?",
+      "zh": "问题 3：实现这一改变的最大障碍是什么？",
+      "en": "Question 3: What is the biggest obstacle to this change?"
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "220–221",
+      "de": "Wie wird denn entschieden, welche Wahlrechtsreform überhaupt stattfinden würde?",
+      "zh": "那么究竟如何决定最终推行哪一种选举法改革呢？",
+      "en": "How is it decided which electoral reform will actually take place?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "222–235",
+      "de": "Das Wahlsystem ist bei uns tatsächlich lediglich im Bundeswahlgesetz festgelegt, das heißt, es steht nicht in der Verfassung. Das ist ganz wichtig. Und das bedeutet wiederum, Sie brauchen eigentlich nur eine einfache Mehrheit im Bundestag. Die hätte ja die Ampelkoalition. Insofern, wenn sie sich intern darauf einigen würde, dann würde das schon reichen. Es ist guter Usus, dass man versucht, eine parteiübergreifende Mehrheit herzustellen, also auch die Union zum Beispiel hier mit an Bord zu nehmen. Das dürfte schwer sein, weil – wie gesagt – der Vorschlag der Union so diametral entgegengesetzt ist zu dem, was die Ampelkoalition vorgeschlagen hat. Aber möglicherweise gibt es da noch Kompromisse. Keine Ahnung.",
+      "zh": "在德国，选举制度其实仅仅规定在《联邦选举法》中，也就是说并未写入《宪法》（基本法）。这一点非常关键。这反过来意味着，在联邦议院其实只需要简单多数就能通过。而“交通灯”执政联盟本身就拥有简单多数。从这个意义上讲，只要他们内部达成一致就已经足够了。不过，按照良好的政治惯例（Usus），人们通常会努力争取跨党派多数，也就是把联盟党等在野党也拉入阵营、共同参与。这恐怕会很困难，因为正如刚才所说，联盟党的方案与“交通灯”联盟的方案截然相反。但也许最终还是会达成某种妥协，谁也说不准。",
+      "en": "In Germany, the electoral system is actually only laid down in the Federal Elections Act—that is, it is not in the constitution. That is very important. And that in turn means you really only need a simple majority in the Bundestag, which the traffic-light coalition already has. In that respect, if they agree internally, that would suffice. It is good practice (Usus) to try to build a cross-party majority—that is, to bring the CDU/CSU on board as well, for example. That is likely to be difficult because, as I said, the Union's proposal is diametrically opposed to what the traffic-light coalition has proposed. But perhaps there will still be compromises. Hard to say."
+    },
+    {
+      "type": "timestamp",
+      "lines": "236",
+      "time": "11:10"
+    },
+    {
+      "type": "vocab",
+      "speaker": "",
+      "term": "[der] Usus",
+      "lines": "237–242",
+      "de": "Das Wort Usus kommt aus dem Lateinischen und bedeutet so viel wie allgemeine Praxis, also etwas, das immer so gemacht wurde. Hier sagt Behnke, dass die Ampelkoalition sich um eine größere Zustimmung im Parlament bemühen wird, weil das so schon immer gemacht wurde.",
+      "zh": "“Usus”（惯例、常规做法）一词源自拉丁语，意为普遍实践，即历来一直如此办理的做法。在这里，本克的意思是“交通灯”执政联盟会努力在议会中争取更广泛的支持，因为历来惯例都是如此。",
+      "en": "The word 'Usus' comes from Latin and means general practice—something that has always been done that way. Here, Behnke is saying that the traffic-light coalition will strive for broader approval in parliament because that is how it has always been done."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "247–251",
+      "de": "Joachim Behnke ist Wissenschaftler. Seine Arbeit ist mit der Erarbeitung des Vorschlags für die Reform getan. Für diesen Vorschlag politische Mehrheiten zu organisieren, bleibt Aufgabe der Politiker. Trotzdem bleibt Joachim Behnke zum Abschluss des Gesprächs im Bereich der Politik, wenn es um die Frage nach seinem deutschen Lieblingswort geht:",
+      "zh": "约阿希姆·本克是一位学者。随着改革方案的起草完成，他的工作也就告一段落。为这一方案争取政治多数依然是政治家们的任务。尽管如此，在访谈尾声被问及他最喜欢的德语词汇时，约阿希姆·本克依然停留在了政治领域：",
+      "en": "Joachim Behnke is a scholar. His work is done with the drafting of the reform proposal. Organizing political majorities for this proposal remains the task of politicians. Nevertheless, at the end of the conversation Joachim Behnke stays in the realm of politics when asked about his favorite German word:"
+    },
+    {
+      "type": "guest",
+      "speaker": "Joachim Behnke",
+      "lines": "252–264",
+      "de": "Ich würde sagen, mein Lieblingswort ist wahrscheinlich „Aufklärung“, ganz altmodisch aus dem Bereich der politischen Philosophie. Weil ich glaube, dass das das grundlegende Ideal ist, wie sich unsere Gesellschaft entwickelt hat oder anhand dessen sich unsere Gesellschaft die letzten Jahrhunderte entwickelt hat, und dass dieses Ideal eines ist, was wir weiterhin aufrechterhalten sollten – also den Geist der Aufklärung. Ich habe ja auch vorhin Georg Lichtenberg schon zitiert, der ja dafür stellvertretend stehen würde. Und ich finde gerade diesen Satz auch „Wenn wir wollen, dass sich etwas bessert, müssen wir es ändern.“, sehr treffend diesen Geist beschreibend.",
+      "zh": "我想，我最喜欢的词大概是“Aufklärung”（启蒙），非常古典，出自政治哲学领域。因为我相信，这是我们社会在过去几个世纪赖以发展的根本理想，也是我们应当继续秉持的理想——也就是启蒙精神。我刚才也引用了格奥尔格·利希滕贝格的话，他正是这种精神的代表人物。而且我觉得“如果我们希望事情变好，就必须改变它”这句话，极其贴切地概括了这种精神。",
+      "en": "I would say my favorite word is probably 'Aufklärung' (Enlightenment), quite old-fashioned from the realm of political philosophy. Because I believe that is the foundational ideal by which our society has developed over the past centuries, and that this ideal is one we should continue to uphold—the spirit of the Enlightenment. Earlier I already quoted Georg Lichtenberg, who stands as a representative of it. And I find that very sentence, 'If we want something to improve, we must change it,' describes this spirit most aptly."
+    },
+    {
+      "type": "host",
+      "speaker": "Linda Achtermann",
+      "lines": "265–272",
+      "de": "Ich bin Linda Achtermann und jetzt sind Sie gefragt. Informieren Sie sich weiter zu diesem Thema und schauen Sie sich doch einmal auf der Internetseite des Goethe-Instituts um. Das Skript, eine Vokabelliste und ein Arbeits- und Lösungsblatt zu dieser Folge gibt es wie immer unter www.goethe.de/kurzundbuendig.\nIch hoffe, dass Sie Lust haben, auch in der nächsten Folge wieder eine spannende Person kennenzulernen und würde mich freuen, wenn wir uns wiederhören. Tschüss.",
+      "zh": "我是琳达·阿赫特曼，现在轮到您来思考了。欢迎进一步了解这一话题，也不妨逛一逛歌德学院的网站。本期节目的文字稿、词汇表以及练习与答案纸一如既往可在 www.goethe.de/kurzundbuendig 获取。\n希望您在下一期节目中依然有兴趣认识另一位精彩人物，期待与您再次相会，拜拜！",
+      "en": "I'm Linda Achtermann, and now it's over to you. Find out more about this topic and take a look at the Goethe-Institut website. As always, the transcript, a vocabulary list, and a worksheet with answer key for this episode are available at www.goethe.de/kurzundbuendig.\nI hope you're keen to meet another fascinating person in the next episode and I look forward to hearing from you again. Bye!"
+    },
+    {
+      "type": "footnote",
+      "speaker": "",
+      "lines": "273–274",
+      "de": "* Das Skript basiert auf dem gesprochenen Wort und kann deshalb sprachliche Fehler aufweisen.",
+      "zh": "* 本文字稿基于口语录音整理，因此可能包含口语化的语言瑕疵。",
+      "en": "* This transcript is based on the spoken word and may therefore contain minor linguistic errors."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Reformvorhaben",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -",
+      "meaning_de": "ein Reformplan",
+      "meaning_zh": "改革计划，改革方案",
+      "meaning_en": "reform plan, reform project",
+      "quote_de": "In dieser Folge soll es um ein Reformvorhaben gehen, das verhindern soll, dass der Deutsche Bundestag weiter immer größer wird."
+    },
+    {
+      "word": "Sitz",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, -e",
+      "meaning_de": "hier: ein Platz im Bundestag mit Stimmrecht",
+      "meaning_zh": "（议会中的）席位，议席",
+      "meaning_en": "seat (in parliament)",
+      "quote_de": "Der erste Bundestag, der 1949 gewählt wurde, hatte 402 Sitze."
+    },
+    {
+      "word": "Wahlperiode",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "der Zeitraum, für den z. B. der Bundestag gewählt wird. Für den Bundestag sind es vier Jahre.",
+      "meaning_zh": "（议会）任期，届期（联邦议院为四年）",
+      "meaning_en": "legislative period, electoral term",
+      "quote_de": "Der aktuelle Bundestag der 20. Wahlperiode hingegen zählt ganze 736 Sitze."
+    },
+    {
+      "word": "Expertenkommission",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "eine Gruppe aus Expert*innen",
+      "meaning_zh": "专家委员会",
+      "meaning_en": "expert commission",
+      "quote_de": "Deswegen gibt es eine Expertenkommission der Bundesregierung, die sich genau mit diesem Thema beschäftigt."
+    },
+    {
+      "word": "Licht in eine Situation bringen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "erklären, klarstellen",
+      "meaning_zh": "厘清局面，阐明情况（原意为“带来光明”）",
+      "meaning_en": "to shed light on a situation, to clarify",
+      "quote_de": "Und er bringt heute etwas Licht in die doch teilweise etwas komplizierte Wahlrechtssituation.",
+      "example_de": "Die neue Studie soll endlich Licht in die verfahrene Situation auf dem Wohnungsmarkt bringen.",
+      "example_zh": "这项新研究旨在最终厘清住房市场陷入僵局的现状。",
+      "example_en": "The new study is meant to finally shed light on the deadlocked situation in the housing market."
+    },
+    {
+      "word": "Abgeordnete",
+      "pos": "Nomen (m./f.)",
+      "article": "der/die",
+      "plural": "-n, -n",
+      "meaning_de": "vom Volk gewählte*r Vertreter*in",
+      "meaning_zh": "议员，民选代表",
+      "meaning_en": "member of parliament, elected representative",
+      "quote_de": "Nach § 1 Abs. 1 Satz 1 des Bundeswahlgesetzes sollte die Gesamtzahl der Abgeordneten 598 zählen – derzeit sind es aber 138 Abgeordnete mehr."
+    },
+    {
+      "word": "Diskrepanz",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "ein Missverhältnis zwischen zwei Sachen",
+      "meaning_zh": "差距，分歧，不一致",
+      "meaning_en": "discrepancy, mismatch",
+      "quote_de": "Doch wie kommt diese Diskrepanz zustande?"
+    },
+    {
+      "word": "zustande kommen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: entstehen",
+      "meaning_zh": "形成，产生，达成",
+      "meaning_en": "to come about, to materialize",
+      "quote_de": "Doch wie kommt diese Diskrepanz zustande?",
+      "example_de": "Nach langen Verhandlungen kam endlich ein Kompromiss zwischen den Parteien zustande.",
+      "example_zh": "经过漫长的谈判，各政党之间终于达成了妥协。",
+      "example_en": "After long negotiations, a compromise finally came about between the parties."
+    },
+    {
+      "word": "Verhältniswahlrecht",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, ohne Plural",
+      "meaning_de": "bei diesem Wahlrecht erfolgt die Vergabe der Mandate auf die verschiedenen Parteien nach dem Verhältnis der abgegebenen Stimmen",
+      "meaning_zh": "比例代表选举制",
+      "meaning_en": "proportional representation system",
+      "quote_de": "Mitverantwortlich dafür ist das deutsche personalisierte Verhältniswahlrecht, wobei mit der Erststimme eine Person und mit der Zweitstimme die Partei gewählt wird."
+    },
+    {
+      "word": "Ungleichgewicht",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-es, -e",
+      "meaning_de": "fehlende Stabilität",
+      "meaning_zh": "失衡，不平衡",
+      "meaning_en": "imbalance",
+      "quote_de": "Gibt es hier ein Ungleichgewicht, soll das mit Überhang- und Ausgleichsmandaten ausbalanciert werden."
+    },
+    {
+      "word": "Überhangmandat",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-(e)s, -e",
+      "meaning_de": "wenn eine Partei mehr Direktkandidaten in den Bundestag entsenden kann, als ihr nach der Anzahl der Zweitstimmen in einem Bundesland zusteht",
+      "meaning_zh": "超额席位（直选赢得的席位超出第二票应得比例时产生的额外席位）",
+      "meaning_en": "overhang seat",
+      "quote_de": "Gibt es hier ein Ungleichgewicht, soll das mit Überhang- und Ausgleichsmandaten ausbalanciert werden."
+    },
+    {
+      "word": "proportional",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "im gleichen Verhältnis zueinander stehend",
+      "meaning_zh": "按比例的，成正比的",
+      "meaning_en": "proportional",
+      "quote_de": "Das heißt, jede Partei würde an und für sich so viele Sitze bekommen sollen, wie ihr relativ gesehen proportional zu den Zweitstimmen zustehen."
+    },
+    {
+      "word": "erklecklich",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "beachtlich, ziemlich groß",
+      "meaning_zh": "相当可观的，为数不少的",
+      "meaning_en": "considerable, substantial",
+      "quote_de": "Da kommt dann durchaus eine erkleckliche Zahl zusammen."
+    },
+    {
+      "word": "Proporz",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, -e",
+      "meaning_de": "die Kurzbezeichnung für Proportionalität; die Verteilung von Sitzen nach dem Zahlenverhältnis der abgegebenen Stimmen",
+      "meaning_zh": "比例分配原则（议席按得票比例分配）",
+      "meaning_en": "proportionality (in seat allocation)",
+      "quote_de": "So dass am Schluss wieder der Proporz zwischen den Parteien im Verhältnis zu den Zweitstimmen hergestellt worden ist."
+    },
+    {
+      "word": "Pluralisierung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "die Machtverteilung innerhalb einer Gesellschaft, bei der Macht möglichst unabhängig voneinander auf verschiedene Gruppen übertragen ist",
+      "meaning_zh": "多元化，多极化",
+      "meaning_en": "pluralization",
+      "quote_de": "Entscheidend für diese Entwicklung ist die Pluralisierung des Parteiensystems, also dass auch in Deutschland die Volksparteien immer kleinere Gewinne einfahren."
+    },
+    {
+      "word": "Gewinne einfahren",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: Gewinne machen",
+      "meaning_zh": "获得收益，赢得（选票/利润）",
+      "meaning_en": "to reap gains, to make gains",
+      "quote_de": "Also dass auch in Deutschland die Volksparteien immer kleinere Gewinne einfahren.",
+      "example_de": "Bei der Landtagswahl konnten die kleineren Parteien deutliche Stimmengewinne einfahren.",
+      "example_zh": "在州议会选举中，较小的政党赢得了显著的选票增长。",
+      "example_en": "In the state election, the smaller parties were able to reap significant vote gains."
+    },
+    {
+      "word": "Mandat",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-(e)s, -e",
+      "meaning_de": "ein Auftrag, den Abgeordnete durch eine Wahl erhalten haben",
+      "meaning_zh": "议席，议员委任授权",
+      "meaning_en": "mandate, parliamentary seat",
+      "quote_de": "Die Direktmandate machen ja die Hälfte der Mandate aus, die wir vergeben."
+    },
+    {
+      "word": "ein Gesetz verabschieden",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein Gesetz beschließen",
+      "meaning_zh": "通过一项法律，颁布法案",
+      "meaning_en": "to pass a law, to enact legislation",
+      "quote_de": "Bereits 2020 verabschiedete der Bundestag unter Angela Merkel und der Großen Koalition aus SPD und CDU ein Gesetz.",
+      "example_de": "Der Bundestag hat gestern mit großer Mehrheit ein neues Gesetz zum Klimaschutz verabschiedet.",
+      "example_zh": "联邦议院昨天以绝对多数通过了一项新的气候保护法。",
+      "example_en": "Yesterday, the Bundestag passed a new climate protection law by a large majority."
+    },
+    {
+      "word": "Wahlkreis",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, -e",
+      "meaning_de": "ein Teil eines Bundesgebietes, dessen Bewohner*innen bei einer Wahl eine bestimmte Zahl von Abgeordneten wählen. Damit alle Stimmen gleich viel Gewicht haben, müssen die Wahlkreise eine gleich große Bevölkerungszahl haben.",
+      "meaning_zh": "选区",
+      "meaning_en": "constituency, electoral district",
+      "quote_de": "Es sieht unter anderem vor, die Anzahl der Wahlkreise von 299 auf 280 zu reduzieren."
+    },
+    {
+      "word": "Ampelkoalition",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "eine Koalition in den Farben einer Ampel: hier eine Koalition aus SPD (rot), FDP (gelb/orange) und Grünen",
+      "meaning_zh": "“交通灯”执政联盟（社民党红、自民党黄、绿党绿）",
+      "meaning_en": "'traffic light' coalition (SPD, FDP, Greens)",
+      "quote_de": "Auch deswegen gibt es die von der Ampelkoalition eingesetzte Expertenkommission, in der auch Herr Behnke mitgewirkt hat."
+    },
+    {
+      "word": "schwerwiegend",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ernst zu nehmend",
+      "meaning_zh": "严重的，重大的",
+      "meaning_en": "serious, grave, severe",
+      "quote_de": "Und meiner Meinung nach spricht vieles dafür, dass es ein Problem ist, ein schwerwiegendes Problem sogar."
+    },
+    {
+      "word": "ein Problem runterspielen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "beschönigen, bagatellisieren",
+      "meaning_zh": "淡化问题，轻描淡写",
+      "meaning_en": "to downplay a problem",
+      "quote_de": "Ich finde, das wird auch immer ein bisschen runtergespielt.",
+      "example_de": "Die Politiker dürfen die Risiken des Klimawandels nicht länger runterspielen.",
+      "example_zh": "政治家们不能再继续淡化气候变化带来的风险。",
+      "example_en": "Politicians must no longer downplay the risks of climate change."
+    },
+    {
+      "word": "Steuermittel",
+      "pos": "Nomen (Pl.)",
+      "article": "die (Pl.)",
+      "plural": "-, nur Plural",
+      "meaning_de": "Steuergeld",
+      "meaning_zh": "税收资金，纳税人的钱",
+      "meaning_en": "tax revenue, taxpayer funds",
+      "quote_de": "Aber wenn wir wesentlich mehr Geld dafür ausgeben, als nötig ist, ohne die Qualität zu verbessern, dann ist das schlichtweg eine Verschwendung von Steuermitteln."
+    },
+    {
+      "word": "Ausschuss",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, Ausschüsse",
+      "meaning_de": "eine Gruppe von ausgewählten Personen, die für besondere Aufgaben zuständig ist",
+      "meaning_zh": "（议会）委员会，专门小组",
+      "meaning_en": "committee",
+      "quote_de": "Sie brauchen mehr Mitglieder in den Ausschüssen."
+    },
+    {
+      "word": "Abstimmungsbedarf",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-(e)s, -e",
+      "meaning_de": "die Notwendigkeit, sich miteinander abzustimmen",
+      "meaning_zh": "协调沟通的需求",
+      "meaning_en": "need for coordination",
+      "quote_de": "Der Abstimmungsbedarf wird natürlich viel, viel höher."
+    },
+    {
+      "word": "Grabenwahlsystem",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -e",
+      "meaning_de": "ein Teil der Abgeordneten wird über Mehrheitswahl und der andere über eine Verhältniswahl gewählt, ohne dass zwischen diesen beiden Teilen eine Verrechnung stattfindet",
+      "meaning_zh": "沟渠选举制，并行投票制（直选与名单比例席位互不折算）",
+      "meaning_en": "parallel voting system",
+      "quote_de": "Ein Grabenwahlsystem wäre gar kein Verhältniswahlsystem."
+    },
+    {
+      "word": "sich gegen etwas sträuben",
+      "pos": "Verb (reflexiv)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich widersetzen, sich gegen etwas wehren",
+      "meaning_zh": "抵制，抗拒，强烈反对",
+      "meaning_en": "to resist, to balk at, to oppose",
+      "quote_de": "So wie Herr Behnke bereits erwähnte, sträuben sich besonders CDU und CSU gegen die Reformvorhaben.",
+      "example_de": "Viele Unternehmen sträuben sich zunächst gegen strengere Umweltauflagen.",
+      "example_zh": "许多企业起初都抵制更严格的环保规定。",
+      "example_en": "Many companies initially resist stricter environmental regulations."
+    },
+    {
+      "word": "Verfassung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "die Gesamtheit der Grundsätze, die die Form eines Staates und die Rechte und Pflichten seiner Bürger festlegen",
+      "meaning_zh": "宪法",
+      "meaning_en": "constitution",
+      "quote_de": "Das Wahlsystem ist bei uns tatsächlich lediglich im Bundeswahlgesetz festgelegt, das heißt, es steht nicht in der Verfassung."
+    },
+    {
+      "word": "parteiübergreifend",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "über die Grenzen einer Partei hinaus, nicht auf eine Partei beschränkt",
+      "meaning_zh": "跨党派的",
+      "meaning_en": "cross-party, bipartisan",
+      "quote_de": "Es ist guter Usus, dass man versucht, eine parteiübergreifende Mehrheit herzustellen, also auch die Union zum Beispiel hier mit an Bord zu nehmen."
+    },
+    {
+      "word": "mit an Bord nehmen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "hier: miteinbeziehen",
+      "meaning_zh": "拉入阵营，纳入共同参与（原意为“带上船”）",
+      "meaning_en": "to bring on board, to include",
+      "quote_de": "Es ist guter Usus, dass man versucht, eine parteiübergreifende Mehrheit herzustellen, also auch die Union zum Beispiel hier mit an Bord zu nehmen.",
+      "example_de": "Bei diesem großen Reformprojekt sollten wir von Anfang an alle Interessengruppen mit an Bord nehmen.",
+      "example_zh": "在这项大型改革项目中，我们应该从一开始就让所有利益相关方共同参与进来。",
+      "example_en": "In this major reform project, we should bring all stakeholders on board right from the start."
+    },
+    {
+      "word": "Aufklärung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, ohne Plural",
+      "meaning_de": "die geistige vom Rationalismus beeinflusste Strömung des 17. und 18. Jahrhunderts, die sich gegen Aberglauben und Autoritätsdenken wendet",
+      "meaning_zh": "启蒙运动，启蒙精神",
+      "meaning_en": "Enlightenment",
+      "quote_de": "Weil ich glaube, dass das das grundlegende Ideal ist, wie sich unsere Gesellschaft entwickelt hat, und dass dieses Ideal eines ist, was wir weiterhin aufrechterhalten sollten – also den Geist der Aufklärung."
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（仿歌德学院题型）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听力与阅读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Wie viele Sitze sieht das Bundeswahlgesetz regulär für den Deutschen Bundestag vor, und wie viele sind es in der 20. Wahlperiode tatsächlich?",
+            "prompt_zh": "《联邦选举法》原本规定联邦议院应有多少个席位？第20届联邦议院实际又有多少个席位？",
+            "options": [
+              "A. Regulär 402 Sitze, aktuell 598 Sitze.",
+              "B. Regulär 598 Sitze, aktuell 736 Sitze.",
+              "C. Regulär 736 Sitze, aktuell 1.000 Sitze."
+            ],
+            "answer": "B",
+            "explanation_zh": "文中明确指出，根据《联邦选举法》第1条，议员总数应为598人，而第20届联邦议院实际有736个席位（多出了138人）。402个席位是1949年第一届联邦议院的规模。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wann entstehen sogenannte Überhangmandate?",
+            "prompt_zh": "所谓的“超额席位”（Überhangmandate）是在什么情况下产生的？",
+            "options": [
+              "A. Wenn eine Partei in einem Bundesland mehr Direktmandate gewinnt, als ihr nach den Zweitstimmen dort zustehen.",
+              "B. Wenn die Wahlbeteiligung in einem Bundesland über 80 Prozent liegt.",
+              "C. Wenn eine Partei weniger als fünf Prozent der Zweitstimmen erhält."
+            ],
+            "answer": "A",
+            "explanation_zh": "本克教授解释：当一个政党在某联邦州赢得的直选席位（Direktmandate）超过了按第二票（Zweitstimmen）比例应得的席位时，就会产生超额席位。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Warum arbeitet ein extrem großer Bundestag laut Joachim Behnke tendenziell schlechter?",
+            "prompt_zh": "根据约阿希姆·本克的说法，为什么规模极其庞大的联邦议院运作效率往往更差？",
+            "options": [
+              "A. Weil die Abgeordneten keinen Zugang zu den Ausschüssen mehr haben.",
+              "B. Weil der Verwaltungsaufwand und der Abstimmungsbedarf stark steigen und die Ausschüsse zu groß werden.",
+              "C. Weil das Bundeswahlgesetz Debatten mit mehr als 600 Abgeordneten verbietet."
+            ],
+            "answer": "B",
+            "explanation_zh": "本克指出，议会过于庞大不仅浪费税收资金，还会导致各委员会成员过多、行政协调和资料分发工作量暴增、沟通协调需求（Abstimmungsbedarf）大幅提高，从而降低议会工作质量。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Was sieht der Reformvorschlag der Expertenkommission bzw. der Ampelkoalition im Kern vor?",
+            "prompt_zh": "专家委员会及“交通灯”执政联盟改革方案的核心内容是什么？",
+            "options": [
+              "A. Die Anzahl der Wahlkreise soll von 299 auf 200 reduziert werden.",
+              "B. Überhangmandate werden schlichtweg nicht mehr vergeben, während die 299 Wahlkreise bestehen bleiben.",
+              "C. Es wird ein Grabenwahlsystem eingeführt, bei dem Direkt- und Listenmandate nicht mehr verrechnet werden."
+            ],
+            "answer": "B",
+            "explanation_zh": "方案核心是保持299个选区不变，但取消超额席位（Überhangmandate不再分配）；而“沟渠选举制”（Grabenwahlsystem）是联盟党提出的方案。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Welche Mehrheit ist rechtlich notwendig, um das Bundeswahlgesetz zu ändern?",
+            "prompt_zh": "从法律上讲，修改《联邦选举法》需要什么样的多数？",
+            "options": [
+              "A. Eine Zweidrittelmehrheit, weil das Wahlsystem in der Verfassung steht.",
+              "B. Eine einfache Mehrheit im Bundestag, da das Wahlsystem nicht in der Verfassung festgelegt ist.",
+              "C. Eine einstimmige Entscheidung aller Bundesländer im Bundesrat."
+            ],
+            "answer": "B",
+            "explanation_zh": "本克特别强调，德国选举制度仅规定在《联邦选举法》中，并未写入《宪法》，因此只需要联邦议院的简单多数（einfache Mehrheit）即可修改，不过争取跨党派多数属于良好的政治惯例（Usus）。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "sträuben",
+          "Diskrepanz",
+          "Steuermitteln",
+          "parteiübergreifende",
+          "verabschiedete",
+          "runtergespielt"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Zwischen den gesetzlich vorgesehenen 598 Sitzen und den aktuellen 736 Abgeordneten besteht eine große _______.",
+            "answer": "Diskrepanz",
+            "explanation_zh": "Diskrepanz 意为“差距、不一致”，用于形容法定598席与实际736席之间的落差。"
+          },
+          {
+            "number": 2,
+            "text_de": "Bereits im Jahr 2020 _______ der Bundestag ein Gesetz, das jedoch das Problem nicht dauerhaft lösen konnte.",
+            "answer": "verabschiedete",
+            "explanation_zh": "ein Gesetz verabschieden 意为“通过一项法律”，句中时间状语为 im Jahr 2020，故用过去时 verabschiedete。"
+          },
+          {
+            "number": 3,
+            "text_de": "Herr Behnke kritisiert, dass der hohe finanzielle Aufwand für ein zu großes Parlament oft _______ wird.",
+            "answer": "runtergespielt",
+            "explanation_zh": "etwas runterspielen 意为“淡化、轻描淡写”，这里构成过程被动态 wird ... runtergespielt。"
+          },
+          {
+            "number": 4,
+            "text_de": "Ohne bessere Qualität wesentlich mehr Geld auszugeben, nennt der Politikwissenschaftler eine Verschwendung von _______.",
+            "answer": "Steuermitteln",
+            "explanation_zh": "Steuermittel（复数）意为“税收资金、纳税人的钱”，在介词 von 后用第三格复数 Steuermitteln。"
+          },
+          {
+            "number": 5,
+            "text_de": "Besonders CDU und CSU _______ sich gegen den Reformvorschlag der Ampelkoalition.",
+            "answer": "sträuben",
+            "explanation_zh": "sich gegen etwas sträuben 意为“抵制、抗拒某事”。"
+          },
+          {
+            "number": 6,
+            "text_de": "Obwohl eine einfache Mehrheit ausreichen würde, versucht man aus gutem Usus, eine _______ Mehrheit herzustellen.",
+            "answer": "parteiübergreifende",
+            "explanation_zh": "parteiübergreifend 意为“跨党派的”，修饰阴性名词 Mehrheit。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Begriffe und Redewendungen zuordnen",
+        "title_zh": "第三部分：术语与习语配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "Licht in eine Situation bringen",
+            "match": "etwas Kompliziertes verständlich erklären und klarstellen",
+            "meaning_zh": "厘清局面、阐明情况",
+            "answer": "Licht in eine Situation bringen → etwas Kompliziertes verständlich erklären und klarstellen",
+            "explanation_zh": "原文例句：Und er bringt heute etwas Licht in die doch teilweise etwas komplizierte Wahlrechtssituation."
+          },
+          {
+            "number": 2,
+            "term": "mit an Bord nehmen",
+            "match": "andere Parteien oder Gruppen in ein Vorhaben miteinbeziehen",
+            "meaning_zh": "纳入共同参与、拉入阵营",
+            "answer": "mit an Bord nehmen → andere Parteien oder Gruppen in ein Vorhaben miteinbeziehen",
+            "explanation_zh": "原文例句：also auch die Union zum Beispiel hier mit an Bord zu nehmen."
+          },
+          {
+            "number": 3,
+            "term": "der Usus",
+            "match": "allgemeine Praxis oder Gewohnheit, wie etwas immer gemacht wird",
+            "meaning_zh": "惯例、常规做法",
+            "answer": "der Usus → allgemeine Praxis oder Gewohnheit, wie etwas immer gemacht wird",
+            "explanation_zh": "源自拉丁语，节目中有专门词汇框解释：Es ist guter Usus, dass man versucht, eine parteiübergreifende Mehrheit herzustellen."
+          },
+          {
+            "number": 4,
+            "term": "das Bonmot",
+            "match": "ein geistreicher, auf die Situation sehr passender Ausspruch",
+            "meaning_zh": "妙语、警句",
+            "answer": "das Bonmot → ein geistreicher, auf die Situation sehr passender Ausspruch",
+            "explanation_zh": "源自法语，字面意为“好话”，节目中用来形容利希滕贝格的名言。"
+          },
+          {
+            "number": 5,
+            "term": "zustande kommen",
+            "match": "entstehen oder erfolgreich erreicht werden",
+            "meaning_zh": "形成、产生、达成",
+            "answer": "zustande kommen → entstehen oder erfolgreich erreicht werden",
+            "explanation_zh": "原文例句：Doch wie kommt diese Diskrepanz zustande?"
+          }
+        ]
+      }
+    ]
+  }
+}
