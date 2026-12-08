@@ -374,7 +374,8 @@
       "audio_url": "https://www.dwds.de/audio/010/umfangreich.mp3",
       "audio_source": "dwds",
       "context_sec": 142,
-      "context_time": "02:22"
+      "context_time": "02:22",
+      "ipa": "ˈʊmfaŋˌʁaɪ̯ç"
     },
     {
       "word": "herkömmlich",
@@ -420,7 +421,8 @@
       "audio_url": "audio/vocab/die_schulden_56312c.m4a",
       "audio_source": "tts",
       "context_sec": 142,
-      "context_time": "02:22"
+      "context_time": "02:22",
+      "ipa": "ˈʃʊldn̩"
     },
     {
       "word": "Karriereleiter",
@@ -482,7 +484,8 @@
       "audio_url": "https://www.dwds.de/audio/005/die_Reflexion.mp3",
       "audio_source": "dwds",
       "context_sec": 266,
-      "context_time": "04:26"
+      "context_time": "04:26",
+      "ipa": "ʁeflɛˈksi̯oːn"
     },
     {
       "word": "flächendeckend",
@@ -527,7 +530,8 @@
       "audio_url": "https://www.dwds.de/audio/006/der_Rueckhalt.mp3",
       "audio_source": "dwds",
       "context_sec": 319,
-      "context_time": "05:19"
+      "context_time": "05:19",
+      "ipa": "ˈʁʏkˌhalt"
     },
     {
       "word": "Mindeststandard",
@@ -541,7 +545,8 @@
       "audio_url": "audio/vocab/der_mindeststandard_bf5c4d.m4a",
       "audio_source": "tts",
       "context_sec": 319,
-      "context_time": "05:19"
+      "context_time": "05:19",
+      "ipa": "ˈmɪndəstˌstandaʁt"
     },
     {
       "word": "Ampel",
@@ -619,7 +624,8 @@
       "audio_url": "https://www.dwds.de/audio/007/starr.mp3",
       "audio_source": "dwds",
       "context_sec": 549,
-      "context_time": "09:09"
+      "context_time": "09:09",
+      "ipa": "ʃtaʁ"
     },
     {
       "word": "Bereitschaft",

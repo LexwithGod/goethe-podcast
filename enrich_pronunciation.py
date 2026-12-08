@@ -205,95 +205,131 @@ def interpolate_sec(line_num: int, anchors: list) -> int:
     return max(0, anchors[-1][1] - 5)
 
 
-def find_vocab_line(v: dict, ep: dict) -> int:
-    # 1. Explicit [Z. 46] or [Z. 46-47] in quote_de
+def find_vocab_context(v: dict, ep: dict, anchors: list):
+    """Return (context_sec, context_time) from block.start_sec (ASR) or line-number interpolation."""
+    # 0. Explicit [MM:SS] in quote_de (Easy German ASR quotes)
     q = v.get("quote_de") or ""
+    mt = re.search(r"\[(\d{1,2}:\d{2})\]", q)
+    if mt:
+        sec = max(0, parse_hms(mt.group(1)) - 2)
+        return sec, fmt_mmss(sec)
+
+    # 1. Explicit [Z. 46] in quote_de (Goethe PDF scripts)
     m = re.search(r"\[Z\.\s*(\d+)", q)
     if m:
-        return int(m.group(1))
-    # 2. Match stem/lemma in episode transcript blocks
+        sec = interpolate_sec(int(m.group(1)), anchors)
+        return sec, fmt_mmss(sec)
+
+    # 2. Match word stem in transcript blocks
     lemma = clean_lemma(v).lower()
-    # Try longest significant word if phrase
-    tokens = [t for t in re.findall(r"[a-zäöüß]{4,}", lemma) if t not in ("eine", "einen", "einem", "einer", "etwas", "sich", "nicht", "sein", "haben", "werden", "machen", "gehen", "stellen", "nehmen", "kommen", "bringen")]
+    tokens = [
+        t for t in re.findall(r"[a-zäöüß]{4,}", lemma)
+        if t not in (
+            "eine", "einen", "einem", "einer", "etwas", "sich", "nicht",
+            "sein", "haben", "werden", "machen", "gehen", "stellen", "nehmen",
+            "kommen", "bringen", "lassen", "geben", "halten", "bleiben",
+        )
+    ]
     search_key = tokens[0] if tokens else lemma
     if not search_key:
-        return 0
+        return None, None
     for b in ep.get("blocks", []):
         if b.get("type") == "timestamp":
             continue
         de = (b.get("de") or "").lower()
         if search_key in de:
+            if b.get("start_sec") is not None:
+                sec = max(0, int(b["start_sec"]) - 1)
+                return sec, fmt_mmss(sec)
             nums = [int(x) for x in re.findall(r"\d+", str(b.get("lines", "")))]
             if nums:
-                return nums[0]
-    return 0
+                sec = interpolate_sec(nums[0], anchors)
+                return sec, fmt_mmss(sec)
+    return None, None
 
 
 def main():
-    ep_files = sorted(DATA_DIR.glob("ep_*.json"))
+    ep_files = sorted(DATA_DIR.rglob("ep_*.json"))
     episodes = [(fp, json.loads(fp.read_text(encoding="utf-8"))) for fp in ep_files]
 
-    # Collect unique single-word lemmas for DWDS lookup
+    # Collect unique single-word lemmas that still need DWDS audio or IPA
     all_lemmas = set()
     for _, ep in episodes:
         for v in ep.get("vocabulary", []):
+            if v.get("audio_url") and v.get("ipa"):
+                continue
             lem = clean_lemma(v)
             if lem and " " not in lem:
                 all_lemmas.add(lem)
 
-    print(f"Querying DWDS for {len(all_lemmas)} unique single-word lemmas...")
     dwds_cache = {}
-    with ThreadPoolExecutor(max_workers=12) as ex:
-        futs = {ex.submit(fetch_dwds, lem): lem for lem in all_lemmas}
-        for fut in as_completed(futs):
-            lem = futs[fut]
-            dwds_cache[lem] = fut.result()
+    if all_lemmas:
+        print(f"Querying DWDS for {len(all_lemmas)} unique single-word lemmas...")
+        with ThreadPoolExecutor(max_workers=12) as ex:
+            futs = {ex.submit(fetch_dwds, lem): lem for lem in all_lemmas}
+            for fut in as_completed(futs):
+                lem = futs[fut]
+                dwds_cache[lem] = fut.result()
 
-    dwds_hits = sum(1 for d in dwds_cache.values() if d.get("audio_url"))
-    dwds_ipa = sum(1 for d in dwds_cache.values() if d.get("ipa"))
-    print(f"DWDS hits -> audio: {dwds_hits}/{len(all_lemmas)}, IPA: {dwds_ipa}/{len(all_lemmas)}")
+        dwds_hits = sum(1 for d in dwds_cache.values() if d.get("audio_url"))
+        dwds_ipa = sum(1 for d in dwds_cache.values() if d.get("ipa"))
+        print(f"DWDS hits -> audio: {dwds_hits}/{len(all_lemmas)}, IPA: {dwds_ipa}/{len(all_lemmas)}")
 
     # Fetch missing IPA from German Wiktionary in batches
     missing_ipa = [lem for lem in all_lemmas if not dwds_cache.get(lem, {}).get("ipa")]
-    print(f"Querying German Wiktionary for {len(missing_ipa)} missing IPAs...")
-    wikt_ipa = fetch_wiktionary_ipa_batch(missing_ipa)
-    print(f"Wiktionary IPA hits: {len(wikt_ipa) // 2}")
+    wikt_ipa = {}
+    if missing_ipa:
+        print(f"Querying German Wiktionary for {len(missing_ipa)} missing IPAs...")
+        wikt_ipa = fetch_wiktionary_ipa_batch(missing_ipa)
+        print(f"Wiktionary IPA hits: {len(wikt_ipa) // 2}")
 
     # Apply to all episodes and generate TTS fallback .m4a for non-DWDS items
     stats = {"total": 0, "dwds": 0, "tts": 0, "ipa": 0, "ctx": 0}
     for fp, ep in episodes:
         anchors = compute_line_anchors(ep)
+        changed = False
         for v in ep.get("vocabulary", []):
             stats["total"] += 1
             lem = clean_lemma(v)
             info = dwds_cache.get(lem, {})
 
             # IPA
-            ipa = info.get("ipa") or wikt_ipa.get(lem) or wikt_ipa.get(lem.lower()) or ""
-            if ipa:
-                v["ipa"] = ipa
+            if not v.get("ipa"):
+                ipa = info.get("ipa") or wikt_ipa.get(lem) or wikt_ipa.get(lem.lower()) or ""
+                if ipa:
+                    v["ipa"] = ipa
+                    changed = True
+            if v.get("ipa"):
                 stats["ipa"] += 1
 
-            # Audio: DWDS studio MP3 first, else local Anna de_DE AAC .m4a
-            if info.get("audio_url"):
-                v["audio_url"] = info["audio_url"]
-                v["audio_source"] = "dwds"
+            # Audio: preserve existing or populate DWDS studio MP3 / local AAC .m4a
+            if not v.get("audio_url"):
+                if info.get("audio_url"):
+                    v["audio_url"] = info["audio_url"]
+                    v["audio_source"] = "dwds"
+                else:
+                    speech = clean_speech_text(v)
+                    v["audio_url"] = generate_tts_m4a(speech)
+                    v["audio_source"] = "tts"
+                changed = True
+
+            if v.get("audio_source") == "dwds":
                 stats["dwds"] += 1
             else:
-                speech = clean_speech_text(v)
-                v["audio_url"] = generate_tts_m4a(speech)
-                v["audio_source"] = "tts"
                 stats["tts"] += 1
 
             # Podcast context jump timestamp
-            line_num = find_vocab_line(v, ep)
-            if line_num > 0:
-                sec = interpolate_sec(line_num, anchors)
-                v["context_sec"] = sec
-                v["context_time"] = fmt_mmss(sec)
+            if v.get("context_sec") is None:
+                sec, t_str = find_vocab_context(v, ep, anchors)
+                if sec is not None:
+                    v["context_sec"] = sec
+                    v["context_time"] = t_str
+                    changed = True
+            if v.get("context_sec") is not None:
                 stats["ctx"] += 1
 
-        fp.write_text(json.dumps(ep, ensure_ascii=False, indent=2), encoding="utf-8")
+        if changed:
+            fp.write_text(json.dumps(ep, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(
         f"Done! Total vocab: {stats['total']} | DWDS studio MP3: {stats['dwds']} | "

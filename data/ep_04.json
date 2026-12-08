@@ -379,7 +379,8 @@
       "audio_url": "https://www.dwds.de/audio/023/die_Herzensangelegenheit.mp3",
       "audio_source": "dwds",
       "context_sec": 93,
-      "context_time": "01:33"
+      "context_time": "01:33",
+      "ipa": "ˈhɛʁt͡sn̩sˌʔanɡəleːɡn̩haɪ̯t"
     },
     {
       "word": "sich widerspiegeln",
@@ -396,7 +397,8 @@
       "audio_url": "https://www.dwds.de/audio/031/widerspiegeln.mp3",
       "audio_source": "dwds",
       "context_sec": 123,
-      "context_time": "02:03"
+      "context_time": "02:03",
+      "ipa": "ˈviːdɐˌʃpiːɡl̩n"
     },
     {
       "word": "Beigeschmack",
@@ -410,7 +412,8 @@
       "audio_url": "https://www.dwds.de/audio/011/der_Beigeschmack.mp3",
       "audio_source": "dwds",
       "context_sec": 171,
-      "context_time": "02:51"
+      "context_time": "02:51",
+      "ipa": "ˈbaɪ̯ɡəˌʃmak"
     },
     {
       "word": "Mehrheitsgesellschaft",
@@ -424,7 +427,8 @@
       "audio_url": "audio/vocab/die_mehrheitsgesellschaft_47eff4.m4a",
       "audio_source": "tts",
       "context_sec": 171,
-      "context_time": "02:51"
+      "context_time": "02:51",
+      "ipa": "ˈmeːɐ̯haɪ̯t͡sɡəˌzɛlʃaft"
     },
     {
       "word": "Stammbesetzung",
@@ -517,7 +521,8 @@
       "example_zh": "市政府希望在未来几年加快推进政务数字化。",
       "example_en": "The city wants to push ahead more quickly with the digitalization of its administration in the coming years.",
       "audio_url": "https://www.dwds.de/audio/007/vorantreiben.mp3",
-      "audio_source": "dwds"
+      "audio_source": "dwds",
+      "ipa": "foˈʁanˌtʁaɪ̯bn̩"
     },
     {
       "word": "altbacken",

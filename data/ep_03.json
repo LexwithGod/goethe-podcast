@@ -390,7 +390,8 @@
       "audio_url": "audio/vocab/der_reifenabrieb_b381fe.m4a",
       "audio_source": "tts",
       "context_sec": 94,
-      "context_time": "01:34"
+      "context_time": "01:34",
+      "ipa": "ˈʁaɪ̯fn̩ˌʔapʁiːp"
     },
     {
       "word": "lebenswert",
@@ -422,7 +423,8 @@
       "audio_url": "https://www.dwds.de/audio/010/verbannen.mp3",
       "audio_source": "dwds",
       "context_sec": 156,
-      "context_time": "02:36"
+      "context_time": "02:36",
+      "ipa": "fɛɐ̯ˈbanən"
     },
     {
       "word": "die Errungenschaft",
@@ -436,7 +438,8 @@
       "audio_url": "https://www.dwds.de/audio/009/die_Errungenschaft.mp3",
       "audio_source": "dwds",
       "context_sec": 177,
-      "context_time": "02:57"
+      "context_time": "02:57",
+      "ipa": "ɛɐ̯ˈʁʊŋənʃaft"
     },
     {
       "word": "der ÖPNV",
@@ -497,7 +500,8 @@
       "audio_url": "https://www.dwds.de/audio/042/umsatteln.mp3",
       "audio_source": "dwds",
       "context_sec": 290,
-      "context_time": "04:50"
+      "context_time": "04:50",
+      "ipa": "ˈʊmˌzatl̩n"
     },
     {
       "word": "der Umweltverbund",
@@ -573,7 +577,8 @@
       "audio_url": "audio/vocab/verfassungskonform_6c24a7.m4a",
       "audio_source": "tts",
       "context_sec": 462,
-      "context_time": "07:42"
+      "context_time": "07:42",
+      "ipa": "fɛɐ̯ˈfasʊŋskɔnˌfɔʁm"
     },
     {
       "word": "die Überzeugungsarbeit",
@@ -587,7 +592,8 @@
       "audio_url": "https://www.dwds.de/audio/112/die_Ueberzeugungsarbeit.mp3",
       "audio_source": "dwds",
       "context_sec": 547,
-      "context_time": "09:07"
+      "context_time": "09:07",
+      "ipa": "yːbɐˈt͡sɔɪ̯ɡʊŋsˌʔaʁbaɪ̯t"
     },
     {
       "word": "jemandem etwas aufdrücken",

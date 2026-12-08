@@ -398,7 +398,8 @@
       "audio_url": "https://www.dwds.de/audio/021/der_Sammelbegriff.mp3",
       "audio_source": "dwds",
       "context_sec": 199,
-      "context_time": "03:19"
+      "context_time": "03:19",
+      "ipa": "ˈzaml̩bəˌɡʁɪf"
     },
     {
       "word": "auslegen",
@@ -491,7 +492,8 @@
       "audio_url": "https://www.dwds.de/audio/002/der_Abbau.mp3",
       "audio_source": "dwds",
       "context_sec": 335,
-      "context_time": "05:35"
+      "context_time": "05:35",
+      "ipa": "ˈapˌbaʊ̯"
     },
     {
       "word": "flott",
@@ -535,7 +537,8 @@
       "audio_url": "https://www.dwds.de/audio/004/der_Ausstieg.mp3",
       "audio_source": "dwds",
       "context_sec": 396,
-      "context_time": "06:36"
+      "context_time": "06:36",
+      "ipa": "ˈaʊ̯sˌʃtiːk"
     },
     {
       "word": "etw. erlegen sein",

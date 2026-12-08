@@ -328,7 +328,8 @@
       "audio_url": "https://www.dwds.de/audio/002/der_Sitz.mp3",
       "audio_source": "dwds",
       "context_sec": 12,
-      "context_time": "00:12"
+      "context_time": "00:12",
+      "ipa": "zɪt͡s"
     },
     {
       "word": "Wahlperiode",
@@ -404,7 +405,8 @@
       "audio_url": "https://www.dwds.de/audio/008/die_Diskrepanz.mp3",
       "audio_source": "dwds",
       "context_sec": 83,
-      "context_time": "01:23"
+      "context_time": "01:23",
+      "ipa": "ˌdɪskʁeˈpant͡s"
     },
     {
       "word": "zustande kommen",
@@ -525,7 +527,8 @@
       "audio_url": "https://www.dwds.de/audio/101/die_Pluralisierung.mp3",
       "audio_source": "dwds",
       "context_sec": 165,
-      "context_time": "02:45"
+      "context_time": "02:45",
+      "ipa": "pluʁaliˈziːʁʊŋ"
     },
     {
       "word": "Gewinne einfahren",
@@ -618,7 +621,8 @@
       "audio_url": "https://www.dwds.de/audio/113/schwerwiegend.mp3",
       "audio_source": "dwds",
       "context_sec": 326,
-      "context_time": "05:26"
+      "context_time": "05:26",
+      "ipa": "ˈʃveːɐ̯ˌviːɡn̩t"
     },
     {
       "word": "ein Problem runterspielen",
@@ -769,7 +773,8 @@
       "audio_url": "https://www.dwds.de/audio/002/die_Aufklaerung.mp3",
       "audio_source": "dwds",
       "context_sec": 720,
-      "context_time": "12:00"
+      "context_time": "12:00",
+      "ipa": "ˈaʊ̯fˌklɛːʁʊŋ"
     }
   ],
   "exercises": {

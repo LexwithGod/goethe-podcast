@@ -391,7 +391,8 @@
       "audio_url": "https://www.dwds.de/audio/119/der_Handlungsbedarf.mp3",
       "audio_source": "dwds",
       "context_sec": 17,
-      "context_time": "00:17"
+      "context_time": "00:17",
+      "ipa": "ˈhandlʊŋsbəˌdaʁf"
     },
     {
       "word": "mit etwas rechnen",
@@ -513,7 +514,8 @@
       "audio_url": "https://www.dwds.de/audio/007/die_Kanzlei.mp3",
       "audio_source": "dwds",
       "context_sec": 193,
-      "context_time": "03:13"
+      "context_time": "03:13",
+      "ipa": "kant͡sˈlaɪ̯"
     },
     {
       "word": "mit dem Rücken zur Wand stehen",
@@ -702,7 +704,8 @@
       "audio_url": "https://www.dwds.de/audio/155/das_Randphaenomen.mp3",
       "audio_source": "dwds",
       "context_sec": 669,
-      "context_time": "11:09"
+      "context_time": "11:09",
+      "ipa": "ˈʁantfɛnoˌmeːn"
     },
     {
       "word": "struktureller Rassismus",

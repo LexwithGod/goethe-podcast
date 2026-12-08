@@ -311,7 +311,8 @@
       "audio_url": "https://www.dwds.de/audio/014/der_Exkurs.mp3",
       "audio_source": "dwds",
       "context_sec": 18,
-      "context_time": "00:18"
+      "context_time": "00:18",
+      "ipa": "ɛksˈkʊʁs"
     },
     {
       "word": "Fünf-Prozent-Hürde",
@@ -392,7 +393,8 @@
       "audio_url": "https://www.dwds.de/audio/021/verlocken.mp3",
       "audio_source": "dwds",
       "context_sec": 187,
-      "context_time": "03:07"
+      "context_time": "03:07",
+      "ipa": "fɛɐ̯ˈlɔkn̩"
     },
     {
       "word": "ausschlaggebend",
@@ -505,7 +507,8 @@
       "audio_url": "https://www.dwds.de/audio/093/verstetigen.mp3",
       "audio_source": "dwds",
       "context_sec": 408,
-      "context_time": "06:48"
+      "context_time": "06:48",
+      "ipa": "fɛɐ̯ˈʃteːtɪɡn̩"
     },
     {
       "word": "das Rad neu erfinden",
@@ -605,7 +608,8 @@
       "audio_url": "https://www.dwds.de/audio/021/der_Fraktionszwang.mp3",
       "audio_source": "dwds",
       "context_sec": 599,
-      "context_time": "09:59"
+      "context_time": "09:59",
+      "ipa": "fʁakˈt͡si̯oːnsˌt͡svaŋ"
     },
     {
       "word": "auf den Tisch hauen",

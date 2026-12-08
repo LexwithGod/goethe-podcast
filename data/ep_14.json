@@ -366,7 +366,8 @@
       "audio_url": "https://www.dwds.de/audio/009/das_Moor.mp3",
       "audio_source": "dwds",
       "context_sec": 11,
-      "context_time": "00:11"
+      "context_time": "00:11",
+      "ipa": "moːɐ̯"
     },
     {
       "word": "Landmasse",
@@ -380,7 +381,8 @@
       "audio_url": "https://www.dwds.de/audio/030/die_Landmasse.mp3",
       "audio_source": "dwds",
       "context_sec": 11,
-      "context_time": "00:11"
+      "context_time": "00:11",
+      "ipa": "ˈlantˌmasə"
     },
     {
       "word": "Hektar",
@@ -409,7 +411,8 @@
       "audio_url": "https://www.dwds.de/audio/120/stilllegen.mp3",
       "audio_source": "dwds",
       "context_sec": 11,
-      "context_time": "00:11"
+      "context_time": "00:11",
+      "ipa": "ˈʃtɪlɡəˌleːkt"
     },
     {
       "word": "Austritt",
@@ -423,7 +426,8 @@
       "audio_url": "https://www.dwds.de/audio/112/der_Austritt.mp3",
       "audio_source": "dwds",
       "context_sec": 48,
-      "context_time": "00:48"
+      "context_time": "00:48",
+      "ipa": "ˈaʊ̯sˌtʁɪt"
     },
     {
       "word": "verursachen",
@@ -440,7 +444,8 @@
       "audio_url": "https://www.dwds.de/audio/005/verursachen.mp3",
       "audio_source": "dwds",
       "context_sec": 48,
-      "context_time": "00:48"
+      "context_time": "00:48",
+      "ipa": "fɛɐ̯ˈʔuːɐ̯ˌzaxn̩"
     },
     {
       "word": "freisetzen",
@@ -485,7 +490,8 @@
       "audio_url": "audio/vocab/vernaesst_8cf8fd.m4a",
       "audio_source": "tts",
       "context_sec": 71,
-      "context_time": "01:11"
+      "context_time": "01:11",
+      "ipa": "fɛɐ̯ˈnɛst"
     },
     {
       "word": "Vegetation",
@@ -558,7 +564,8 @@
       "audio_url": "https://www.dwds.de/audio/007/die_Beschaffenheit.mp3",
       "audio_source": "dwds",
       "context_sec": 71,
-      "context_time": "01:11"
+      "context_time": "01:11",
+      "ipa": "bəˈʃafn̩haɪ̯t"
     },
     {
       "word": "umfunktionieren",
@@ -759,7 +766,8 @@
       "example_zh": "预算案计划为可再生能源的扩建安排额外资金。",
       "example_en": "The budget provides for additional funds for expanding renewable energies.",
       "audio_url": "https://www.dwds.de/audio/008/vorsehen.mp3",
-      "audio_source": "dwds"
+      "audio_source": "dwds",
+      "ipa": "ˈfoːɐ̯ˌzeːən"
     },
     {
       "word": "Produktionsverfahren",
@@ -788,7 +796,8 @@
       "audio_url": "https://www.dwds.de/audio/005/die_Mentalitaet.mp3",
       "audio_source": "dwds",
       "context_sec": 571,
-      "context_time": "09:31"
+      "context_time": "09:31",
+      "ipa": "mɛntaliˈtɛːt"
     },
     {
       "word": "Unternehmen",

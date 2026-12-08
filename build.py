@@ -148,6 +148,58 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       color: var(--text-muted);
     }
 
+    .channel-switcher {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      background: var(--surface-alt);
+      padding: 4px;
+      border-radius: 10px;
+    }
+
+    .channel-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      border-radius: 8px;
+      padding: 7px 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      line-height: 1.25;
+      transition: all 0.15s ease;
+    }
+    .channel-btn:hover { color: var(--text); }
+    .channel-btn.active {
+      background: var(--surface);
+      color: var(--accent-dark);
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+    }
+    .channel-btn .ch-cnt {
+      display: block;
+      font-size: 10.5px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .block-ts-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--accent-dark);
+      border-radius: 999px;
+      padding: 1px 8px;
+      font-size: 11.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      cursor: pointer;
+    }
+    .block-ts-btn:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
     .episode-list-title {
       font-size: 11.5px;
       font-weight: 700;
@@ -911,8 +963,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <body>
   <div class="app">
     <aside class="sidebar">
+      <div class="channel-switcher" id="channel-switcher" aria-label="播客栏目切换"></div>
       <div class="brand">
-        <span class="brand-badge">Goethe-Institut</span>
+        <span class="brand-badge" id="brand-badge">Goethe-Institut</span>
         <h1 id="podcast-title">kurz &amp; bündig</h1>
         <p id="podcast-sub"></p>
       </div>
@@ -923,7 +976,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="sidebar-footer">
         <div>上次更新：<span id="last-updated"></span></div>
         <div style="margin-top:4px;">
-          <a id="source-link" href="#" target="_blank" rel="noopener">前往歌德学院播客官网 ↗</a>
+          <a id="source-link" href="#" target="_blank" rel="noopener">前往播客官网 ↗</a>
         </div>
       </div>
     </aside>
@@ -969,9 +1022,16 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <script id="podcast-data" type="application/json">__PODCAST_DATA__</script>
   <script>
     const DATA = JSON.parse(document.getElementById("podcast-data").textContent);
+    const CHANNELS = (DATA.channels && DATA.channels.length)
+      ? DATA.channels
+      : [{ id: "goethe", badge: "Goethe-Institut", short_name: "歌德 · kurz & bündig", ...DATA.podcast, episodes: DATA.episodes || [] }];
+
+    const savedCh = localStorage.getItem("goethe-pod-channel");
+    const initChannel = CHANNELS.find(c => c.id === savedCh) || CHANNELS[0];
 
     const state = {
-      episodeId: DATA.episodes[0]?.id || null,
+      channelId: initChannel?.id || "goethe",
+      episodeId: initChannel?.episodes?.[0]?.id || null,
       langs: { de: true, zh: true, en: true },
       layout: "columns",
       showLines: true,
@@ -981,6 +1041,15 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       playbackRate: 1.0,
       theme: localStorage.getItem("goethe-pod-theme") || "light"
     };
+
+    function getActiveChannel() {
+      return CHANNELS.find(c => c.id === state.channelId) || CHANNELS[0];
+    }
+
+    function getActiveEpisode() {
+      const ch = getActiveChannel();
+      return (ch?.episodes || []).find(e => e.id === state.episodeId) || ch?.episodes?.[0] || null;
+    }
 
     if (state.theme === "dark") {
       document.documentElement.setAttribute("data-theme", "dark");
@@ -1068,7 +1137,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       });
 
       // Fallback from DATA if ZH or EN column is currently hidden
-      const ep = DATA.episodes.find(e => e.id === state.episodeId);
+      const ep = getActiveEpisode();
       const blk = ep?.blocks?.[blockIdx];
       if (blk) {
         ["zh", "en"].forEach(lang => {
@@ -1182,27 +1251,52 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
 
     function renderSidebar() {
-      document.getElementById("podcast-title").textContent = DATA.podcast.title;
+      const ch = getActiveChannel();
+      const switcherEl = document.getElementById("channel-switcher");
+      switcherEl.innerHTML = "";
+      CHANNELS.forEach(c => {
+        const b = document.createElement("button");
+        b.className = "channel-btn" + (c.id === ch.id ? " active" : "");
+        b.innerHTML = `${escapeHtml(c.short_name || c.title)}<span class="ch-cnt">${(c.episodes || []).length} 期</span>`;
+        b.addEventListener("click", () => {
+          if (state.channelId === c.id) return;
+          stopVocabAudio();
+          state.channelId = c.id;
+          state.episodeId = c.episodes?.[0]?.id || null;
+          state.showAnswers = false;
+          localStorage.setItem("goethe-pod-channel", c.id);
+          document.getElementById("match-toast").classList.remove("visible");
+          renderSidebar();
+          renderContent();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+        switcherEl.appendChild(b);
+      });
+
+      document.getElementById("brand-badge").textContent = ch.badge || "Podcast";
+      document.getElementById("podcast-title").textContent = ch.title;
       document.getElementById("podcast-sub").textContent =
-        `${DATA.podcast.subtitle_zh} · ${DATA.podcast.subtitle_de}`;
-      document.getElementById("ep-count").textContent = DATA.episodes.length;
-      document.getElementById("last-updated").textContent = DATA.podcast.last_updated;
-      document.getElementById("source-link").href = DATA.podcast.source_url;
+        `${ch.subtitle_zh || ""} · ${ch.subtitle_de || ""}`;
+      document.getElementById("ep-count").textContent = (ch.episodes || []).length;
+      document.getElementById("last-updated").textContent = ch.last_updated || DATA.podcast.last_updated;
+      document.getElementById("source-link").href = ch.source_url || "#";
 
       const listEl = document.getElementById("episode-list");
       listEl.innerHTML = "";
-      DATA.episodes.forEach(ep => {
+      const prefix = ch.episode_prefix || "Folge ";
+      (ch.episodes || []).forEach(ep => {
         const btn = document.createElement("button");
         btn.className = "episode-item" + (ep.id === state.episodeId ? " active" : "");
         btn.innerHTML = `
           <div class="ep-num">
-            <span>Folge ${ep.number}</span>
-            <span>${escapeHtml(ep.duration || "")}</span>
+            <span>${escapeHtml(prefix)}${ep.number}</span>
+            <span>${escapeHtml(ep.pub_date || ep.duration || "")}</span>
           </div>
           <div class="ep-title">${escapeHtml(ep.title_zh)}</div>
           <div class="ep-sub">${escapeHtml(ep.title_de)}</div>
         `;
         btn.addEventListener("click", () => {
+          stopVocabAudio();
           state.episodeId = ep.id;
           state.showAnswers = false;
           document.getElementById("match-toast").classList.remove("visible");
@@ -1233,7 +1327,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     function renderContent() {
       const root = document.getElementById("content-root");
-      const ep = DATA.episodes.find(e => e.id === state.episodeId);
+      const ep = getActiveEpisode();
       if (!ep) {
         root.innerHTML = '<div class="empty-state">暂无剧集数据。</div>';
         return;
@@ -1261,7 +1355,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           </div>
           <div class="ep-meta">
             <span class="meta-pill">🎙 主持：${escapeHtml(ep.host || "Linda Achtermann")}</span>
-            <span class="meta-pill">👤 嘉宾：${escapeHtml(ep.guest || "")}</span>
+            ${ep.guest ? `<span class="meta-pill">👤 嘉宾：${escapeHtml(ep.guest)}</span>` : ""}
             ${ep.duration ? `<span class="meta-pill">⏱ 时长：${escapeHtml(ep.duration)}</span>` : ""}
             ${ep.pub_date ? `<span class="meta-pill">📅 发布：${escapeHtml(ep.pub_date)}</span>` : ""}
             ${ep.source_pdf ? `<span class="meta-pill">📄 ${escapeHtml(ep.source_pdf)}</span>` : ""}
@@ -1349,8 +1443,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             badge = `<span class="speaker-tag" style="background:rgba(255,255,255,0.16);color:#fff;">❓ 核心访谈问题</span>`;
           }
 
-          const metaRow = (badge || b.lines)
-            ? `<div class="block-meta"><div>${badge}</div><div class="line-ref">L${escapeHtml(b.lines || "")}</div></div>`
+          const rightMeta = b.start_sec != null
+            ? `<button class="block-ts-btn ts-jump" data-jump-sec="${escapeHtml(b.start_sec)}" title="点击从 ${escapeHtml(b.time || "")} 开始播放">▶ ${escapeHtml(b.time || "")}</button>`
+            : (b.lines ? `<div class="line-ref">L${escapeHtml(b.lines || "")}</div>` : "");
+
+          const metaRow = (badge || rightMeta)
+            ? `<div class="block-meta"><div>${badge}</div><div>${rightMeta}</div></div>`
             : "";
 
           const cells = activeLangs.map(l => `
@@ -1690,27 +1788,59 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
 
 def merge_episodes():
-    base = json.loads(DATA_PATH.read_text(encoding="utf-8")) if DATA_PATH.exists() else {
-        "podcast": {
-            "title": "kurz & bündig — Europanetzwerk Deutsch Podcast",
-            "subtitle_de": "Goethe-Institut · Staffel „Sie verändern Deutschland“",
-            "subtitle_zh": "歌德学院 · 欧洲德语网络播客《简明扼要》",
-            "subtitle_en": "Goethe-Institut · Season \"They Are Changing Germany\"",
-            "source_url": "https://www.goethe.de/en/spr/sbp/eur/pod.html",
-            "last_updated": "2026-12-07"
-        },
-        "episodes": []
+    today = "2026-12-08"
+    goethe_meta = {
+        "id": "goethe",
+        "badge": "Goethe-Institut",
+        "short_name": "歌德 · kurz & bündig",
+        "title": "kurz & bündig — Europanetzwerk Deutsch",
+        "subtitle_de": "Staffel „Sie verändern Deutschland“ (B2/C1)",
+        "subtitle_zh": "歌德学院 · 欧洲德语网络播客",
+        "subtitle_en": "Goethe-Institut · Season \"They Are Changing Germany\"",
+        "source_url": "https://www.goethe.de/en/spr/sbp/eur/pod.html",
+        "rss_url": "https://goethe-institut.stationista.com/feeds/kurz-buendig",
+        "episode_prefix": "Folge ",
+        "last_updated": today,
     }
+    eg_meta = {
+        "id": "easygerman",
+        "badge": "Easy German",
+        "short_name": "Easy German",
+        "title": "Easy German Podcast",
+        "subtitle_de": "Deutsch lernen mit Muttersprachlern",
+        "subtitle_zh": "地道德语母语者播客（2026年11月起）",
+        "subtitle_en": "Learn German with native speakers",
+        "source_url": "https://www.easygerman.fm/",
+        "rss_url": "https://proxyfeed.svmaudio.com/feeds/easygerman/feed.xml",
+        "episode_prefix": "#",
+        "last_updated": today,
+    }
+
+    goethe_eps = []
     if DATA_DIR.exists():
-        ep_files = sorted(DATA_DIR.glob("ep_*.json"))
-        if ep_files:
-            eps = []
-            for fp in ep_files:
-                eps.append(json.loads(fp.read_text(encoding="utf-8")))
-            eps.sort(key=lambda e: e.get("number", 0))
-            base["episodes"] = eps
-            DATA_PATH.write_text(json.dumps(base, ensure_ascii=False, indent=2), encoding="utf-8")
-    return base
+        for fp in sorted(DATA_DIR.glob("ep_*.json")):
+            goethe_eps.append(json.loads(fp.read_text(encoding="utf-8")))
+        goethe_eps.sort(key=lambda e: e.get("number", 0))
+
+    eg_eps = []
+    eg_dir = DATA_DIR / "easygerman"
+    if eg_dir.exists():
+        for fp in sorted(eg_dir.glob("ep_*.json")):
+            eg_eps.append(json.loads(fp.read_text(encoding="utf-8")))
+        # Show newest Easy German episodes first
+        eg_eps.sort(key=lambda e: e.get("number", 0), reverse=True)
+
+    channels = [{**goethe_meta, "episodes": goethe_eps}]
+    if eg_eps:
+        channels.append({**eg_meta, "episodes": eg_eps})
+
+    merged = {
+        "podcast": goethe_meta,
+        "episodes": goethe_eps,
+        "channels": channels,
+    }
+    DATA_PATH.write_text(json.dumps(merged, ensure_ascii=False, indent=2), encoding="utf-8")
+    return merged
 
 
 def main():
@@ -1718,7 +1848,8 @@ def main():
     embedded_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     html = HTML_TEMPLATE.replace("__PODCAST_DATA__", embedded_json)
     OUT_PATH.write_text(html, encoding="utf-8")
-    print(f"Built {OUT_PATH} ({len(data.get('episodes', []))} episode(s), {len(html):,} bytes)")
+    counts = ", ".join(f"{c['id']}:{len(c['episodes'])}" for c in data.get("channels", []))
+    print(f"Built {OUT_PATH} ({counts}, {len(html):,} bytes)")
 
 
 if __name__ == "__main__":

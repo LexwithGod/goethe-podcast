@@ -408,7 +408,8 @@
       "audio_url": "audio/vocab/die_belastungsgrenze_d2e85a.m4a",
       "audio_source": "tts",
       "context_sec": 23,
-      "context_time": "00:23"
+      "context_time": "00:23",
+      "ipa": "bəˈlastʊŋsˌɡʁɛnt͡sə"
     },
     {
       "word": "seinem Ärger Luft machen",
@@ -650,7 +651,8 @@
       "audio_url": "audio/vocab/die_abbruchquote_f99dc4.m4a",
       "audio_source": "tts",
       "context_sec": 490,
-      "context_time": "08:10"
+      "context_time": "08:10",
+      "ipa": "ˈapbʁʊxˌkvoːtə"
     },
     {
       "word": "schnelllebig",

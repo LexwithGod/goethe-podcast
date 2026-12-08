@@ -363,7 +363,8 @@
       "audio_url": "https://www.dwds.de/audio/007/der_Rollstuhl.mp3",
       "audio_source": "dwds",
       "context_sec": 72,
-      "context_time": "01:12"
+      "context_time": "01:12",
+      "ipa": "ˈʁɔlˌʃtuːl"
     },
     {
       "word": "verwirklichen",
@@ -378,7 +379,8 @@
       "example_zh": "在众多志愿者的帮助下，协会终于落实了这个包容性文化项目。",
       "example_en": "With the help of many volunteers, the association was finally able to realize the inclusive cultural project.",
       "audio_url": "https://www.dwds.de/audio/004/verwirklichen.mp3",
-      "audio_source": "dwds"
+      "audio_source": "dwds",
+      "ipa": "fɛɐ̯ˈvɪʁklɪçn̩"
     },
     {
       "word": "Bundesverdienstkreuz",
@@ -452,7 +454,8 @@
       "audio_url": "https://www.dwds.de/audio/007/die_Privatwirtschaft.mp3",
       "audio_source": "dwds",
       "context_sec": 188,
-      "context_time": "03:08"
+      "context_time": "03:08",
+      "ipa": "pʁiˈvaːtvɪʁtʃaft"
     },
     {
       "word": "Behinderung",
@@ -481,7 +484,8 @@
       "audio_url": "https://www.dwds.de/audio/047/die_Beschulung.mp3",
       "audio_source": "dwds",
       "context_sec": 258,
-      "context_time": "04:18"
+      "context_time": "04:18",
+      "ipa": "bəˈʃuːlʊŋ"
     },
     {
       "word": "Förderschule",
@@ -544,7 +548,8 @@
       "audio_url": "https://www.dwds.de/audio/008/schonen.mp3",
       "audio_source": "dwds",
       "context_sec": 258,
-      "context_time": "04:18"
+      "context_time": "04:18",
+      "ipa": "ˈʃoːnən"
     },
     {
       "word": "Behindertengleichstellungsgesetz",
@@ -631,7 +636,8 @@
       "audio_url": "https://www.dwds.de/audio/007/die_Rampe.mp3",
       "audio_source": "dwds",
       "context_sec": 506,
-      "context_time": "08:26"
+      "context_time": "08:26",
+      "ipa": "ˈʁampə"
     },
     {
       "word": "Sichtbarkeit",
@@ -645,7 +651,8 @@
       "audio_url": "https://www.dwds.de/audio/019/die_Sichtbarkeit.mp3",
       "audio_source": "dwds",
       "context_sec": 575,
-      "context_time": "09:35"
+      "context_time": "09:35",
+      "ipa": "ˈzɪçtbaːɐ̯kaɪ̯t"
     },
     {
       "word": "Zerrbild",
@@ -692,7 +699,8 @@
       "audio_url": "https://www.dwds.de/audio/025/zanken.mp3",
       "audio_source": "dwds",
       "context_sec": 744,
-      "context_time": "12:24"
+      "context_time": "12:24",
+      "ipa": "ˈt͡saŋkn̩"
     }
   ],
   "exercises": {

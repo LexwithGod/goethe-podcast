@@ -1,0 +1,1086 @@
+{
+  "id": "eg-714",
+  "number": 714,
+  "channel": "easygerman",
+  "title_de": "714: Die Jagd nach dem perfekten Tag",
+  "title_zh": "第 714 期：追寻完美的一天",
+  "title_en": "714: The Hunt for the Perfect Day",
+  "host": "Cari & Manuel",
+  "guest": "",
+  "duration": "30:26",
+  "pub_date": "2026-11-28",
+  "audio_url": "https://easy-german.cdn.svmaudio.com/secure/af6cfb97-64a0-421a-aeab-b7531633e485/egp714.mp3?dest-id=3776181",
+  "episode_link": "https://www.easygerman.fm/714",
+  "source_pdf": "ASR 转写（Easy German 官方免费音频）",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-08",
+  "summary_zh": "本期节目中，Cari从摩洛哥马拉喀什连线身在柏林的Manuel，分享她此行探访的契机：令人惊讶的是，Easy German在YouTube上的最大观众群竟然来自人口仅3800万的摩洛哥。她探讨了摩洛哥年轻人热衷学习德语、赴德参加职业培训（尤其是护理培训）的原因，以及当地人的热情友善。随后，两人重温了四年前的经典话题“完美的一天（2026版）”，深入探讨了工作与自由的黄金配比、创作与AI编程“折腾”的乐趣、零度冰浴带来的多巴胺、社交与真正放松（Downtime）的重要性，以及如何坦然接纳不完美的日子以避免人生停滞。最后在“好烦啊（Das nervt）”板块，Manuel吐槽了越来越多服务（如德铁积分优惠）强制只能在手机App内使用的现象，呼吁保留电脑网页端的使用自由。",
+  "summary_en": "In this episode, Cari checks in from Marrakesh while Manuel is in Berlin, revealing a surprising YouTube statistic: Morocco—with only 38 million inhabitants—is currently Easy German's single largest audience worldwide. Cari explores why so many young Moroccans are learning German to pursue vocational training (especially in nursing) in Germany and shares her warm impressions of the people. Next, Cari and Manuel revisit a topic from four years ago—their 'perfect day' (2026 Edition)—discussing the ideal mix of productive work and adventure, tinkering with AI projects, ice baths at 0°C, social connection, true downtime, and embracing imperfect days to avoid stagnation. Finally, in 'Das nervt,' Manuel vents about services (like Deutsche Bahn bonus promotions) that only work inside a smartphone app instead of on a desktop browser.",
+  "blocks": [
+    {
+      "type": "question",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Caris Corner: Grüße aus Marrakesch & warum so viele Menschen in Marokko Deutsch lernen",
+      "zh": "Cari 专栏：来自马拉喀什的问候，以及为什么这么多摩洛哥人在学德语",
+      "en": "Cari's Corner: Greetings from Marrakesh & Why So Many People in Morocco Learn German"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Guten Morgen, Cari. Gumo Manuel aus … Ach, warte, ich kann jetzt meinen Spruch machen. Manuel? Ja? Müsstest du eigentlich sagen, aber ich sage es jetzt: „Alles fresh in Marrakesch?“ Stimmt, das muss ich ja sagen. Cari, alles fresh in Marrakesch? Es ist alles sowas von fresh in Marrakesch, das glaubst du gar nicht. Ist das nicht ein schöner Spruch? Das ist ein richtig schöner Spruch. Ja, du bist tatsächlich in Marrakesch, also wir können ihn jetzt wirklich mal benutzen. Ja, richtig. In Marokko. Richtig, liebe Grüße aus Marokko. Warst du schon mal hier, Manuel?",
+      "zh": "早安，Cari。早呀 Manuel，来自……哎等等，我现在可以说我那句顺口溜了。Manuel？嗯？本来应该你来说的，但现在我来说吧：“马拉喀什一切都新鲜爽快吗（Alles fresh in Marrakesch）？”对哦，这句话该我说才对。Cari，马拉喀什一切都 fresh 吗？马拉喀什简直太 fresh 了，你都难以置信。这句顺口溜是不是特棒？真是句很棒的顺口溜。是啊，你人真的在马拉喀什，所以我们总算能名正言顺地用上这句话了。对呀，在摩洛哥。没错，来自摩洛哥的亲切问候。Manuel，你以前来过这里吗？",
+      "en": "Good morning, Cari. Morning Manuel from… Oh wait, I can do my catchphrase now. Manuel? Yeah? Technically you should say it, but I'll say it now: 'Alles fresh in Marrakesch?' Right, I'm supposed to say that. Cari, is everything fresh in Marrakesh? Everything is so fresh in Marrakesh, you wouldn't believe it. Isn't that a great saying? That's a really great saying. Yeah, you're actually in Marrakesh, so we can finally use it for real. Yes, right. In Morocco. Right, warm greetings from Morocco. Have you ever been here before, Manuel?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 56,
+      "time": "00:56",
+      "de": "Ich war noch nie da, also ich bin ja hier bei mir zu Hause in Berlin und du bist da in Marokko und ich bin sehr gespannt auf deinen Reisebericht. Caris Corner! Ja, Manuel, was soll ich dir berichten? Erstmal die Frage: Warum bin ich eigentlich alleine hier und du nicht dabei? Du bist ja nicht alleine dort, du hast ja den lieben Matthias mit dabei. Richtig. Aber alle Leute fragen mich hier: Wo sind Janusz und wo ist Manuel? Zugegeben, nach Janusz fragen mehr Leute, aber nach dir auch einige. Das ist gut zu wissen.",
+      "zh": "我从来没去过，我现在正待在柏林家里，而你在摩洛哥，我非常期待你的旅行见闻。欢迎来到“Cari 专栏”！好吧 Manuel，该跟你汇报些什么呢？先说一个问题：为什么其实就我一个人来这儿，而你没一起呢？你也不是一个人呀，你不是带着可爱的 Matthias 一起吗。没错。但这里所有人都问我：Janusz 去哪了，Manuel 又去哪了？实话实说，问 Janusz 的人更多一些，但也有不少人问起你呢。知道这个我就放心了。",
+      "en": "I've never been there, so I'm here at home in Berlin and you're over there in Morocco, and I'm very excited for your travel report. Cari's Corner! Yeah, Manuel, what should I tell you? First of all, the question: why am I actually here alone and you're not along? Well, you're not alone there, you've got lovely Matthias with you. Right. But everyone here asks me: Where are Janusz and Manuel? Admittedly, more people ask about Janusz, but quite a few ask about you too. That's good to know."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 98,
+      "time": "01:38",
+      "de": "Ja, kein besonderer Grund. Ich glaube einfach, Janusz und ich haben ein anderes Budget, eine andere Kapazität, eine andere Maximalauslastung, was Reisen betrifft im Jahr. Aber nicht finanziell, sondern … Nee, Energie, also finanziell vielleicht auch, aber vor allem eine Energiekapazität für Reisen. Genau. Und bei Janusz spare ich gerade die komplette Kapazität für eine Großreise im nächsten Jahr. Der muss jetzt zu Hause bleiben. Das ist schwierig zu erklären, warum er nicht mit hier ist. Es wäre auch schön, es hätte ihm gefallen, aber nächstes Jahr wollen wir eine sehr lange Reise machen und werden darüber berichten.",
+      "zh": "嗯，其实没什么特别的原因。我只是觉得，Janusz 和我在每年旅行这件事上，有不同的“预算”、不同的容量、不同的最大承载量。不过不是指经济上，而是……对，是指精力——当然经济上也许也有一点，但主要是旅行的精力容量。没错。而且我正把 Janusz 全部的旅行额度都留给明年的一次大长途旅行呢。所以他现在得待在家里。解释他为什么没跟着一起来其实挺难的。要是他能来当然也很好，他肯定会喜欢的，但明年我们计划来一场非常漫长的旅行，届时会和大家分享的。",
+      "en": "Yeah, no special reason. I just think Janusz and I have a different budget, a different capacity, a different maximum load when it comes to traveling in a year. Not financially though, but… No, energy—well maybe financially too, but above all an energy capacity for traveling. Exactly. And with Janusz, I'm currently saving up his entire capacity for a big trip next year. He has to stay home for now. It's hard to explain why he isn't here with us. It would have been lovely, he would have liked it, but next year we want to go on a very long trip and we'll report on it."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 140,
+      "time": "02:20",
+      "de": "Ja, warum bin ich eigentlich in Marokko? Ich bin mit Matthias unterwegs, hattest du schon erwähnt. Und meine Hauptmission ist es, Manuel – und vielleicht weißt du das auch nicht so genau –: Wir haben tatsächlich, musst du dir vorstellen, bei YouTube kommen die allermeisten Zuschauer aus Marokko. Nein! Also Marokko ist aktuell die größte Gruppe an Zuschauern, die wir haben, und zwar zahlenmäßig größer als zum Beispiel Indien oder die USA. Dabei haben – wie viele Einwohner haben die USA? 350 Millionen oder so. Ja, und Indien? Google mal kurz, ja. Indien hat doch irgendwie fast eine Milliarde. Ja, ich glaube …",
+      "zh": "好啦，我来摩洛哥到底是为了什么呢？你刚才也提到了，我是和 Matthias 一起来的。我的核心任务是这样的，Manuel——也许你之前也不太清楚——你敢想象吗，我们在 YouTube 上人数最多的观众群体竟然来自摩洛哥！不会吧！也就是说，摩洛哥目前是我们规模最大的观众群体，在绝对人数上甚至超过了印度和美国。要知道——美国有多少人口来着？大概3.5亿左右吧。那印度呢？你快谷歌查一下。印度怎么着也快十亿了吧。嗯，我想……",
+      "en": "So, why am I actually in Morocco? I'm traveling with Matthias, as you already mentioned. And my main mission is, Manuel—and maybe you don't even know this exactly—just imagine: on YouTube, the vast majority of our viewers actually come from Morocco. No way! Morocco is currently the largest single group of viewers we have, numerically larger than India or the USA, for example. And yet—how many inhabitants does the USA have? Around 350 million or so. Yeah, and India? Google it real quick. India has something like almost a billion, right? Yeah, I think…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 196,
+      "time": "03:16",
+      "de": "… ein Quiz, auf das ich nicht vorbereitet bin. Ja, so grob, ich sage mal grob. 1,5 Milliarden, sagt Wikipedia. Richtig. Und in Marokko leben nur 38 Millionen Menschen. Wie Deutschland? Wie Deutschland? Deutschland? Ah nee, 83. Guck, jetzt verwechsle ich die Zahlen auch schon. Wir haben so 82 und die haben 38. Ist wirklich schwierig im Deutschen mit den Zahlen. Genau, also Marokko hat halt halb so viele Einwohner wie Deutschland, aber die meisten Deutschlernenden laut unserer YouTube-Statistik.",
+      "zh": "……突击小测验，我都没准备好。嗯，大概估个总数就行。维基百科说是15亿。没错。而摩洛哥只有3800万人口。跟德国差不多？跟德国？德国？啊不对，德国是8300万。瞧，连我自己现在都把数字搞混了。我们大概是8200万，他们是3800万。德语里的数字读法真是太容易绕晕了。对，也就是说摩洛哥人口只有德国的一半左右，但根据我们的 YouTube 统计数据，那里的德语学习者数量却是全球最多的。",
+      "en": "…a quiz I wasn't prepared for. Yeah, just roughly, roughly speaking. 1.5 billion, Wikipedia says. Right. And only 38 million people live in Morocco. Like Germany? Like Germany? Germany? Oh no, 83. Look, now I'm mixing up the numbers myself. We have around 82 and they have 38. Numbers really are tricky in German. Exactly, so Morocco has roughly half as many inhabitants as Germany, yet the most German learners according to our YouTube statistics."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 238,
+      "time": "03:58",
+      "de": "Und das fand ich erstmal verrückt und ich habe es auch nicht so ganz geglaubt. Ich habe das letztens auch mit ein paar Leuten besprochen, zum Beispiel dem Seedlang-Team, und die meinten: „Nein, das kann nicht sein, sind das alles Bots, die da aus Marokko gucken?“ Ja, da leben gar keine Menschen, das ist alles von AI. Genau, und deswegen dachte ich, ich fahre hier einfach mal hin und investigiere das, live, ohne große Vorbereitung. Und das klappt auch mehr oder weniger gut. Ich kann schon mal sagen, es gibt sehr, sehr viele Menschen, die mich hier auf der Straße erkennen. Und es gibt sehr, sehr viele Menschen, die auf unsere Instagram-Stories reagieren. Also es scheint zu stimmen, dass einfach unglaublich viele Menschen in Marokko Deutsch lernen. Toll, das freut mich.",
+      "zh": "我一开始觉得这太疯狂了，也没太敢相信。前阵子我跟一些人聊起这事，比如 Seedlang 团队，他们都说：“不可能吧，从摩洛哥刷播放量的难道全是机器人（Bots）？”对，那里压根没住人，全是 AI 在看。没错，所以我当时就想，干脆直接飞过去实地“侦查”一下，现场直击，也不做什么大准备。目前来看效果还算不错。我可以先说一句：在街上认出我的人真的非常非常多，而且对我们 Instagram 快拍作出回应的人也超级多。所以看来确实如此，摩洛哥真的有数量惊人的人在学德语。太棒了，听着真让人开心。",
+      "en": "And at first I thought that was crazy and didn't quite believe it. I also discussed it recently with a few people, like the Seedlang team, and they said: 'No, that can't be true, are those all bots watching from Morocco?' Right, nobody even lives there, it's all AI. Exactly, and that's why I thought I'd just travel here and investigate it live, without much preparation. And that's working out more or less well. I can already say there are very, very many people who recognize me on the street here. And very, very many people reacting to our Instagram Stories. So it really seems to be true that an incredible number of people in Morocco are learning German. Awesome, that makes me happy."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 280,
+      "time": "04:40",
+      "de": "Und gibt es da bestimmte Gründe, warum gerade in Marokko so viele Menschen Deutsch lernen? Ja, also tatsächlich die allermeisten Menschen, die wir jetzt fragen, die wollen eine Ausbildung in Deutschland machen und auch sehr viele eine Pflegeausbildung. Und ich bin noch nicht ganz dahintergestiegen, warum das so stark ist. Aber ja, ich habe schon rausgefunden, es gibt sehr viele Marokkaner, die jemanden kennen. Also die haben dann einen Bruder oder Cousin, der in Deutschland ist, oder Tante oder Onkel, und die berichten auch positiv aus Deutschland. Also es ist nicht nur so, dass man so eine vage Vorstellung hat, dass Deutschland irgendwie ein tolles Land ist, ohne dass man irgendwas weiß, sondern viele Menschen haben schon sozusagen Erfolgsgeschichten gehört.",
+      "zh": "那有没有什么具体原因，解释为什么偏偏在摩洛哥有这么多人学德语呢？有的，实际上目前我们采访到的绝大多数人，都想去德国做职业培训（Ausbildung），其中很大一部分是去做护理职业培训。我还没完全摸清为什么这股热潮如此强烈。不过我已经发现，有很多摩洛哥人都有认识的人在德国——比如哥哥、表兄弟、阿姨或叔叔已经在德国了，而且他们传回来的都是正面的反馈。所以大家并不是在一无所知的情况下对“德国是个很棒的国家”抱着某种模糊的幻想，而是很多人都真真切切听过身边的成功故事。",
+      "en": "And are there specific reasons why so many people are learning German specifically in Morocco? Yes, actually the vast majority of people we ask right now want to do vocational training in Germany, and very many want to do nursing training. And I haven't quite figured out yet why it's so strong. But yes, I've already found out that many Moroccans know someone—they have a brother or cousin who is in Germany, or an aunt or uncle, and they report positively from Germany. So it's not just some vague idea that Germany is somehow a great country without knowing anything, rather many people have already heard real success stories, so to speak."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 336,
+      "time": "05:36",
+      "de": "Und Marokko hat einfach eine wahnsinnig junge Bevölkerung. Es ist sehr interessant, die haben das stärkste Wirtschaftswachstum in Afrika, aber trotzdem eine relativ hohe Jugendarbeitslosigkeit, einfach weil die Bevölkerung so jung ist. Und da gibt es einfach sehr viele Menschen, die gerne auswandern möchten und auch berufliche Perspektiven außerhalb des eigenen Landes suchen. Mir ist gerade eingefallen, dass du vor drei Jahren ein Video gemacht hast über diese Pflegeausbildung mit einem Marokkaner, der das in Deutschland macht, nämlich Youssef. Richtig. Genau. Vielleicht haben wir auch zu dem Hype beigetragen. Ich weiß es nicht. Ja, ich glaube, also dieses Video hat 600.000 Views. Jetzt müsste man mal ausrechnen: 600.000 von 38 Millionen – also das sind ja immerhin 1,6 Prozent. Von was? Ja, von der marokkanischen Gesamtbevölkerung.",
+      "zh": "而且摩洛哥的人口结构非常年轻。很有意思的是，他们拥有非洲最强劲的经济增长，但青年失业率却依然相对较高，纯粹是因为年轻人口太庞大了。因此有很多人希望移民，在国外寻找职业发展前景。我突然想起来，你三年前拍过一期关于护理培训的视频，主角就是一位在德国做护理培训的摩洛哥小伙，叫 Youssef。对对对，没错！说不定我们也给这波热潮添了把火呢，谁知道呢。我觉得真有可能，那期视频有60万次播放。来算一下账：3800万人口里的60万——那好歹也占了1.6%呢。占什么的1.6%？摩洛哥总人口的呀！",
+      "en": "And Morocco simply has an extraordinarily young population. It's very interesting: they have the strongest economic growth in Africa, yet still a relatively high youth unemployment rate, simply because the population is so young. So there are just very many people who would like to emigrate and are looking for career prospects outside their own country. It just occurred to me that three years ago you made a video about this nursing training with a Moroccan who is doing it in Germany, namely Youssef. Right. Exactly. Maybe we even contributed to the hype. I don't know. Yeah, I think that video has 600,000 views. Now you'd have to calculate: 600,000 out of 38 million—that's actually 1.6 percent. Of what? Well, of the entire Moroccan population."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 392,
+      "time": "06:32",
+      "de": "Also wenn die Views alle aus Marokko kamen, könnte das ja schon dazu beigetragen haben, dass jetzt viele diese Ausbildung machen wollen, weil sie dein Video mit Youssef gesehen haben. Das könnte sein. Ich habe mal geguckt, wir hatten letztes Jahr – oder jetzt in den letzten 365 Tagen – 3,6 Millionen Views aus Marokko, und bei 38 Millionen Menschen … Also manche Leute haben uns mehrmals geguckt, aber theoretisch hat jeder Zehnte in Marokko unsere Videos gesehen. Das ist crazy, oder? Wahnsinn. Ja.",
+      "zh": "这么说，如果那些播放量全都来自摩洛哥的话，说不定真是因为很多人看了你和 Youssef 拍的视频，才促成大家现在都想去做这个职业培训呢。很有可能。我查过数据，过去一年——也就是最近365天里——我们从摩洛哥收获了360万次播放，而全国总共才3800万人……当然有些人看过不止一次，但理论上来说，相当于每十个摩洛哥人里就有一个看过我们的视频。这太疯狂了吧？简直不可思议。是啊。",
+      "en": "So if those views all came from Morocco, that could well have contributed to so many people wanting to do this training now because they saw your video with Youssef. That could be. I actually checked: last year—or rather in the past 365 days—we had 3.6 million views from Morocco, and out of 38 million people… Sure, some people watched us multiple times, but theoretically one in ten people in Morocco has seen our videos. That's crazy, right? Insane. Yeah."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 434,
+      "time": "07:14",
+      "de": "Und wie ist das Land so? Wie sind die Menschen? Was habt ihr so erlebt? Ja, also ich kann ja nur sagen, dass wir bisher sehr stark auf der Oberfläche unterwegs sind. Wir haben zwei Städte gesehen und da auch vor allem die touristische Infrastruktur. Deswegen will ich mir gar nicht anmaßen zu sagen, wie das Land ist. Aber ich empfinde es als sehr freundlich, sehr aufgeschlossen die Menschen, und zwar nicht nur die, die uns kennen, sondern auch Fremde, denen man begegnet: Alle lächeln dich an, alle sagen dir auch irgendwie nette Wörter, aber nicht auf eine unangenehme Weise. Es gibt ja auch Länder, die auch sehr touristisch ausgelegt sind, wo man das ein bisschen als pushy empfindet, dass Leute was verkaufen wollen und so.",
+      "zh": "那这个国家整体怎么样？当地人如何？你们都经历了些什么？嗯，我只能说目前我们看到的还非常浮于表面。我们只去了两座城市，而且主要接触的还是旅游基础设施。所以我绝不敢妄自评断整个国家究竟怎样。不过我的切身感受是这里非常友好，人们极其热情开放——不仅限于认识我们的观众，连路上擦肩而过的陌生人也是如此：每个人都会对你微笑，跟你说几句友善的话，但完全不会让人觉得不舒服。要知道有些高度旅游化的国家，你会觉得别人有点太急切推销（pushy）、总想卖东西给你之类的。",
+      "en": "And what is the country like? What are the people like? What have you experienced so far? Well, I can only say that so far we're really just scratching the surface. We've seen two cities and mainly the tourist infrastructure there. So I don't want to presume to say what the country as a whole is like. But I experience it as very friendly, the people as very open-minded—and not just those who know us, also strangers you meet: everyone smiles at you, everyone says nice words to you, and not in an unpleasant way. There are other heavily tourist-oriented countries where you find it a bit pushy, with people trying to sell you things and so on."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 476,
+      "time": "07:56",
+      "de": "Das Gefühl habe ich jetzt hier bisher nicht gehabt und insgesamt bin ich sehr begeistert von dem Land und den Leuten. Es gibt natürlich auch – klar, also man sieht auch Armut auf der Straße, das stimmt natürlich auch. Es ist sehr vielfältig, was ich bisher wahrgenommen habe. Aber ich muss sagen, dass ich doch ein bisschen traurig bin, dass wir jetzt nur eine Woche hier sind, denn ich würde sehr, sehr gerne noch mehr erkunden, vor allem außerhalb der großen Städte.",
+      "zh": "目前在这里我完全没有那种感觉，总体上我对这个国家和这里的人都特别着迷。当然啦，在街上也确实能看到贫困，这也是事实。就我目前感受到的而言，这里非常多元。不过我得说，我们这次只待一周，我其实有点难过，因为我非常非常想多探索一些地方，尤其是大城市以外的区域。",
+      "en": "I haven't had that feeling here at all so far, and overall I'm very enthusiastic about the country and the people. Of course—sure, you also see poverty on the streets, that's naturally true as well. It's very diverse, what I've observed so far. But I have to say I'm a little sad that we're only here for one week, because I would really, really love to explore more, especially outside the big cities."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 505,
+      "time": "08:25",
+      "de": "Ich bin ein großer Fan der Wüste und Marokko hat ja auch die Sahara hier und auch sehr schöne Städte in der Wüste, und da werde ich bestimmt nochmal wiederkommen. Toll, dann kommen Janusz und ich sicher mit beim nächsten Mal und holen das nach. Das wäre schön, ihr würdet hier mit offenen Armen begrüßt, Manuel.",
+      "zh": "我超级喜欢沙漠，而摩洛哥不仅有撒哈拉沙漠，沙漠里还有很美的城镇，所以我以后肯定还会再来的。太好了，那下次 Janusz 和我一定跟着一起去，把这次错过的补上。那太美妙了，Manuel，你们到了这里一定会受到大家张开双臂的热烈欢迎的。",
+      "en": "I'm a huge fan of the desert, and Morocco has the Sahara right here as well as very beautiful towns in the desert, so I'll definitely come back again. Great, then Janusz and I will definitely come along next time and make up for it. That would be lovely—you would be welcomed here with open arms, Manuel."
+    },
+    {
+      "type": "question",
+      "start_sec": 528,
+      "time": "08:48",
+      "de": "Easy German Community & Mitgliedschaft",
+      "zh": "Easy German 社群与会员介绍",
+      "en": "Easy German Community & Membership"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 528,
+      "time": "08:48",
+      "de": "Werbung. Apropos mit offenen Armen begrüßt, Manuel: Wo wird man denn noch mit offenen Armen begrüßt, so wie ich in Marokko? Na, bei uns in unserer Community in der Easy German Membership. Genau. Wir haben eine internationale Community mit Deutschlernern aufgebaut und das ist gerade dann hilfreich, wenn man im Moment ganz alleine Deutsch lernt und vielleicht Kontakt haben möchte zu anderen Menschen, mit denen man üben kann. Dafür haben wir ganz verschiedene Möglichkeiten. Es gibt zum Beispiel unsere Discord-Gruppe. Was macht man auf Discord, Manuel?",
+      "zh": "广告时间。说到“张开双臂热烈欢迎”，Manuel，除了我这次在摩洛哥，还有哪儿会像这样热烈欢迎大家呢？那当然是在我们的 Easy German 会员社群里啦！没错。我们建立了一个由全球德语学习者组成的国际社群，如果你眼下正在孤军奋战学德语，想结识其他可以一起练习的伙伴，这个社群就特别有帮助。我们为此提供了丰富多样的方式，比如我们的 Discord 群组。Manuel，大家在 Discord 上都做些什么呢？",
+      "en": "Ad break. Speaking of being welcomed with open arms, Manuel: where else are you welcomed with open arms like I am in Morocco? Why, in our own community in the Easy German Membership! Exactly. We've built an international community of German learners, and that's especially helpful when you're currently learning German all by yourself and maybe want to connect with other people to practice with. We have all kinds of ways to do that. For instance, there's our Discord group. What do you do on Discord, Manuel?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 574,
+      "time": "09:34",
+      "de": "Discord ist im Grunde eine Chat-App, so ähnlich wie vielleicht WhatsApp oder Signal, nur ausgelegt für größere Gruppen. Das heißt, wir haben da verschiedene Kanäle, zum Beispiel einen Kanal mit Memes, der heißt „Lustiges“, und einen Kanal über das Leben in Deutschland und einen Kanal über Bücher. Und da können wir miteinander chatten, wenn wir interessante Dinge entdecken oder wenn wir Fragen haben zur deutschen Sprache oder zum Leben in Deutschland. Und das macht Spaß. Da schauen wir jeden Tag rein, chatten ein bisschen mit euch und viele von euch sind auch dabei. Und dann gibt es noch viele weitere Möglichkeiten, miteinander in Kontakt zu treten. Wir haben zum Beispiel auch die Conversation Membership für Menschen, die Sprechen üben möchten.",
+      "zh": "Discord 本质上是一款聊天软件，有点像 WhatsApp 或 Signal，只不过是专门为大型群组设计的。也就是说我们在里面分设了不同的频道，比如有一个分享表情包和梗图的频道叫“趣事（Lustiges）”，还有聊德国生活的频道、聊读书的频道。只要发现了好玩的事，或者对德语、对德国生活有任何疑问，我们都能在里面互相聊天交流，特别有意思。我们每天都会上去逛逛，跟大家聊几句，你们当中很多人也都在里面。此外还有许多其他互动方式，比如我们还有面向想练习口语的朋友的“会话会员（Conversation Membership）”。",
+      "en": "Discord is basically a chat app, somewhat similar to WhatsApp or Signal, just designed for larger groups. That means we have various channels there—for example a meme channel called 'Lustiges,' a channel about life in Germany, and a channel about books. And there we can chat with one another whenever we discover interesting things or have questions about the German language or life in Germany. And it's fun. We drop in every day, chat a bit with you, and many of you are active there too. And then there are lots of other ways to get in touch with each other. For example, we also have the Conversation Membership for people who want to practice speaking."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 616,
+      "time": "10:16",
+      "de": "Das geht bei uns auch täglich. Es gibt Challenges, Buchclubs und es gibt sehr, sehr viel, was man gemeinsam machen kann. Alle Infos findet ihr auf unserer Website, easygerman.org. Wenn ihr nicht länger alleine Deutsch lernen wollt, dann schaut unbedingt in unserer Easy German-Mitgliedschaft vorbei. Unsere Community ist wirklich ein toller Ort, wo man tolle Menschen trifft und sich gegenseitig motiviert zum Deutschlernen.",
+      "zh": "在我们这儿每天都可以练口语。还有各种打卡挑战、读书俱乐部，有非常非常多可以一起参与的活动。所有信息都在我们的官网 easygerman.org 上。如果你不想再一个人闷头学德语，一定要来看看我们的 Easy German 会员计划。我们的社群真的是个很棒的地方，能遇到超赞的朋友，互相激励着一起把德语学下去。",
+      "en": "That's available every single day with us too. There are challenges, book clubs, and so, so many things you can do together. You can find all the info on our website, easygerman.org. If you don't want to learn German alone any longer, definitely check out our Easy German Membership. Our community really is a wonderful place where you meet great people and motivate each other to learn German."
+    },
+    {
+      "type": "question",
+      "start_sec": 648,
+      "time": "10:48",
+      "de": "Thema der Woche: Die Jagd nach dem perfekten Tag (2026 Edition)",
+      "zh": "本周话题：追寻完美的一天（2026年版）",
+      "en": "Topic of the Week: The Hunt for the Perfect Day (2026 Edition)"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 648,
+      "time": "10:48",
+      "de": "Thema der Woche. Cari, ich habe ein Thema mitgebracht, das haben wir schon einmal besprochen. In Episode 313, das ist schon ein paar Jahre her, und ich fand das Thema damals so schön, dass ich dachte, wir besprechen es nochmal. Vielleicht hat sich auch was verändert in unserem Leben. Und das Thema heißt: unser perfekter Tag. Mich interessiert, Cari, wie sieht dein perfekter Tag aus? Und ich würde es vielleicht nochmal unterteilen in einen Arbeitstag und in einen freien Tag. Vielleicht kannst du anfangen mit deinem perfekten Arbeitstag oder Wochentag. Ähm, ja, also, boah, wann haben wir das letzte Mal gemacht? Wie viele Jahre ist das her? Das war im August 2022, also schon vier Jahre her.",
+      "zh": "进入本周话题。Cari，我带来了一个我们以前聊过一次的话题。那是在第313期，已经是好几年前的事了，我当时觉得这个话题太美好了，所以想拿出来再聊一遍。说不定我们的生活也发生了些变化。这个话题就是：我们心中“完美的一天”。Cari，我很想知道，你心目中完美的一天是什么样的？我甚至想把它再细分一下：一个工作日和一个休息日。要不你先从你理想的工作日或者平时的一天说起吧？呃，好呀，哇，我们上次聊这个是什么时候来着？过去多少年了？那是在2022年8月，都已经四年过去了。",
+      "en": "Topic of the week. Cari, I brought along a topic we've actually discussed once before. In episode 313—that's already a few years ago—and I thought the topic was so lovely back then that I figured we'd discuss it again. Maybe something has changed in our lives too. And the topic is called: our perfect day. I'm curious, Cari, what does your perfect day look like? And I'd maybe divide it further into a workday and a day off. Maybe you can start with your perfect workday or weekday. Um, yeah, well, wow, when did we do that last time? How many years ago was that? That was in August 2022, so already four years ago."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 704,
+      "time": "11:44",
+      "de": "Das würde ich mir jetzt gerne nochmal anhören, denn ich bin immer noch auf der Suche, auf der Jagd nach dem perfekten Tag, Manuel. Ich bin tatsächlich relativ viel am Reflektieren und schreibe immer auf, was mir guttut, was mir nicht guttut. Und ich würde sogar sagen, mein perfekter Tag lässt sich nicht unterteilen in Arbeit und Nicht-Arbeit, denn mein perfekter Tag ist eigentlich eine perfekte Mischung. Und ich würde sagen, ich habe gerade noch gestern Abend dazu gejournalt und aufgeschrieben, wie zum Beispiel eine perfekte Reisezeit aussieht, weil ich kriege das immer noch nicht hin, so wie hier in Marokko, dass ich mir dann eine Woche in Marokko so plane, dass es perfekt ist.",
+      "zh": "我现在真想回去重听一遍那期节目，因为 Manuel，我至今依然在寻找、在追寻那完美的一天。实际上我经常做自我反思，也总会把什么让我感觉好、什么让我不舒服记下来。我甚至要说，我心目中完美的一天根本没法生硬地划分成“工作”和“非工作”，因为它本质上是一种完美的混合状态。其实就在昨天晚上，我还专门写手账（Journal）记录了比如一段完美的旅行时光该是什么样子，因为我至今还是搞不定这件事——就像这次在摩洛哥，我还是没法把在摩洛哥的一周规划得十全十美。",
+      "en": "I'd really love to listen to that again now, because I'm still searching, still on the hunt for the perfect day, Manuel. I actually reflect quite a lot and always write down what does me good and what doesn't do me good. And I'd even say my perfect day can't be split into work and non-work, because my perfect day is actually a perfect mix. And I'd say just last night I journaled about it and wrote down, for instance, what a perfect travel period looks like, because I still can't quite pull it off—like here in Morocco—planning a week in Morocco so that it's completely perfect."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 744,
+      "time": "12:24",
+      "de": "Es ist sowieso schon anmaßend, wenn man die perfekte Zeitaufteilung für sein Leben haben möchte. Aber ich glaube, wir beide sind uns da sehr ähnlich, dass wir danach streben. Die ideale – also wir haben ja die Freiheit, weißt du? Das ist halt das Krasse. Ich habe letztens noch zu einem Freund gesagt – der hat mich gefragt: „Was machst du heute?“ Und ich sage: „Ja, ich fliege nach Marokko.“ Der meinte so: „Was hast du für ein Leben?“ Und ich habe geantwortet: „Ja, ich habe diese Freiheit und es wäre ja schön blöd, wenn ich die Freiheit nicht nutzen möchte oder nutzen würde.“",
+      "zh": "其实人想给自己的生活追求一套完美的时间分配方案，本身就够狂妄奢侈的了。不过我觉得咱俩在这点上非常像，我们都在努力朝这个方向追求。理想的——关键是我们确实拥有这份自由，你懂吗？这才是最惊人的地方。前几天我跟一个朋友聊天，他问我：“你今天干嘛去？”我说：“哦，我飞去摩洛哥。”他感叹道：“你过的这是什么神仙日子啊！”我就回答说：“是啊，我既然拥有了这份自由，要是还不去好好利用它，那岂不是太傻了。”",
+      "en": "It's presumptuous enough anyway to want the perfect time allocation for your life. But I think the two of us are very similar in that we strive for it. The ideal—well, we actually have the freedom, you know? That's what's so wild. Just recently I told a friend—he asked me, 'What are you doing today?' And I said, 'Oh, I'm flying to Morocco.' He was like, 'What kind of life do you have?' And I answered, 'Yeah, I have this freedom, and it would be pretty foolish if I didn't want to use it or didn't use it.'"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 786,
+      "time": "13:06",
+      "de": "Und so sehe ich auch die Jagd nach dem perfekten Tag. Ich habe all die Freiheiten der Welt. Wir haben uns diese Freiheit irgendwie hart erarbeitet. Und jetzt will ich die auch nutzen. Es wäre irgendwie doof für mich, wenn ich das nicht nutze und einfach nur so einen 08/15-, so einen Standardtag leben würde. Weißt du, was ich meine? Ja, ja doch. Also ich höre raus, ein perfekter Tag für dich beinhaltet Abwechslung, etwas Neues, ein Abenteuer. Ja. Und ich kann dir mal die beiden Extreme sagen, die ich nicht möchte. Ja. Und es hört sich vielleicht für manche Menschen verrückt an. Aber ein Tag, wo ich morgens ins Büro fahre, um acht oder neun oder zehn, dann sechs, sieben, acht Stunden arbeite und dann abends wieder zurückfahre, möglicherweise ist es dann schon dunkel – das ist nicht mein perfekter Tag.",
+      "zh": "我看待“追寻完美的一天”也是同样的心态。我手握全天下的自由，而且这份自由也是我们辛辛苦苦拼出来的，所以我现在一定要善用它。如果我不去利用这份自由，只是日复一日过着千篇一律、平庸刻板的“08/15标准日常”，我觉得那样太可惜了。你明白我的意思吗？明白，完全明白。所以我听出来了，对你来说，完美的一天必须包含变化、新鲜感和一点冒险。没错。而且我可以告诉你我最不想要的两种极端。好呀。这对某些人来说听起来可能有点疯狂：如果有一天我早上八九十点去办公室，连续工作六七八个小时，晚上再回家，搞不好天都已经黑了——这绝不是我心目中完美的一天。",
+      "en": "And that's also how I see the hunt for the perfect day. I have all the freedom in the world. We somehow worked hard to earn this freedom. And now I want to use it. It would feel kind of silly to me not to use it and just live a cookie-cutter, run-of-the-mill standard day. Do you know what I mean? Yes, I totally do. So what I'm hearing is that a perfect day for you includes variety, something new, an adventure. Yes. And I can tell you the two extremes that I don't want. Go ahead. And it might sound crazy to some people, but a day where I commute to the office in the morning at eight, nine, or ten, work for six, seven, eight hours, and then head back home in the evening, maybe when it's already dark—that is not my perfect day."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 840,
+      "time": "14:00",
+      "de": "Aber solche Tage hast du ja auch viele. Sind das dann schlechte Tage für dich? Nee, das sind Ausnahmetage. Ich möchte nicht, dass das mein Standardleben ist. Weil das ist okay, wenn ich das mal ein paar Tage mache. Aber es wäre mir definitiv zu viel, wenn mehrere Wochen am Stück so aussehen würden. Okay. Und da entspanne ich mich auch nicht.",
+      "zh": "不过你其实也有不少那样的日子吧。那对你来说算是糟糕的日子吗？不，那些属于例外情况。我不希望那种节奏成为我生活的常态。偶尔连着过几天那样高强度的日子没问题，但要是连续好几个星期一口气都这样过，我绝对会吃不消。好吧。而且那样我也完全放松不下来。",
+      "en": "But you do have quite a few days like that too. Are those bad days for you then? No, those are exception days. I just don't want that to be my default life. Because it's okay if I do that for a few days every now and then. But it would definitely be too much for me if several weeks in a row looked like that. Okay. And I don't relax during that either."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 868,
+      "time": "14:28",
+      "de": "Und das Gegenteil ist vielleicht, wenn ich jetzt reise und zu viele neue Eindrücke habe und die nicht verarbeiten kann – das ist dann das Gegenteil davon. Und das heißt, für mich ist eine perfekte Mischung: Ich arbeite ein paar Stunden und bin produktiv und erlebe aber auch ein bisschen was Neues oder habe eine gute Zeit mit Freunden. Genau, und so stelle ich mir eigentlich mein perfektes Leben irgendwann vor, dass ich nur ein paar Stunden am Tag arbeite, aber auch ein paar Stunden am Tag habe für – das kann zu Hause sein, das kann aber auch unterwegs sein mit Freunden. Das kann aber auch eine Reise sein.",
+      "zh": "而另一个极端或许就是，像我现在这样出门旅行，涌入太多新鲜印象却根本消化不过来——那就是前一种的反面。所以对我来说，完美的配比是：工作几个小时、保持高效产出，同时也能体验一点新鲜事物，或者跟朋友共度美好时光。没错，我对未来理想生活的设想其实也是这样：每天只工作几个小时，同时每天还留出几个小时给自己——可以待在家里，也可以出门和朋友聚聚，甚至可以是在旅途中。",
+      "en": "And the opposite is maybe when I'm traveling right now and taking in too many new impressions that I can't process—that's the other extreme. So for me, a perfect mix means: I work for a few hours and am productive, yet I also experience something a bit new or have a good time with friends. Exactly, and that's actually how I envision my perfect life someday—working only a few hours a day, while also having a few hours a day for myself, whether at home, out and about with friends, or even traveling."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 898,
+      "time": "14:58",
+      "de": "Also ich stelle mir das auch so vor, dass ich länger reise und dann an neuen Orten bin, aber ohne jetzt eine Woche Hardcore-Sightseeing zu machen. Aber du beschreibst jetzt für mich eher so das perfekte Leben – wenn wir jetzt mal wirklich den einen Tag nehmen: einen Tag, wo du am Abend ins Bett gehst und sagst, boah, das war ein perfekter Tag. Wenn du den mal kurz chronologisch aufziehst: Wann stehst du auf und was passiert an diesem perfekten Tag?",
+      "zh": "所以我想象中的旅行也是待得更久一些，身处新的地方，但不必在一周内搞那种硬核特种兵式的观光打卡。不过听起来你现在描述的更像是“完美的人生”——如果我们真的只聚焦于具体的某一天，就是晚上躺上床时会感叹“哇，今天真是完美的一天”的那种日子，请你按时间顺序简单梳理一下：你几点起床，这一天都会发生什么？",
+      "en": "So I also picture myself traveling for longer periods and staying in new places, without doing a week of hardcore sightseeing. Though to me you're describing more of a perfect life right now—if we really just take that one single day, a day where you go to bed in the evening and say, wow, that was a perfect day. If you walk through it chronologically: when do you get up and what happens on this perfect day?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 940,
+      "time": "15:40",
+      "de": "An dem perfekten Tag stehe ich, weiß nicht, zwischen 7 und 8 Uhr auf. Dann mache ich eine halbe Stunde Sport. Am besten habe ich irgendwo einen Pool und gehe noch schwimmen. Dann frühstücke ich, dann arbeite ich so drei Stunden produktiv. Dann gehe ich raus und erlebe etwas. Dann komme ich nach Hause und habe Zeit zum Reflektieren. Das ist mein perfekter Tag. Schön. Hat sich nicht so sehr verändert. Also vor vier Jahren hast du gesagt, ein schöner Tag mit Freunden ist für dich der perfekte Tag, weil das nicht mehr so oft vorkommt wie früher. Ja, das stimmt auch. Ja. Und Reisen gehört für dich dazu. Das hast du damals auch schon erzählt. Da hat sich nichts verändert bei dir.",
+      "zh": "在完美的那一天，我大概七点到八点之间起床。然后做半小时运动，最好附近还有个泳池，能顺便游个泳。接着吃早饭，然后高效地工作大概三个小时。之后出门去体验点什么。再回到家，留出一段静心反思的时间。这就是我完美的一天。真美好。其实变化并没有那么大嘛。四年前你说过，对你来说和朋友一起度过的愉快一天就是完美的一天，因为现在不像以前那样常见了。嗯，确实也是。还有旅行对你来说也必不可少，你当年就已经这么说过了。你在这方面一点没变。",
+      "en": "On the perfect day I wake up, I don't know, between 7 and 8 a.m. Then I work out for half an hour. Ideally I have a pool somewhere and go for a swim too. Then I have breakfast, then I work productively for about three hours. Then I go out and experience something. Then I come home and have time to reflect. That is my perfect day. Lovely. It hasn't changed all that much. Four years ago you said a nice day with friends is the perfect day for you, because that doesn't happen as often as it used to. Yeah, that's true too. And traveling is part of it for you—you already said that back then. Nothing has changed there for you."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 980,
+      "time": "16:20",
+      "de": "Ich habe damals erzählt, dass fünf Komponenten bei mir zu einem perfekten Tag gehören, und das hat sich im Grunde nicht verändert, und es deckt sich auch mit dem, was du gerade gesagt hast. Also zum Beispiel an einem Wochentag – nee, an einem Wochenende, jetzt Sonntag zum Beispiel, arbeite ich jetzt in der Regel nicht an Easy German oder Easy Languages, aber trotzdem gehört das für mich irgendwie dazu, dass ich so nach dem Frühstück zwei Stunden, drei Stunden am Schreibtisch sitze und produktiv an etwas arbeite, an einem Projekt oder etwas, was ich vorantreiben will.",
+      "zh": "我当时说过，对我来说完美的一天需要包含五个要素，这一点基本没变，而且也和你刚才说的高度吻合。举个例子，在工作日——不对，是在周末，比如说周日吧，我通常不会处理 Easy German 或 Easy Languages 的公事，但即便如此，早饭后坐在书桌前花两三个小时，高效地推进某个项目或某件我想推动的事，对我而言依然是不可或缺的一部分。",
+      "en": "Back then I mentioned that five components belong to a perfect day for me, and that basically hasn't changed, and it also aligns with what you just said. For instance, on a weekday—no, on a weekend, say Sunday—I usually don't work on Easy German or Easy Languages, yet it's still somehow part of the day for me to sit at my desk after breakfast for two or three hours and work productively on something, on a project or something I want to push forward."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1008,
+      "time": "16:48",
+      "de": "Und das ist dann für mich keine Arbeit in dem Sinne, dass es … Also, ich finde, das Wort Arbeit hat oft die Konnotation, dass es keinen Spaß macht. Aber das ist ja bei uns zum Glück eben oft nicht so. Also, wir haben auch Dinge, die uns keinen Spaß machen, klar. Aber sowohl unsere Arbeit als auch unsere privaten Projekte machen ja oft super viel Spaß, und ja, deswegen gehört Arbeiten oder Produktivsein auch zu einem perfekten Tag für mich dazu.",
+      "zh": "而且对我来说，那算不上传统意义上的“工作”……我觉得“工作（Arbeit）”这个词常常带有“枯燥无趣”的隐含色彩。但幸运的是，对我们而言往往并非如此。当然我们也有觉得不好玩的杂事，但无论是我们的正职工作还是个人私下的项目，很多时候都乐趣无穷。所以是的，工作或者保持高效产出，同样是我完美一天中必不可少的部分。",
+      "en": "And to me that isn't 'work' in the sense that it… Well, I think the word 'work' often has the connotation that it isn't fun. Thankfully, for us that's often not the case. Sure, we have tasks we don't enjoy, of course. But both our job and our private projects are often super fun, and yeah, that's why working or being productive is also part of a perfect day for me."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1042,
+      "time": "17:22",
+      "de": "Total. Und ich weiß nicht, ich frage mich, ob du das vielleicht – ja, du warst ja jetzt gerade fast vier Wochen im Urlaub, und ich schätze, du hast da nicht die ganze Zeit noch an irgendwas gearbeitet. Ist dir das irgendwann aufgefallen, dass es dir fehlt? Doch, hast du doch gearbeitet? Ja, ich habe – also nicht an Easy German und Easy Languages. Ich mag das auch, dann so von bestimmten Projekten oder von dieser Arbeit ein bisschen Abstand zu nehmen und dann ganz frisch zurückzukommen. Aber ich habe mir trotzdem jeden Tag meine Stunde oder manchmal zwei Stunden freigehalten, um auch an Computersachen und meinen privaten Projekten zu arbeiten. Ich habe immer eine volle To-do-Liste mit Ideen und Projekten. Sag mal ein Projekt, die Leute können sich das nicht vorstellen!",
+      "zh": "完全赞同。不过我挺好奇的，你前阵子刚休了快四个星期的假，我猜你在度假期间总不会一直还在干活吧？你有没有在某个时刻觉得心里空落落的、少了点什么？不对，你其实还是干活了吧？对，我确实干了——当然不是干 Easy German 和 Easy Languages 的活。我也很喜欢暂时抽离出某些固定项目和日常工作，等回来时焕然一新。但即便如此，我每天还是特意空出一小时、有时两小时，去鼓捣电脑上的东西和我自己的私人项目。我的待办清单上永远塞满了各种点子和项目。快举个例子说说吧，听众朋友们根本想象不出来！",
+      "en": "Totally. And I don't know, I wonder whether you maybe—well, you were just on vacation for almost four weeks, and I assume you weren't working on something the whole time. Did you notice at some point that you missed it? Wait—you did work?! Yeah, I did—well, not on Easy German and Easy Languages. I also like taking a bit of distance from specific projects or from that work and then coming back completely fresh. Still, I carved out my hour or sometimes two hours every day to work on computer stuff and my private projects. I always have a full to-do list of ideas and projects. Name one project—people can't picture this!"
+    },
+    {
+      "type": "question",
+      "start_sec": 1092,
+      "time": "18:12",
+      "de": "Kreativität, KI-Projekte, Eisbaden & die richtige Balance",
+      "zh": "创造力、AI 小项目、冰浴与生活的黄金平衡",
+      "en": "Creativity, AI Projects, Ice Baths & Finding the Right Balance"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1092,
+      "time": "18:12",
+      "de": "Woran arbeitet Manuel Salmann in seiner Freizeit am Computer? Also im Moment bin ich ein bisschen gefangen von den Möglichkeiten, die die künstliche Intelligenz uns jetzt bietet, Programme zu schreiben. Ich wollte immer Programmierer sein, habe es aber nie so wirklich gelernt, und dass ich jetzt plötzlich all die kleinen Tools und Programme, die das Leben leichter machen, selbst machen kann beziehungsweise mir machen lassen kann von einer KI – da habe ich viele kleine Projekte.",
+      "zh": "Manuel Salmann 业余时间在电脑上到底在捣鼓什么呢？嗯，现阶段我有点沉迷于人工智能如今给我们带来的写程序的新可能。我一直都想当程序员，但从来没真正学会过编程；现在突然间，所有那些能让生活更便捷的小工具和小软件，我居然都能自己动手做——或者说让 AI 帮我做出来——在这方面我有好多小项目呢。",
+      "en": "What does Manuel Salmann work on at the computer in his free time? Well, right now I'm a bit captivated by the possibilities that artificial intelligence now offers us for writing programs. I always wanted to be a programmer, never really learned how, and the fact that I can suddenly build all these little tools and programs that make life easier myself—or rather have an AI build them for me—I've got lots of little projects like that."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1134,
+      "time": "18:54",
+      "de": "Ja krass, ne? Und da sind wir, ich sage mal, wir beide und Janusz sehr ähnlich, dass wir den ganzen Tag an irgendwas basteln. Ja, genau, „basteln“, so sagt Janusz das immer. Wir basteln einfach gerne. So wie man als Kind irgendwie mit Papier und Knete bastelt. Genau, basteln wir gerne am Computer. Genau. Und Janusz ist ja auch völlig in den Fängen der künstlichen Intelligenz. Er bastelt auch den ganzen Tag, so wie du. Er macht nur andere Dinge: Er schreibt Songs, er schreibt Dialoge in Französisch, um dann damit Französisch zu lernen. Und er ist den ganzen Tag total beschäftigt mit Sachen. Und das finde ich irgendwie faszinierend.",
+      "zh": "太厉害了吧？而且说起来，咱们俩再加上 Janusz 在这点上真是太像了，一整天都在东鼓捣西折腾。对，没错，“折腾/做手工（basteln）”，Janusz 老是这么形容。我们就是喜欢折腾东西。就像小时候喜欢拿纸和橡皮泥做手工一样。没错，我们喜欢在电脑上“做手工”。太对了。而且 Janusz 现在也彻底深陷人工智能的“魔掌”里了，跟你一样整天都在折腾。只不过他做的东西不太一样：他写歌、写各种法语对话用来学法语，整天忙得不亦乐乎。我觉得这挺令人着迷的。",
+      "en": "Pretty wild, right? And in that respect, the two of us and Janusz are very similar—we're tinkering with something all day long. Yes, exactly, 'basteln' (tinkering/crafting), that's what Janusz always calls it. We just love tinkering. Just like when you craft with paper and modeling clay as a kid. Exactly, we love crafting on the computer. Right. And Janusz is also completely in the clutches of artificial intelligence. He tinkers all day too, just like you. He just makes different things: he writes songs, he writes dialogues in French so he can learn French with them. And he's totally busy with stuff all day. I find that kind of fascinating."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1176,
+      "time": "19:36",
+      "de": "Und ich habe das zum Beispiel auf meiner Fahrradtour gemerkt. Also auf der ersten Fahrradtour dieses Jahr war ich ja sehr beschäftigt, weil ich auch eigentlich ein Video gedreht habe. Da war ich also kreativ ausgelastet. Auf der zweiten Fahrradtour, wo ich in Dänemark und Schweden war, da habe ich gedacht, ich mache jetzt mal nichts. Ich fahre nur Fahrrad die ganze Woche. Und ich muss sagen, so nach fünf, sechs Tagen hat das angefangen, dass ich merkte: Mir fehlt was. Mir fehlt es, irgendeinen kreativen Output zu haben.",
+      "zh": "比如我自己在骑行旅行的时候就深有体会。今年第一次骑行时我很忙，因为我同时还在拍视频，所以我的创作欲得到了充分满足。到了第二次骑行去丹麦和瑞典时，我心想这次啥也不干了，整整一周只专心骑车。但说实话，大概过了五六天之后，我就开始察觉到：我心里少了点什么。我缺少某种创意上的输出。",
+      "en": "And I noticed that on my bike tour, for example. On my first bike tour this year I was very busy because I was actually filming a video as well. So I was creatively fulfilled. On the second bike tour, when I was in Denmark and Sweden, I thought, this time I'm going to do nothing—I'll just ride my bike all week. And I have to say, after about five or six days I started noticing: something is missing for me. I miss having some kind of creative output."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1204,
+      "time": "20:04",
+      "de": "Und ich habe dann angefangen, mich damit zu beschäftigen, ob ich nicht auf dem Handy so Instagram Reels oder sowas schneiden kann, und ich dachte: Okay, diesmal nicht, ich bin ja in ein paar Tagen wieder zu Hause. Aber wenn ich mal eine längere Fahrradtour machen sollte – was mein Traum ist, so, weiß nicht, vier Wochen, vielleicht auch acht Wochen –, dann würde ich mir glaube ich was suchen müssen, weil ich habe ja dann keinen Laptop dabei, was ich auf dem Handy kreativ machen kann, weil mir das fehlt.",
+      "zh": "于是我当时就开始琢磨，能不能在手机上剪点 Instagram Reels 短视频之类的；后来又想算了，这次先不弄，过几天就回家了。但如果以后我真的去进行一场更长的骑行——那可是我的梦想，比如四周甚至八周——由于路上不会带笔记本电脑，我觉得我肯定得找点什么能在手机上搞的创意活儿，因为没有创作输出我真的会觉得缺了点什么。",
+      "en": "And I then started looking into whether I could edit Instagram Reels or something like that on my phone, and thought: okay, not this time, I'll be home again in a few days anyway. But if I ever do a longer bike tour—which is my dream, say four weeks or maybe even eight weeks—then since I won't have a laptop with me, I think I'd have to find something creative I can do on my phone, because I really miss that."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1232,
+      "time": "20:32",
+      "de": "Als ich auf Weltreise war, zwei Jahre lang und nicht gearbeitet habe, habe ich auch sofort angefangen und wollte dann einen Vlog machen auf meinem privaten YouTube-Kanal. Das ist dann aber in Stress ausgeartet, aber ich konnte irgendwie auch nicht nichts machen. Ich musste irgendwie etwas produzieren. Ja, das ist bei uns einfach so. Und das ist ein Segen, vielleicht manchmal auch ein Fluch, aber das ist vielleicht einfach eine Persönlichkeitsfrage. Für mich ist das ein Segen, Manuel. Ich liebe es.",
+      "zh": "以前我环球旅行两年没工作的时候，也几乎立刻就坐不住了，想着要在我的私人 YouTube 频道上拍 Vlog。虽然那件事后来演变成了压力，但我当时就是没法什么都不干，总得产出点什么东西才行。是啊，我们俩天生就是这样的人。这是一种恩赐，或许有时也是一种诅咒，但归根结底也许只是性格使然。Manuel，对我来说这就是一种恩赐，我超爱这种状态。",
+      "en": "When I was traveling around the world for two years and wasn't working, I also immediately started wanting to make a vlog on my private YouTube channel. That ended up turning into stress, yet somehow I couldn't just do nothing either. I had to produce something. Yeah, that's just how we are. And it's a blessing, maybe sometimes a curse too, or maybe it's just a matter of personality. For me it's a blessing, Manuel. I love it."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1260,
+      "time": "21:00",
+      "de": "Ja, nee, für mich persönlich auch. Für mich persönlich auch, aber … ja, man muss natürlich immer die Balance halten. Ich bin definitiv auch schon in Phasen abgerutscht im Leben, wo ich dann zu wenig die anderen Komponenten hatte, die bei mir auch zum perfekten Tag dazugehören. Nämlich? Nämlich Bewegung. Ich will jetzt gar nicht unbedingt sagen Sport – Sport ist ein großes Wort –, aber den ganzen Tag nur am Schreibtisch sitzen, ohne sich zu bewegen, das ist dann kein perfekter Tag.",
+      "zh": "嗯，对我个人而言也是如此。不过话虽这么说，人当然还是得时刻把握好平衡。我人生中确实也曾滑入过某些阶段，忽略了构成我“完美一天”的其他重要元素。具体指哪些呢？首先是活动身体。我甚至不想非得说成“体育锻炼”——“运动”听起来太正式了——但如果一整天只是干坐在书桌前动也不动，那就绝不是完美的一天。",
+      "en": "Yeah, no, for me personally too. For me personally too, but… yeah, of course you always have to maintain balance. I've definitely slipped into phases in life where I had too little of the other components that are also part of my perfect day. Namely? Namely movement. I don't even necessarily want to say 'sports'—sports is a big word—but sitting at a desk all day without moving, that's not a perfect day."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1288,
+      "time": "21:28",
+      "de": "Das habe ich mittlerweile aber ganz gut integriert in meinen Alltag. Und seit Neuestem – ich habe es dir schon erzählt, ich glaube, es war vielleicht in einer Aftershow – eisbade ich jeden zweiten Tag. Heute Morgen war ich schon bei null Grad Celsius im Eisbad. Und das sorgt also definitiv für einen perfekten Tag, weil ich danach sehr viel Dopamin habe und Glücksgefühle.",
+      "zh": "不过现在我已经把活动身体很好地融入日常生活了。而且最近——我之前跟你说过，好像是在某期会员花絮（Aftershow）里——我每隔一天就会泡一次冰浴。今天早上我已经在零摄氏度的水里泡过冰浴了。这绝对能成就完美的一天，因为泡完之后我会分泌大量多巴胺，整个人充满幸福感。",
+      "en": "By now I've integrated that pretty well into my daily routine, though. And most recently—I already told you about it, I think maybe in an Aftershow—I take an ice bath every other day. This morning I was already in the ice bath at zero degrees Celsius. And that definitely makes for a perfect day, because afterward I get a ton of dopamine and feelings of happiness."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1316,
+      "time": "21:56",
+      "de": "Sag mal, es ist doch gerade jetzt null Grad in Berlin – ist deine Eistonne nicht bald eingefroren? Was machst du dann? Das Wasser war heute Morgen tatsächlich null Grad kalt. Ich habe da ein Thermometer im Wasser, und bei null Grad gefriert das Wasser dann ja irgendwann. Also ich gehe davon aus, dass sich da vielleicht bald eine kleine Eisschicht bildet, durch die ich dann erstmal durch muss morgens.",
+      "zh": "我说，柏林现在气温不是正好零度吗——你的冰浴桶岂不是马上要冻成冰坨了？那时候你怎么办？今天早上水温其实真的就是零度。我在水里放了支温度计，水到了零度迟早是会结冰的嘛。所以我估计很快水面就会结出一层薄冰，到时候早上我就得先把冰层敲破再钻进去了。",
+      "en": "Tell me, it's zero degrees in Berlin right now—isn't your ice tub going to freeze solid soon? What will you do then? The water actually was zero degrees cold this morning. I have a thermometer in the water, and at zero degrees water does eventually freeze. So I'm assuming a thin layer of ice might form soon, which I'll have to break through first thing in the morning."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1344,
+      "time": "22:24",
+      "de": "Okay, und was sind noch – also Bewegung, Kreativität, Eisbaden – was sind noch die Komponenten für einen glücklichen Tag? Ansonsten ähnlich wie bei dir, also Freunde oder soziale Interaktion. Also ich habe sehr gerne sehr viel Zeit für mich alleine, aber ich fahre gleich zum Beispiel auch ins Büro und freue mich richtig darauf, dann umgeben zu sein mit netten Menschen. Also irgendwie entweder das oder abends mit Freunden was machen gehört auch zu einem perfekten Tag.",
+      "zh": "好吧，除了活动身体、创造力、冰浴之外，还有哪些要素构成你快乐的一天呢？其他的跟你差不多，就是朋友或者社交互动。虽然我非常享受大把独处的时光，但比如我待会儿就要去办公室了，我其实特别期待身边围着一群友善的同事。所以要么是去办公室见见大家，要么是晚上约朋友一起玩，这也是完美一天中少不了的。",
+      "en": "Okay, and what else—so movement, creativity, ice baths—what are the other components of a happy day? Otherwise similar to you: friends or social interaction. I really enjoy having lots of time to myself, yet I'm heading into the office shortly, for example, and I'm genuinely looking forward to being surrounded by nice people. So either that or doing something with friends in the evening is also part of a perfect day."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1382,
+      "time": "23:02",
+      "de": "Und irgendeine Form der Entspannung. Also das habe ich auch gemerkt: Wenn ich von morgens bis abends nur durcharbeite – egal ob das jetzt sozusagen die echte Arbeit ist oder meine eigenen Projekte –, wenn das Gehirn den ganzen Tag an ist und arbeitet und es keine Downtime gibt, ist es auch wiederum schlecht. Also irgendwie für mich gehört zum Beispiel mittlerweile dazu, dass ich vor dem Schlafengehen lese. Und zwar nicht nur jetzt Sachbücher, weil ich irgendwas lernen will, sondern auch zum Spaß einfach lesen, und dabei entspanne ich mich dann – oder PlayStation spielen oder einen Film gucken, also entspannen.",
+      "zh": "还有就是某种形式的真正放松。这一点我也深有感触：如果我从早到晚连轴转地工作——不管是所谓的“正经工作”还是我自己的私人项目——只要大脑一整天都处于高速运转状态、没有任何停机放空的时间（Downtime），反过来也是有害的。所以现在对我而言，睡前看会儿书已经成了固定环节，而且不只是为了学点什么去看社科工具书，也会纯粹为了消遣而读书，在这个过程中彻底松弛下来；或者打打 PlayStation、看部电影，总之就是放空休息。",
+      "en": "And some form of relaxation. I've noticed that too: if I just power through from morning to evening—no matter whether it's 'real work' so to speak or my own projects—when the brain is switched on and working all day with no downtime, that's bad as well. So for me, by now it's part of my routine to read before going to sleep—and not just nonfiction books because I want to learn something, just reading for fun too, and I unwind doing that, or playing PlayStation or watching a movie—simply relaxing."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1420,
+      "time": "23:40",
+      "de": "Schön, Manuel. Und kriegst du das denn so hin? Wie oft hast du denn einen perfekten Tag? Also in letzter Zeit habe ich wirklich, wirklich viele perfekte Tage. Ich habe wirklich das Gefühl – ich weiß gar nicht, was ich da vor vier Jahren erzählt habe, aber ich weiß, dass ich damals sehr oft sehr gestresst war und immer das Gefühl hatte, es ist irgendwie alles ein bisschen zu viel, und im Moment habe ich das fast nie. Also die meisten meiner Tage sind irgendwie perfekt. Seitdem wir Jonathan eingestellt haben und du deine To-do-Liste halbiert hast oder so? Das stimmt! Wir haben einen neuen Mitarbeiter, der mir sehr viel Arbeit abnimmt, die ich früher gemacht habe in unserer Firma.",
+      "zh": "真棒啊 Manuel。那你平时能做到这样吗？你多久能拥有一次完美的一天呢？最近这段时间，我真的、真的有特别多完美的日子。我真心觉得——虽然我已经记不清四年前我具体说了些啥，但我记得那时候我经常压力山大，总觉得事情多到压得喘不过气；而现在我几乎再也没有那种感觉了。所以我现在大多数日子都堪称完美。是因为咱们招了 Jonathan，你的待办清单直接减半了吗？说得太对了！我们新招了这位同事，他帮我分担了大量我以前在公司里亲力亲为的工作。",
+      "en": "Lovely, Manuel. And do you actually manage to pull that off? How often do you have a perfect day? Lately I've actually been having really, really many perfect days. I truly feel—I don't even remember what I said four years ago, but I know that back then I was very stressed very often and always felt like everything was somehow a bit too much, and right now I almost never feel that way. So most of my days are somehow perfect. Ever since we hired Jonathan and you cut your to-do list in half or something? That's true! We have a new employee who takes a huge amount of the work off my plate that I used to do in our company."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1456,
+      "time": "24:16",
+      "de": "Das ist wirklich toll. Ja, ein Träumchen. Ja, liebe Grüße, Jonathan, wenn du das hier hörst. Und, hm, toll. Also mich hat jetzt das Segment positiv – wie sagt man das? – positiv beeinflusst. Ja. Ich werde weiter jagen nach dem perfekten Tag. Aber ich weiß natürlich auch, dass es verschiedene perfekte Tage gibt. Wenn jetzt zum Beispiel jeder Tag ein perfekter Tag wäre, wäre es auch langweilig. Also es gehört schon auch dazu, dass irgendwie Dinge passieren, die unvorhergesehen sind, dass es einem mal schlecht geht.",
+      "zh": "这真是太好了。简直像做梦一样美好（ein Träumchen）。Jonathan，如果你在听这期节目，向你致以亲切问候！嗯，真棒。聊完这一段，我觉得自己受到了很积极的影响。是的，我会继续追寻我的完美一天。但我心里当然也明白，完美的日子本身就有很多种模样。如果每天都一成不变地“完美”，那也会挺无聊的。所以生活中本来就该包含一些意料之外的小插曲，也允许自己偶尔心情低落。",
+      "en": "That really is wonderful. Yes, a little dream come true. Warm greetings, Jonathan, if you're listening to this. And, hm, great. This segment has really had a positive—how do you say—positive influence on me. Yeah. I'll keep hunting for the perfect day. But of course I also know that there are different kinds of perfect days. If every single day were a perfect day, that would be boring too. So it's also part of life that unforeseen things happen, and that you sometimes feel down."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1484,
+      "time": "24:44",
+      "de": "Und mittlerweile suche ich diese Herausforderung auch, indem ich irgendwo hinfahre und noch nicht genau weiß, was passiert, so wie hier in Marokko. Und das finde ich auch gut. Das hilft mir immer mal wieder, so einen Realitätscheck zu haben. Und das mag ich auch. Da stimme ich dir total zu.",
+      "zh": "如今我甚至会主动去寻找这种挑战——比如去一个陌生地方，事先并不完全知道会发生什么，就像这次来摩洛哥一样。我觉得这样挺好的，能时不时给我来一次“现实检验（Realitätscheck）”，我还挺喜欢这种感觉的。我完全赞同你的看法。",
+      "en": "And by now I also actively seek out that challenge by traveling somewhere without knowing exactly what will happen, like here in Morocco. And I think that's good too. It helps me get a reality check every now and then. And I like that too. I completely agree with you."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1512,
+      "time": "25:12",
+      "de": "Und wenn es einem mal nicht so gut geht oder ein Tag mal nicht so gut läuft, dann versuche ich da immer so ein bisschen stoisch zu bleiben und zu sagen: Okay, jetzt muss ich einfach diesen Tag durchbringen, fertig machen, und dann kommt der nächste Tag oder das Wochenende oder was auch immer.",
+      "zh": "而且要是哪天状态不太好、或者诸事不顺，我总会试着保持一点淡定从容、泰然处之的心态，对自己说：好吧，今天就老老实实把它熬过去、把该做的做完，明天又是新的一天，或者周末马上就到了之类的。",
+      "en": "And when you're not feeling so great or a day isn't going so well, I always try to stay a bit stoic about it and say: okay, I just have to get through this day, finish it up, and then comes the next day or the weekend or whatever."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1540,
+      "time": "25:40",
+      "de": "Ja, oder nicht nur den Tag über sich ergehen lassen, sondern ich versuche auch die schlechten Momente zu umarmen, sozusagen, und sie als etwas Notwendiges manchmal zu sehen, weil im Rückblick haben doch auch viele schlechte Momente mir geholfen. Und das Wichtigste, glaube ich, für mich ist, dass ich keinen Stillstand habe. Und das habe ich mir irgendwann so – wie sagt man das? – internalisiert. Ist das ein Wort? Ja. Dass ich gesagt habe: Okay, lieber erlebe ich mal einen schlechten Tag oder bin überfordert, als dass ich jeden Tag immer das Gleiche mache und mich nicht weiterentwickle. Und so versuche ich jetzt auch an die Herausforderungen ranzugehen. Und das hilft. Toll.",
+      "zh": "是的，或者说不只是被动地忍受熬过这一天，我还会试着去“拥抱”那些糟糕的时刻，有时候把它们看作一种必经的过程——因为回头看，其实很多糟糕的瞬间反而帮了我大忙。我觉得对我来说最重要的是不要陷入停滞。不知什么时候起，我把这一点“内化”了——有“internalisiert”这个词吧？有的。我对自己说：宁可偶尔经历糟糕的一天，或者感到力不从心、应接不暇，也绝不要每天重复一成不变的生活、停止成长。现在我也试着带着这种心态去面对挑战，真的很有用。太棒了。",
+      "en": "Yes, or not just passively enduring the day—I also try to embrace the bad moments, so to speak, and sometimes see them as something necessary, because in hindsight many bad moments actually helped me. And the most important thing for me, I think, is that I don't stagnate. At some point I sort of—how do you say—internalized that. Is that a word? Yes. I told myself: okay, I'd rather experience a bad day now and then or feel overwhelmed than do the exact same thing every single day and stop growing. And that's how I try to approach challenges now too. And it helps. Awesome."
+    },
+    {
+      "type": "question",
+      "start_sec": 1582,
+      "time": "26:22",
+      "de": "Das nervt: Warum funktionieren immer mehr Dinge nur noch in der App?",
+      "zh": "好烦啊（Das nervt）：为什么越来越多的功能只能在手机 App 里用？",
+      "en": "That's Annoying (Das nervt): Why Do More and More Things Only Work in an App?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1582,
+      "time": "26:22",
+      "de": "Cari, ich habe noch eine Sache, die mich nervt in meinem Alltag. Und zwar sehr spezifisch: Es gibt immer häufiger irgendwelche Dinge, die nur in der App funktionieren. Also ich finde es ja gut – so ziemlich jede Firma und jeder Service und jeder Supermarkt hat heutzutage eine App, dass man auf dem Smartphone noch schneller kaufen kann oder buchen kann oder nachgucken kann oder was auch immer. Das ist ja jetzt die Welt, in der wir leben, und ich finde das grundsätzlich auch gut.",
+      "zh": "Cari，我日常生活里还有一件让我特别烦的事，而且非常具体：现在有越来越多的东西居然只能在手机 App 里才能操作。其实我觉得吧——如今几乎每家公司、每项服务、每家超市都出了自己的 App，让你在智能手机上能更快地购物、预订或者查询信息之类的，这本身是好事。这就是我们如今生活的世界，原则上我也觉得挺好。",
+      "en": "Cari, I have one more thing that annoys me in my everyday life. And it's very specific: more and more often, there are things that only work inside an app. I mean, I think it's fine—pretty much every company, every service, and every supermarket has an app nowadays so you can buy, book, or look things up even faster on your smartphone. That's the world we live in now, and in principle I think that's good too."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1618,
+      "time": "26:58",
+      "de": "Aber wie wir ja gerade beschrieben haben: Wir sind auch beide Menschen, die noch einen Computer, einen Laptop benutzen, mit Maus und Tastatur, und da die Dinge regeln. Und wenn ich zu Hause bin und am Schreibtisch bin, dann finde ich das meistens viel effektiver und angenehmer, als jetzt am Handy irgendwie auf einem Mini-Bildschirm Dinge zu erledigen. Ich versuche die ganze Zeit nachzudenken, was ich kenne, was nur in der App funktioniert, und mir ist gar nichts eingefallen.",
+      "zh": "但就像我们刚才聊的：咱们俩都是还会用台式电脑或笔记本电脑、配着鼠标键盘来处理事情的人。当我人在家里、正好坐在书桌前时，我通常觉得用电脑办事情既高效得多又舒服得多，比对着手机那个迷你小屏幕戳来戳去强多了。我一直在努力回想我用过的东西里有哪些是只能在 App 里操作的，结果一时半会儿居然一个都想不起来。",
+      "en": "But as we just described: we're both also people who still use a computer, a laptop, with a mouse and keyboard, and take care of things there. And when I'm at home sitting at my desk, I usually find that much more effective and pleasant than trying to get things done on a tiny smartphone screen. I've been trying the whole time to think of something I know that only works in an app, and nothing came to mind at all."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1652,
+      "time": "27:32",
+      "de": "Ja, ich habe das schon früher zum Beispiel bei so Neobrokern erlebt, also diesen neuen Banking-Services, wo man irgendwie Aktien und ETFs kaufen kann. Da war das am Anfang oft so ein Phänomen, dass man die nur auf dem Smartphone in der App benutzen konnte und die hatten keine Website sozusagen, wo man sich einloggen konnte.",
+      "zh": "嗯，我以前就在那些新兴互联网券商（Neobroker）身上遇到过——就是那些可以买股票和 ETF 基金的新型金融服务平台。最开始经常出现一种现象：你只能在智能手机的 App 里操作，它们压根没有可以登录的网页版。",
+      "en": "Yeah, I already ran into that earlier with neobrokers, for example—those new banking services where you can buy stocks and ETFs. At the beginning it was often a phenomenon where you could only use them on your smartphone in the app and they didn't have a website, so to speak, where you could log in."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1680,
+      "time": "28:00",
+      "de": "Und jetzt gerade habe ich das von der Deutschen Bahn bekommen. Da gibt es ja so ein Bonusprogramm, wo man Punkte sammeln kann, und wenn man dann viel Bahn fährt, dann kriegt man irgendwann Prämien, zum Beispiel Freifahrten. Und die haben mir eine E-Mail geschickt: „Deine Punkte sind jetzt mehr wert, reduzierte Prämien sichern.“ Also ich kriege einen Rabatt auf meine Punkte, aber nur in der App. Ich kann diese Punkte nur in der App einlösen.",
+      "zh": "而就在刚才，我又在德国铁路（Deutsche Bahn）那儿碰上了这事。德铁不是有个积分奖励计划嘛，可以攒积分，坐火车多了就能兑换各种奖励（Prämien），比如免费车票。结果他们给我发了封邮件说：“您的积分现在更值钱了，快来抢兑特惠奖励。”也就是说我兑换积分可以打折，但仅限 App 内专享——我只能在 App 里兑换这些积分。",
+      "en": "And just now I got this from Deutsche Bahn. They have a bonus program where you can collect points, and if you take the train a lot, you eventually get rewards, like free rides. And they sent me an email: 'Your points are worth more now—grab discounted rewards.' So I get a discount on my points, but only in the app. I can only redeem these points inside the app."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1708,
+      "time": "28:28",
+      "de": "Also ich mache das auch mit den Prämien bei der Bahn. Ja. Aber ich mache das immer am Computer. Also in dieser E-Mail steht – ich habe dir hier mal einen Screenshot geschickt –, da steht: „Nur in der App“ kann ich diese Aktion nutzen, diese Gutscheine, die sie mir hier geschickt haben. Okay. Vielleicht habe ich es auch falsch verstanden, aber ich finde das extrem nervig, wenn irgendetwas nur in einer App geht und nicht normal im Browser.",
+      "zh": "诶，我平时也会兑换德铁的积分奖励呀。是吧。但我一直都是在电脑上操作的。可这封邮件里明明白白写着——我刚给你发了张截图——上面写着“仅限 App 内（Nur in der App）”才能参加这次优惠活动、使用他们发给我的这些优惠券。好吧。也许是我理解错了，但我真的觉得特别烦：凭什么有些事只能在手机 App 里办，不能正常在电脑浏览器里办呢？",
+      "en": "Well, I do the rewards with Deutsche Bahn too. Yeah. But I always do it on the computer. Well, in this email it says—I just sent you a screenshot here—it says 'Only in the app' can I use this promotion, these vouchers they sent me. Okay. Maybe I misunderstood it too, but I find it extremely annoying when something only works in an app and not normally in a browser."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1736,
+      "time": "28:56",
+      "de": "Ja, da stimme ich dir zu, aber dann ignorier es doch einfach und sag: Scheiß auf die Extra-Aktion. Das habe ich auch gemacht, aber ich wollte das einmal hier erwähnen: Wenn ihr einen Service macht, ist es natürlich toll, wenn man auch eine App hat. Also man kann es natürlich auch umgekehrt sehen, zum Beispiel unsere Membership-Plattform gibt es bisher nur als Website. Funktioniert natürlich auch auf dem Handy, aber es ist eben keine App, die dann fix installiert ist.",
+      "zh": "嗯，这点我同意你，不过你干脆直接无视它、心想“管他什么额外优惠呢”不就行了嘛。我确实也没理它，不过还是想在节目里提一嘴：如果大家自己做产品服务，配一个 App 当然很棒。当然也可以反过来看，比如咱们自己的会员平台目前就只有网页版。虽然在手机上也能正常打开用，但它确实不是一个固定安装在手机里的 App。",
+      "en": "Yeah, I agree with you, but then just ignore it and say: screw the extra promo. That's what I did too, but I just wanted to mention it here once: if you're building a service, it's of course great to have an app too. Naturally you can look at it the other way around as well—for instance, our membership platform so far only exists as a website. It works on mobile too, of course, it's just not a dedicated installed app."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1764,
+      "time": "29:24",
+      "de": "Verstehe ich, aber bitte nicht nur in der App. Also es sollte immer eine Möglichkeit geben, das auch am Rechner zu benutzen – oder halt dann eine native Mac-App oder Windows-App. Aber es geht mir darum, dass ich nicht mein Smartphone den ganzen Tag benutzen will. Ich stimme dir zu. Danke, Cari, dass ich mich bei dir auslassen durfte. Sehr gerne, immer wieder – ein bisschen Luft rauslassen. Ich freue mich, wenn du bald wieder da bist und wir uns im Studio gegenübersitzen. Bis dahin wünsche ich dir eine schöne Zeit in Marokko. Dankeschön, Manuel. Und wir quatschen noch ein bisschen weiter in unserer Aftershow. Schöne Zeit in Berlin bei null Grad – ich fahre morgen in die Wüste! Danke, ich bin gespannt. Ciao, Cari. Ciao!",
+      "zh": "这我理解，但拜托千万别搞成“仅限 App”。总该留一条途径让用户在电脑上也能用——哪怕做个原生 Mac 客户端或 Windows 客户端也好。我的核心诉求就是，我不想一整天都抱着智能手机用。我完全赞同。谢谢你 Cari，让我能在你这儿痛快吐个槽。太客气了，随时欢迎，稍微出出气嘛。我好期待你早点回来，咱们重新在录音棚里面对面坐着聊。在那之前，祝你在摩洛哥玩得开心！谢谢你 Manuel。咱们待会儿在会员花絮（Aftershow）里接着聊。祝你在零度的柏林一切顺利——我明天就要出发去沙漠啦！谢谢，我好期待你的分享。拜拜 Cari！拜拜！",
+      "en": "I get that, just please not only in the app. There should always be a way to use it on a computer as well—or then a native Mac app or Windows app. My main point is that I don't want to use my smartphone all day long. I agree with you. Thanks, Cari, for letting me vent to you. Anytime, gladly—let off a little steam. I'm looking forward to having you back soon so we can sit across from each other in the studio again. Until then, have a wonderful time in Morocco! Thank you, Manuel. And we'll chat a bit more in our Aftershow. Have a great time in Berlin at zero degrees—I'm heading into the desert tomorrow! Thanks, I'm excited to hear about it. Ciao, Cari. Ciao!"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "Maximalauslastung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "die höchste mögliche Belastung oder Kapazität, die noch bewältigt werden kann",
+      "meaning_zh": "最大负荷；最大承载量；满负荷上限",
+      "meaning_en": "maximum capacity; maximum workload/load",
+      "quote_de": "[01:38] Ich glaube einfach, Janusz und ich haben ein anderes Budget, eine andere Kapazität, eine andere Maximalauslastung, was Reisen betrifft im Jahr.",
+      "example_de": "Im Dezember arbeiten viele Paketdienste an ihrer absoluten Maximalauslastung.",
+      "example_zh": "到了十二月，许多快递公司都在接近其绝对最大负荷的状态下运转。",
+      "example_en": "In December, many parcel delivery services operate at their absolute maximum capacity.",
+      "audio_url": "audio/vocab/die_maximalauslastung_8a8b70.m4a",
+      "audio_source": "tts",
+      "context_sec": 96,
+      "context_time": "01:36"
+    },
+    {
+      "word": "dahintersteigen",
+      "pos": "Verb (trennbar, ugs.)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas durchschauen; die Ursache oder den Zusammenhang von etwas herausfinden",
+      "meaning_zh": "弄明白；摸清门道；看透（背后原因）",
+      "meaning_en": "to figure something out; to get to the bottom of something",
+      "quote_de": "[04:40] Und ich bin noch nicht ganz dahintergestiegen, warum das so stark ist.",
+      "example_de": "Nach langem Nachdenken bin ich endlich dahintergestiegen, wie das neue Abrechnungssystem funktioniert.",
+      "example_zh": "冥思苦想了很久之后，我终于摸清了这个新结算系统的运作门道。",
+      "example_en": "After thinking about it for a long time, I finally figured out how the new billing system works.",
+      "audio_url": "audio/vocab/dahintersteigen_65ef29.m4a",
+      "audio_source": "tts",
+      "context_sec": 278,
+      "context_time": "04:38"
+    },
+    {
+      "word": "Jugendarbeitslosigkeit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, (nur Sg.)",
+      "meaning_de": "Arbeitslosigkeit unter jungen Menschen (meist zwischen 15 und 24 Jahren)",
+      "meaning_zh": "青年失业；青年失业率",
+      "meaning_en": "youth unemployment",
+      "quote_de": "[05:36] Es ist sehr interessant, die haben das stärkste Wirtschaftswachstum in Afrika, aber trotzdem eine relativ hohe Jugendarbeitslosigkeit.",
+      "example_de": "Mit besseren Ausbildungsprogrammen will die Regierung die Jugendarbeitslosigkeit langfristig senken.",
+      "example_zh": "政府希望通过更完善的职业培训项目从长远上降低青年失业率。",
+      "example_en": "Through better vocational training programs, the government aims to reduce youth unemployment in the long term.",
+      "ipa": "ˈjuːɡəntˌʔaʁbaɪ̯t͡sloːzɪçkaɪ̯t",
+      "audio_url": "https://www.dwds.de/audio/093/die_Jugendarbeitslosigkeit.mp3",
+      "audio_source": "dwds",
+      "context_sec": 334,
+      "context_time": "05:34"
+    },
+    {
+      "word": "zu etwas beitragen",
+      "pos": "Verb / Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "einen Anteil daran haben, dass etwas entsteht oder sich entwickelt",
+      "meaning_zh": "为……做出贡献；促成……；助推……",
+      "meaning_en": "to contribute to something; to play a part in something",
+      "quote_de": "[05:36] Vielleicht haben wir auch zu dem Hype beigetragen.",
+      "example_de": "Regelmäßige Bewegung trägt entscheidend zu einem gesunden Schlaf bei.",
+      "example_zh": "规律运动对获得健康睡眠起着决定性的促进作用。",
+      "example_en": "Regular exercise contributes decisively to healthy sleep.",
+      "audio_url": "audio/vocab/zu_etwas_beitragen_0415de.m4a",
+      "audio_source": "tts",
+      "context_sec": 334,
+      "context_time": "05:34"
+    },
+    {
+      "word": "sich etwas anmaßen",
+      "pos": "Verb (reflexiv, geh.)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas für sich beanspruchen oder tun, wozu man eigentlich kein Recht oder nicht genug Wissen hat",
+      "meaning_zh": "妄自；僭越；自以为有资格（做某事或下论断）",
+      "meaning_en": "to presume to do something; to take it upon oneself arrogantly",
+      "quote_de": "[07:14] Deswegen will ich mir gar nicht anmaßen zu sagen, wie das Land ist.",
+      "example_de": "Ich möchte mir nicht anmaßen, über eine Kultur zu urteilen, die ich nur aus dem Urlaub kenne.",
+      "example_zh": "我不敢妄自评判一种我仅仅通过度假接触过的文化。",
+      "example_en": "I wouldn't presume to judge a culture that I only know from going on vacation.",
+      "audio_url": "audio/vocab/sich_etwas_anmassen_b98f5c.m4a",
+      "audio_source": "tts",
+      "context_sec": 432,
+      "context_time": "07:12"
+    },
+    {
+      "word": "aufgeschlossen",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "offen für Neues und fremde Menschen; zugänglich und vorurteilsfrei",
+      "meaning_zh": "思想开放的；热情友善的；乐于接纳的",
+      "meaning_en": "open-minded; welcoming; receptive",
+      "quote_de": "[07:14] Aber ich empfinde es als sehr freundlich, sehr aufgeschlossen die Menschen.",
+      "example_de": "Im neuen Team wurde sie von Anfang an sehr aufgeschlossen und herzlich aufgenommen.",
+      "example_zh": "在新团队里，她从一开始就受到了大家极其开放和热情的接纳。",
+      "example_en": "In the new team, she was welcomed very warmly and open-mindedly right from the start.",
+      "ipa": "ˈaʊ̯fɡəˌʃlɔsn̩",
+      "audio_url": "https://www.dwds.de/audio/008/aufgeschlossen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 432,
+      "context_time": "07:12"
+    },
+    {
+      "word": "nachholen",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas Versäumtes zu einem späteren Zeitpunkt doch noch tun",
+      "meaning_zh": "补上；补做（错过的事）；追回",
+      "meaning_en": "to make up for; to catch up on something missed",
+      "quote_de": "[08:25] Toll, dann kommen Janusz und ich sicher mit beim nächsten Mal und holen das nach.",
+      "example_de": "Da wir deinen Geburtstag verpasst haben, müssen wir das gemeinsame Essen unbedingt bald nachholen.",
+      "example_zh": "既然我们错过了你的生日，改天一定要把这顿聚餐补上。",
+      "example_en": "Since we missed your birthday, we definitely have to make up for our dinner together soon.",
+      "ipa": "ˈnaːxˌhoːlən",
+      "audio_url": "https://www.dwds.de/audio/011/nachholen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 503,
+      "context_time": "08:23"
+    },
+    {
+      "word": "jemanden mit offenen Armen begrüßen",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden sehr herzlich, freudig und gastfreundlich willkommen heißen",
+      "meaning_zh": "张开双臂热烈欢迎某人；热忱接纳",
+      "meaning_en": "to welcome someone with open arms",
+      "quote_de": "[08:25] Das wäre schön, ihr würdet hier mit offenen Armen begrüßt, Manuel.",
+      "example_de": "Als sie nach drei Jahren im Ausland zurückkehrte, wurde sie von ihrer Familie mit offenen Armen begrüßt.",
+      "example_zh": "在国外待了三年归来时，家人张开双臂热烈欢迎了她。",
+      "example_en": "When she returned after three years abroad, she was welcomed with open arms by her family.",
+      "audio_url": "audio/vocab/jemanden_mit_offenen_armen_begruesse_9877d0.m4a",
+      "audio_source": "tts",
+      "context_sec": 503,
+      "context_time": "08:23"
+    },
+    {
+      "word": "etwas hinkriegen",
+      "pos": "Verb (trennbar, ugs.)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas Schwieriges erfolgreich schaffen, lösen oder bewältigen",
+      "meaning_zh": "搞定；办成；设法做到",
+      "meaning_en": "to manage to do something; to pull something off",
+      "quote_de": "[11:44] … weil ich kriege das immer noch nicht hin, so wie hier in Marokko, dass ich mir dann eine Woche in Marokko so plane, dass es perfekt ist.",
+      "example_de": "Mach dir keine Sorgen wegen der Präsentation – du kriegst das auf jeden Fall hin!",
+      "example_zh": "别担心这次演讲展示——你肯定能搞定的！",
+      "example_en": "Don't worry about the presentation—you'll definitely pull it off!",
+      "ipa": "ˈhɪnˌkʁiːɡn̩",
+      "audio_url": "https://www.dwds.de/audio/020/hinkriegen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 702,
+      "context_time": "11:42"
+    },
+    {
+      "word": "nach etwas streben",
+      "pos": "Verb / Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein bestimmtes Ziel oder Ideal mit Nachdruck zu erreichen suchen",
+      "meaning_zh": "追求；向往；力争达到",
+      "meaning_en": "to strive for something; to aspire to something",
+      "quote_de": "[12:24] Aber ich glaube, wir beide sind uns da sehr ähnlich, dass wir danach streben.",
+      "example_de": "Viele Menschen streben heute nach einer besseren Balance zwischen Beruf und Privatleben.",
+      "example_zh": "如今许多人都追求工作与私人生活之间更好的平衡。",
+      "example_en": "Many people today strive for a better balance between work and private life.",
+      "audio_url": "audio/vocab/nach_etwas_streben_931e02.m4a",
+      "audio_source": "tts",
+      "context_sec": 742,
+      "context_time": "12:22"
+    },
+    {
+      "word": "08/15 (nullachtfünfzehn)",
+      "pos": "Adjektiv / Ausdruck (ugs.)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "völlig gewöhnlich, einfallslos, standardisiert und ohne Besonderheit",
+      "meaning_zh": "千篇一律的；平庸无奇的；流于俗套的",
+      "meaning_en": "run-of-the-mill; cookie-cutter; completely ordinary",
+      "quote_de": "[13:06] Es wäre irgendwie doof für mich, wenn ich das nicht nutze und einfach nur so einen 08/15-, so einen Standardtag leben würde.",
+      "example_de": "Wir wollen keine 08/15-Lösung, sondern ein Konzept, das wirklich zu unserem Team passt.",
+      "example_zh": "我们不想要千篇一律的模板方案，而是想要一个真正契合我们团队的构想。",
+      "example_en": "We don't want a cookie-cutter solution, but a concept that truly fits our team.",
+      "audio_url": "https://www.dwds.de/audio/119/das_Null-Null.mp3",
+      "audio_source": "dwds",
+      "context_sec": 784,
+      "context_time": "13:04"
+    },
+    {
+      "word": "am Stück",
+      "pos": "Ausdruck / Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ohne Unterbrechung; hintereinanderweg",
+      "meaning_zh": "连续不断地；一口气；不间断地",
+      "meaning_en": "in a row; straight; without interruption",
+      "quote_de": "[14:00] Aber es wäre mir definitiv zu viel, wenn mehrere Wochen am Stück so aussehen würden.",
+      "example_de": "Nach acht Stunden am Stück vor dem Bildschirm brauche ich dringend frische Luft.",
+      "example_zh": "在屏幕前连续坐了八个小时之后，我迫切需要出去透透气。",
+      "example_en": "After eight hours straight in front of the screen, I urgently need some fresh air.",
+      "audio_url": "audio/vocab/am_stueck_5f1eef.m4a",
+      "audio_source": "tts",
+      "context_sec": 838,
+      "context_time": "13:58"
+    },
+    {
+      "word": "sich mit etwas decken",
+      "pos": "Verb (reflexiv)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit etwas übereinstimmen; inhaltlich genau zusammenpassen",
+      "meaning_zh": "与……吻合；与……一致",
+      "meaning_en": "to align with; to coincide with; to match",
+      "quote_de": "[16:20] … und das hat sich im Grunde nicht verändert, und es deckt sich auch mit dem, was du gerade gesagt hast.",
+      "example_de": "Meine eigenen Erfahrungen decken sich weitgehend mit den Ergebnissen dieser Studie.",
+      "example_zh": "我个人的亲身经历与这项研究的结论高度吻合。",
+      "example_en": "My own experiences largely align with the findings of this study.",
+      "audio_url": "audio/vocab/sich_mit_etwas_decken_32a6f6.m4a",
+      "audio_source": "tts",
+      "context_sec": 978,
+      "context_time": "16:18"
+    },
+    {
+      "word": "etwas vorantreiben",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "dafür sorgen, dass ein Projekt, ein Prozess oder eine Entwicklung schnell Fortschritte macht",
+      "meaning_zh": "推动；推进；加速促成",
+      "meaning_en": "to push forward; to drive ahead; to advance",
+      "quote_de": "[16:20] … und produktiv an etwas arbeite, an einem Projekt oder etwas, was ich vorantreiben will.",
+      "example_de": "Die Stadt möchte den Ausbau der Fahrradwege in den kommenden Jahren entschlossen vorantreiben.",
+      "example_zh": "市政府希望在未来几年坚定地推进自行车道网络的扩建。",
+      "example_en": "The city wants to decisively push forward the expansion of bike lanes in the coming years.",
+      "ipa": "foˈʁanˌtʁaɪ̯bn̩",
+      "audio_url": "https://www.dwds.de/audio/007/vorantreiben.mp3",
+      "audio_source": "dwds",
+      "context_sec": 978,
+      "context_time": "16:18"
+    },
+    {
+      "word": "Konnotation",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "eine emotionale, wertende Nebenbedeutung, die mit einem Wort verbunden wird",
+      "meaning_zh": "隐含意义；感情色彩；言外之意",
+      "meaning_en": "connotation; implied emotional nuance",
+      "quote_de": "[16:48] Also, ich finde, das Wort Arbeit hat oft die Konnotation, dass es keinen Spaß macht.",
+      "example_de": "Das Wort „ehrgeizig“ kann je nach Kontext eine positive oder eine negative Konnotation haben.",
+      "example_zh": "“有野心/雄心勃勃（ehrgeizig）”这个词根据语境不同，既可能带褒义色彩，也可能带贬义色彩。",
+      "example_en": "Depending on the context, the word 'ambitious' can have a positive or a negative connotation.",
+      "ipa": "kɔnotaˈt͡si̯oːn",
+      "audio_url": "https://www.dwds.de/audio/103/die_Konnotation.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1006,
+      "context_time": "16:46"
+    },
+    {
+      "word": "Abstand von etwas nehmen",
+      "pos": "Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich bewusst räumlich, zeitlich oder innerlich von etwas lösen (oder auf etwas verzichten)",
+      "meaning_zh": "与……拉开距离；暂时抽离；（也指）放弃做某事",
+      "meaning_en": "to step back from something; to take some distance from something",
+      "quote_de": "[17:22] Ich mag das auch, dann so von bestimmten Projekten oder von dieser Arbeit ein bisschen Abstand zu nehmen und dann ganz frisch zurückzukommen.",
+      "example_de": "Im Urlaub fällt es mir leicht, endlich Abstand vom stressigen Arbeitsalltag zu nehmen.",
+      "example_zh": "度假时我能很轻松地终于从紧张的日常工作中抽离出来。",
+      "example_en": "On vacation it's easy for me to finally step back from the stressful work routine.",
+      "audio_url": "audio/vocab/abstand_von_etwas_nehmen_50f749.m4a",
+      "audio_source": "tts",
+      "context_sec": 1040,
+      "context_time": "17:20"
+    },
+    {
+      "word": "in den Fängen von etwas sein",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "völlig von etwas gefesselt, beherrscht oder in den Bann gezogen sein (oft scherzhaft oder kritisch)",
+      "meaning_zh": "深陷于……之中；被……牢牢迷住/控制（字面：落入……的魔爪）",
+      "meaning_en": "to be in the clutches/grip of something",
+      "quote_de": "[18:54] Und Janusz ist ja auch völlig in den Fängen der künstlichen Intelligenz.",
+      "example_de": "Seit er dieses neue Strategiespiel entdeckt hat, ist er abends völlig in dessen Fängen.",
+      "example_zh": "自从他发现了这款新策略游戏，每到晚上就彻底深陷其中无法自拔。",
+      "example_en": "Ever since he discovered that new strategy game, he's been completely in its grip every evening.",
+      "audio_url": "audio/vocab/in_den_faengen_von_etwas_sein_97d11a.m4a",
+      "audio_source": "tts",
+      "context_sec": 1132,
+      "context_time": "18:52"
+    },
+    {
+      "word": "ausgelastet",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit Aufgaben, Arbeit oder Eindrücken voll beansprucht und gut beschäftigt",
+      "meaning_zh": "满负荷的；充分充实的；工作排得很满的",
+      "meaning_en": "fully occupied; working at full capacity; creatively/professionally stretched",
+      "quote_de": "[19:36] Also auf der ersten Fahrradtour dieses Jahr war ich ja sehr beschäftigt, weil ich auch eigentlich ein Video gedreht habe. Da war ich also kreativ ausgelastet.",
+      "example_de": "Momentan bin ich mit meinen drei Kursen und dem Nebenjob ziemlich ausgelastet.",
+      "example_zh": "眼下我同时上着三门课还打着一份零工，时间安排得满满当当。",
+      "example_en": "At the moment I'm pretty much at full capacity with my three courses and my part-time job.",
+      "ipa": "ˈaʊ̯sɡəˌlastət",
+      "audio_url": "https://www.dwds.de/audio/025/auslasten.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1174,
+      "context_time": "19:34"
+    },
+    {
+      "word": "in etwas ausarten",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein unerwünschtes, übertriebenes oder negatives Ausmaß annehmen",
+      "meaning_zh": "演变成（不良局面）；失控发展为……",
+      "meaning_en": "to escalate into; to degenerate/turn into something negative",
+      "quote_de": "[20:32] Das ist dann aber in Stress ausgeartet, aber ich konnte irgendwie auch nicht nichts machen.",
+      "example_de": "Die eigentlich harmlose Diskussion ist plötzlich in einen heftigen Streit ausgeartet.",
+      "example_zh": "这场原本温和的讨论突然演变成了一场激烈的争吵。",
+      "example_en": "The originally harmless discussion suddenly escalated into a heated argument.",
+      "audio_url": "audio/vocab/in_etwas_ausarten_1c36d9.m4a",
+      "audio_source": "tts",
+      "context_sec": 1230,
+      "context_time": "20:30"
+    },
+    {
+      "word": "abrutschen",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ungewollt in einen schlechteren Zustand, eine schlechte Gewohnheit oder eine Krise geraten",
+      "meaning_zh": "滑落；陷入（不良状态或阶段）；下滑",
+      "meaning_en": "to slip into (a bad state/phase); to slide down",
+      "quote_de": "[21:00] Ich bin definitiv auch schon in Phasen abgerutscht im Leben, wo ich dann zu wenig die anderen Komponenten hatte.",
+      "example_de": "Ohne klare Grenzen zwischen Arbeit und Freizeit kann man schnell in einen ungesunden Rhythmus abrutschen.",
+      "example_zh": "如果工作和休闲之间没有明确界限，人很容易就会滑入不健康的生活节奏。",
+      "example_en": "Without clear boundaries between work and free time, you can quickly slip into an unhealthy rhythm.",
+      "ipa": "ˈapʀʊʧn̩",
+      "audio_url": "https://www.dwds.de/audio/021/abrutschen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1258,
+      "context_time": "20:58"
+    },
+    {
+      "word": "stoisch",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "unerschütterlich ruhig, gelassen und ohne sich von Schwierigkeiten aus der Fassung bringen zu lassen",
+      "meaning_zh": "泰然处之的；淡定坚忍的；不动声色的（源自斯多葛学派）",
+      "meaning_en": "stoic; calm and unruffled in the face of adversity",
+      "quote_de": "[25:12] Und wenn es einem mal nicht so gut geht oder ein Tag mal nicht so gut läuft, dann versuche ich da immer so ein bisschen stoisch zu bleiben.",
+      "example_de": "Trotz zweistündiger Zugverspätung blieb sie völlig stoisch und las einfach ihr Buch weiter.",
+      "example_zh": "尽管火车晚点了整整两个小时，她依然泰然自若，只是淡定地继续看自己的书。",
+      "example_en": "Despite a two-hour train delay, she remained completely stoic and simply kept reading her book.",
+      "ipa": "ˈʃtoːɪʃ",
+      "audio_url": "https://www.dwds.de/audio/020/stoisch.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1510,
+      "context_time": "25:10"
+    },
+    {
+      "word": "Stillstand",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-(e)s, (meist Sg.)",
+      "meaning_de": "das Fehlen von Bewegung, Fortschritt oder Weiterentwicklung",
+      "meaning_zh": "停滞；停滞不前；停顿",
+      "meaning_en": "standstill; stagnation",
+      "quote_de": "[25:40] Und das Wichtigste, glaube ich, für mich ist, dass ich keinen Stillstand habe.",
+      "example_de": "Für viele Unternehmer bedeutet Stillstand im digitalen Zeitalter automatisch Rückschritt.",
+      "example_zh": "在数字时代，对许多企业家而言，停滞不前就自动意味着倒退。",
+      "example_en": "For many entrepreneurs in the digital age, stagnation automatically means moving backward.",
+      "ipa": "ˈʃtɪlˌʃtant",
+      "audio_url": "https://www.dwds.de/audio/003/der_Stillstand.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1538,
+      "context_time": "25:38"
+    },
+    {
+      "word": "Prämie",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "eine Belohnung, Vergünstigung oder Geldzahlung als Auszeichnung oder im Rahmen eines Bonusprogramms",
+      "meaning_zh": "奖励；积分兑换礼品；奖金",
+      "meaning_en": "reward; bonus; perk",
+      "quote_de": "[28:00] … und wenn man dann viel Bahn fährt, dann kriegt man irgendwann Prämien, zum Beispiel Freifahrten.",
+      "example_de": "Mit meinen gesammelten Bonuspunkten habe ich mir eine Prämie für die nächste Bahnreise gesichert.",
+      "example_zh": "我用攒下的积分给自己兑换了一份下次坐火车的奖励福利。",
+      "example_en": "With my collected bonus points, I secured a reward for my next train trip.",
+      "ipa": "ˈpʀɛːmi̯ə",
+      "audio_url": "https://www.dwds.de/audio/006/die_Praemie.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1678,
+      "context_time": "27:58"
+    },
+    {
+      "word": "sich auslassen / Luft rauslassen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "seinem Ärger freien Lauf lassen; sich ausführlich über etwas beschweren und dadurch erleichtern",
+      "meaning_zh": "尽情倾吐/吐槽；发泄不满；出出气",
+      "meaning_en": "to vent; to let off steam",
+      "quote_de": "[29:24] Danke, Cari, dass ich mich bei dir auslassen durfte. – Sehr gerne, immer wieder – ein bisschen Luft rauslassen.",
+      "example_de": "Manchmal tut es einfach gut, bei einem guten Freund kurz Luft rauszulassen, wenn im Büro alles schiefläuft.",
+      "example_zh": "办公室里诸事不顺的时候，找个好朋友稍微吐吐槽、出出气，有时候真的会舒服很多。",
+      "example_en": "Sometimes it just feels good to let off a little steam with a close friend when everything goes wrong at the office.",
+      "ipa": "ˈaʊ̯sˌlasn̩",
+      "audio_url": "https://www.dwds.de/audio/015/auslassen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1762,
+      "context_time": "29:22"
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（基于 Easy German #714 内容原创编撰）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum ist Cari eigentlich nach Marokko gereist?",
+            "prompt_zh": "Cari 这次去摩洛哥的核心原因是什么？",
+            "options": [
+              "A. Weil sie dort ein eigenes Easy-German-Büro eröffnen möchte.",
+              "B. Weil laut YouTube-Statistik die größte Zuschauergruppe von Easy German aus Marokko kommt und sie das vor Ort untersuchen wollte.",
+              "C. Weil sie mit Janusz und Manuel eine einmonatige Wüstentour geplant hatte."
+            ],
+            "answer": "B",
+            "explanation_zh": "Cari 提到，尽管摩洛哥只有 3800 万人口，却是 Easy German 在 YouTube 上人数最多的观众来源国，甚至超过了印度和美国，她一开始都不太敢相信，于是决定亲自前往实地探访。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Welche Gründe nennt Cari dafür, dass so viele junge Menschen in Marokko Deutsch lernen?",
+            "prompt_zh": "Cari 提到了哪些原因解释为什么如此多的摩洛哥年轻人正在学习德语？",
+            "options": [
+              "A. Viele möchten eine Ausbildung (besonders in der Pflege) in Deutschland machen, kennen positive Erfolgsgeschichten von Verwandten dort und suchen angesichts hoher Jugendarbeitslosigkeit berufliche Perspektiven.",
+              "B. Deutsch ist seit diesem Jahr das einzige Pflichtfach an allen marokkanischen Schulen.",
+              "C. Alle marokkanischen Zuschauer sind eigentlich nur automatisierte KI-Bots."
+            ],
+            "answer": "A",
+            "explanation_zh": "Cari 采访发现，绝大多数受访者想去德国做职业培训（尤其是护理培训），很多人有亲友在德国并听过真实的成功故事，同时摩洛哥人口非常年轻、青年失业率较高，促使大家去海外寻找职业机会。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Warum lässt sich Caris perfekter Tag ihrer Meinung nach nicht klar in „Arbeitstag“ und „freien Tag“ unterteilen?",
+            "prompt_zh": "为什么 Cari 认为自己心目中“完美的一天”无法明确划分为“工作日”和“休息日”？",
+            "options": [
+              "A. Weil sie am liebsten sieben Tage die Woche jeweils zehn Stunden im Büro arbeitet.",
+              "B. Weil sie im Urlaub nie etwas erleben möchte und nur im Hotelzimmer bleibt.",
+              "C. Weil ihr perfekter Tag eine Mischung aus ein paar Stunden produktiver Arbeit, Bewegung, neuen Erlebnissen oder Zeit mit Freunden und Zeit zum Reflektieren ist."
+            ],
+            "answer": "C",
+            "explanation_zh": "Cari 拒绝两种极端——既不想整天枯坐办公室，也不想特种兵式旅行到消化不良；她最理想的日子是运动、高效工作约三小时、出门体验新事物或与朋友相处，再加上静心反思的完美混合。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Was hat sich bei Manuel in den letzten Jahren verändert, sodass er derzeit „wirklich viele perfekte Tage“ erlebt?",
+            "prompt_zh": "Manuel 近几年发生了什么变化，让他现在能够拥有“非常多完美的日子”？",
+            "options": [
+              "A. Er hat komplett aufgehört zu arbeiten und macht nur noch Urlaub in Kanada.",
+              "B. Er integriert Bewegung, Eisbaden und bewusste Entspannung (wie Lesen vor dem Schlafengehen) in seinen Alltag und wird im Unternehmen durch den neuen Mitarbeiter Jonathan spürbar entlastet.",
+              "C. Er arbeitet überhaupt nicht mehr am Computer und verzichtet auf alle privaten Projekte."
+            ],
+            "answer": "B",
+            "explanation_zh": "Manuel 提到他现在很好地平衡了创作/AI 小项目、运动、隔天一次的零度冰浴、社交互动以及睡前阅读等放松时间，再加上公司新招的同事 Jonathan 分担了大量工作，他不再像四年前那样压力山大。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Worüber ärgert sich Manuel in der Rubrik „Das nervt“ am Ende der Episode?",
+            "prompt_zh": "在节目最后的“好烦啊（Das nervt）”板块中，Manuel 吐槽的是什么事？",
+            "options": [
+              "A. Darüber, dass es für die Deutsche Bahn gar kein Bonusprogramm gibt.",
+              "B. Darüber, dass immer mehr Services und Aktionen (z. B. bestimmte Bahn-Prämien oder Neobroker) ausschließlich in einer Smartphone-App und nicht mehr im Computer-Browser funktionieren.",
+              "C. Darüber, dass die Easy-German-Mitgliedschaft nur als Smartphone-App verfügbar ist."
+            ],
+            "answer": "B",
+            "explanation_zh": "Manuel 并非讨厌手机 App，但他在家坐在书桌前时更喜欢用配着鼠标键盘的电脑高效办事；德铁积分优惠邮件写着“仅限 App 内使用”，让他觉得强迫用户全天用手机的做法非常烦人。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "dahintergestiegen",
+          "anmaßen",
+          "deckt",
+          "vorantreiben",
+          "ausgeartet",
+          "Stillstand"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Cari findet das große Interesse an der deutschen Sprache in Marokko faszinierend, ist aber noch nicht ganz _______, warum gerade die Pflegeausbildung dort so beliebt ist.",
+            "answer": "dahintergestiegen",
+            "explanation_zh": "dahintersteigen（口语）意为“弄明白、摸清门道”，完成时用 sein + dahintergestiegen。"
+          },
+          {
+            "number": 2,
+            "text_de": "Da sie erst zwei Städte gesehen hat, will sich Cari nicht _______, ein abschließendes Urteil über ganz Marokko abzugeben.",
+            "answer": "anmaßen",
+            "explanation_zh": "sich etwas anmaßen 意为“妄自、自以为有资格（下评判或做某事）”，此处为情态动词 will 后的不定式。"
+          },
+          {
+            "number": 3,
+            "text_de": "Manuels Vorstellung von einem gelungenen Tag _______ sich weitgehend mit Caris fünf wichtigsten Bedürfnissen.",
+            "answer": "deckt",
+            "explanation_zh": "sich mit etwas decken 意为“与……吻合、一致”，主语为第三人称单数 Vorstellung，故变位为 deckt。"
+          },
+          {
+            "number": 4,
+            "text_de": "Selbst am Wochenende möchte Manuel ein paar Stunden am Schreibtisch sitzen und eigene KI-Projekte _______.",
+            "answer": "vorantreiben",
+            "explanation_zh": "etwas vorantreiben 意为“推动、推进（项目等）”，此处与情态动词 möchte 连用，填原形 vorantreiben。"
+          },
+          {
+            "number": 5,
+            "text_de": "Während ihrer Weltreise wollte Cari eigentlich einen privaten Vlog drehen, doch das Projekt ist schnell in Stress _______.",
+            "answer": "ausgeartet",
+            "explanation_zh": "in etwas ausarten 意为“演变成（不良局面）”，完成时用 sein + ausgeartet。"
+          },
+          {
+            "number": 6,
+            "text_de": "Lieber nimmt Cari gelegentlich einen schwierigen Tag in Kauf, als jeden Tag das Gleiche zu tun und einen persönlichen _______ zu erleben.",
+            "answer": "Stillstand",
+            "explanation_zh": "der Stillstand 意为“停滞、停滞不前”，此处作第四格宾语（einen persönlichen Stillstand）。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Redewendungen & Ausdrücke zuordnen",
+        "title_zh": "第三部分：惯用语与核心表达配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "jemanden mit offenen Armen begrüßen",
+            "match": "jemanden äußerst herzlich und gastfreundlich willkommen heißen",
+            "meaning_zh": "张开双臂热烈欢迎某人",
+            "answer": "jemanden äußerst herzlich und gastfreundlich willkommen heißen",
+            "explanation_zh": "节目中 Cari 用来形容摩洛哥观众的热情，并顺势自然过渡到 Easy German 会员社群的温馨氛围。"
+          },
+          {
+            "number": 2,
+            "term": "08/15 (nullachtfünfzehn)",
+            "match": "völlig standardmäßig, gewöhnlich und ohne Besonderheit",
+            "meaning_zh": "千篇一律的；平庸无奇的",
+            "answer": "völlig standardmäßig, gewöhnlich und ohne Besonderheit",
+            "explanation_zh": "Cari 说自己努力争取到了自由，不想白白浪费它、只过着千篇一律的“08/15标准日常”。"
+          },
+          {
+            "number": 3,
+            "term": "in den Fängen von etwas sein",
+            "match": "völlig von einer Sache gefesselt oder in deren Bann gezogen sein",
+            "meaning_zh": "深陷于……之中；被……牢牢迷住",
+            "answer": "völlig von einer Sache gefesselt oder in deren Bann gezogen sein",
+            "explanation_zh": "Cari 幽默地形容 Janusz 和 Manuel 如今都彻底“落入人工智能的魔掌”，整天用 AI 折腾新玩意儿。"
+          },
+          {
+            "number": 4,
+            "term": "Abstand von etwas nehmen",
+            "match": "sich zeitweise bewusst von einer Arbeit oder Situation lösen",
+            "meaning_zh": "与……拉开距离；暂时抽离",
+            "answer": "sich zeitweise bewusst von einer Arbeit oder Situation lösen",
+            "explanation_zh": "Manuel 提到度假时暂时从 Easy German 的日常工作中抽离出来，回来时会感觉焕然一新。"
+          },
+          {
+            "number": 5,
+            "term": "Luft rauslassen",
+            "match": "seinen Ärger oder Frust aussprechen und sich dadurch erleichtern",
+            "meaning_zh": "发泄不满；出出气、吐吐槽",
+            "answer": "seinen Ärger oder Frust aussprechen und sich dadurch erleichtern",
+            "explanation_zh": "节目结尾 Manuel 感谢 Cari 听自己吐槽强制使用手机 App 的烦恼，Cari 笑着说随时欢迎来“放放气”。"
+          }
+        ]
+      }
+    ]
+  }
+}

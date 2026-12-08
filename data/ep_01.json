@@ -421,7 +421,8 @@
       "audio_url": "https://www.dwds.de/audio/030/die_Bestrebung.mp3",
       "audio_source": "dwds",
       "context_sec": 232,
-      "context_time": "03:52"
+      "context_time": "03:52",
+      "ipa": "bəˈʃtʁeːbʊŋ"
     },
     {
       "word": "willkürlich",
@@ -435,7 +436,8 @@
       "audio_url": "https://www.dwds.de/audio/006/willkuerlich.mp3",
       "audio_source": "dwds",
       "context_sec": 232,
-      "context_time": "03:52"
+      "context_time": "03:52",
+      "ipa": "ˈvɪlˌkyːɐ̯lɪç"
     },
     {
       "word": "die Strafanzeige",
@@ -637,7 +639,8 @@
       "example_zh": "该机构垫付律师费，以便受害者能够提起诉讼。",
       "example_en": "The organization advances the legal fees so that victims can file a lawsuit.",
       "audio_url": "https://www.dwds.de/audio/112/vorschiessen.mp3",
-      "audio_source": "dwds"
+      "audio_source": "dwds",
+      "ipa": "ˈfoːɐ̯ˌʃiːsn̩"
     },
     {
       "word": "der Diskurs",

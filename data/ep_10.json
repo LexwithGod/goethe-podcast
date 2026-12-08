@@ -394,7 +394,8 @@
       "audio_url": "https://www.dwds.de/audio/014/vakant.mp3",
       "audio_source": "dwds",
       "context_sec": 89,
-      "context_time": "01:29"
+      "context_time": "01:29",
+      "ipa": "vaˈkant"
     },
     {
       "word": "Gremium",
@@ -429,7 +430,8 @@
       "audio_url": "https://www.dwds.de/audio/012/der_Belang.mp3",
       "audio_source": "dwds",
       "context_sec": 195,
-      "context_time": "03:15"
+      "context_time": "03:15",
+      "ipa": "bəˈlaŋ"
     },
     {
       "word": "Lehrstelle",
@@ -446,7 +448,8 @@
       "audio_url": "https://www.dwds.de/audio/009/die_Lehrstelle.mp3",
       "audio_source": "dwds",
       "context_sec": 195,
-      "context_time": "03:15"
+      "context_time": "03:15",
+      "ipa": "ˈleːɐ̯ˌʃtɛlə"
     },
     {
       "word": "Fachkräftemangel",
@@ -516,7 +519,8 @@
       "audio_url": "https://www.dwds.de/audio/019/verblueffen.mp3",
       "audio_source": "dwds",
       "context_sec": 336,
-      "context_time": "05:36"
+      "context_time": "05:36",
+      "ipa": "fɛɐ̯ˈblʏfn̩"
     },
     {
       "word": "umlagefinanziert",
@@ -603,7 +607,8 @@
       "audio_url": "https://www.dwds.de/audio/012/die_Selbstverpflichtung.mp3",
       "audio_source": "dwds",
       "context_sec": 621,
-      "context_time": "10:21"
+      "context_time": "10:21",
+      "ipa": "ˈzɛlpstfɛɐ̯ˌp͡flɪçtʊŋ"
     },
     {
       "word": "am Zug sein",

@@ -1,6 +1,6 @@
 # Project Context & Decision Log
 
-Last synced: 2026-12-07
+Last synced: 2026-12-08
 
 ## 1. Project Identity
 
@@ -35,6 +35,16 @@ All 15 currently published episodes of Season 2 (*Sie verändern Deutschland*) a
 | 14 | `data/ep_14.json` | Folge 14: Moore retten | Prof. Dr. Hans Joosten | official | curated |
 | 15 | `data/ep_15.json` | Folge 15: Gegen Obdachlosigkeit | Corinna Müncho | official | curated |
 
+### Channel 2: Easy German Podcast (`data/easygerman/ep_*.json`)
+
+- **RSS Feed**: `https://proxyfeed.svmaudio.com/feeds/easygerman/feed.xml` (snapshot in `easygerman_rss_meta.json`, 10 episodes published since Nov 2026: `#707`–`#716`).
+- **Completed (Pilot Batch — Latest 3 Episodes)**:
+  - `#716` (`2026-12-05`, 33:37): `data/easygerman/ep_716.json` — *Ich-Handbuch* (53 blocks, 24 vocab, 16 exercises)
+  - `#715` (`2026-12-01`, 34:24): `data/easygerman/ep_715.json` — *Berlin ist nicht Deutschland* (64 blocks, 24 vocab, 16 exercises)
+  - `#714` (`2026-11-28`, 30:26): `data/easygerman/ep_714.json` — *Die Jagd nach dem perfekten Tag* (53 blocks, 24 vocab, 16 exercises)
+- **Pending Nov 2026 Backlog (ready to process on user confirmation)**:
+  - `#713` (Außen hui, innen pfui), `#712` (Die meisten Unfälle passieren im Haushalt), `#711` (In Fahrt kommen), `#710` (Warum lebt Manuel so ordentlich?), `#709` (Unfreundlichkeitstrainings bei Aldi), `#708` (So hilft eine Hebamme), `#707` (Mit dem System befreundet).
+
 ## 3. Data Schema (`data/ep_XX.json`)
 
 Each episode file in `data/ep_XX.json` must follow this schema:
@@ -56,6 +66,11 @@ Each episode file in `data/ep_XX.json` must follow this schema:
 
 ## 5. Changelog
 
+- **2026-12-08 (Easy German Channel)**:
+  - Upgraded `build.py` and `index.html` to a multi-podcast reader with a sidebar channel switcher (`歌德 · kurz & bündig` + `Easy German`) and clickable per-paragraph `▶ MM:SS` audio jump buttons.
+  - Upgraded `enrich_pronunciation.py` to support recursive multi-channel incremental enrichment and direct ASR `[MM:SS]` podcast context jumps.
+  - Transcribed (via local Apple Metal `faster-whisper`), translated (DE/ZH/EN), enriched (DWDS MP3 + IPA + local `.m4a` + context jumps), and added the first 3 Easy German episodes (`#714`, `#715`, `#716`); 7 earlier Nov 2026 episodes (`#707`–`#713`) are cataloged in `easygerman_rss_meta.json` ready for batch expansion.
+  - Expanded weekly Monday 09:00 monitor (`Goethe Podcast Weekly Monitor`) to track both Goethe `kurz & bündig` and Easy German RSS feeds.
 - **2026-12-08**:
   - Added full vocabulary pronunciation support across all 15 episodes (357/357 entries): 220 DWDS studio German dictionary MP3s, 137 local `audio/vocab/*.m4a` German AAC recordings (2.0 MB total), 177 IPA transcriptions, 329 podcast original-context audio jump buttons (`🎙 听原文`), and per-example-sentence `🔊` playback via `enrich_pronunciation.py` + `build.py`.
 - **2026-12-07**:

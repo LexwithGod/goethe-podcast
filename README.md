@@ -1,6 +1,8 @@
-# kurz & bündig — 歌德学院德语播客中德英三语精读库
+# 德语播客中德英三语精读库（Goethe kurz & bündig · Easy German）
 
-本项目持续维护歌德学院（Goethe-Institut）**Europanetzwerk Deutsch** 旗下德语播客 **《kurz & bündig》**（第二季《Sie verändern Deutschland》，B2/C1 级别）的完整学习资料，输出为单一可离线打开的交互式 HTML 阅读器。
+本项目持续维护多档德语播客的完整三语精读学习资料，输出为单一可离线打开的交互式 HTML 阅读器（支持左侧一键切换栏目）：
+1. **歌德学院（Goethe-Institut）《kurz & bündig》** — 第二季《Sie verändern Deutschland》（15 期完整收录，B2/C1）
+2. **Easy German Podcast** — *Deutsch lernen mit Muttersprachlern*（2026 年 11 月起更新剧集，已上线最新 3 期 `#714`–`#716`，`#707`–`#713` 待按需补齐）
 
 ## 核心特性
 

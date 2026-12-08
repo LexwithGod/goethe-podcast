@@ -360,7 +360,8 @@
       "audio_url": "https://www.dwds.de/audio/004/der_Bestand.mp3",
       "audio_source": "dwds",
       "context_sec": 22,
-      "context_time": "00:22"
+      "context_time": "00:22",
+      "ipa": "bəˈʃtant"
     },
     {
       "word": "binden",
@@ -409,7 +410,8 @@
       "audio_url": "https://www.dwds.de/audio/021/die_Aufforstung.mp3",
       "audio_source": "dwds",
       "context_sec": 98,
-      "context_time": "01:38"
+      "context_time": "01:38",
+      "ipa": "ˈaʊ̯fˌfɔʁstʊŋ"
     },
     {
       "word": "Setzling",
@@ -423,7 +425,8 @@
       "audio_url": "https://www.dwds.de/audio/054/der_Setzling.mp3",
       "audio_source": "dwds",
       "context_sec": 98,
-      "context_time": "01:38"
+      "context_time": "01:38",
+      "ipa": "ˈzɛt͡slɪŋ"
     },
     {
       "word": "ausdehnen",
@@ -614,7 +617,8 @@
       "audio_url": "https://www.dwds.de/audio/120/die_Rahmenbedingung.mp3",
       "audio_source": "dwds",
       "context_sec": 661,
-      "context_time": "11:01"
+      "context_time": "11:01",
+      "ipa": "ˈʁaːmənbəˌdɪŋʊŋən"
     },
     {
       "word": "zwischen den Stühlen sitzen / sein",

@@ -391,7 +391,8 @@
       "audio_url": "https://www.dwds.de/audio/020/umkrempeln.mp3",
       "audio_source": "dwds",
       "context_sec": 28,
-      "context_time": "00:28"
+      "context_time": "00:28",
+      "ipa": "ˈʊmˌkʁɛmpl̩n"
     },
     {
       "word": "ran an die Wurst gehen / wollen",
@@ -498,7 +499,8 @@
       "audio_url": "https://www.dwds.de/audio/120/die_Rahmenbedingung.mp3",
       "audio_source": "dwds",
       "context_sec": 439,
-      "context_time": "07:19"
+      "context_time": "07:19",
+      "ipa": "ˈʁaːmənbəˌdɪŋʊŋən"
     },
     {
       "word": "Massentierhaltung",
@@ -607,7 +609,8 @@
       "audio_url": "audio/vocab/der_knackpunkt_e6fcef.m4a",
       "audio_source": "tts",
       "context_sec": 675,
-      "context_time": "11:15"
+      "context_time": "11:15",
+      "ipa": "ˈknakˌpʊŋkt"
     },
     {
       "word": "sich zu Tode arbeiten",

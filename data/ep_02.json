@@ -359,7 +359,8 @@
       "audio_url": "https://www.dwds.de/audio/031/die_Blutspende.mp3",
       "audio_source": "dwds",
       "context_sec": 26,
-      "context_time": "00:26"
+      "context_time": "00:26",
+      "ipa": "ˈbluːtˌʃpɛndə"
     },
     {
       "word": "unter besonderen Umständen",
@@ -506,7 +507,8 @@
       "example_zh": "前往高风险地区出境旅行后，献血者通常会被暂缓献血数周。",
       "example_en": "After traveling abroad to a risk area, blood donors are often deferred for several weeks.",
       "audio_url": "https://www.dwds.de/audio/018/zurueckstellen.mp3",
-      "audio_source": "dwds"
+      "audio_source": "dwds",
+      "ipa": "t͡suˈʁʏkˌʃtɛlən"
     },
     {
       "word": "die Abstinenz",
@@ -520,7 +522,8 @@
       "audio_url": "https://www.dwds.de/audio/010/die_Abstinenz.mp3",
       "audio_source": "dwds",
       "context_sec": 197,
-      "context_time": "03:17"
+      "context_time": "03:17",
+      "ipa": "apstiˈnɛnt͡s"
     },
     {
       "word": "die Promiskuität",
@@ -549,7 +552,8 @@
       "audio_url": "https://www.dwds.de/audio/003/die_Diskriminierung.mp3",
       "audio_source": "dwds",
       "context_sec": 222,
-      "context_time": "03:42"
+      "context_time": "03:42",
+      "ipa": "dɪskʁimiˈniːʁʊŋ"
     },
     {
       "word": "rückläufig",
@@ -595,7 +599,8 @@
       "audio_url": "https://www.dwds.de/audio/030/der_Bremsklotz.mp3",
       "audio_source": "dwds",
       "context_sec": 438,
-      "context_time": "07:18"
+      "context_time": "07:18",
+      "ipa": "ˈbʁɛmsˌklɔt͡s"
     },
     {
       "word": "etwas auf die Agenda bringen",

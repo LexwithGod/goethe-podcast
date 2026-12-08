@@ -1,0 +1,1087 @@
+{
+  "id": "eg-716",
+  "number": 716,
+  "channel": "easygerman",
+  "title_de": "716: Ich-Handbuch",
+  "title_zh": "第 716 期：个人使用说明书（Ich-Handbuch）",
+  "title_en": "716: User Manual for Yourself (Ich-Handbuch)",
+  "host": "Cari & Janusz",
+  "guest": "",
+  "duration": "33:37",
+  "pub_date": "2026-12-05",
+  "audio_url": "https://easy-german.cdn.svmaudio.com/secure/af6cfb97-64a0-421a-aeab-b7531633e485/egp716.mp3?dest-id=3776181",
+  "episode_link": "https://www.easygerman.fm/716",
+  "source_pdf": "ASR 转写（Easy German 官方免费音频）",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-08",
+  "summary_zh": "本期 Easy German 播客由 Cari、Manuel 和 Janusz 共同主持。节目开场，一向开朗的 Janusz 吐槽原本空闲的一天突然被各种日程填满，三人由此聊起日程同步故障、ADHD 带来的规划难题，以及本周地道表达“Klagen auf hohem Niveau”（身在福中不知福 / 站在高处抱怨）。随后在回访环节中，Janusz 回应了拉脱维亚听众 Ginta 的来信，澄清了此前节目中关于俄乌战争与波兰安全表态引发的误解，三人也深入探讨了“普通人究竟该在多大程度上参与政治议题”。节目最后进入温馨环节：大家介绍了团队心理健康日上各自撰写的“个人使用说明书”（Me-Manual / Ich-Handbuch），并朗读了 Janusz 既幽默又感人肺腑的团队致谢信。",
+  "summary_en": "In this episode of the Easy German Podcast, Cari, Manuel, and Janusz kick off with an unusually frustrated Janusz whose supposedly free day suddenly filled up with appointments—sparking a lively chat about calendar glitches, ADHD, and the Expression of the Week, \"Klagen auf hohem Niveau\" (first-world problems). Next, in a follow-up segment, Janusz addresses an email from listener Ginta in Latvia to clear up a misunderstanding from an earlier episode about the war in Ukraine, leading into a thoughtful debate on political engagement and personal limits. Finally, to lighten the mood, the trio shares excerpts from their team's \"Me-Manuals\" (Ich-Handbücher) written during Easy Languages' Mental Health Day, culminating in Janusz's hilarious yet deeply moving thank-you message to the entire team.",
+  "blocks": [
+    {
+      "type": "question",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Thema 1: Kalenderprobleme & Ausdruck der Woche „Klagen auf hohem Niveau“",
+      "zh": "话题一：日程表风波与本周表达“Klagen auf hohem Niveau”",
+      "en": "Topic 1: Calendar Troubles & Expression of the Week \"Klagen auf hohem Niveau\""
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz, Cari & Manuel",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Wann lernt ihr endlich oder macht einen Text daraus? Kann dieses Lalalala nicht mehr hören. Da ist jemand wohl mit dem falschen Bein zuerst aufgestanden heute. Ja, ich würde gerne darüber erzählen. Ist das geplant, worüber du schlecht drauf bist? Dann schieß los. Erst mal herzlich willkommen zum Easy German Podcast. Heute, wie ihr schon hört, mit Manuel, Cari und dem frustrierten Janusz. Janusz, so kennt man dich gar nicht. Du bist normalerweise unser Gute-Laune-Bär. Du bist die Person, die alle lieben bei Easy German.",
+      "zh": "你们什么时候才学会，或者干脆给片头曲写个歌词啊？我实在受不了这个“啦啦啦啦啦”了。看来今天有人起床下错脚啦（心情不好）。嗯，我还真想聊聊这事。你是专门打算吐槽让你心情不好的事吗？那就赶紧说吧。首先，热烈欢迎收听 Easy German 播客！正如大家刚才听到的，今天陪大家聊天的是 Manuel、Cari，还有满肚子郁闷的 Janusz。Janusz，你平时可不是这样的啊。你一向是我们的“开心果小熊”，是 Easy German 里人见人爱的角色。",
+      "en": "When are you guys finally going to learn, or at least write lyrics for it? I can't stand hearing that \"la-la-la-la-la\" anymore. Looks like someone woke up on the wrong side of the bed today. Yeah, I'd actually like to talk about it. Is what you're in a bad mood about planned? Then fire away. First of all, a warm welcome to the Easy German Podcast. Today, as you can already hear, with Manuel, Cari, and a frustrated Janusz. Janusz, we're not used to seeing you like this. You're normally our Mr. Good-Mood. You're the person everyone loves at Easy German."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 57,
+      "time": "00:57",
+      "de": "Ich treffe sehr viele Menschen, die sagen, Janusz ist mein Lieblingscharakter. Und das sagen sie auch, wenn du gar nicht dabei bist, ohne zu denken, dass vielleicht mich das verletzt. Nein, tut das natürlich nicht. Aber Janusz, so viele Leute lieben dich und heute willst du uns also erzählen, du bist frustriert. Ja, und zwar, erstens, es dauerte sehr lange, bis ich gelernt habe, unseren Kalender zu benutzen. Ich habe nie in den Kalender reingeschaut, weil ich hatte meine eigenen Notizen und damit bin ich auch gut zurechtgekommen.",
+      "zh": "我遇到过好多人说：“Janusz 是我最喜欢的角色。”而且他们当着我面、趁你不在的时候也这么说，完全没想过这会不会伤我的心。哈哈，当然不会啦。不过 Janusz，这么多人都喜欢你，结果今天你要跟大家说你很郁闷。对，事情是这样的：首先，我花了很长时间才学会用咱们的共享日历。我以前从来不看日历，因为我自己记笔记，靠那个也能应付得挺好。",
+      "en": "I meet so many people who say, \"Janusz is my favorite character.\" And they even say that when you're not around, without thinking it might hurt my feelings. No, of course it doesn't. Anyway, Janusz, so many people love you, and today you want to tell us you're frustrated. Yes—well, first of all, it took a very long time until I learned how to use our calendar. I never used to look at the calendar because I had my own notes and I got along just fine with those."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz, Cari & Manuel",
+      "start_sec": 94,
+      "time": "01:34",
+      "de": "Und du hast immer auf mich eingeredet: „Ja, wir sind jetzt Profis, wir brauchen einen Kalender.“ So habe ich das gesagt? Ja, wir sind jetzt Profis, wir brauchen einen Kalender. Wann war das, „Profis“, vor vier Monaten oder Jahren? Ja, wann war das? Keine Ahnung. Vielleicht vor einem halben Jahr. Vor einem halben Jahr haben wir begonnen, Kalender zu benutzen in unserem Leben. Auf jeden Fall. Und dann habe ich mich aber sehr schnell dran gewöhnt. Und tatsächlich jeden Tag mache ich mit meinem ersten Kaffee meinen Kalender auf und gucke, was ich für Termine habe.",
+      "zh": "然后你老是苦口婆心地劝我：“对啊，我们现在都是专业人士了，得用日程表。”我是这么说的吗？对啊，“我们现在是专业人士了，得用日程表。”这事儿是什么时候来着？“专业人士”，四个月前还是四年前？呃，什么时候来着？不知道，大概半年前吧。半年前我们才开始在生活里用上日程表。总之，后来我很快就习惯了。现在我确实每天喝第一杯咖啡的时候都会打开日历，看看今天有什么安排。",
+      "en": "And you kept trying to talk me into it: \"Yeah, we're professionals now, we need a calendar.\" Did I really say it like that? Yes, \"we're professionals now, we need a calendar.\" When was that—\"professionals\"—four months or four years ago? Yeah, when was that? No idea. Maybe half a year ago. Half a year ago we started using calendars in our lives. Anyway, I actually got used to it very quickly. And every single day, with my first coffee, I open my calendar and check what appointments I have."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz",
+      "start_sec": 133,
+      "time": "02:13",
+      "de": "Beziehungsweise, ich organisiere das schon einen Tag davor abends, um mich gut auf den nächsten Tag einzustellen. Und ich habe mich sehr gefreut, weil in dem Kalender stand, ich habe gar keine Termine. Ja, dann hat mich Pauline angerufen und hat mich gebeten, dass wir uns um 15 Uhr hier treffen. Und ich dachte: „Oh, tschüss mein freier Tag, aber okay, mache ich, ja.“ Und dann habe ich mit ihr das festgemacht, um 15 Uhr im Büro treffen wir uns und arbeiten. Und dann heute Morgen kam Cari und meinte: „Na ja, aber wir müssen dies und jenes und noch ein Termin und noch ein Termin.“",
+      "zh": "更准确地说，我前一天晚上就会安排好，好让自己提前进入第二天的状态。本来我特别开心，因为日历上显示我今天一个日程都没有。结果 Pauline 给我打来电话，问能不能下午三点在这里见个面。我心想：“哎呀，我的空闲日泡汤了，不过行吧，没问题。”于是我就跟她定好下午三点在办公室碰头干活。结果今天早上 Cari 又跑过来说：“嗯，可是咱们还得做这个、做那个，还有这个安排、那个安排。”",
+      "en": "Or rather, I organize it the evening before so I can mentally prepare for the next day. And I was really happy because the calendar said I had no appointments at all. Then Pauline called me and asked if we could meet here at 3 p.m. And I thought, \"Oh, goodbye free day, but okay, I'll do it.\" So I locked that in with her—we'd meet at the office at 3 p.m. and work. And then this morning Cari came along and said, \"Well, we also have to do this and that, plus another appointment and another appointment.\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari, Manuel & Janusz",
+      "start_sec": 175,
+      "time": "02:55",
+      "de": "Zwei. Und dann am liebsten sollte ich mich hier ganz schnell beeilen und dann noch zu einem Arzt gehen dazwischen, was nicht mal physikalisch möglich war. Und das hat mich echt gestresst. Ich würde an dieser Stelle gerne einen Ausdruck einbringen, und zwar: „Klagen auf hohem Niveau“. Ich dachte, jetzt kommt „Das nervt“. Es ist doch verständlich, dass Janusz ein bisschen klagen will. Ja, aber ich finde, es ist Klagen auf hohem Niveau wegen einer Podcastaufnahme und einem Arzttermin so. Und Pauline-Termin auch noch dabei.",
+      "zh": "就两个而已啦。而且最好我还得火速赶来这儿，中间再插个看医生的预约，这在物理上根本不可能实现好吗！我真的压力山大。说到这儿，我想引入一个表达，就是“Klagen auf hohem Niveau”（站着说话不腰疼 / 身在福中不知福地抱怨）。我还以为接下来要进“真烦人（Das nervt）”板块呢。Janusz 想发发牢骚完全可以理解嘛。话是这么说，但我觉得就因为录一期播客加一个看医生的预约就这么抱怨，实在有点“身在福中不知福”啊。还有跟 Pauline 的会面呢！",
+      "en": "Two. And ideally I was supposed to rush over here super fast and somehow squeeze in a doctor's appointment in between, which wasn't even physically possible. And that really stressed me out. At this point, I'd like to introduce an expression, namely \"Klagen auf hohem Niveau\" (complaining at a high level / first-world problems). I thought we were going into the \"Das nervt\" segment. It's understandable that Janusz wants to vent a little. Yeah, but I think complaining over a podcast recording and a doctor's appointment is really first-world problems. Plus the meeting with Pauline!"
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 215,
+      "time": "03:35",
+      "de": "Ja, es ist, ich empfinde das nicht als hohes Niveau. Ich weiß, was du meinst, ja, aber du musst bedenken, ich verbringe meine Tage nie untätig, sondern ich plane dann in diese freie Zeit – diese freie Zeit wird bebaut, bestellt, vollgeklatscht mit meinen eigenen Zielen und Wünschen und Sachen, die ich arbeiten muss. Und wenn das dann abrupt einbricht, dann ... Ich glaube, ich kann das auflösen, weil es gibt Kalenderprobleme. Wir haben das jetzt gerade hier live ausprobiert. Ich glaube, Manuel hat dir eine Einladung zu dieser Podcastaufnahme geschickt.",
+      "zh": "哎，我可不觉得这算什么“高水准抱怨”。我明白你的意思，但你得想想，我从来不会游手好闲地虚度一天，相反我会把这些空闲时间规划好——这些空档会被我填得满满当当，排满我自己的目标、想做的事和必须完成的工作。一旦这些计划突然崩塌，那……我想我能解开这个谜团，因为确实出了日历故障。我们刚才就在这儿现场测试了一下。我记得 Manuel 给你发过今天录播客的日程邀请。",
+      "en": "Yeah, well, I don't feel like it's complaining from a high horse. I know what you mean, sure, but you have to keep in mind that I never spend my days idling; instead, I plan into that free time—that free time gets built up, cultivated, packed full with my own goals, wishes, and things I need to work on. And when that suddenly collapses, then... I think I can clear this up, because there actually are calendar problems. We just tested it live right here. I believe Manuel sent you an invite for this podcast recording."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari, Manuel & Janusz",
+      "start_sec": 261,
+      "time": "04:21",
+      "de": "Nicht nur heute, sondern eigentlich wollten wir dich schon am ... Wann war das? In der letzten Aufnahme. Am Montag einladen. Ich verstehe. Aber da hattest du das auch schon nicht im Kalender. Und ich schätze, dass wir ein technisches Problem haben. Die Technik ist schuld. Ja, Manuel ist unschuldig, wie immer. Ich möchte noch dazu sagen, Janusz, dass wir telefoniert hatten, die Tage, und da habe ich dir alle Termine für die ganze Woche genannt und du hast mir bestätigt, dass du sie aufgeschrieben hast und du hast gesagt: „Okay, ich habe die alle im Blick“ und du wolltest die in deinen Kalender selber eintragen.",
+      "zh": "不光是今天，其实我们本来想在……哪天来着？上次录音的时候，也就是周一邀请你的。我明白了。但当时你的日历里也没有显示。所以我猜是出了技术故障。都是技术的错。是啊，Manuel 一如既往地无辜。Janusz，我还要补充一句：前两天咱们通电话的时候，我把整周的所有日程都告诉你了，你也跟我确认说都记下来了，还说“好了，我都心中有数了”，而且你当时说要自己录进日历里的。",
+      "en": "Not just today—actually, we already wanted to invite you on... when was that? For the last recording. On Monday. I see. But you didn't have it in your calendar back then either. So I'm guessing we have a technical glitch. Technology is to blame. Yes, Manuel is innocent, as always. I would also like to add, Janusz, that we spoke on the phone a few days ago, and I gave you all the appointments for the entire week, and you confirmed you'd written them down and said, \"Okay, I've got them all on my radar,\" and that you'd enter them into your calendar yourself."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 297,
+      "time": "04:57",
+      "de": "Das hast du nicht gemacht. Und noch was nicht gemacht. Also, man muss gucken, wo bei mir die Grenze kommt, wo ich quasi nicht mehr gut funktionieren kann. Das ist auch mit meinem Zahnarzt passiert. Ich war beim Zahnarzt und dann haben sie gesagt: „Pass auf, du hast noch einen Termin in zwei Wochen zur Zahnreinigung.“ – „Zahnreinigung.“ – „Zahnreinigung. Aber das können wir nicht machen. Dann komm morgen.“ Ja. Und ich sagte: „Ja, okay.“ Es war quasi über meine Möglichkeiten. Also, ich hatte so viele Termine, dass ich das verschlafe, und dann wollten sie noch, dass ich um neun Uhr morgens komme, also sprich drei Uhr nachts in meiner Zeitrechnung.",
+      "zh": "结果你没记进去。而且还有别的事也没办。怎么说呢，得看清我的承受极限在哪儿，超过那条线我基本就运转不了了。我去看牙医的时候也遇到这事。我去牙科诊所，他们跟我说：“注意啊，你两周后还有个洗牙预约。”“洗牙（Zahnreinigung）。”“对，洗牙。不过那天我们做不了，你明天来吧。”然后我就答应了“行吧”。这其实已经超出我的承受范围了。我日程本来就多得要睡过头了，而且他们还要我早上九点去——按我的生物钟来算，那简直就是凌晨三点啊！",
+      "en": "You didn't do that. And there's something else you didn't do. Well, you have to see where my limit is, the point where I basically can't function properly anymore. The same thing happened with my dentist. I was at the dentist and they said, \"Look, you have another appointment in two weeks for a teeth cleaning.\" \"Teeth cleaning.\" \"Teeth cleaning. But we can't do it then. Come tomorrow instead.\" Yeah. And I said, \"Yeah, okay.\" It was basically beyond my capacity. I had so many appointments that I ended up oversleeping, plus they wanted me to come at nine in the morning—which is basically three in the middle of the night in my time zone."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 344,
+      "time": "05:44",
+      "de": "Und ich habe es verschlafen und dann kommt natürlich ein Stressanruf von dem Zahnarzt und so: „Noch mal und Sie fliegen“, ungefähr, ja. Das ein kleiner Einblick in die Terminkoordination. Es tut mir so leid, Janusz, weil ich glaube – also wir haben jetzt hier schon ein paar Mal über ADHS gesprochen. Ja. Wie nennt man das? Das ist eine ... psychiatrische Erkrankung? Es ist keine Erkrankung, sondern eine Kondition, die du hast. Und es fällt dir einfach schwerer, Sachen zu planen und zu koordinieren.",
+      "zh": "结果我就真睡过头了，紧接着牙医诊所果然打来一通催命电话，大概意思就是“再这样一次您就别想在这儿看了”。好了，这就是咱们日程协调幕后的一点小插曲。我真的很抱歉，Janusz，因为我觉得——咱们之前在节目里也聊过好几次 ADHD（注意缺陷多动障碍）。对。那该怎么称呼来着？是一种……精神疾病？不算疾病，而是你身上的一种神经特质（状况）。对你来说，规划和协调事务本来就更吃力一些。",
+      "en": "And I overslept, and then of course I got a stressful phone call from the dentist along the lines of, \"One more time and you're kicked out,\" pretty much. So that's a little glimpse behind the scenes of our scheduling. I'm so sorry, Janusz, because I think—well, we've talked about ADHD a few times here already. Yes. What do you call it? Is it a... psychiatric disorder? It's not a disorder, it's a condition that you have. And it's simply harder for you to plan and coordinate things."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari, Manuel & Janusz",
+      "start_sec": 378,
+      "time": "06:18",
+      "de": "Und dafür sind wir ja auch da, um dir zu helfen. Danke. Schon wieder unschuldig. Aber trotzdem musst du natürlich ein bisschen mithelfen und dich vielleicht mal dafür interessieren, warum das so schwer ist. Mein Notizblock ist jetzt im Gelb, Stufe Gelb. Also Janusz hat einen Zettel hier liegen, da hat er sich jetzt Termine aufgeschrieben. Aber ich fürchte, dass die gleich wieder weg sind. Na gut, Janusz, wir werden deinen Kalender ... wir werden das Kalenderproblem beheben, damit alles, was Manuel und ich dir schicken, wieder direkt in deinem Kalender landet.",
+      "zh": "我们在这儿本来也是为了帮你的呀。谢谢，又成无辜的了。不过即便如此，你自己当然也得稍微配合一下，也许可以琢磨一下为什么这事这么难。我的笔记本现在亮黄灯了，黄色预警级别。给大家描述一下，Janusz 桌上正摊着一张纸条，上面刚记了几个日程，但我怕一转眼纸条又不见了。好吧 Janusz，我们会把你的日历……把日历故障修好，这样 Manuel 和我发给你的所有日程都能直接同步进你的日历里。",
+      "en": "And that's what we're here for too, to help you. Thanks. Innocent yet again. Still, you obviously have to pitch in a bit too and maybe take an interest in why it's so difficult. My notepad is on yellow now, alert level yellow. So Janusz has a slip of paper sitting here where he just jotted down appointments—though I'm afraid it'll vanish again in a second. All right, Janusz, we'll fix your calendar... we'll resolve the calendar issue so that everything Manuel and I send you lands straight in your calendar again."
+    },
+    {
+      "type": "question",
+      "start_sec": 409,
+      "time": "06:49",
+      "de": "Follow-up: Missverständnis & politisches Engagement (Krieg in der Ukraine)",
+      "zh": "话题二（回访）：澄清误解与探讨政治参与（俄乌战争）",
+      "en": "Follow-up: Clearing Up a Misunderstanding & Political Engagement (War in Ukraine)"
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 409,
+      "time": "06:49",
+      "de": "Vielen Dank, endlich. Follow-up. Warum wir dich eigentlich eingeladen haben, Janusz, ist ein anderes Thema. Wir haben vor ein paar Wochen eine Frage aus Polen beantwortet. Erinnerst du dich noch? Es ging darum, dass eine junge Dame aus Polen geschrieben hatte. Ich habe den Namen leider vergessen. Sie wollte von dir wissen, ob du dir Sorgen machst wegen der russischen Aggression gegen die Ukraine offenbar, aber natürlich auch gegen Polen. Es war schon ein Jahr alt, diese Nachricht. Und es ging darum, dass in Polen damals russische Raketen eingeschlagen sind.",
+      "zh": "太感谢了，总算搞定了！接下来进入回访环节（Follow-up）。Janusz，我们今天其实是为了另一个话题请你来的。几周前我们回答了一位波兰听众的提问，你还记得吗？当时是一位波兰年轻女士发来的消息，抱歉我忘了她的名字。她想问你，面对俄罗斯对乌克兰——当然也波及波兰——的侵略行为，你会不会感到担忧。那条留言其实是一年前的，当时提到有俄罗斯导弹落入了波兰境内。",
+      "en": "Thank you so much, finally. Follow-up. The real reason we invited you today, Janusz, is a different topic. A few weeks ago we answered a question from Poland. Do you still remember? A young woman from Poland had written in—I've unfortunately forgotten her name. She wanted to know from you whether you worry about Russian aggression against Ukraine, obviously, and of course against Poland as well. The message was already a year old, and it referred to Russian missiles striking in Poland back then."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 455,
+      "time": "07:35",
+      "de": "Drohnen waren, glaube ich, gesichtet. Mittlerweile ... Es ist sehr wichtig, zu unterscheiden und nicht Raketen zu sagen. Ja, mittlerweile sind ja Raketen auch eingeschlagen. Und zwar nämlich genau in der Woche, als wir darüber gesprochen haben, aber nach unserer Aufnahme. Und du hast dann erklärt – grob zusammengefasst hast du gesagt, dass du dir keine Sorgen machst, dass Russland, glaube ich, die NATO-Länder angreifen wird und dass du dich auch sowieso ein bisschen aus der Politik zurückgezogen hast, wenn ich das so zusammenfassen darf.",
+      "zh": "我记得当时好像是发现了无人机。不过后来……区分清楚、别说成导弹其实非常重要。是啊，不过后来导弹也确实落下来了，而且偏偏就在我们聊完这事儿的那一周，只是在我们录完节目之后。当时你解释说——如果我可以粗略概括一下的话——你说你并不担心俄罗斯会攻击北约国家，而且反正你现在也稍微从政治话题中抽身出来了。",
+      "en": "Drones were sighted, I think. Meanwhile... It's very important to distinguish and not say missiles. Yes, though by now missiles have struck too—specifically in the very week we talked about it, just after we recorded. And you explained—to summarize roughly—that you weren't worried Russia would attack NATO countries, and that you'd withdrawn a bit from politics anyway, if I may sum it up like that."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 486,
+      "time": "08:06",
+      "de": "Dann haben wir eine E-Mail bekommen und da wollen wir heute einmal darauf eingehen. Die kommt nämlich von Ginta aus Lettland. Sie hat die auf Englisch geschrieben. Ich paraphrasiere das mal kurz. Sie hat geschrieben, dass sie sehr gerne unseren Podcast hört. Aber am 17. November gab es eine Episode, über die sie nicht aufhören kann nachzudenken – und leider auf eine schlechte Weise. Und sie hat dann geschrieben, dass Janusz' Antwort auf die russischen Aggressionen gegen die Ukraine und auch gegen andere Länder sehr schockierend und auch enttäuschend war und hat ein bisschen darüber geschimpft, dass ihr Eindruck war, dass du dich gar nicht dafür interessierst, was in der Ukraine passiert, und vor allem hat sie auch gesagt: „Hey, in Deutschland kann man vielleicht die Nachrichten ein- und ausblenden, aber die Menschen in der Ukraine oder auch in Lettland können das vielleicht nicht so einfach machen.“",
+      "zh": "随后我们收到了一封电子邮件，今天想专门回应一下。这封信是来自拉脱维亚的 Ginta 用英文写的，我简单转述一下大意。她说自己非常喜欢听我们的播客，但 11 月 17 日的那一期让她久久无法释怀，而且是很不好受的那种。她写道，Janusz 关于俄罗斯侵略乌克兰及其他国家的回答让她感到非常震惊和失望，也批评说她的印象是你根本不在乎乌克兰发生了什么；尤其是她还提到：“喂，在德国你们或许可以随意打开或屏蔽新闻，但身处乌克兰乃至拉脱维亚的人们可没法这么轻易置身事外。”",
+      "en": "Then we received an email that we'd like to address today. It's from Ginta in Latvia. She wrote it in English, so I'll briefly paraphrase it. She wrote that she really loves listening to our podcast, but there was an episode on November 17th that she can't stop thinking about—unfortunately in a bad way. She wrote that Janusz's response to Russian aggression against Ukraine and other countries was very shocking and disappointing, and she vented a bit that her impression was that you don't care at all about what's happening in Ukraine. Above all, she said, \"Hey, in Germany you might be able to tune the news in and out, but people in Ukraine—or even in Latvia—can't do that so easily.\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 545,
+      "time": "09:05",
+      "de": "Und Janusz, diese Nachricht wolltest du persönlich heute beantworten. Also du hast ihr schon eine sehr lange E-Mail zurückgeschrieben, aber du wolltest auch sicher gehen, dass das nicht andere Leute falsch verstehen. Also du wolltest nicht sagen, dass es dich nicht interessiert. Auf gar keinen Fall. Wir müssen eine deutliche Unterscheidung machen zwischen sich nicht interessieren oder sich nicht darum kümmern, nicht betroffen sein – und einfach der Entscheidung: Ich mache das, was ich am besten machen kann in meinem Leben. Ich informiere mich, aber ich bin dabei und natürlich bin ich auch so wie alle anderen voll Besorgnis und voll Mitleid und voll Einfühlungsvermögen.",
+      "zh": "Janusz，你今天想亲自回应这封来信。其实你已经给她回了一封很长的邮件，但你也想确保其他听众不会误会你的意思。也就是说，你并不是想说自己漠不关心。绝对不是！我们必须明确区分“漠不关心、毫不理会、无动于衷”和另一种选择——也就是“专注做好自己人生中最擅长的事”。我一直在关注消息、保持了解，而且我当然和所有人一样，内心充满忧虑、同情和共情能力。",
+      "en": "And Janusz, you wanted to answer this message personally today. You already wrote her a very long email back, but you also wanted to make sure other listeners don't misunderstand. So you didn't mean to say that you don't care. Not at all! We have to draw a clear distinction between not caring, not bothering, or being unmoved, versus simply making the decision: I'll do what I can do best in my life. I stay informed, I'm engaged, and of course, just like everyone else, I am full of concern, compassion, and empathy."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz",
+      "start_sec": 603,
+      "time": "10:03",
+      "de": "Also es kümmert mich schon. Nicht total [egal]. Wir müssen immer ein bisschen aufpassen, weil es kommt schnell zu Missverständnissen. Und bevor wir uns aufregen, sollen wir uns dann auch fragen: „Hey, verstehe ich das richtig so oder ist das ein Missverständnis?“ Und das war ein Missverständnis. Wobei ich das verschuldet habe, weil ich mit so Verkürzungen spreche, gerade mit euch beiden. Ihr kennt mich, ihr wisst – wie heißt die deutsche Redewendung? – ihr kennt mich durch und durch. Und deshalb rede ich manchmal mit Verkürzungen, weil ich davon ausgehe, dass ihr mich quasi kennt und ich euch die Sachen nicht erklären muss.",
+      "zh": "所以我确实是在意的，绝不是完全不管。我们平时都得留心一点，因为误会实在太容易产生了。在动气之前，我们也应该问问自己：“哎，我这样理解对吗，还是说这其实是个误会？”这次就是一个误会。不过责任在我，因为我说话老爱省着说、跳步说，尤其是跟你们俩聊天的时候。你们了解我——德语那句俗语怎么说来着？——你们对我知根知底（durch und durch）。所以我有时候说话就省去不少铺垫，下意识觉得反正你们懂我，用不着把话说透。",
+      "en": "So I really do care. It's not that I don't care at all. We always have to be a bit careful because misunderstandings happen quickly. And before we get upset, we should also ask ourselves, \"Hey, am I understanding this right, or is this a misunderstanding?\" And this was a misunderstanding. Though it was my fault, because I speak in shortcuts, especially with the two of you. You know me—what's the German idiom?—you know me inside and out. And that's why I sometimes speak in shorthand, because I assume you basically know me and I don't have to spell things out for you."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz",
+      "start_sec": 653,
+      "time": "10:53",
+      "de": "Und ich habe tatsächlich in dem Interview gesagt, so: „Ah, ich bin nach Deutschland gekommen, habe mich umgeschaut und habe gedacht, na okay, die Deutschen machen das richtig, die brauchen mich nicht. Es läuft. Ich kann mich mit wichtigeren Sachen beschäftigen, nämlich mit Metaphysik und Musik.“ Aber jemand, der mich nicht kennt, der zu Recht, glaube ich – also ich kann es mir vorstellen, dass diese junge Frau dachte: „Was ist das für ein Mensch ohne Einfühlungsvermögen?“ Und sie hat sich beschwert und ich habe mich sehr ausführlich dafür bedankt, weil es ist immer gut, Missverständnisse zu besprechen und sie aus dem Weg zu räumen.",
+      "zh": "而且我在那期节目里确实说了类似这样的话：“啊，我来到德国四下看了看，觉得行吧，德国人把国家治理得挺好，不需要我操心，一切运转正常。那我就可以去琢磨更重要的事了，比如形而上学和音乐。”但对于一个不认识我的人来说，我觉得她完全有理由这么想——我完全能想象这位年轻女士当时心里会想：“这人怎么这么缺乏共情心？”于是她发来信表达了不满，而我非常诚恳地向她道了谢，因为把误会说开、消除隔阂永远都是件好事。",
+      "en": "And I really did say in that episode something like, \"Ah, I came to Germany, looked around, and thought, okay, the Germans are doing things right, they don't need me. Things are running smoothly. I can occupy myself with more important things, namely metaphysics and music.\" But someone who doesn't know me—rightfully so, I think—I can totally imagine this young woman thinking, \"What kind of person has no empathy?\" And she complained, and I thanked her very thoroughly for it, because it's always good to talk through misunderstandings and clear them out of the way."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 711,
+      "time": "11:51",
+      "de": "Und ich habe einen sehr schönen Brief geschrieben, mithilfe von ChatGPT. Na toll. Aber die Gedanken sind meine. ChatGPT hat das nur geglättet ein bisschen und verständlicher gemacht. Ja. Okay, also ich finde die Grundidee ist ja auch interessant zum Diskutieren, weil ich glaube, Ginta aus Lettland hat so ungefähr geschrieben: „Na ja, du kannst dir aussuchen, ob du dich mit dem Krieg in der Ukraine beschäftigst. Die Ukrainer können es nicht.“ Und das ist ja ein Thema, was wir schon öfters in diesem Podcast besprochen haben.",
+      "zh": "我还借助 ChatGPT 写了一封特别漂亮的回信。哈哈，真行啊！不过想法全都是我自己的，ChatGPT 只是帮我润色了一下，让表达更通顺易懂。嗯。好吧，不过我觉得这背后的核心观点也很值得探讨，因为拉脱维亚的 Ginta 大概写了这么一句：“好吧，你可以选择要不要去关注乌克兰战争，但乌克兰人没得选。”这其实也是我们在播客里多次讨论过的一个议题。",
+      "en": "And I wrote a very nice letter with the help of ChatGPT. Oh, great. But the thoughts are mine! ChatGPT just smoothed it out a bit and made it clearer. Yeah. Okay, well, I think the underlying idea is also interesting to discuss, because Ginta from Latvia wrote something along the lines of, \"Well, you get to choose whether to engage with the war in Ukraine; Ukrainians don't.\" And that's a topic we've actually discussed quite a few times on this podcast."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 749,
+      "time": "12:29",
+      "de": "Wie sehr muss und soll sich jeder von uns mit den Themen der Welt beschäftigen? Das ist eine sehr gute Frage und eine sehr tragische Frage auch. Weil wir können nicht viel machen – nicht nur das, wir sollen wahrscheinlich viel mehr machen, wir sollen ... keine Ahnung. Ich bin da überhaupt mit mir nicht im Klaren. Weil wir könnten zum Beispiel jeden Tag irgendwie Sachen sammeln, Gelder sammeln. Einige Leute machen das auch. Einige machen es, einige Leute machen es. Also wir könnten auch – es gibt bestimmt Demos, ich war noch nie auf einer Demo.",
+      "zh": "我们每个人在多大程度上必须、也应该去关注世界大事呢？这是个非常好的问题，同时也是个很沉重、很具悲剧色彩的问题。因为我们能做的其实有限——不仅如此，也许我们本该做得更多，我们应该……我也不知道，我自己心里也完全没想明白。比如说，我们本来可以每天去筹集物资、募捐善款，确实也有些人一直在这么做。或者我们也可以——肯定有不少游行示威，但我这辈子还从来没参加过游行。",
+      "en": "How much must and should each of us engage with the world's issues? That's a very good question, and a very tragic question too. Because we can't do much—not only that, we probably ought to do a lot more, we should... I have no idea. I'm really not at peace with myself on this at all. Because, for example, we could be collecting supplies or raising money every day. Some people do that. Some people really do. Or we could also—there are certainly demonstrations; I've never even been to a protest."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 794,
+      "time": "13:14",
+      "de": "Ja, das stimmt ja auch nicht. Manuel, du hast jetzt schon zweimal schwer geatmet. Was ist deine Meinung dazu? Ja, ich finde, das ist ein spannendes Thema, über das man oft reden kann und sollte: Wie viel Engagement ist richtig und wichtig? Aber ich finde, das ist so ein Thema, da sollten wir alle uns mit uns selbst beschäftigen und nicht so sehr anderen Leuten sagen, was sie tun oder nicht tun sollen. Denn ich glaube, das ist ja auch so ein Problem in der politischen Linken und auch so dieses ganze Thema Cancel Culture: Leute, die sich in irgendeiner Weise engagieren, denen wird dann trotzdem noch ganz oft vorgeworfen: „Ja, aber wieso hast du jetzt das gemacht?“",
+      "zh": "哎，那也不完全对。Manuel，你刚才都已经长叹两口气了，你对这事怎么看？嗯，我觉得这是个很值得、也应该经常拿出来聊的话题：到底多大程度的投入才是恰当且重要的？但我觉得，在这个问题上，我们每个人都应该多反躬自省，而不是动不动就对别人指手画脚、规定别人该做什么或不该做什么。因为我觉得这在政治左翼圈子里也是个常见问题，还有整个“取消文化（Cancel Culture）”的现象：哪怕有些人已经在以某种方式积极发声或行动了，却还是经常遭到指责：“是啊，可你刚才干嘛要那样做？”",
+      "en": "Well, that's not even true. Manuel, you've already sighed heavily twice now. What's your opinion on this? Yeah, I think it's a fascinating topic that we can and should talk about often: how much engagement is right and important? But I think it's the kind of topic where we should all examine ourselves rather than telling other people what they should or shouldn't do. Because I believe that's also a problem on the political left, along with the whole Cancel Culture phenomenon: even people who are engaged in some way still get accused all the time—\"Yeah, but why did you do that?\""
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel",
+      "start_sec": 842,
+      "time": "14:02",
+      "de": "„Du engagierst dich für den Klimawandel, aber du bist auch in die USA geflogen. Was für ein Heuchler bist du denn?“ Oder: „Du sagst, dir ist das Leid der Ukrainer*innen wichtig, aber ich habe dich noch nicht auf einer Palästina-Demo gesehen. Und wieso das und nicht das?“ Und: „Du bist Veganer, aber die Armut ist dir egal oder was?“ Also man kann immer jedem vorwerfen: Warum machst du nicht das oder warum machst du nicht genug? Und jeder Mensch sollte sich, finde ich, engagieren und interessieren und auch politisch positionieren, sofern und soweit er kann.",
+      "zh": "“你整天呼吁应对气候变化，结果自己还坐飞机去美国，你可真够虚伪的！”或者：“你说你在乎乌克兰人民的苦难，可我怎么没在巴勒斯坦声援游行上见过你？凭什么只管这个不管那个？”又或者：“你是纯素食主义者，难道就不管贫困问题了吗？”反正你永远都能挑出任何人的毛病：你为什么不做那个？为什么做得还不够？我觉得，每个人都应该在自己力所能及的范围内，去参与、去关注，也亮明自己的政治立场。",
+      "en": "\"You campaign on climate change, yet you flew to the US—what a hypocrite you are!\" Or, \"You say you care about the suffering of Ukrainians, yet I haven't seen you at a Palestine demonstration. Why this and not that?\" Or, \"You're vegan, so you don't care about poverty or what?\" You can always accuse anyone of not doing this or not doing enough. And I think everyone should get involved, stay interested, and take a political stance—as far as they are able to."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel",
+      "start_sec": 883,
+      "time": "14:43",
+      "de": "Und da gibt es natürlich individuelle Limits, die jeder Mensch hat. Denn es ist auch wichtig – das hast du so oft gesagt –, dass man zuversichtlich bleibt und positiv bleibt und auch selbst gesund bleibt und ein schönes Leben führt trotz allem Elend in dieser Welt. Und das herauszufinden: Wo ist da die Balance? Wie viel kann ich tun? Wie viel kann ich spenden? Wie viel kann ich mich engagieren? Wie viel kann ich mich beschäftigen mit den Nachrichten und gleichzeitig glücklich bleiben und Positivität ausstrahlen?",
+      "zh": "当然，每个人都有各自的承受上限。因为就像你经常说的那样，同样重要的是，尽管这个世界充满苦难，我们依然要保持信心、保持积极、守护好自己的身心健康、过好美好的生活。去摸索这个平衡点在哪里——我能做多少？能捐多少？能投入多少精力？能看多少新闻，同时还能保持快乐并向周围传递正能量？",
+      "en": "And of course, everyone has their own individual limits. Because it's also important—as you've said so many times—to stay optimistic and positive, to stay healthy yourself, and to lead a good life despite all the misery in this world. Figuring out where that balance lies: How much can I do? How much can I donate? How much can I get involved? How much news can I consume while still staying happy and radiating positivity?"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Janusz",
+      "start_sec": 918,
+      "time": "15:18",
+      "de": "Das muss jeder Mensch für sich selbst herausfinden. Sehr gut gesagt, Manuel. Aber dahinter steckt doch eine Verzweiflung. Ich würde gerne zum Beispiel jetzt eine Liste vorbereiten oder ich hätte das machen können. Wir werden das jetzt nicht machen, aber ich hätte jetzt eine Liste von ChatGPT erstellen lassen mit all den absoluten Katastrophen und Tragödien in der Welt jetzt. In Äthiopien – es tut mir leid, ich kann diese Liste jetzt nicht mehr aus dem Kopf ausdenken, es gibt so viele Brennpunkte, es gibt so viel Unglück.",
+      "zh": "这个问题只能由每个人自己去寻找答案。说得太好了，Manuel。不过这背后其实隐藏着一种无力与绝望。举个例子，我本来甚至想提前准备一份清单——当然我们现在就不念了——我本来可以让 ChatGPT 列一张清单，写出眼下世界上正在发生的所有极端灾难与悲剧。比如埃塞俄比亚……抱歉，我现在光靠脑子都已经数不过来了，世界上的冲突热点实在太多，不幸实在太多了。",
+      "en": "Everyone has to figure that out for themselves. Very well said, Manuel. Yet there's still a sense of despair behind it. For instance, I would've liked to prepare a list—or I could have. We won't do it now, but I could have asked ChatGPT to generate a list of all the absolute catastrophes and tragedies happening in the world right now. In Ethiopia—I'm sorry, I can't even list them all off the top of my head anymore, there are so many flashpoints, there is so much misfortune."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 956,
+      "time": "15:56",
+      "de": "Ja, ich muss ... ah. Ja, aber das ist auch unterschiedlich. Ich würde sagen, dass wir beide – also Janusz und ich sind ja verheiratet, für die, die das noch nicht wissen –, dass wir darüber sprechen, das finde ich ja legitim. Also, dass ich manchmal sage: „Janusz, du sollst mal ein bisschen mehr Nachrichten gucken“ oder Janusz mir sagt: „Hey, Cari, häng mal weniger auf Instagram ab, das tut dir nicht gut.“ – „Das habe ich noch nie im Leben gesagt, aber ja.“ – „Ach so, ‚du engagierst dich zu viel, Carina, lass das mal‘.“",
+      "zh": "是啊，我得……唉。不过这也因人而异。我觉得像咱们俩——给还不知道的听众说一声，Janusz 和我是夫妻——我们俩私下互相聊这些，我觉得是合情合理的。比如我有时候会说：“Janusz，你该多看点新闻啦。”或者 Janusz 会跟我说：“喂，Cari，少刷点 Instagram 吧，对你没好处。”“这话我这辈子可从来没说过，不过算啦。”“哦对了，你说的是‘Carina，你操心太多了，歇会儿吧’。”",
+      "en": "Yeah, I have to... ah. Yes, though it also varies. I'd say that for the two of us—Janusz and I are married, for those who don't know yet—talking about this with each other feels totally legitimate to me. Like when I sometimes say, \"Janusz, you should watch the news a bit more,\" or Janusz tells me, \"Hey, Cari, spend less time on Instagram, it's not good for you.\" \"I have never said that in my entire life, but sure.\" \"Oh right—'you're getting too worked up about everything, Carina, give it a rest.'\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 987,
+      "time": "16:27",
+      "de": "Auf TikTok. Genau, das ist vielleicht eine normale Diskussion und ich glaube, diese normale Diskussion haben wir auch so ein bisschen gespielt in der Episode. Aber es stimmt schon, mit Fremden würde ich mich das nicht trauen. Also, was heißt Fremden? Also, ich würde glaube ich nicht mal dir sagen, Manuel: „Du bist zu wenig politisch engagiert“, und ich finde das persönlich auch schwierig bis sehr nervig, wenn Leute sich gegenseitig solche Sachen vorwerfen. Also, grundsätzlich kann ich mich ja auch entscheiden, wenn ich Leute zu unpolitisch oder zu indifferent finde, dass ich mit den Leuten einfach nicht mehr so viel mache.",
+      "zh": "是在 TikTok 上啦。对，夫妻之间这样讨论挺正常的，而且我觉得那期节目里咱们俩也有点把平时这种拌嘴带进来了。不过确实，对陌生人我可不敢这么说。呃，也不光陌生人，我觉得我甚至都不会跟你说“Manuel，你政治参与得太少了”。我个人也觉得，人们互相拿这种事指责对方挺让人为难、甚至挺烦人的。原则上，如果我觉得某个人太不关心政治或太冷漠，我大可以选择以后少和他们来往就是了。",
+      "en": "On TikTok. Right, that's probably a normal discussion, and I think we kind of played out that normal discussion a bit in that episode. But it's true, I wouldn't dare say that to strangers. Well, not just strangers—I don't think I'd even say to you, Manuel, \"You're not politically engaged enough,\" and personally I find it awkward to downright annoying when people throw accusations like that at each other. Basically, if I find someone too apolitical or indifferent, I can always just choose not to hang out with them as much."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1024,
+      "time": "17:04",
+      "de": "Das ist ja auch eine Wahl, die ich habe, weißt du? Ja, ja. Und das ist ein Thema, was mich total in den letzten Tagen oder in den letzten Wochen neu interessiert hat. Nämlich: Was ist eigentlich die Demokratie? Weil ich habe in der letzten Zeit so ein Gefühl bekommen, dass wir viel von der Demokratie reden, aber in Wirklichkeit wünschen wir uns einfach eine stabile Regierung. Und wir würden so einen Handel machen: so lieber eine stabile Regierung, die ein bisschen diktatorisch ist, ja, aber wir leben alle dann glücklich und einverstanden mit allem – aber wir wollen dieses Recht der Demokratie nicht nutzen, einfach eine andere Meinung zu haben und die auch zu vertreten.",
+      "zh": "这也是我拥有的选择权，你懂吗？对，对。而且这正好引出了一个我最近几天或几周重新特别感兴趣的话题，那就是：民主究竟是什么？因为我近来总有一种感觉，我们嘴上经常把民主挂在嘴边，但内心深处其实只是想要一个稳定的政府。甚至好像愿意做一笔交易：宁要一个稍微带点独裁色彩但稳定的政府，大家开开心心、顺顺当当地过日子——却不愿去行使民主赋予我们的权利，也就是单纯地持有不同意见并勇于表达出来。",
+      "en": "That's also a choice I have, you know? Yes, yes. And that's a topic I've taken a renewed interest in over the last few days or weeks, namely: what actually is democracy? Because lately I've gotten the feeling that we talk a lot about democracy, yet in reality we just wish for a stable government. And we'd almost strike a bargain—preferring a stable government that's a little dictatorial, sure, as long as we all live happily and agree with everything—rather than exercising democracy's right to simply hold a different opinion and stand up for it."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1076,
+      "time": "17:56",
+      "de": "Ich habe das zu kurz jetzt erzählt, ich glaube nicht, dass das verständlich ist, aber in dem Sinne: Wir wollen das Richtige tun, aber wir wollen auch Freiheit für uns – ich mache, was ich will. Was ich finde, noch mal ein wichtiger Unterschied ist: Hier war ja jetzt das Thema, ähm, interessiert dich dieses Leid oder interessiert dich dieses Thema, ja oder nein? Ja, oder die Frage war: Hast du Angst um Polen? Das war eigentlich die Grundfrage. Ich möchte nicht – und die Mehrheit der Polen und der polnischen Politiker haben auch keine Angst.",
+      "zh": "我刚才说得太简略了，估计大家听得一头雾水，不过大意就是：我们既想做正确的事，又想要个人自由——我想干嘛就干嘛。我觉得还有一个很重要的区分点：在这里讨论的是，你到底在不在乎这些苦难、关不关心这个议题？对，或者说最初的问题本来是：“你担心波兰的安全吗？”这才是原本的核心问题。我不想被恐惧支配——而且大多数波兰人和波兰政界人士也并不害怕。",
+      "en": "I explained that too briefly just now, I don't think it came across clearly, but in the sense that we want to do the right thing, yet we also want freedom for ourselves—to do what I want. What I think is another important distinction is that the issue here was: do you care about this suffering or this topic, yes or no? Right, or the question was: are you afraid for Poland? That was actually the original question. I don't want to be—and the majority of Poles and Polish politicians aren't afraid either."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1116,
+      "time": "18:36",
+      "de": "Man geht davon aus, dass Russland gar kein Interesse hat im Moment, Polen anzugreifen, es gibt andere Strategien. Es gibt auch einen Teil – übrigens – der politischen polnischen Szene, die Angst schürt, ja, aber ich glaube nicht. Allerdings hat die polnische Regierung jetzt riesige Mengen an Geld investiert, um wehrhaft zu bleiben. Das ja, ja. Aber ... Okay, wir wollen jetzt gar nicht mehr über Politik sprechen. Entschuldigung. Aber ich möchte noch ergänzen: Janusz, du hast hier sehr lange erzählt, dass du dich nicht mehr um Politik kümmerst, aber in Wirklichkeit hörst du jeden Tag politische Podcasts – aber aus Polen, nicht aus Deutschland.",
+      "zh": "普遍认为，俄罗斯目前根本无意进攻波兰，他们采取的是其他策略。顺便说一句，波兰政坛确实有一部分势力在煽动恐慌，但我并不相信那一套。不过，波兰政府现在确实投入了巨额资金，以保持国防自卫能力。那倒是真的。不过……好啦，咱们先别继续聊政治了，不好意思。但我还想补充一句：Janusz，你在这儿说了半天自己不管政治了，其实你每天都在听政治播客呢——只不过听的是波兰的，不是德国的！",
+      "en": "People assume Russia has no interest in attacking Poland at the moment; there are other strategies. Incidentally, there is also a segment of the Polish political scene that stokes fear, yes, but I don't buy it. However, the Polish government has now invested huge sums of money to remain capable of defending itself. That's true, yes. But... Okay, we don't want to talk about politics anymore now. Sorry. Still, I want to add: Janusz, you went on and on about how you don't follow politics anymore, when in reality you listen to political podcasts every single day—just from Poland, not from Germany."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1161,
+      "time": "19:21",
+      "de": "Nein! Ja, insofern ist das ganz interessant. Wobei ich sagen muss zu meiner Verteidigung: Ich höre Podcasts und ich höre sie, wenn ich sehe, dass der Gesprächspartner meistens ein Professor von einer polnischen Universität ist und ein offensichtlich sehr vernünftiger Mensch. Und das ist auch ... Ist dir lieber als Politikern zuzuhören? Absolut. Ich suche auch nach einer Beruhigung, weil da treffe ich plötzlich einen Menschen, der hoffentlich viel klüger ist als ich, und ich kann so ein paar Sachen erfahren von ihm.",
+      "zh": "才不是呢！好吧，这么说来确实挺有意思的。不过为了替自己辩护，我得说明一下：我听播客时，通常是因为看到受访嘉宾是一位波兰大学的教授，而且显然是个非常理性的人。这也是……你宁愿听教授讲也不愿听政客讲？那是绝对的！我其实也在寻找一种安心感，因为在节目里我突然能遇到一个希望比我聪明得多的人，还能从他那里学到不少东西。",
+      "en": "No! Well, in that respect it's quite interesting. Though I have to say in my defense: I listen to podcasts when I see that the guest is usually a professor from a Polish university and an obviously very reasonable person. And that's also... You prefer that to listening to politicians? Absolutely. I'm also looking for reassurance, because suddenly I encounter someone who is hopefully much smarter than I am, and I can learn a few things from them."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1207,
+      "time": "20:07",
+      "de": "Manuel atmet schon wieder schwer. Ja, ich würde dieses Thema so langsam zum Abschluss bringen wollen. Die Leute haben es schon abgeschaltet. Es ist mir trotzdem wichtig, noch mal meine Perspektive jetzt – da wollte ich eigentlich darauf hinaus – um die Sache an sich. Also nicht wie wichtig ist die Sache, sondern was ist der Weg, den wir gehen sollten? Und da gibt es jetzt im Moment eine gesellschaftliche Entwicklung, dass zum ersten Mal die Mehrheit der Deutschen dagegen ist, dass wir die Ukraine weiter militärisch [und] finanziell unterstützen.",
+      "zh": "Manuel 又开始沉重叹气了。是的，我想咱们差不多该给这个话题收尾了，听众恐怕都要关掉了。但我还是觉得有必要说一下我自己的视角——我原本想引出的其实是这件事本身。不是说这件事有多重要，而是我们究竟应该走哪条路？眼下德国社会出现了一个新动向：首次有超过半数的德国人反对继续在军事和财政上援助乌克兰。",
+      "en": "Manuel is sighing heavily again. Yes, I'd like to slowly wrap this topic up. People have probably already tuned out. Still, it's important to me to share my perspective—what I actually wanted to get at—about the issue itself. Not how important the issue is, but what path we should take. Right now there's a societal shift where, for the first time, a majority of Germans are against continuing to support Ukraine militarily and financially."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel",
+      "start_sec": 1245,
+      "time": "20:45",
+      "de": "Also über 50 Prozent der Deutschen sagen, wir sollten da nicht weiter so viel Geld für ausgeben. Und das finde ich persönlich extrem beunruhigend. Ich habe da noch mal eine Meinung aus dem „Spiegel“, die mir sehr aus der Seele spricht, die verlinke ich mal in den Show Notes. Da wird geschrieben, die Ukraine fallen zu lassen wäre nicht nur eine moralische Bankrotterklärung, das wäre ein großes Sicherheitsrisiko. Denn kurz zusammengefasst: Wenn Putin diesen Krieg gewinnt, dann ist das einfach ein riesiges Signal, nicht nur für ihn, sondern auch für alle anderen Diktatoren auf dieser Erde, die die Grenzen mit Gewalt verschieben wollen.",
+      "zh": "也就是说，超过 50% 的德国人认为我们不该继续为此投入这么多钱。我个人觉得这极其令人不安。我在《明镜》周刊上看到一篇评论，简直说出了我的心声，我会把链接放到本期节目的文字简介（Show Notes）里。文章写道，抛弃乌克兰不仅是道德上的彻底破产，更会带来巨大的安全风险。简而言之，如果普京赢下这场战争，这不仅对他自己、而且对地球上所有企图以武力改变国界的独裁者来说，都是一个巨大的危险信号。",
+      "en": "So over 50 percent of Germans say we shouldn't keep spending so much money on it. Personally, I find that extremely alarming. There's an opinion piece in Der Spiegel that really speaks from my soul; I'll link it in the show notes. It argues that abandoning Ukraine wouldn't just be a declaration of moral bankruptcy—it would be a massive security risk. To sum it up briefly: if Putin wins this war, that sends a huge signal, not just to him, but to all other dictators on this planet who want to redraw borders by force."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel, Janusz & Cari",
+      "start_sec": 1291,
+      "time": "21:31",
+      "de": "Und dann ist es nämlich langfristig doch eine Frage, wie sicher dann Polen und auch der Rest von Europa noch ist. Und deswegen finde ich das persönlich wirklich beängstigend. Und ich glaube, da muss unsere Politik einfach einen besseren Job machen, das zu erklären. Das ist jetzt meine persönliche politische Meinung. Und wir machen jetzt einen Cut, weil es tut weh – alles in mir verspannt sich und will antworten. Aber wir machen jetzt einen Cut. Wir machen jetzt einen Cut. Ich würde gerne auch noch weiterreden und ich stimme dir zu, Manuel, aber ich stimme auch zu, dass wir auch noch ein anderes Thema heute auf der Liste haben.",
+      "zh": "那样一来，从长远看，波兰乃至整个欧洲到底还安不安全，就真成问题了。所以我个人觉得这真的很可怕，而且我认为我们的政界必须把其中的利害关系向公众解释得更清楚才行。以上就是我个人的政治观点。好了，我们现在得果断切一下话题，因为听得我都难受了——我全身都紧绷起来，恨不得马上接话反驳！但咱们现在切吧。对，切话题！其实我也还想继续聊，而且我同意你的看法，Manuel，但我也同意今天清单上还有另一个话题等着我们呢。",
+      "en": "And then, in the long run, it really does become a question of how safe Poland and the rest of Europe still are. And that's why I personally find it truly frightening. I think our politicians simply have to do a better job of explaining this. That's my personal political opinion. And now we're making a cut, because it hurts—everything in me is tensing up wanting to reply. But we're making a cut now. Let's cut it here. I'd love to keep talking too, and I agree with you, Manuel, but I also agree that we have another topic on our list today."
+    },
+    {
+      "type": "question",
+      "start_sec": 1327,
+      "time": "22:07",
+      "de": "Das ist schön: Unsere Ich-Handbücher (Me-Manuals)",
+      "zh": "话题三（美好时刻）：我们的“个人使用说明书”（Me-Manuals / Ich-Handbücher）",
+      "en": "Topic 3 (Something Nice): Our \"Me-Manuals\" (Ich-Handbücher)"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1327,
+      "time": "22:07",
+      "de": "Unbedingt. „Das ist schön.“ Ich habe noch was Schönes mitgebracht. Oh, bitte, das brauchen wir jetzt. Zur Entspannung. Wir hatten gerade einen Mental Health Day in unserer kleinen, aber feinen Firma. Cari, den hast du zusammen mit unserem lieben Justin von Easy Languages vorbereitet. Und unter anderem war eine Aufgabe für uns alle, die wir bei Easy Languages arbeiten, ein Me-Manual zu schreiben. Genau. Also nicht ich, Manuel, sondern ein Manual, so was wie eine Bedienungsanleitung für eine Person.",
+      "zh": "必须的！进入“美好时刻（Das ist schön）”环节，我今天带来了一件很棒的事。哎呀快讲吧，我们现在太需要放松一下了！就在最近，我们这家小而美的公司举办了一个“心理健康日（Mental Health Day）”。Cari，这是你和我们可爱的 Easy Languages 同事 Justin 一起筹备的。其中有一项给所有 Easy Languages 员工布置的任务，就是写一份“Me-Manual”。没错——不是说我这个 Manuel，而是“Manual（手册）”，差不多就是“个人使用说明书”的意思。",
+      "en": "Absolutely. \"Das ist schön\" (Something nice). I brought something nice along. Oh please, we need that right now. To unwind. We just had a Mental Health Day at our small but lovely company. Cari, you organized it together with our dear Justin from Easy Languages. And among other things, one task for all of us working at Easy Languages was to write a \"Me-Manual.\" Exactly. So not me, Manuel, but a manual—kind of like an instruction manual for a person."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 1368,
+      "time": "22:48",
+      "de": "Ich habe das mal selber irgendwann in einem Podcast gehört, in dem es um Teamentwicklung ging, und habe mir das damals schon aufgeschrieben und fand das eine tolle Idee. Ich habe da, glaube ich, auch schon mit vielen Leuten drüber gesprochen, aber wir haben es nie richtig institutionalisiert – schwieriges Wort –, und da wir jetzt diesen Tag für mentale Gesundheit hatten und da verschiedene Übungen gemacht haben, dachte ich, das passt da. Ich bin mir gar nicht sicher, ob das jetzt so gut da gepasst hat, aber es hilft trotzdem zumindest oder sollte helfen, die Kommunikation zwischen uns zu verbessern.",
+      "zh": "我以前在某个聊团队发展的播客里听说过这个概念，当时就记下来了，觉得这个主意特别棒。我好像也跟不少人提过，但我们一直没真正把它制度化（institutionalisiert）——这词真拗口——刚好这次我们办了心理健康日，安排了各种活动，我就想把它放进去挺合适的。虽说我也不确定它跟心理健康日是不是百分百契合，但至少它确实有助于——或者说本意是希望帮助——改善我们彼此之间的沟通。",
+      "en": "I once heard about this myself on a podcast about team development, wrote it down back then, and thought it was a great idea. I think I'd even talked to a lot of people about it, but we never properly institutionalized it—tricky word—and since we now had this Mental Health Day with various exercises, I thought it would fit right in. I'm not even sure if it was a perfect match for that day, but it still helps—or is meant to help—improve communication among us."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1406,
+      "time": "23:26",
+      "de": "Also die Idee war, dass wir einmal selber reflektieren: Wie sind wir eigentlich bei der Arbeit? Und dann auch zu gucken: Wie wirken wir auf andere, wie kommunizieren wir, wie können wir vielleicht besser Feedback empfangen oder auch Feedback geben? Und dafür ist dieses Me-Manual da. Ja, und was ich schön finde – also abgesehen davon, dass ich das für total sinnvoll halte, dass man mal so runterschreibt: Wie bin ich, also was brauche ich bei der Arbeit, was kann man von mir erwarten, was wünsche ich mir von anderen, was kann ich anderen geben –, dass man das mal einfach so aufschreibt, finde ich sehr, sehr sinnvoll.",
+      "zh": "所以初衷是让大家自我反思一下：我们在工作中究竟是什么样子的？然后再看看：我们给别人留下怎样的印象？我们如何沟通？怎样才能更好地接受反馈或给出反馈？这就是 Me-Manual 的用途。是啊，我觉得特别好的一点在于——撇开我觉得把“我是怎样的人、工作时我需要什么、别人可以对我有什么期待、我希望别人怎么做、我又能为别人提供什么”写下来本身就极具意义之外——单单是把这些梳理成文字，就已经非常、非常有价值了。",
+      "en": "So the idea was for us to reflect on ourselves: what are we actually like at work? And then also to look at how we come across to others, how we communicate, and how we might better receive or give feedback. That's what this Me-Manual is for. Yes, and what I love—apart from finding it super useful to jot down who I am, what I need at work, what people can expect from me, what I wish for from others, and what I can give to others—just getting that down on paper is really, really worthwhile."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel, Cari & Janusz",
+      "start_sec": 1446,
+      "time": "24:06",
+      "de": "Aber was ich am schönsten finde, sind die Unterschiede zwischen unseren Me-Manuals. Ja. Und da würde ich gerne vor allem gleich mal ein paar Dinge aus Janusz' – mit deinem Einverständnis natürlich – Total, ja! – aus Janusz' Me-Manual vorlesen. Gibt es da auch einen deutschen Ausdruck für? Vielleicht eine Ich-Bedienungsanleitung, ein Ich-Handbuch, genau. Also man muss sagen, so die klassische Idee davon ist, dass man vielleicht ein bisschen über seine Persönlichkeit schreibt oder auch über seine Art, wie man kommuniziert oder wie es vielleicht auch schwierig ist – manche Leute zum Beispiel lieben ...",
+      "zh": "但我最喜欢的，其实是每个人写出来的 Me-Manual 之间的巨大差异！对。一会儿征得你的同意后，我特别想先念几段 Janusz 的说明书。完全没问题，念吧！对了，这词有没有对应的德语表达？或许可以叫“自我使用说明书（Ich-Bedienungsanleitung）”，或者“个人手册（Ich-Handbuch）”，对。一般来说，经典的写法是稍微介绍一下自己的性格、沟通风格，或者在哪些方面容易出摩擦，比如有些人喜欢……",
+      "en": "What I love most, though, are the differences between our Me-Manuals. Yes. And in a moment, with your permission of course, I'd especially like to read a few passages from Janusz's Me-Manual. Totally, go ahead! Is there a German term for it too? Maybe an \"Ich-Bedienungsanleitung\" or an \"Ich-Handbuch,\" exactly. Well, the classic idea behind it is that you write a bit about your personality, your communication style, or what might be tricky—for example, some people love..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1490,
+      "time": "24:50",
+      "de": "Ja, wir machen es mal konkret. In deinem Me-Manual, in deinem Ich-Handbuch, Cari – darf ich das zitieren? Darfst du zitieren. – steht, dass du sehr viel reist und oft auch zu ungewöhnlichen Zeiten arbeitest. Ja. Und dass es dir sehr wichtig ist, dass jetzt niemand das Gefühl hat, dass er dich nicht erreichen kann aufgrund dieser Umstände. Ja. Was aber manchmal so ist, dass Leute mich nicht erreichen. Ja, und dass du halt manchmal auch Slack, unser Chat-Programm auf der Arbeit, was viele Firmen benutzen, dass du da manchmal einen ganzen Tag lang nicht reinschaust und dass es dir sehr wichtig ist, dass, wenn es dringend ist, man dich einfach anruft.",
+      "zh": "咱们还是举具体例子吧。Cari，我可以引用你的个人手册吗？可以呀。你里面写到，你经常出差旅行，工作时间也常常不走寻常路。对。你特别在意的一点是，不希望任何人因为这些情况而觉得联系不上你。是啊，不过大家有时候还真联系不上我。对，你还写到，像我们工作用的聊天软件 Slack——很多公司都在用——你有时候一整天都不会点进去看，所以你特别强调，要是有急事，直接给你打电话就行。",
+      "en": "Let's make it concrete. In your Me-Manual, your Ich-Handbuch, Cari—may I quote from it? Go right ahead. It says that you travel a lot and often work at unusual hours. Yes. And that it's very important to you that nobody feels they can't reach you because of those circumstances. Yeah, though sometimes people really can't reach me. Right, and that sometimes you don't check Slack—our work chat app that lots of companies use—for a whole day, so it's super important to you that if something is urgent, people should just call you."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1535,
+      "time": "25:35",
+      "de": "Genau. Bitte keine Angst haben, mich anzurufen. Das steht da drin, ich finde, das ist ein klassisches gutes Beispiel, so was gehört in so ein Ich-Handbuch. Was steht bei dir drin? Ich habe deins ja immer noch nicht gelesen, Manuel. Ach nee, ich habe es gestern Abend aber noch fertiggestellt. Ich habe zum Thema Kommunikation so was Ähnliches stehen, dass ich einfach gerne manchmal alles ausmache, aber dann vertrauen möchte, dass man mich anruft, wenn es wichtig ist – dass das auch mir hilft, wenn ich dann vertrauen kann.",
+      "zh": "没错！“请不要害怕给我打电话。”这话就写在里面。我觉得这就是个特别经典的范例，个人手册里就该写这些。Manuel，你里面写了什么呀？我还没来得及看你的呢。哦，我是昨晚才刚写完的。关于沟通这块我写的跟你差不多：我有时喜欢把所有通知都关掉，但我希望可以放心地相信，只要真有要紧事，大家就会给我打电话——这种信任对我自己也很有帮助。",
+      "en": "Exactly. \"Please don't be afraid to call me.\" That's in there, and I think it's a classic good example of what belongs in an Ich-Handbuch. What's in yours? I still haven't read yours, Manuel. Oh right, I only finished it last night. Under communication I wrote something similar: that sometimes I like to turn everything off, and I want to be able to trust that people will call me if it's important—that having that trust really helps me too."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel",
+      "start_sec": 1562,
+      "time": "26:02",
+      "de": "Ich kann jetzt einfach mal alle – also diese rote Zahl, die da bei den E-Mails und bei den Slack-Nachrichten sich im Sekundentakt gefühlt erhöht –, dass ich die ignorieren kann in dem Vertrauen: Man ruft mich an, wenn es wirklich wichtig ist. Und ich habe reingeschrieben – ich habe wirklich lange an dieser Formulierung gesessen, weil so „Ich wünsche mir Feedback“ ist irgendwie so, das sagt irgendwie jeder und das ist so eine Phrase. Und ich habe es wirklich versucht, so konkret wie möglich zu machen, und bettle fast um Feedback.",
+      "zh": "这样一来，看到邮件和 Slack 图标上那个感觉每秒都在蹭蹭往上涨的未读小红点数字时，我就能安心忽略掉，因为我信任大家真有急事会直接打电话。我还写了另一段——我在措辞上斟酌了很久，因为“我希望大家给我反馈”这种话谁都会说，听起来太像空洞的客套话了。所以我尽量写得无比具体，简直都快是在恳求大家给我提意见了。",
+      "en": "So I can just ignore all of them—that red badge number on emails and Slack messages that feels like it goes up every second—trusting that someone will call me if it's truly urgent. And I also wrote—I really spent a long time on this phrasing, because saying \"I welcome feedback\" is something everybody says, it's kind of a cliché. So I really tried to make it as concrete as possible, practically begging for feedback."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1600,
+      "time": "26:40",
+      "de": "Ich sage, wenn dir etwas auffällt – dann habe ich auch bestimmte Bereiche aufgelistet, an denen ich arbeite, zum Beispiel Aufmerksamkeit und Fokus, Zuhören –, dass, wenn man da eine Beobachtung hat, selbst wenn die noch nicht so spezifisch ist, man die mit mir teilt. Und wie möchtest du das geteilt haben? Also soll ich direkt sagen: „Manuel, du hörst mir gar nicht zu“? Da habe ich tatsächlich gesagt, da bin ich sehr flexibel. Also ich brauche kein Feedback-Sandwich, das kann sehr direkt sein.",
+      "zh": "我写道，如果你注意到什么——我还专门列出了自己正在努力改进的几个方面，比如注意力、专注力和倾听能力——只要大家有什么观察，哪怕还不够具体，都可以告诉我。那你希望别人用什么方式告诉你呢？比如我可以直接说“Manuel，你压根没在听我说话”吗？其实我专门写了，我在这方面非常灵活，不需要“三明治式反馈（先夸再批再夸）”，直接说就行。",
+      "en": "I say, if you notice something—and I also listed specific areas I'm working on, like attention, focus, and listening—if you have an observation, even if it isn't super specific yet, please share it with me. And how do you want it shared? Should I just say straight up, \"Manuel, you're not listening to me at all\"? I actually wrote that I'm very flexible about it. I don't need a feedback sandwich; it can be very direct."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel",
+      "start_sec": 1628,
+      "time": "27:08",
+      "de": "Und ob das jetzt persönlich ist oder in einer Nachricht oder in einer Sprachnachricht, ich mag es einfach. Also Cari, du brauchst das nicht mehr, weil du das tatsächlich machst, aber du bist wirklich alleine fast, würde ich sagen, darin, dass du mir zum Beispiel mal das Feedback gegeben hast – ist schon eine Weile her –: „Boah, in letzter Zeit bist du nicht mehr so albern wie früher. Und irgendwie macht mir das Sorgen. Irgendwas hat sich da bei dir verändert.“ Und das war so wertvoll damals. Das war auch ein bisschen unangenehm, aber es war so ein wertvolles Feedback und das war so ein Signal für etwas, was schiefgelaufen ist in meinem Leben in dem Moment.",
+      "zh": "不管是当面说、发文字还是发语音，我都很欢迎。其实 Cari 你本来就用不着看这条，因为你向来都是这么做的——但我想说，几乎只有你一个人会这样。比如有一次你给我提过一个反馈，虽然是很久以前的事了，你说：“哇，你最近不像以前那么爱耍宝搞笑了，我有点担心，你是不是出了什么变化？”那句话当时真的太宝贵了。听起来虽然有点刺耳，但它极其珍贵，就像一个警报信号，提醒我当时生活里确实有些地方出了问题。",
+      "en": "Whether it's in person, in a text, or in a voice message, I simply appreciate it. Now Cari, you don't even need that reminder because you actually do it—though I'd say you're almost alone in that. For example, a while back you gave me the feedback: \"Whoa, lately you aren't as goofy as you used to be, and somehow that worries me. Something has changed with you.\" That was so valuable back then. It felt a little uncomfortable too, but it was such precious feedback—a signal that something had gone off track in my life at that moment."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel, Cari & Janusz",
+      "start_sec": 1663,
+      "time": "27:43",
+      "de": "Und da bitte ich einfach alle drum, dass sie da keine Angst haben, so was auszusprechen. Aber jetzt ... Also so, das sind die Themen, die wir eigentlich erreichen wollten. Genau. Und jetzt möchte ich dein ... doch noch mal zum Abschluss vielleicht ein, zwei ... Vielleicht fragen wir Janusz erst mal: Wie hast du die Aufgabe denn verstanden? Ich habe die Aufgabe nicht richtig verstanden. Also schon verstanden, aber nicht mitgemacht einfach. Weil es gab Fragen, die sehr schwierig für mich zu beantworten sind – und noch schwieriger, wenn ich sie sinnvoll und interessant beantworten will.",
+      "zh": "所以我只是想恳请大家，别害怕把这种话说出口。那么现在……对了，这些就是我们原本希望通过这项练习达成的目标。没错。那最后我想念一两段你的……要不咱们先问问 Janusz，你当时是怎么理解这项任务的？我其实没太理解这任务。呃，其实是理解了，只是没按套路来。因为里面有些问题对我来说实在太难回答了，而且如果想答得既有意义又有趣，那就更难了。",
+      "en": "So I'm simply asking everyone not to be afraid to speak up about things like that. Now... right, those are the kinds of things we actually hoped to achieve. Exactly. And now, to wrap up, I'd love to read one or two... Maybe let's ask Janusz first: how did you understand the assignment? I didn't really understand the assignment. Well, I understood it, I just didn't play along. Because there were questions that are very hard for me to answer—and even harder if I want to answer them in a meaningful and interesting way."
+    },
+    {
+      "type": "question",
+      "start_sec": 1709,
+      "time": "28:29",
+      "de": "Aus Janusz' Ich-Handbuch: Humor & berührende Dankesbotschaft",
+      "zh": "话题四：节选朗读 Janusz 的个人手册——幽默与感人致谢",
+      "en": "Topic 4: Excerpts from Janusz's Ich-Handbuch – Humor & Heartfelt Gratitude"
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Manuel",
+      "start_sec": 1709,
+      "time": "28:29",
+      "de": "Und so bin ich dann ausgewichen in Richtung einfach schon ein bisschen zusammen lachen. Also was ich liebe: Dein Handbuch ist sehr, sehr lang. Wir können es nicht komplett vorlesen jetzt. Aber ich liebe es, es schwankt immer zwischen absolut irgendwie lustig – und es passt eigentlich gar nicht da rein – und zutiefst tiefgründig und von Herzen und also echt. Also ich zitiere einfach mal, es gab dann so Überschriften, die waren quasi als Vorlage vorgeschlagen: „Meine Stärken: Mir liegen besonders Aufgaben, bei denen ...“",
+      "zh": "所以我干脆剑走偏锋，想着让大家一起乐呵乐呵算了。不过我真的爱死你的手册了！它特别特别长，我们现在没法全文念完。但我超喜欢它一直在两种画风之间来回切换：一边是搞笑到完全跑题、根本不像工作手册里该写的，另一边又极度深刻、发自肺腑、真挚动人。我就直接念几段吧！模板里提供了一些小标题，比如：“我的强项：我尤其擅长以下任务……”",
+      "en": "So I sidestepped it and went in the direction of just having a bit of a laugh together. What I love is that your manual is very, very long—we can't read all of it now—but I adore how it constantly swings between being hilariously out of place and deeply profound, heartfelt, and genuine. Let me just quote from it; there were suggested prompt headings as a template: \"My strengths: I'm especially good at tasks where...\""
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Janusz",
+      "start_sec": 1749,
+      "time": "29:09",
+      "de": "Da hast du geschrieben: „Ich bin besonders gut im Abwaschen von Hand, aber auch im Bedienen einer Spülmaschine bin ich äußerst versiert, und ich bringe wirklich gern den Müll raus. Meine Mutter hat mich von klein auf gut erzogen. Ich habe nicht regelmäßig abgewaschen, aber wann immer sie mich darum gebeten hat, habe ich es getan. Ja, und Müll jeden Tag wegbringen.“ Ja, dann: „Ich arbeite am besten, wenn ...“ – „Wenn ich zu Hause am Schreibtisch an etwas arbeite, brauche ich meistens eine Weile, um in die Gänge zu kommen.“",
+      "zh": "你是这么写的：“我特别擅长手洗碗，而且操作洗碗机也极其娴熟，我还真心喜欢倒垃圾。我妈妈从小就把我教育得很好。虽然我不是定期洗碗，但只要她让我洗，我都会照做。对了，还有每天倒垃圾。”接着下一栏：“我在以下情况下工作效率最高……”——“当我在家坐到书桌前干活时，我通常需要好一会儿才能进入状态。”",
+      "en": "And you wrote: \"I am especially good at washing dishes by hand, though I am also exceedingly skilled at operating a dishwasher, and I genuinely enjoy taking out the trash. My mother raised me well from a young age. I didn't do the dishes regularly, but whenever she asked me to, I did it. Oh, and taking out the trash every day.\" Then next: \"I work best when...\" — \"When I'm working on something at my desk at home, I usually need a while to get going.\""
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel, Janusz & Cari",
+      "start_sec": 1784,
+      "time": "29:44",
+      "de": "„Erst muss ich YouTube gucken oder durch Facebook scrollen, bis es mir langweilig wird. Dann setze ich mich endlich an die Arbeit und wenn ich einmal dabei bin, macht es mir richtig Spaß.“ Stimmt doch! Okay, und dann geht es so weiter. Erst muss ich durch Facebook scrollen. „Was mir Energie raubt“ war eine weitere Überschrift. „Besonders schwer fällt es mir, mit einem Auge auf der Uhr zu arbeiten.“ Also da hast du im Grunde das beschrieben, was heute passiert ist: dass du eigentlich dachtest, du hättest den Tag frei, und dann hast du aber doch ein oder zwei Termine und das fällt dir dann extrem schwer, weil das dann den ganzen Tag einnimmt.",
+      "zh": "“我得先看会儿 YouTube 或者刷刷 Facebook，直到自己觉得无聊为止。然后我终于坐下来开始工作，而一旦投入进去，我就干得特别开心。”说的本来就是实话嘛！好，下面还有——“得先刷刷 Facebook”，太真实了。另一个标题是“什么最消耗我的精力”，你写的是：“一只眼睛盯着时钟干活对我来说特别难受。”你这基本上就是把今天发生的事提前写出来了嘛：本来以为今天一整天空着，结果突然多出一两个日程，你就觉得极其难熬，因为这会把你整天的心神都占满。",
+      "en": "\"First I have to watch YouTube or scroll through Facebook until I get bored. Then I finally sit down to work, and once I'm in it, I really enjoy it.\" Well, it's true! Okay, and it goes on—\"first I have to scroll through Facebook.\" Another heading was \"What drains my energy.\" \"I find it especially difficult to work with one eye on the clock.\" So you basically described what happened today: thinking you had the day off, and then ending up with one or two appointments anyway, which is super hard for you because it takes over the whole day."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel",
+      "start_sec": 1826,
+      "time": "30:26",
+      "de": "Da gab es auch eine ikonische Podcast-Episode von euch beiden mit dem Titel „Staubsaugen hat mir den Tag ruiniert“, wo du über dieses System [gesprochen hast] – da ging es darum, dass du einen ganzen Tag, den du eigentlich frei hattest, verloren hast, nur weil du wusstest, du musst an diesem Tag noch staubsaugen, und das hat quasi den ganzen Tag ruiniert. Das hast du hier noch mal beschrieben. Und dann – wir haben jetzt nicht mehr so viel Zeit, vielleicht können wir das irgendwie noch mal für unsere Mitglieder oder so publizieren, weil es ist wirklich ein Meisterwerk.",
+      "zh": "你们俩以前还录过一期特别经典的播客，标题就叫《吸尘毁了我的一天》（第 106 期）。那期你就聊过这种心理机制——因为知道那天还得吸个尘，结果把本来一整天的空闲都给毁了、全泡汤了。你在这份手册里又把这种感受写了一遍。由于咱们剩下的时间不多了，也许以后可以想办法把全文发给会员们看看，因为它真的是一部杰作！",
+      "en": "There was also an iconic podcast episode by the two of you titled \"Vacuuming Ruined My Day,\" where you talked about this exact pattern—how you lost an entire day that was actually free just because you knew you still had to vacuum that day, and that pretty much ruined the whole day. You described that again here. And then—we don't have much time left, maybe we can publish it somewhere for our members, because it truly is a masterpiece."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Janusz",
+      "start_sec": 1857,
+      "time": "30:57",
+      "de": "Es ist wirklich lang und es ist ein Meisterwerk. Aber am Ende ist die Überschrift: „Eine Sache, die alle wissen sollen.“ Und da schreibst du – möchtest du das lesen oder soll ich das vorlesen? Nein, bitte du, das ist viel lustiger für mich, wenn du das vorliest. Okay: „Eine Sache, die alle wissen sollen: Danke für alles. Nicht einmal in meinen kühnsten Träumen hätte ich mir vorstellen können, dass so etwas in meinem Leben passiert. Mit euch zusammenzuarbeiten, zu wissen, dass ihr da seid und dass wir alle Teil dieses wunderbaren Projekts sind, fühlt sich an wie eines der kleinen Wunder des Lebens.“",
+      "zh": "它确实很长，而且堪称杰作。而在最后，有一个标题是：“一件我希望所有人都知道的事。”这里你写的是——你想自己念还是我来念？不，还是你念吧，听你念对我来说好玩多了。好的：“一件我希望所有人都知道的事：感谢你们所做的一切。即使在我最狂野的梦里，我也从未敢想象人生中会发生这样的事。能与你们共事、知道你们就在身边、知道我们共同属于这个美妙的项目，感觉就像是生命中的小小奇迹之一。”",
+      "en": "It really is long, and it's a masterpiece. At the very end, the heading is: \"One thing everyone should know.\" And there you write—do you want to read it, or should I read it aloud? No, please you do it, it's much funnier for me when you read it. Okay: \"One thing everyone should know: Thank you for everything. Not even in my wildest dreams could I have imagined something like this happening in my life. Working together with you, knowing that you are there and that we are all part of this wonderful project, feels like one of life's little miracles.\""
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel",
+      "start_sec": 1899,
+      "time": "31:39",
+      "de": "„Stellt euch das mal vor: Fast überall, wo wir auf der Welt hinreisen – vielleicht mit Ausnahme von England –, erkennen uns die Leute. Sogar in Hongkong wurden wir angesprochen. Und als Cari neulich in Marokko war, hat sie ständig Leute getroffen, die uns durch unsere Arbeit kannten. So etwas hätte ich mir nie träumen lassen. Ich habe auch das Glück, dass es meinem Karma richtig gut tut, Teil dieses Projekts zu sein. Mein Herz ist voller Dankbarkeit und Freude. Und ich möchte, dass ihr alle wisst, wie sehr ich euch als meine Wegbegleiter auf dieser Reise durchs Leben liebe.“",
+      "zh": "“你们想象一下：几乎无论我们去到世界的哪个角落——也许除了英格兰以外——都有人认出我们。甚至在香港都有人上前跟我们打招呼。前阵子 Cari 去摩洛哥的时候，也一路上不断遇到通过我们的作品认识我们的人。这样的事我做梦都想不到。我也何其有幸，参与这个项目让我的福报（Karma）都增色不少。我的心中满怀感恩与喜悦。我想让你们每个人都知道，作为我人生旅途上的同行者，我是多么爱你们。”",
+      "en": "\"Just imagine: almost everywhere we travel in the world—perhaps with the exception of England—people recognize us. Even in Hong Kong people came up to talk to us. And when Cari was in Morocco recently, she constantly met people who knew us through our work. I never could have dreamed of anything like that. I'm also lucky that being part of this project is really good for my karma. My heart is full of gratitude and joy. And I want you all to know how much I love you as my companions on this journey through life.\""
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel, Janusz & Cari",
+      "start_sec": 1941,
+      "time": "32:21",
+      "de": "Ja. Was für ein wunderschöner Text und was für ein, ja, also ein Meisterwerk. Ich freue mich. Und ich bin dankbar. Dankbar, ja? Ja, natürlich. Da kommt mir fast eine Träne. Ich bin dankbar für ChatGPT, mit der ich das geschrieben habe. Mit ihr! Aber ich schreibe nicht mit ChatGPT, sondern ich diktiere das. Es ist gesprochene Sprache und deshalb kommt das so auf diese Weise. Das sind deine Gedanken, du. Genau, ja. Schön, Leute, das war eine wilde Episode – von der Politik und dem Engagement zu unseren Ich-Manuals.",
+      "zh": "哇，多么动人的文字，真的是一部杰作！我好开心，而且我满怀感恩。感恩是吧？当然啦。我都快听哭了。我要感谢 ChatGPT，这是我和“她”一起写的。哈哈，还是“她”！不过我不是让 ChatGPT 瞎编的，而是我口述出来的，用的是口语，所以才会有这种味道。这些全都是你自己的心声呀。没错，是的。好啦各位，今天这期节目真是跌宕起伏——从政治与社会参与一路聊到了我们的“个人使用说明书”。",
+      "en": "Yeah. What a gorgeous text, and what a—really, a masterpiece. I'm glad. And I'm grateful. Grateful, yeah? Yes, of course. I'm almost tearing up. I'm grateful for ChatGPT, whom I wrote this with. \"With her!\" Though I don't write with ChatGPT, I dictate it. It's spoken language, and that's why it comes out this way. Those are your thoughts, you know. Exactly, yes. Lovely, folks—that was a wild episode, from politics and engagement all the way to our Me-Manuals."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari, Manuel & Janusz",
+      "start_sec": 1986,
+      "time": "33:06",
+      "de": "Genau, es gab auch einen Witz von Jonathan im Chat: Der hat einfach ein Foto genommen von uns dreien und hat seinen Kopf auf deinen gesetzt und hat da drunter geschrieben: „Me-Manuel“. Ja! Schön, Leute, es war nett mit euch und bis bald. Bis bald! Ciao!",
+      "zh": "对了，Jonathan 在群聊里还开了个玩笑：他直接拿了咱们仨的一张合影，把自己的头像 P 到了 Manuel 的身上，底下配文“Me-Manuel”（双关“我的使用手册 Me-Manual”和“我-Manuel”）。哈哈！好啦各位，今天聊得很开心，我们很快再见！回头见！拜拜！",
+      "en": "Right, there was also a joke from Jonathan in the chat: he just took a photo of the three of us, photoshopped his head onto yours, and captioned it \"Me-Manuel.\" Haha, yes! Well folks, it was lovely chatting with you, and see you soon. See you soon! Ciao!"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "mit dem falschen Bein aufstehen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "morgens schlecht gelaunt oder gereizt sein und einen schlechten Start in den Tag haben",
+      "meaning_zh": "一大早心情不好、起床气重（直译：起床先迈错脚）",
+      "meaning_en": "to wake up on the wrong side of the bed",
+      "quote_de": "[00:00] Da ist jemand wohl mit dem falschen Bein zuerst aufgestanden heute.",
+      "example_de": "Tut mir leid, dass ich so gereizt war – ich bin heute einfach mit dem falschen Bein aufgestanden.",
+      "example_zh": "抱歉我刚才这么暴躁，我今天纯粹是没睡好、一早起来就不顺心。",
+      "example_en": "Sorry I was so irritable—I just woke up on the wrong side of the bed today.",
+      "audio_url": "audio/vocab/mit_dem_falschen_bein_aufstehen_401ad9.m4a",
+      "audio_source": "tts",
+      "context_sec": 0,
+      "context_time": "00:00"
+    },
+    {
+      "word": "auf jemanden einreden",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eindringlich und wiederholt versuchen, jemanden von etwas zu überzeugen",
+      "meaning_zh": "苦口婆心地劝说某人，反复游说",
+      "meaning_en": "to talk persuasively/insistently to someone, to try to talk someone into something",
+      "quote_de": "[01:34] Und du hast immer auf mich eingeredet: „Ja, wir sind jetzt Profis, wir brauchen einen Kalender.“",
+      "example_de": "Seine Freunde redeten stundenlang auf ihn ein, bis er endlich einen Arzt aufsuchte.",
+      "example_zh": "朋友们苦口婆心地劝了他好几个小时，他终于肯去看医生了。",
+      "example_en": "His friends talked to him insistently for hours until he finally went to see a doctor.",
+      "audio_url": "audio/vocab/auf_jemanden_einreden_297fcb.m4a",
+      "audio_source": "tts",
+      "context_sec": 92,
+      "context_time": "01:32"
+    },
+    {
+      "word": "Klagen auf hohem Niveau",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich über verhältnismäßig kleine Probleme beschweren, obwohl es einem insgesamt sehr gut geht",
+      "meaning_zh": "身在福中不知福、奢侈的烦恼（在本期为“每周地道表达 / Ausdruck der Woche”）",
+      "meaning_en": "first-world problems; complaining despite being very well off",
+      "quote_de": "[02:55] Ich würde an dieser Stelle gerne einen Ausdruck einbringen, und zwar: „Klagen auf hohem Niveau“.",
+      "example_de": "Sich über zu langsames WLAN im Fünf-Sterne-Hotel zu beschweren, ist wirklich Klagen auf hohem Niveau.",
+      "example_zh": "在五星级酒店里抱怨 Wi-Fi 太慢，那可真是身在福中不知福。",
+      "example_en": "Complaining about slow Wi-Fi in a five-star hotel is truly a first-world problem.",
+      "audio_url": "audio/vocab/klagen_auf_hohem_niveau_cbb61d.m4a",
+      "audio_source": "tts",
+      "context_sec": 173,
+      "context_time": "02:53"
+    },
+    {
+      "word": "etwas im Blick haben",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "die Übersicht über etwas behalten und es aufmerksam verfolgen",
+      "meaning_zh": "心中有数，时刻留意/掌握某事",
+      "meaning_en": "to keep an eye on something, to have something on one's radar",
+      "quote_de": "[04:21] Und du hast gesagt: „Okay, ich habe die alle im Blick“ und du wolltest die in deinen Kalender selber eintragen.",
+      "example_de": "Als Projektleiterin muss sie nicht nur die Fristen, sondern auch das Budget stets im Blick haben.",
+      "example_zh": "作为项目负责人，她不仅要盯紧截止日期，还得时刻掌控预算。",
+      "example_en": "As a project manager, she always has to keep an eye not just on deadlines, but also on the budget.",
+      "audio_url": "audio/vocab/etwas_im_blick_haben_cadc5e.m4a",
+      "audio_source": "tts",
+      "context_sec": 259,
+      "context_time": "04:19"
+    },
+    {
+      "word": "verschlafen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "länger schlafen als geplant und dadurch zu spät aufwachen oder einen Termin verpassen",
+      "meaning_zh": "睡过头，因睡过头而错过",
+      "meaning_en": "to oversleep, to sleep through (an appointment)",
+      "quote_de": "[04:57] Also, ich hatte so viele Termine, dass ich das verschlafe, und dann wollten sie noch, dass ich um neun Uhr morgens komme.",
+      "example_de": "Weil mein Wecker nicht geklingelt hat, habe ich heute Morgen fast das wichtige Meeting verschlafen.",
+      "example_zh": "因为闹钟没响，我今天早上差点睡过头错过了那场重要会议。",
+      "example_en": "Because my alarm didn't go off, I almost overslept and missed the important meeting this morning.",
+      "ipa": "fɛɐ̯ˈʃlaːfn̩",
+      "audio_url": "https://www.dwds.de/audio/009/verschlafen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 295,
+      "context_time": "04:55"
+    },
+    {
+      "word": "etwas beheben",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "einen Fehler, ein Problem oder eine Störung beseitigen",
+      "meaning_zh": "排除（故障），解决（问题），修复",
+      "meaning_en": "to fix, to resolve (a problem/error)",
+      "quote_de": "[06:18] Na gut, Janusz, wir werden das Kalenderproblem beheben, damit alles wieder direkt in deinem Kalender landet.",
+      "example_de": "Die Techniker arbeiten bereits daran, die Störung im Netzwerk so schnell wie möglich zu beheben.",
+      "example_zh": "技术人员已经在抢修，力求尽快排除网络故障。",
+      "example_en": "The technicians are already working to fix the network outage as quickly as possible.",
+      "ipa": "bəˈheːbn̩",
+      "audio_url": "https://www.dwds.de/audio/006/beheben.mp3",
+      "audio_source": "dwds",
+      "context_sec": 376,
+      "context_time": "06:16"
+    },
+    {
+      "word": "die Aggression",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "feindseliges, gewaltsames Verhalten oder ein militärischer Angriff gegen ein anderes Land",
+      "meaning_zh": "侵略，攻击行为，敌意",
+      "meaning_en": "aggression, hostile attack",
+      "quote_de": "[06:49] Sie wollte von dir wissen, ob du dir Sorgen machst wegen der russischen Aggression gegen die Ukraine.",
+      "example_de": "Die internationale Gemeinschaft verurteilte die militärische Aggression scharf.",
+      "example_zh": "国际社会强烈谴责这一军事侵略行为。",
+      "example_en": "The international community sharply condemned the military aggression.",
+      "ipa": "agʀɛˈsi̯oːn",
+      "audio_url": "https://www.dwds.de/audio/004/die_Aggression.mp3",
+      "audio_source": "dwds",
+      "context_sec": 407,
+      "context_time": "06:47"
+    },
+    {
+      "word": "das Einfühlungsvermögen",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "ohne Plural",
+      "meaning_de": "die Fähigkeit, die Gefühle und Perspektiven anderer Menschen zu verstehen und nachzuempfinden; Empathie",
+      "meaning_zh": "共情能力，同理心，体察他人感受的能力",
+      "meaning_en": "empathy, sensitivity to others' feelings",
+      "quote_de": "[09:05] Natürlich bin ich auch so wie alle anderen voll Besorgnis und voll Mitleid und voll Einfühlungsvermögen.",
+      "example_de": "In Pflegeberufen sind neben Fachwissen vor allem Geduld und ein hohes Maß an Einfühlungsvermögen gefragt.",
+      "example_zh": "在护理行业中，除了专业知识外，最需要的就是耐心和高度的共情能力。",
+      "example_en": "In care professions, patience and a high degree of empathy are required alongside specialist knowledge.",
+      "ipa": "ˈaɪ̯nfyːlʊŋsfɛɐ̯ˌmøːgn̩",
+      "audio_url": "https://www.dwds.de/audio/013/das_Einfuehlungsvermoegen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 543,
+      "context_time": "09:03"
+    },
+    {
+      "word": "jemanden durch und durch kennen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden vollständig, in- und auswendig kennen",
+      "meaning_zh": "对某人知根知底，彻彻底底地了解某人",
+      "meaning_en": "to know someone inside and out, through and through",
+      "quote_de": "[10:03] Ihr kennt mich, ihr wisst – wie heißt die deutsche Redewendung? – ihr kennt mich durch und durch.",
+      "example_de": "Nach zwanzig Jahren Freundschaft kenne ich sie durch und durch und merke sofort, wenn etwas nicht stimmt.",
+      "example_zh": "做了二十年朋友，我对她知根知底，一旦有点不对劲我立刻就能察觉。",
+      "example_en": "After twenty years of friendship, I know her inside and out and notice immediately when something is wrong.",
+      "audio_url": "audio/vocab/jemanden_durch_und_durch_kennen_d79a55.m4a",
+      "audio_source": "tts",
+      "context_sec": 601,
+      "context_time": "10:01"
+    },
+    {
+      "word": "ein Missverständnis aus dem Weg räumen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein Missverständnis durch ein offenes Gespräch klären und beseitigen",
+      "meaning_zh": "消除误会，澄清隔阂",
+      "meaning_en": "to clear up a misunderstanding, to get a misunderstanding out of the way",
+      "quote_de": "[10:53] Weil es ist immer gut, Missverständnisse zu besprechen und sie aus dem Weg zu räumen.",
+      "example_de": "Lass uns heute noch kurz telefonieren, damit wir dieses Missverständnis sofort aus dem Weg räumen können.",
+      "example_zh": "咱们今天抽空通个电话吧，好把这个误会立刻消除掉。",
+      "example_en": "Let's have a quick phone call today so we can clear up this misunderstanding right away.",
+      "audio_url": "audio/vocab/ein_missverstaendnis_aus_dem_weg_rae_1b31d2.m4a",
+      "audio_source": "tts",
+      "context_sec": 651,
+      "context_time": "10:51"
+    },
+    {
+      "word": "mit sich selbst im Klaren sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine klare eigene Haltung oder Gewissheit über eine Frage gewonnen haben",
+      "meaning_zh": "心里想明白、理清头绪（否定形式：自己心里也没谱/纠结）",
+      "meaning_en": "to be clear in one's own mind, to have made up one's mind",
+      "quote_de": "[12:29] Wir sollen wahrscheinlich viel mehr machen, keine Ahnung. Ich bin da überhaupt mit mir nicht im Klaren.",
+      "example_de": "Bevor ich die Stelle zusage, muss ich erst mit mir selbst im Klaren sein, ob ich wirklich umziehen möchte.",
+      "example_zh": "在答应这份工作之前，我得先想清楚自己到底愿不愿意搬家。",
+      "example_en": "Before I accept the job, I first have to be clear in my own mind about whether I really want to move.",
+      "audio_url": "audio/vocab/mit_sich_selbst_im_klaren_sein_69092a.m4a",
+      "audio_source": "tts",
+      "context_sec": 747,
+      "context_time": "12:27"
+    },
+    {
+      "word": "der Heuchler",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-",
+      "meaning_de": "eine Person, die moralische Werte vorgibt, selbst aber anders handelt",
+      "meaning_zh": "伪君子，虚伪的人，表里不一者",
+      "meaning_en": "hypocrite",
+      "quote_de": "[14:02] „Du engagierst dich für den Klimawandel, aber du bist auch in die USA geflogen. Was für ein Heuchler bist du denn?“",
+      "example_de": "Viele Wähler bezeichneten den Politiker als Heuchler, weil er privat gegen seine eigenen Regeln verstieß.",
+      "example_zh": "许多选民称这位政客是伪君子，因为他私下违背了自己制定的规则。",
+      "example_en": "Many voters called the politician a hypocrite because he broke his own rules in private.",
+      "ipa": "ˈhɔɪ̯çlɐ",
+      "audio_url": "https://www.dwds.de/audio/017/der_Heuchler.mp3",
+      "audio_source": "dwds",
+      "context_sec": 840,
+      "context_time": "14:00"
+    },
+    {
+      "word": "der Brennpunkt",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "ein Ort oder Bereich mit besonders akuten politischen, militärischen oder sozialen Konflikten",
+      "meaning_zh": "冲突热点地区，焦点地带",
+      "meaning_en": "flashpoint, hotspot, focal point of crisis",
+      "quote_de": "[15:18] Es gibt so viele Brennpunkte, es gibt so viel Unglück.",
+      "example_de": "Die Journalistin berichtet seit Jahren aus verschiedenen politischen Brennpunkten weltweit.",
+      "example_zh": "这位女记者多年来一直从世界各地的政治热点地区发回报道。",
+      "example_en": "The journalist has been reporting for years from various political flashpoints around the world.",
+      "ipa": "ˈbʁɛnˌpʊŋkt",
+      "audio_url": "https://www.dwds.de/audio/009/der_Brennpunkt.mp3",
+      "audio_source": "dwds",
+      "context_sec": 916,
+      "context_time": "15:16"
+    },
+    {
+      "word": "Angst schüren",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "gezielt Furcht, Panik oder Misstrauen in der Bevölkerung verstärken",
+      "meaning_zh": "煽动恐慌，渲染恐惧",
+      "meaning_en": "to stoke fear, to fuel panic",
+      "quote_de": "[18:36] Es gibt auch einen Teil der politischen polnischen Szene, die Angst schürt, ja.",
+      "example_de": "Populistische Kampagnen versuchen oft, mit übertriebenen Schlagzeilen Angst zu schüren.",
+      "example_zh": "民粹主义竞选活动常常试图用夸大其词的标题来煽动恐慌。",
+      "example_en": "Populist campaigns often try to stoke fear with exaggerated headlines.",
+      "audio_url": "audio/vocab/angst_schueren_d7727f.m4a",
+      "audio_source": "tts",
+      "context_sec": 1114,
+      "context_time": "18:34"
+    },
+    {
+      "word": "wehrhaft",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "fähig und bereit, sich gegen Angriffe oder Bedrohungen wirksam zu verteidigen",
+      "meaning_zh": "具备防御/自卫能力的，能够抵御攻击的",
+      "meaning_en": "capable of defending oneself, resilient, defensive",
+      "quote_de": "[18:36] Allerdings hat die polnische Regierung jetzt riesige Mengen an Geld investiert, um wehrhaft zu bleiben.",
+      "example_de": "Eine wehrhafte Demokratie muss sich gegen extremistische Bestrebungen schützen können.",
+      "example_zh": "一个具备自卫能力的民主制度必须能够抵御极端主义势力的冲击。",
+      "example_en": "A resilient democracy must be able to protect itself against extremist movements.",
+      "ipa": "ˈveːɐ̯haft",
+      "audio_url": "https://www.dwds.de/audio/032/wehrhaft.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1114,
+      "context_time": "18:34"
+    },
+    {
+      "word": "jemandem aus der Seele sprechen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "genau das aussprechen, was jemand anderes ebenfalls tief im Inneren denkt und fühlt",
+      "meaning_zh": "说出某人的心声，说到某人心坎里去",
+      "meaning_en": "to speak from someone's soul, to voice exactly what someone is thinking",
+      "quote_de": "[20:45] Ich habe da noch mal eine Meinung aus dem „Spiegel“, die mir sehr aus der Seele spricht.",
+      "example_de": "Mit ihrer Kritik an den langen Wartezeiten sprach sie allen Anwesenden aus der Seele.",
+      "example_zh": "她对漫长等待时间的批评说出了在场所有人的心声。",
+      "example_en": "With her criticism of the long waiting times, she voiced exactly what everyone present was feeling.",
+      "audio_url": "audio/vocab/jemandem_aus_der_seele_sprechen_dfc3bf.m4a",
+      "audio_source": "tts",
+      "context_sec": 1243,
+      "context_time": "20:43"
+    },
+    {
+      "word": "die Bankrotterklärung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "das (oft übertragene) Eingeständnis eines völligen Scheiterns, z. B. auf moralischer oder politischer Ebene",
+      "meaning_zh": "破产声明；（喻）道德或政治上的彻底破产/失败",
+      "meaning_en": "declaration of bankruptcy; (figurative) admission of total moral or political failure",
+      "quote_de": "[20:45] Da wird geschrieben, die Ukraine fallen zu lassen wäre nicht nur eine moralische Bankrotterklärung, das wäre ein großes Sicherheitsrisiko.",
+      "example_de": "Wenn ein reiches Land bei der Bildung spart, ist das aus Sicht vieler Experten eine politische Bankrotterklärung.",
+      "example_zh": "在许多专家看来，如果一个富裕国家在教育上削减开支，那就是政治上的彻底破产。",
+      "example_en": "In the view of many experts, if a wealthy country cuts funding for education, it is a declaration of political bankruptcy.",
+      "ipa": "baŋˈkʁɔtʔɛɐ̯ˌklɛːʁʊŋ",
+      "audio_url": "https://www.dwds.de/audio/017/die_Bankrotterklaerung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1243,
+      "context_time": "20:43"
+    },
+    {
+      "word": "die Bedienungsanleitung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "ein Dokument, das genau erklärt, wie ein Gerät – oder im übertragenen Sinne eine Person – funktioniert und gehandhabt wird",
+      "meaning_zh": "使用说明书，操作指南",
+      "meaning_en": "user manual, instruction manual",
+      "quote_de": "[22:07] Also nicht ich, Manuel, sondern ein Manual, so was wie eine Bedienungsanleitung für eine Person.",
+      "example_de": "Ich werfe die Bedienungsanleitung meistens erst in die Schublade und lese sie erst, wenn etwas nicht funktioniert.",
+      "example_zh": "我通常都是先把说明书往抽屉里一塞，等东西不好使了才翻出来看。",
+      "example_en": "I usually toss the instruction manual into a drawer first and only read it once something doesn't work.",
+      "ipa": "bəˈdiːnʊŋsˌʔanlaɪ̯tʊŋ",
+      "audio_url": "audio/vocab/die_bedienungsanleitung_80d1d7.m4a",
+      "audio_source": "tts",
+      "context_sec": 1325,
+      "context_time": "22:05"
+    },
+    {
+      "word": "das Ich-Handbuch",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "¨-er",
+      "meaning_de": "deutsche Entsprechung für „Me-Manual“: ein persönlicher Leitfaden über die eigene Arbeitsweise, Stärken und Kommunikationswünsche im Team",
+      "meaning_zh": "个人使用说明书，自我工作手册（对应英语 Me-Manual）",
+      "meaning_en": "personal user manual, \"Me-Manual\" (guide to working with oneself)",
+      "quote_de": "[24:06] Gibt es da auch einen deutschen Ausdruck für? Vielleicht eine Ich-Bedienungsanleitung, ein Ich-Handbuch, genau.",
+      "example_de": "Unser neues Team hat im Workshop ein Ich-Handbuch verfasst, damit alle die Arbeitsgewohnheiten der anderen besser verstehen.",
+      "example_zh": "我们新团队在工作坊里写了一份个人使用说明书，好让大家更了解彼此的工作习惯。",
+      "example_en": "Our new team wrote a personal user manual in the workshop so everyone can better understand each other's work habits.",
+      "audio_url": "audio/vocab/das_ich_handbuch_13bb56.m4a",
+      "audio_source": "tts",
+      "context_sec": 1444,
+      "context_time": "24:04"
+    },
+    {
+      "word": "das Einverständnis",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-se",
+      "meaning_de": "die ausdrückliche Zustimmung oder Erlaubnis zu etwas",
+      "meaning_zh": "同意，许可，首肯",
+      "meaning_en": "consent, agreement, permission",
+      "quote_de": "[24:06] Und da würde ich gerne vor allem gleich mal ein paar Dinge aus Janusz' – mit deinem Einverständnis natürlich – vorlesen.",
+      "example_de": "Ohne das schriftliche Einverständnis der Eltern dürfen Minderjährige nicht an der Reise teilnehmen.",
+      "example_zh": "未经父母书面同意，未成年人不得参加此次旅行。",
+      "example_en": "Without the written consent of their parents, minors are not allowed to participate in the trip.",
+      "ipa": "ˈaɪ̯nfɛɐ̯ˌʃtɛntnɪs",
+      "audio_url": "https://www.dwds.de/audio/112/das_Einverstaendnis.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1444,
+      "context_time": "24:04"
+    },
+    {
+      "word": "ausweichen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "einer schwierigen Frage, Aufgabe oder einem Hindernis gezielt entgehen und einen anderen Weg einschlagen",
+      "meaning_zh": "回避，躲避，转向绕开（接第三格 Dativ）",
+      "meaning_en": "to evade, to sidestep, to dodge",
+      "quote_de": "[28:29] Und so bin ich dann ausgewichen in Richtung einfach schon ein bisschen zusammen lachen.",
+      "example_de": "Der Minister wich der kritischen Frage der Journalistin geschickt aus.",
+      "example_zh": "部长巧妙地回避了女记者提出的尖锐问题。",
+      "example_en": "The minister skillfully sidestepped the journalist's critical question.",
+      "ipa": "ˈaʊ̯sˌvaɪ̯çn̩",
+      "audio_url": "https://www.dwds.de/audio/006/ausweichen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1707,
+      "context_time": "28:27"
+    },
+    {
+      "word": "versiert",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "auf einem bestimmten Gebiet sehr erfahren, geschickt und sachkundig",
+      "meaning_zh": "娴熟的，精通的，经验老到的",
+      "meaning_en": "skilled, adept, well-versed",
+      "quote_de": "[29:09] Ich bin besonders gut im Abwaschen von Hand, aber auch im Bedienen einer Spülmaschine bin ich äußerst versiert.",
+      "example_de": "Sie ist nicht nur eine hervorragende Autorin, sondern auch technisch äußerst versiert.",
+      "example_zh": "她不仅是一位出色的作家，在技术方面也极其精通。",
+      "example_en": "She is not only an outstanding writer, but also extremely tech-savvy.",
+      "ipa": "vɛʁˈziːɐ̯t",
+      "audio_url": "https://www.dwds.de/audio/020/versiert.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1747,
+      "context_time": "29:07"
+    },
+    {
+      "word": "in die Gänge kommen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "endlich mit einer Tätigkeit beginnen, in Schwung kommen oder produktiv werden",
+      "meaning_zh": "进入状态，启动起来，开始动起来",
+      "meaning_en": "to get going, to get into gear, to get started",
+      "quote_de": "[29:09] Wenn ich zu Hause am Schreibtisch an etwas arbeite, brauche ich meistens eine Weile, um in die Gänge zu kommen.",
+      "example_de": "Ohne eine große Tasse Kaffee komme ich am Montagmorgen einfach nicht in die Gänge.",
+      "example_zh": "周一早上不喝一大杯咖啡，我简直没法进入工作状态。",
+      "example_en": "Without a big cup of coffee, I just can't get going on Monday mornings.",
+      "audio_url": "audio/vocab/in_die_gaenge_kommen_86639f.m4a",
+      "audio_source": "tts",
+      "context_sec": 1747,
+      "context_time": "29:07"
+    },
+    {
+      "word": "der Wegbegleiter",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-",
+      "meaning_de": "ein Mensch, der einen über einen längeren Lebensabschnitt hinweg unterstützt und begleitet",
+      "meaning_zh": "人生同行者，一路相伴的伙伴",
+      "meaning_en": "companion along the way, fellow traveler through life",
+      "quote_de": "[31:39] Und ich möchte, dass ihr alle wisst, wie sehr ich euch als meine Wegbegleiter auf dieser Reise durchs Leben liebe.",
+      "example_de": "In seiner Abschiedsrede dankte er allen Wegbegleitern, die ihn in den letzten dreißig Jahren unterstützt haben.",
+      "example_zh": "在告别演讲中，他感谢了过去三十年里一直支持他的所有同行伙伴。",
+      "example_en": "In his farewell speech, he thanked all the companions who had supported him over the past thirty years.",
+      "audio_url": "https://www.dwds.de/audio/093/der_Wegbegleiter.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1897,
+      "context_time": "31:37"
+    }
+  ],
+  "exercises": {
+    "source_note": "精选自测练习（基于 Easy German 第 716 期音频与转写）",
+    "sections": [
+      {
+        "title_de": "I. Hörverständnis: Was wird im Podcast gesagt? Kreuzen Sie die richtige Antwort an.",
+        "title_zh": "一、听力理解：请根据播客内容选择正确答案",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum ist Janusz zu Beginn der Episode frustriert?",
+            "prompt_zh": "为什么 Janusz 在节目一开始非常郁闷？",
+            "options": [
+              "Weil er das Lied am Anfang des Podcasts selbst singen musste.",
+              "Weil sein eigentlich freier Tag durch ein Kalenderproblem plötzlich voller Termine war.",
+              "Weil Cari und Manuel ihm absichtlich keine Einladung geschickt haben."
+            ],
+            "answer": "Weil sein eigentlich freier Tag durch ein Kalenderproblem plötzlich voller Termine war.",
+            "explanation_zh": "Janusz 本来看到日历里没有安排，打算把空闲日留给自己的计划，结果因为日历同步故障加上临时安排，突然多出了和 Pauline 会面、录播客以及看医生等日程，令他备感压力。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Weshalb hat die Hörerin Ginta aus Lettland eine E-Mail an das Podcast-Team geschrieben?",
+            "prompt_zh": "拉脱维亚听众 Ginta 为什么给播客团队写了一封邮件？",
+            "options": [
+              "Sie wollte Janusz um Tipps für polnische Politik-Podcasts bitten.",
+              "Sie war schockiert und enttäuscht, weil Janusz' frühere Aussagen für sie so klangen, als sei ihm der Krieg in der Ukraine egal.",
+              "Sie wollte vorschlagen, dass Easy German überhaupt nicht mehr über Politik spricht."
+            ],
+            "answer": "Sie war schockiert und enttäuscht, weil Janusz' frühere Aussagen für sie so klangen, als sei ihm der Krieg in der Ukraine egal.",
+            "explanation_zh": "Ginta 在听了 11 月 17 日那期节目后感到震惊和失望，觉得 Janusz 似乎漠不关心乌克兰局势，并指出乌克兰和拉脱维亚的民众无法像在德国那样随意屏蔽新闻。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Welche Haltung vertritt Manuel zum Thema politisches Engagement?",
+            "prompt_zh": "关于政治参与，Manuel 持怎样的观点？",
+            "options": [
+              "Jeder Mensch muss selbst seine Balance und seine Limits finden, statt anderen Vorwürfe zu machen.",
+              "Nur wer regelmäßig auf Demonstrationen geht, darf sich politisch äußern.",
+              "Man sollte gar keine Nachrichten mehr verfolgen, um gesund zu bleiben."
+            ],
+            "answer": "Jeder Mensch muss selbst seine Balance und seine Limits finden, statt anderen Vorwürfe zu machen.",
+            "explanation_zh": "Manuel 批评了动辄指责他人“不够投入”或“虚伪”的取消文化，认为每个人都应在力所能及的范围内关注世界，同时找到兼顾行动与自身身心健康的个人平衡点。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Welche Gemeinsamkeit haben Cari und Manuel in ihren Ich-Handbüchern beim Thema Kommunikation?",
+            "prompt_zh": "在各自的“个人使用说明书”里，Cari 和 Manuel 关于沟通有一点共同之处，是什么？",
+            "options": [
+              "Beide bevorzugen ausschließlich schriftliches Feedback nach dem Sandwich-Prinzip.",
+              "Beide antworten rund um die Uhr innerhalb weniger Minuten auf Slack-Nachrichten.",
+              "Beide schauen manchmal nicht in Slack oder E-Mails und bitten darum, bei wirklich dringenden Fällen einfach anzurufen."
+            ],
+            "answer": "Beide schauen manchmal nicht in Slack oder E-Mails und bitten darum, bei wirklich dringenden Fällen einfach anzurufen.",
+            "explanation_zh": "Cari 经常出差且有时一整天不看 Slack，Manuel 则喜欢偶尔关掉所有消息提醒；两人都希望同事不要害怕在真正紧急时直接打电话联系他们。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Was macht Janusz' Ich-Handbuch laut Manuel so besonders?",
+            "prompt_zh": "在 Manuel 看来，Janusz 的“个人使用说明书”有何特别之处？",
+            "options": [
+              "Es besteht nur aus drei sehr knappen Stichpunkten.",
+              "Es schwankt zwischen lustigen, unerwarteten Antworten (wie Abwaschen und Facebook-Scrollen) und einer tief bewegenden Dankesbotschaft an das Team.",
+              "Es wurde komplett ohne Janusz' eigene Ideen von ChatGPT erfunden."
+            ],
+            "answer": "Es schwankt zwischen lustigen, unerwarteten Antworten (wie Abwaschen und Facebook-Scrollen) und einer tief bewegenden Dankesbotschaft an das Team.",
+            "explanation_zh": "Janusz 的手册篇幅很长，一方面幽默地写自己擅长洗碗倒垃圾、工作前要先刷 Facebook，另一方面在结尾写下了一段真挚感人的团队致谢信（由他口述并用 ChatGPT 润色）。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Lückentext: Ergänzen Sie die Sätze mit den passenden Ausdrücken aus dem Wortkasten!",
+        "title_zh": "二、选词填空：请从词库中选出合适词汇填入空白处",
+        "type": "cloze",
+        "word_bank": [
+          "aus dem Weg räumen",
+          "Bankrotterklärung",
+          "Einfühlungsvermögen",
+          "in die Gänge kommen",
+          "Klagen auf hohem Niveau",
+          "wehrhaft"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Dass wir uns über zwei zusätzliche Termine an einem sonst freien Tag beschweren, ist vielleicht doch ein bisschen _______.",
+            "answer": "Klagen auf hohem Niveau",
+            "explanation_zh": "Klagen auf hohem Niveau 意为“身在福中不知福 / 站在高处抱怨”，正对应节目的每周地道表达。"
+          },
+          {
+            "number": 2,
+            "text_de": "Janusz betonte, dass er den Menschen in der Ukraine gegenüber natürlich viel Mitgefühl und _______ empfindet.",
+            "answer": "Einfühlungsvermögen",
+            "explanation_zh": "das Einfühlungsvermögen 指“共情能力 / 同理心”，与 Mitgefühl（同情）并列搭配非常地道。"
+          },
+          {
+            "number": 3,
+            "text_de": "Durch seine ausführliche E-Mail an die Hörerin konnte Janusz das Missverständnis hoffentlich _______.",
+            "answer": "aus dem Weg räumen",
+            "explanation_zh": "ein Missverständnis aus dem Weg räumen 是固定搭配，意为“消除误会”。"
+          },
+          {
+            "number": 4,
+            "text_de": "Laut dem zitierten Kommentar im „Spiegel“ wäre es eine moralische _______, die Ukraine im Stich zu lassen.",
+            "answer": "Bankrotterklärung",
+            "explanation_zh": "eine moralische Bankrotterklärung 意为“道德上的彻底破产”，在时政评论中极为常见。"
+          },
+          {
+            "number": 5,
+            "text_de": "Die polnische Regierung investiert viel Geld in ihre Verteidigung, um angesichts neuer Bedrohungen _______ zu bleiben.",
+            "answer": "wehrhaft",
+            "explanation_zh": "wehrhaft bleiben 意为“保持防御能力 / 具备自卫能力”。"
+          },
+          {
+            "number": 6,
+            "text_de": "Im Homeoffice brauche ich morgens manchmal erst einen Kaffee und ein kurzes Video, um richtig _______ zu können.",
+            "answer": "in die Gänge kommen",
+            "explanation_zh": "in die Gänge kommen 意为“进入状态、开始动起来”（此处与情态动词 können 搭配用不定式，或作 „um richtig in die Gänge zu kommen“）。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Redewendungen zuordnen: Verbinden Sie jede Redewendung aus der Episode mit der passenden Erklärung.",
+        "title_zh": "三、表达匹配：将本期播客中的地道惯用语与正确德语释义连线",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "mit dem falschen Bein aufstehen",
+            "match": "c. schon am Morgen schlecht gelaunt und gereizt sein.",
+            "meaning_zh": "一早起来心情不好、起床气重",
+            "answer": "1 c",
+            "explanation_zh": "Cari 在开场调侃吐槽片头曲的 Janusz 时用到此语，相当于英语 wake up on the wrong side of the bed。"
+          },
+          {
+            "number": 2,
+            "term": "Klagen auf hohem Niveau",
+            "match": "e. über Kleinigkeiten jammern, obwohl man in einer sehr privilegierten Lage ist.",
+            "meaning_zh": "身在福中不知福，奢侈的烦恼",
+            "answer": "2 e",
+            "explanation_zh": "本期“Ausdruck der Woche”，形容生活条件很好却仍为小事抱怨。"
+          },
+          {
+            "number": 3,
+            "term": "jemandem aus der Seele sprechen",
+            "match": "a. genau das in Worte fassen, was eine andere Person genauso denkt und empfindet.",
+            "meaning_zh": "说出某人的心声",
+            "answer": "3 a",
+            "explanation_zh": "Manuel 引用《明镜》周刊评论文章时用此语表达强烈共鸣。"
+          },
+          {
+            "number": 4,
+            "term": "in die Gänge kommen",
+            "match": "d. nach anfänglicher Trägheit endlich produktiv werden und mit einer Aufgabe starten.",
+            "meaning_zh": "进入状态，起步动起来",
+            "answer": "4 d",
+            "explanation_zh": "Janusz 在个人手册中坦承在家办公时往往需要一阵子才能进入状态。"
+          },
+          {
+            "number": 5,
+            "term": "mit sich selbst im Klaren sein",
+            "match": "b. zu einer schwierigen Frage eine eindeutige innere Haltung gefunden haben.",
+            "meaning_zh": "自己心里想明白、理清立场",
+            "answer": "5 b",
+            "explanation_zh": "Janusz 讨论个人该在多大程度上参与世界议题时坦言自己对此还 „nicht im Klaren“（心里也没想明白）。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -24,9 +24,12 @@ All code, episode data, PDFs, HTML builds, and context changes MUST be tracked a
 
 ## 2. User Requirements & Quality Standards
 
-- **Podcast**: Goethe-Institut Europanetzwerk Deutsch — *kurz & bündig* (Season 2: *Sie verändern Deutschland*).
+- **Podcast Channels (Multi-Channel Reader)**:
+  1. **Goethe-Institut Europanetzwerk Deutsch — *kurz & bündig*** (Season 2: *Sie verändern Deutschland*, `data/ep_*.json`)
+  2. **Easy German Podcast** (*Deutsch lernen mit Muttersprachlern*, starting from Nov 2026 episodes `#707+`, `data/easygerman/ep_*.json`)
 - **Trilingual Parallel Transcript (`blocks`)**:
-  - Preserve **100%** of the German transcript verbatim (never truncate or summarize), including speaker labels (`Linda Achtermann` / guest), `FRAGE 1–3`, `Worterklärung` boxes, `[Zeit: MM:SS]` timestamps, and footnotes.
+  - Preserve **100%** of the German transcript verbatim (never truncate or summarize), including speaker labels, topic/question headings (`type: "question"`), `Worterklärung` boxes, timestamps (`[Zeit: MM:SS]` or per-block `start_sec` + `time` with clickable `▶ MM:SS` audio jump), and footnotes.
+  - For Easy German (official transcripts are paywalled), transcribe the free public RSS MP3 locally using `faster-whisper` (`small`, Apple Silicon `device="mps"`, `compute_type="float16"`, `vad_filter=False`) and lightly fix obvious ASR typos while preserving exact spoken German.
   - Provide idiomatic Chinese (`zh`) and natural English (`en`) translations for every block.
 - **Top Sticky Audio Player**:
   - Every episode must include `audio_url` (direct `.mp3` from the official RSS feed) and clickable transcript timestamps that jump audio playback.
@@ -43,11 +46,14 @@ All code, episode data, PDFs, HTML builds, and context changes MUST be tracked a
 
 ## 3. Checking for New Episodes (Avoid 403 WAF)
 
-- `https://www.goethe.de/en/spr/sbp/eur/pod.html` blocks raw `curl` with `403 Forbidden`.
-- **Reliable primary source**: Fetch the official RSS feed directly (HTTP 200, no WAF):
-  `https://goethe-institut.stationista.com/feeds/kurz-buendig`
-- Direct PDF assets under `https://www.goethe.de/resources/files/...` download cleanly via HTTP 200 once discovered (via web search or browser / `cua-driver`).
-- Compare discovered episodes against `episodes.json` (`episodes[].number` and `episodes[].title_de`).
+- **Goethe-Institut `kurz & bündig`**:
+  - `https://www.goethe.de/en/spr/sbp/eur/pod.html` blocks raw `curl` with `403 Forbidden`.
+  - **Reliable primary source**: Official RSS feed (HTTP 200, no WAF): `https://goethe-institut.stationista.com/feeds/kurz-buendig`
+  - Direct PDF assets under `https://www.goethe.de/resources/files/...` download cleanly via HTTP 200 once discovered.
+- **Easy German Podcast**:
+  - **Reliable primary source**: Official RSS feed (HTTP 200, direct MP3 enclosures): `https://proxyfeed.svmaudio.com/feeds/easygerman/feed.xml`
+  - Metadata snapshot of Nov–Dec 2026 episodes (`#707`–`#716`) lives in `easygerman_rss_meta.json`.
+- Compare discovered episodes against `episodes.json` (`channels[].episodes[]`).
 
 ## 4. Build & Verify Command
 

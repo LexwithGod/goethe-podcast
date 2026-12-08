@@ -1,0 +1,1190 @@
+{
+  "id": "eg-715",
+  "number": 715,
+  "channel": "easygerman",
+  "title_de": "715: Berlin ist nicht Deutschland",
+  "title_zh": "第 715 期：柏林不代表德国",
+  "title_en": "715: Berlin Is Not Germany",
+  "host": "Cari & Manuel",
+  "guest": "",
+  "duration": "34:24",
+  "pub_date": "2026-12-01",
+  "audio_url": "https://easy-german.cdn.svmaudio.com/secure/af6cfb97-64a0-421a-aeab-b7531633e485/egp715.mp3?dest-id=3776181",
+  "episode_link": "https://www.easygerman.fm/715",
+  "source_pdf": "ASR 转写（Easy German 官方免费音频）",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-08",
+  "summary_zh": "本期 Easy German 播客由 Cari 和 Manuel 主持。节目伊始，刚从摩洛哥返程的 Cari 临时开启“Cari 的角落”，吐槽廉价航空的拥挤体验，并笑谈自己其实更多是有幽闭恐惧症（Platzangst）而非单纯的飞行恐惧症，两人还顺带盘点了各自的恐惧症清单。随后进入“听众来信”环节：针对捷克听众 Matthias 的提问，两人深入探讨了柏林为何绝非一座“典型德国城市”，聊到柏林由众多各具特色的街区（Kieze）组成、冷战历史遗留的开阔空间、欧洲认同以及近年飙升的房租；针对叙利亚听众 Yara 因骑小号自行车在村庄遭人嘲笑而受挫的经历，两人暖心打气，并聊到折叠车与社交媒体的“拒绝疗法（Rejection-Therapie）”；最后，两人回应听众 Wero 关于“瑞士人是否对德国人不友好”的疑问，结合 Manuel 在巴塞尔生活的经历和德籍土耳其裔喜剧演员 Kaya Yanar 的音频片段，剖析了德瑞之间的文化差异、语言切换心理与双向偏见。",
+  "summary_en": "In this episode of the Easy German Podcast, Cari and Manuel start with an impromptu \"Cari's Corner\" after Cari's flight back from Morocco: she shares her flying tips, compares Ryanair with Air France, and realizes she suffers more from claustrophobia than a pure fear of flying—prompting a funny rundown of all her phobias. Next, they dive into three listener questions: Matthias from the Czech Republic asks how they view Berlin, sparking a deep dive into why Berlin isn't a typical German city, its diverse polycentric neighborhoods (Kieze), its role in European identity, and its soaring rents compared to other European capitals; Yara from Syria shares her frustration after villagers laughed at her riding a small 20-inch bike to overcome a childhood fear, and Cari and Manuel cheer her on while discussing folding bikes and \"Rejection Therapy\"; finally, Wero asks whether Swiss people are unfriendly toward Germans, leading Manuel to reflect on his time in Basel, German-Swiss cultural blind spots, language switching, and a thought-provoking clip from comedian Kaya Yanar.",
+  "blocks": [
+    {
+      "type": "question",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Thema 1: Begrüßung & Caris Corner – Tipps, Tricks und Ängste beim Fliegen",
+      "zh": "话题一：开场寒暄与 Cari 的角落——坐飞机的心得与各种恐惧症",
+      "en": "Topic 1: Intro & Cari's Corner – Flying Tips, Tricks, and Phobias"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Manuel Salmann – Carina Schmid – ist heute wieder im Podcast und klickt auf einer Fernbedienung rum und er sieht verzweifelt aus. Wir haben hier so ein Podcaststudio, ganz professionell, und an der Wand hängt eine große Uhr mit so – wie nennt man das – so einer Digitalanzeige, wie in einem professionellen Fernsehstudio oder Radiostudio. Das Problem ist, diese Uhr hängt am Strom und diesen Strom schalten wir aus. Und die hat zwar so eine Backup-Batterie, die ist aber leer und deswegen ist immer die falsche Uhrzeit.",
+      "zh": "Manuel Salmann——Carina Schmid——今天又来录播客了，正拿着一个遥控器按来按去，一脸绝望的样子。我们这儿有个播客演播室，挺专业的，墙上挂着一个大时钟，带着那种——怎么说来着——数字显示屏，就像专业电视演播室或者广播电台里那样。问题在于，这个钟是插电的，而我们平时会把电源关掉。它虽然配了个备用电池，但电池没电了，所以上面显示的时间永远是错的。",
+      "en": "Manuel Salmann—Carina Schmid—is back on the podcast today, clicking around on a remote control and looking desperate. We have this podcast studio here, very professional, and hanging on the wall is a big clock with one of those—what do you call it—digital displays, like in a professional TV studio or radio studio. The problem is, this clock runs on wall power, and we switch that power off. It does have a backup battery, too, except it's dead, so it always shows the wrong time."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 61,
+      "time": "01:01",
+      "de": "Ist mir aber eigentlich egal, weil ich möchte nur wissen, wie lange nehmen wir schon auf, und das habe ich gerade versucht mit der Fernbedienung. Und die Fernbedienung ist auch leer oder was? Nee, ich habe den ... ja doch, jetzt läuft der Timer. Es hat ein bisschen gedauert, ich werde älter, die Technik ist nicht mehr so zugänglich für mich. Ich dachte, wir haben jemanden in unserem Team für Technik. Genau, seit wir einen Tech-Experten in unserem Team haben und ich nur noch sozusagen der Second-in-Command – wie sagt man – zweithöchste Technik-Offizier bin bei uns, verlerne ich, wie man Fernbedienungen benutzt und alles andere.",
+      "zh": "不过我其实也无所谓，因为我只想知道咱们已经录了多久，刚才就是想用遥控器调这个。难道遥控器也没电了？没有，我按了……哦有了有了，计时器现在开始走了。折腾了一会儿，我老了，现在对电子设备没那么得心应手了。我还以为咱们团队有专门管技术的人呢。对啊，自从团队里来了位技术专家，我就退居二线，成了所谓的“副手”——怎么说来着——“第二号技术官”之后，我连怎么用遥控器以及别的东西都快忘光了。",
+      "en": "I don't really care though, because I just want to know how long we've been recording, and that's what I was just trying to do with the remote. Is the remote dead too or what? No, I got the... yeah, actually, the timer is running now. It took a moment—I'm getting older, tech isn't as intuitive for me anymore. I thought we had someone on our team for tech. Exactly, ever since we've had a tech expert on our team and I'm basically just the second-in-command—how do you say—second-highest tech officer here, I'm forgetting how to use remotes and everything else."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 100,
+      "time": "01:40",
+      "de": "Manuel, wie war dein Wochenende? Schön, gemütlich. Ich habe hauptsächlich auf der Couch das Wochenende verbracht. Schön, das ist gemütlicher als mein Ryanair-Flug von Marrakesch nach Berlin. Wow, was für ein Leben der Schönen und Reichen. Es ist auch anstrengend manchmal. Hattest du Erste Klasse? Bei Ryanair gibt es die gar nicht? Nein, ich saß in der ersten Reihe und habe zugeguckt, wie die sehr jungen Flugbegleiterinnen selber die Tür eingebaut haben – also so richtig – und selber die Treppe aufgebaut haben.",
+      "zh": "Manuel，你周末过得怎么样？挺好的，很惬意。整个周末我基本都在沙发上度过的。真好，那可比我坐瑞安航空从马拉喀什飞柏林舒服多了。哇，真是“名流富豪”般的生活啊。有时也是很累人的。你坐的头等舱吗？瑞安航空根本没有头等舱吧？没有，我坐在第一排，眼睁睁看着非常年轻的空姐们亲自在那儿把舱门装好——真的就是那样——还亲自把舷梯搭起来。",
+      "en": "Manuel, how was your weekend? Nice, cozy. I mainly spent the weekend on the couch. Nice, that's cozier than my Ryanair flight from Marrakesh to Berlin. Wow, what a life of the rich and famous. It's exhausting sometimes too. Did you have first class? Ryanair doesn't even have that, right? No, I sat in the first row and watched the very young flight attendants practically install the door themselves—seriously—and set up the stairs themselves."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 142,
+      "time": "02:22",
+      "de": "Also da habe ich wirklich gedacht: Darf ich hier über Airline-Erlebnisse sprechen? Ich bin irgendwie jahrelang nicht so oft geflogen und jetzt dieses Jahr war ich ziemlich viel unterwegs und jetzt habe ich zum ersten Mal wieder so Ahnung vom Fliegen. Okay, und was ist das jetzt hier für ein Segment? „Das nervt“? Caris Corner.",
+      "zh": "当时我真的在想：我能在这儿聊聊坐飞机的经历吗？我好像好多年都没怎么坐过飞机，今年却飞得挺勤的，所以这么久以来第一次又对坐飞机有点心得了。好吧，那咱们现在这算什么板块？“真烦人（Das nervt）”吗？“Cari 的角落（Caris Corner）”。",
+      "en": "So I really thought to myself: am I allowed to talk about airline experiences here? Somehow I didn't fly that often for years, and then this year I was traveling quite a lot, so for the first time in ages I actually know something about flying again. Okay, and what segment is this right now? \"That's annoying\"? Cari's Corner."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 167,
+      "time": "02:47",
+      "de": "Caris Corner. Man muss dazu sagen, wir haben normalerweise einen Themenplan, ein gemeinsames Dokument, wo wir aufschreiben, worüber wir sprechen möchten. Und das steht nicht da drauf. Nein, das ist jetzt sehr spontan. Caris Corner: Tipps und Tricks zum Fliegen. Ja, also mein erster Tipp ist: keine Billig-Airline buchen. Ich hatte jetzt dieses Jahr ... Ja, wie lang ist denn der Flug? Vier Stunden. Kann man doch wohl mal ... Du saßt ja in der ersten Reihe, da hattest du ja viel Beinfreiheit.",
+      "zh": "“Cari 的角落”。得补充一句，我们平时是有一个选题大纲的，就是一份共享文档，把想聊的话题写上去。而这个并不在大纲里。对，这完全是临时起意。“Cari 的角落：坐飞机的实用贴士与技巧”。嗯，我的第一条建议就是：别订廉价航空。我今年……话说那趟航班飞多久啊？四个小时。那也还好吧，忍忍就过去了……而且你坐第一排，腿部空间应该挺宽敞的呀。",
+      "en": "Cari's Corner. We should mention that we normally have a topic outline, a shared document where we write down what we want to talk about. And this is not on it. No, this is very spontaneous. Cari's Corner: Tips and tricks for flying. Yeah, so my first tip is: don't book a budget airline. This year I had... Wait, how long is the flight? Four hours. Surely you can handle that... Besides, you were sitting in the first row, so you had plenty of legroom."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 198,
+      "time": "03:18",
+      "de": "Ja, aber es war trotzdem bedrückend eng. Der Sitz ... Ich weiß nicht, ich bin einfach ... Also mir ist aufgefallen: Ich habe ... also ich dachte immer, ich habe Flugangst. Ja, dabei ... Dabei hast du nur ... Platzangst. Klaustrophobie. Warte mal, Platzangst ist, wenn man Angst vor Enge hat oder vor großen Plätzen? Vor Enge. Also Klaustrophobie, meine ich. Und mir ist das aufgefallen, weil der Hinflug ... Also ich fand immer alle Flüge schrecklich. Deswegen habe ich auch versucht, nicht so viel zu fliegen – also nicht nur deshalb.",
+      "zh": "是啊，但还是窄得让人喘不过气。那个座椅……我不知道，我就是……反正我发现了一件事：我以前一直以为自己有飞行恐惧症。对，结果其实……结果你只是有……幽闭恐惧症（Platzangst），就是 Klaustrophobie。等一下，Platzangst 到底是指害怕狭窄空间，还是害怕空旷的大广场？害怕狭窄空间啦。反正我指的就是幽闭恐惧症。我之所以意识到这点，是因为去程航班……我以前一直觉得所有航班都很可怕，所以我一直尽量少坐飞机——当然也不全是因为这个。",
+      "en": "Yeah, but it was still oppressively cramped. The seat... I don't know, I just... Well, I realized something: I always thought I had a fear of flying. Right, when in reality... When in reality you just have... claustrophobia (Platzangst). Wait a second, is Platzangst when you're afraid of tight spaces or of big open squares? Tight spaces. Well, I mean claustrophobia. And I noticed it because the outbound flight... I used to find all flights awful. That's why I tried not to fly very much—well, not only because of that."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 234,
+      "time": "03:54",
+      "de": "Fliegen ist auch scheiße für die Umwelt. Jetzt dieses Jahr war ich etwas mehr unterwegs und bin erstmals wieder ein paar Mal pro Jahr geflogen, und nicht nur einmal. Und mir ist dann aber aufgefallen, ich habe nicht so sehr Flugangst, wie ich Platzangst habe. Denn auf dem Hinflug – darf ich eine Airline sagen? Du hast ja schon eine gesagt, kannst du die andere auch noch sagen. Also die andere, die gute Airline, war Air France. Oh. Oh là là. Très bon. Très bon. Ich wusste das gar nicht. Die haben ... also erstens hat mir Estina einen Sitz am Notausgang gebucht.",
+      "zh": "坐飞机对环境也特别糟糕。不过今年我出门比较多，好久以来第一次一年飞了好几趟，而不只是飞一次。然后我就发现，与其说我怕坐飞机，不如说我是有幽闭恐惧症。因为去程那趟——我能提航空公司的名字吗？你刚才已经提了一家了，另一家也可以说嘛。好吧，另一家体验很好的航空公司是法国航空（Air France）。哦，哦啦啦，太棒了（Très bon）！我以前都不知道。他们……首先，Estina 帮我订了个紧急出口旁的座位。",
+      "en": "Flying is also terrible for the environment. Now this year I traveled a bit more and, for the first time in a while, flew several times a year instead of just once. And that's when I realized I don't have a fear of flying so much as I have claustrophobia. Because on the outbound flight—am I allowed to name an airline? You already named one, so you might as well name the other. Okay, the other one, the good airline, was Air France. Oh. Oh là là. Très bon. Très bon. I didn't even know. They have... well, first of all, Estina booked me a seat at the emergency exit."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 277,
+      "time": "04:37",
+      "de": "Und das war gigantisch groß. Damit du allen helfen kannst. Genau, ich habe auch eine Einweisung bekommen, wie ich im Fall eines Notfalls die Tür aufmache, richtig. Und ich habe gedacht: „Oh, Verantwortung auch noch dazu!“ Ich glaube, dass die Türen in Flugzeugen nicht verriegelt sind von innen. Du kannst die theoretisch jederzeit aufmachen. Der Grund, warum das ab einer bestimmten Flughöhe nicht mehr geht, ist natürlich der Druck. Also der Atmosphärendruck – oder wie? Warum ist das so? Also ich glaube, der Druckunterschied in der Kabine und draußen ist zu groß, als dass das noch so einfach geht.",
+      "zh": "那儿的空间简直大得惊人。好让你能帮大家逃生呀。没错，我还接受了安全讲解，教我紧急情况下怎么打开舱门，真是这样。我当时心想：“天哪，还得扛起这份责任！”我记得飞机舱门其实并没有从内部锁死，理论上你随时都能打开。超过一定飞行高度后打不开的原因，当然是因为气压。就是大气压力之类的吧？为什么会这样？我想是因为客舱内部和外部的气压差太大了，所以不可能轻易拉开。",
+      "en": "And it was gigantically spacious. So you can help everyone. Exactly, I also got a briefing on how to open the door in case of an emergency, seriously. And I thought, \"Oh, responsibility on top of it all!\" I think airplane doors aren't actually locked from the inside. Theoretically, you could open them at any time. The reason that stops working above a certain altitude is, of course, the pressure. Like the atmospheric pressure—or how does it work? Why is that? Well, I think the pressure difference between inside the cabin and outside is too great for it to open that easily."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 317,
+      "time": "05:17",
+      "de": "Aber theoretisch mit viel Kraft kannst du die einfach aufmachen. Interessant. Ja, ich habe jetzt auch ein paar Mal in den letzten Flügen in der ersten Reihe gesessen und so beobachtet, was da vorne alles so passiert. Zum Beispiel müssen ja auch – also wenn der Pilot rauskommt, also wenn der mal rauskommt während des Fluges oder jemand reingeht –, muss ein anderer Mitarbeiter die Tür schützen. Habe ich auch noch nie gesehen. Ja, die dürfen auch nicht mehr alleine, glaube ich, im Cockpit sein.",
+      "zh": "不过理论上只要力气足够大，好像真能直接拉开。挺有意思的。对，最近这几趟航班我好几次都坐在第一排，顺便观察了前舱里发生的各种事。比如说，每当飞行员在飞行途中出来、或者有人进驾驶舱的时候，必须有另一名机组人员守在门口挡着。我以前都没见过这阵仗。对，我记得他们现在好像也不允许一个人单独留在驾驶舱里了。",
+      "en": "But theoretically, with a lot of force, you could just open it. Interesting. Yeah, on my last few flights I've sat in the first row a couple of times and watched everything going on up front. For example, whenever the pilot comes out—like if he steps out during the flight or someone goes in—another crew member has to guard the door. I've never seen that before either. Yeah, I believe they're also no longer allowed to be alone in the cockpit."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 345,
+      "time": "05:45",
+      "de": "Da muss dann immer eine Flugbegleiterin mit rein, kann das sein? Ja, das kann auch sein. Es gab ja diesen Fall vor ein paar Jahren, wo in Deutschland ein Pilot den Co-Piloten ausgeschlossen hat und dann dieses Flugzeug hat abstürzen lassen. Und ich glaube, als Konsequenz dessen haben viele Airlines – vielleicht ist das pro Airline eine Regelung –, aber gibt es die Regel: nur noch zu zweit im Cockpit, damit das nicht passieren kann. Ja, da sind wir schon wieder bei einem traurigen Thema, aber eigentlich sind Flugzeugabstürze gar nicht so häufig.",
+      "zh": "所以必须有一名空乘跟着进去，是这样吧？对，很可能是这样。几年前德国发生过一起事件，一名飞行员把另一名飞行员锁在门外，然后故意让飞机坠毁了。我想作为那起事件的后果，很多航空公司——也许是各家航司各自的规定——都立下了规矩：驾驶舱里必须始终保持两个人，防止类似悲剧重演。哎，咱们怎么又聊到沉重的话题上了，不过其实飞机失事并没有那么频繁。",
+      "en": "So a flight attendant always has to go in with them, right? Yeah, that could be it. There was that case a few years ago in Germany where a pilot locked out the other pilot and crashed the plane. And I think as a consequence of that, many airlines—maybe it's an airline-by-airline rule—have this policy: always two people in the cockpit so that can't happen. Well, here we are back on a sad topic, even though plane crashes are actually not that common."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 379,
+      "time": "06:19",
+      "de": "Und eigentlich ist das Flugzeug ein viel sichereres Verkehrsmittel als zum Beispiel das Fahrrad, das ich ja viel mehr liebe. Statistisch gesehen ist die Chance ... Aber sicherer für unsere Umwelt ist das Fahrrad. Das ist auf jeden Fall viel besser für die Umwelt. Also Fahrradfahren top, Fliegen ist immer noch ein Flop für mich. Aber ich habe jetzt gemerkt, ich habe nicht nur Flugangst, sondern auch Platzangst. Und wenn ich Platz habe und schnelles Internet – das war nämlich der Fall bei Air France –, dann fühle ich mich richtig gut im Flugzeug.",
+      "zh": "事实上，飞机是比比如我更爱的自行车安全得多的交通工具。从统计学上讲，出事的概率……但对咱们的环境而言，自行车更安全。那肯定对环境好得多。所以骑车满分，坐飞机在我这儿依然差评。不过我现在发现了，我不仅有点恐飞，还有幽闭恐惧症。只要我有宽敞的空间再加上高速网络——法国航空上刚好就有——我在飞机上就会感觉特别自在。",
+      "en": "And actually, the airplane is a much safer mode of transport than, say, the bicycle, which I love much more. Statistically, the chance... Well, the bicycle is safer for our environment. That's definitely way better for the environment. So cycling is a hit, flying is still a flop for me. But now I've noticed I don't just have a fear of flying, I also have claustrophobia. And when I have space and fast internet—which was the case on Air France—I feel really good on a plane."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 409,
+      "time": "06:49",
+      "de": "Ich habe tatsächlich auf dem Hinflug nach Marokko mit Janusz und meiner ganzen Familie einen Videocall gemacht. Hast du das schon mal gemacht im Flugzeug? Nein, finde ich auch extrem unhöflich den anderen Passagieren gegenüber. Wieso? Ich hatte ja Kopfhörer. Ja, aber zu telefonieren in so einem Umfeld – also du hast ja auch gesprochen. Ja, aber ich spreche ja auch sonst mit Matthias oder so. Ja, das ist aber etwas anderes. Wenn im Zug jemand laut telefoniert, ist es doch viel nerviger, als wenn da zwei Menschen sich unterhalten.",
+      "zh": "我去摩洛哥的飞机上，居然还跟 Janusz 和我全家人打了个视频电话。你在飞机上这么干过吗？没有，而且我觉得这对其他乘客极其不礼貌。为什么呀？我戴着耳机呢。是啊，但在那种环境里打电话——你自己也在出声说话啊。可我平时坐车也会跟旁边的 Matthias 之类的聊天啊。那不一样。在火车上如果有人大声打电话，肯定比两个人面对面聊天烦人得多。",
+      "en": "On the outbound flight to Morocco, I actually did a video call with Janusz and my whole family. Have you ever done that on a plane? No, and I also think it's extremely rude to the other passengers. Why? I was wearing headphones! Yeah, but making a phone call in that kind of environment—I mean, you were still talking out loud. Yeah, but I also talk to Matthias or whoever normally. Yeah, that's different though. When someone talks loudly on the phone on a train, it's way more annoying than two people having a conversation."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 440,
+      "time": "07:20",
+      "de": "Ja, aber das Flugzeug ist ja eh laut. Also ich habe zwischendurch mal die Kopfhörer rausgenommen, um zu hören, ob mich überhaupt jemand hört, weil ich das auch dachte. Aber ich glaube ehrlich gesagt, dass die Leute mich gar nicht gehört haben. Okay, jetzt zum Abschluss noch mal ganz kurz, dass ich auf dem aktuellen Stand bin: Deine Phobien sind Spinnen – Arachnophobie –, enge Sitzplätze und Fliegen – Flugphobie – und Flugscham. Habe ich auch. Flugscham, ja, habe ich auch. Und das war's, drei Phobien, oder gibt es noch mehr?",
+      "zh": "可飞机上本来就很吵嘛。其实我中途还摘下耳机听了一下，看别人到底听不听得到我说话，因为我也想到这一点了。但老实说，我觉得大家根本没听见我的声音。好吧，最后再简短确认一下，好让我掌握最新动态：你的恐惧症包括蜘蛛——蜘蛛恐惧症、狭窄座位和坐飞机——飞行恐惧症，外加“飞行羞耻”（Flugscham）。这个我也有。“飞行羞耻”，对，我也有。就这些了？三种恐惧症，还是还有别的？",
+      "en": "Yeah, but planes are loud anyway. I actually took my headphones off at one point to hear whether anyone could even hear me, because I had that thought too. But honestly, I don't think people heard me at all. Okay, just to wrap up real quick so I'm up to date: your phobias are spiders—arachnophobia—cramped seats and flying—aviophobia—and flight shame. I have that too. Flight shame, yeah, I have that too. And that's it, three phobias, or are there more?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 482,
+      "time": "08:02",
+      "de": "Ich habe noch Angst vor tiefem Wasser. Also wenn ich zum Beispiel im Meer so schnorcheln oder so – mache ich gar nicht. Ja, schnorcheln ist ja ganz oben an der Oberfläche. Aber dann gucken, nach unten gucken, wenn ich sehe, dass es tief ist! Das ist aber eine Angst, die ich überwinden möchte. Also daran will ich irgendwann arbeiten. Aber das ist ja die begründetste aller deiner Phobien, weil das ist ja wirklich gefährlich, wenn man da unten tief ins Wasser ... Ich möchte nicht tauchen lernen, aber ich möchte lernen, einfach im Meer zu schwimmen, wo es tief ist, ohne dass ich Angst habe.",
+      "zh": "我还害怕深水。比如去海里浮潜什么的，我完全不敢。可浮潜不就漂在水面上吗？但你会往下看啊，一往下看发现底下那么深！不过这是我想要克服的一个恐惧。总有一天我要好好克服它。可这恰恰是你所有恐惧症里最有道理的一个啊，因为真潜到深水下面确实危险……我不是想学深潜，我只是想学会在水深的海里也能安心游泳，不再感到害怕。",
+      "en": "I'm also afraid of deep water. Like going snorkeling in the sea or something—I don't do that at all. Well, snorkeling is right at the surface. Yeah, but looking down—when I look down and see how deep it is! That's a fear I actually want to overcome, though. I want to work on it someday. Wait, that's the most justified of all your phobias, because going deep underwater actually is dangerous... I don't want to learn scuba diving, I just want to learn to swim in the ocean where it's deep without feeling scared."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 513,
+      "time": "08:33",
+      "de": "Okay, finde ich unterstützenswert. Das ist doch unterstützenswert. Und das ist auch etwas, was man wollen würde – wollen können würde. Hä? Also das will man gerne, weißt du, weil ich gehe gerne schwimmen, aber ich habe immer Angst im tiefen Wasser. Das meine ich. Außer im Schwimmbad, wo ich den Grund sehen kann. Und der Bademeister am Rand sitzt. Richtig. Aber ich mag Schwimmen und deswegen will ich besser darin werden. Hingegen die Spinnen sind mir egal, die können weiter meine Feinde bleiben.",
+      "zh": "好吧，我觉得这个目标值得支持。确实值得支持呀。而且这也是件让人“会想做到——会想能够做到”的事。啥？就是人会真心想做到的事啦，你懂的，因为我本来就喜欢游泳，但一到深水区就害怕。我就是这意思。除非在游泳池里，能一眼看到池底。而且救生员就坐在池边。没错！但我喜欢游泳，所以想游得更好。至于蜘蛛嘛，我才不在乎，它们继续当我的死对头好了。",
+      "en": "Okay, I think that's worth supporting. It really is worth supporting. And it's also something you'd want to be able to want to do. Huh? I mean, it's something you genuinely want, you know, because I love swimming, I'm just always scared in deep water. That's what I mean. Except in a swimming pool where I can see the bottom. And the lifeguard is sitting at the edge. Right. But I like swimming, and that's why I want to get better at it. Spiders, on the other hand, I don't care about—they can stay my enemies."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 543,
+      "time": "09:03",
+      "de": "Gemein. Da schreie ich ganz laut und dann kommt Manuel und macht die weg. Ja, genau. Irgendwer kommt immer. Eure Fragen. Cari, ich bin mal unsere Fragenliste durchgegangen und wir haben so viele tolle, spannende Fragen von euch. Es tut uns leid, dass wir manchmal etwas hinterher sind, aber wir freuen ... Hinterher sind? Ja, dass wir manchmal länger brauchen, um eure Fragen hier im Podcast zu beantworten. Aber ich freue mich wirklich, dass ihr uns so interessante Fragen schickt auf easygerman.fm.",
+      "zh": "真无情。反正我一尖叫，Manuel 就会跑过来把它们弄走。对，没错，总会有人来救场的。下面进入“你们的问题”环节！Cari，我刚才翻了一遍咱们的听众提问清单，收到了好多精彩又有趣的问题。很抱歉我们有时回复得稍微滞后了些，但我们真的很开心……“滞后（hinterher sind）”是什么意思？就是说我们有时要花比较长的时间，才能在播客里回答大家的问题。但我真的特别高兴大家在 easygerman.fm 上给我们发来这么多有趣的问题。",
+      "en": "Mean. I just scream really loud and then Manuel comes and gets rid of them. Yeah, right. Someone always comes. Your Questions. Cari, I went through our question list and we have so many great, exciting questions from you all. We're sorry that we're sometimes a bit behind, but we're really happy... \"Behind\" (hinterher sind)? Yeah, that it sometimes takes us longer to answer your questions here on the podcast. But I'm genuinely thrilled that you send us such interesting questions on easygerman.fm."
+    },
+    {
+      "type": "question",
+      "start_sec": 577,
+      "time": "09:37",
+      "de": "Thema 2: Hörerfrage von Matthias – Ist Berlin eine typisch deutsche Stadt?",
+      "zh": "话题二：听众 Matthias 来信——柏林是一座典型的德国城市吗？",
+      "en": "Topic 2: Listener Question from Matthias – Is Berlin a Typical German City?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 577,
+      "time": "09:37",
+      "de": "Und das hat zum Beispiel Matthias aus Tschechien gemacht. Matthias ist 18 Jahre alt, hört unseren Podcast seit drei Jahren. Wow. Und war schon einmal zu Besuch in Berlin, in der Stadt, in der wir leben, und fand die Stadt einfach magisch. Und er schreibt: „Seitdem interessiert mich Berlin noch mehr und ich würde gerne ein bisschen über eure Perspektive auf die Stadt erfahren. Dazu hätte ich ein paar Fragen. Erstens: Ist Berlin für euch eher eine typisch deutsche Stadt oder eine europäische Metropole?“",
+      "zh": "比如来自捷克的 Matthias 就给我们发来了提问。Matthias 今年 18 岁，听我们的播客已经三年了。哇！他之前来柏林——也就是我们生活的这座城市——旅游过一次，觉得这里简直充满魔力。他写道：“从那以后我对柏林更感兴趣了，很想听听你们对这座城市的看法。我为此有几个问题。第一：在你们看来，柏林更像是一座典型的德国城市，还是一座欧洲大都市？”",
+      "en": "And that's what Matthias from the Czech Republic did, for example. Matthias is 18 years old and has been listening to our podcast for three years. Wow. He has already visited Berlin—the city we live in—once, and found the city simply magical. And he writes: \"Ever since then I've been even more interested in Berlin and would love to hear a bit about your perspective on the city. I have a few questions about it. First: For you, is Berlin more of a typical German city or a European metropolis?\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 616,
+      "time": "10:16",
+      "de": "Also auf keinen Fall eine typisch deutsche Stadt. Es ist eher eine Weltmetropole, würde ich sagen, auch weil so viele Menschen aus aller Welt hier hinkommen. Es gibt natürlich viel deutsche Geschichte hier. Das stimmt schon. Und das ist auch eine Stadt, glaube ich, die vielen Deutschen viel bedeutet, auch wegen der Teilung Berlins und der Mauer, die es hier mal gab. Also ich weiß zum Beispiel, dass ... Ich weiß nicht, wenn meine Eltern in Berlin sind, die bewegt das noch mehr als mich, weil die in dieser Zeit aktiv gelebt haben.",
+      "zh": "首先，它绝对不是一座典型的德国城市。我会说它更像是一座世界级大都市，也是因为来自世界各地的这么多人都会聚集到这里。当然，这里承载着厚重的德国历史，这没错。而且我觉得对许多德国人来说，这座城市意义非凡，某种程度上也是因为柏林曾经的分裂以及矗立在这里的柏林墙。比如我知道，每当我父母来到柏林时，他们内心的触动比我还要深，因为他们亲身经历过那个年代。",
+      "en": "Definitely not a typical German city. I'd say it's more of a global metropolis, also because so many people from all over the world come here. Of course there's a lot of German history here. That's true. And I think it's also a city that means a lot to many Germans, partly because of the division of Berlin and the Wall that used to stand here. For instance, I know that when my parents are in Berlin, it moves them even more than it moves me, because they actively lived through that era."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 650,
+      "time": "10:50",
+      "de": "Ich war sechs Jahre alt, als die Mauer gefallen ist, und habe das nicht mehr so bewusst miterlebt. Aber für meine Eltern, und ich glaube viele Menschen in Ost- und Westdeutschland, war das ein starkes Symbol. Und dieses Symbol bewegt heute auch noch etwas emotional in ihnen. Ja. Und das stimmt, dass es wirklich keine typisch deutsche Stadt ist. Auf so vielen Ebenen ist Berlin irgendwie ein bisschen speziell. Es ist die größte Stadt. Es ist vermutlich die Stadt mit der meisten Diversität in jeder Hinsicht.",
+      "zh": "柏林墙倒塌那年我才六岁，当时并没有那么真切的记忆。但对我父母，以及我想对许多东德和西德民众而言，那是一个极具分量的象征。直到今天，这个象征依然会拨动他们的心弦。是的。而且柏林确实称不上典型德国城市，它在太多层面上都显得有点与众不同。它是德国最大的城市，大概也是方方面面最具多元化的城市。",
+      "en": "I was six years old when the Wall fell and didn't really experience it consciously. But for my parents, and I think for many people in East and West Germany, it was a powerful symbol. And that symbol still stirs something emotionally in them today. Yeah. And it's true that it's really not a typical German city. On so many levels, Berlin is kind of special. It's the largest city. It's probably the city with the greatest diversity in every respect."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 685,
+      "time": "11:25",
+      "de": "Also wie du schon gesagt hast, Menschen aus aller Welt leben hier. Es ist auch eine Stadt mit vielen Problemen, muss man einfach so sagen. Also Müll ist ein großes Thema in Berlin. Und natürlich gibt es auch Kriminalität – nicht auf einem Level, wo die meisten Menschen nachts auf der Straße jetzt Angst haben müssen oder so. Also Berlin wird auch manchmal in diesen Medien – Springerpresse und so – dargestellt, als wäre das schon so ... Was ist Springerpresse? So Bild-Zeitung und so, das sind diese Boulevard-Medien.",
+      "zh": "就像你刚才说的，来自全世界的人都住在这里。但实话实说，这也是一座问题重重的城市。比如垃圾问题在柏林就很严重。当然也存在犯罪问题——虽然还没到大多数人晚上走在街上就提心吊胆的程度。不过柏林有时会在某些媒体——像施普林格系媒体之类的——嘴里被描绘得仿佛已经是……什么是“施普林格系媒体（Springerpresse）”？就是《图片报》那些小报、八卦通俗媒体啦。",
+      "en": "Like you already said, people from all over the world live here. It's also a city with a lot of problems, you just have to say it plainly. Trash is a big issue in Berlin. And of course there's crime too—not at a level where most people have to be afraid walking down the street at night or anything. Though Berlin is sometimes portrayed in certain media—the Springer press and so on—as if it were already... What is the Springer press? Like the Bild newspaper and such, those tabloid media outlets."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 721,
+      "time": "12:01",
+      "de": "Und da wird die Stadt manchmal so dargestellt, als gäbe es hier quasi gar kein Recht und Ordnung mehr, als würden die Gesetze hier gar nicht mehr gelten und nur noch die Gangs und Clans die Stadt regieren. Das stimmt nicht, aber es stimmt schon natürlich, dass es Clankriminalität gibt und so weiter. Also es ist jetzt auch nicht komplett unwahr, dass es diese Probleme in Berlin gibt. Ja, und einfach vom Lebensgefühl her würde ich auch sagen, es ist einfach ein anderes Gefühl als selbst eine andere große Stadt wie Köln.",
+      "zh": "在那些报道里，柏林有时被写得好像这里几乎毫无秩序与法制可言，法律全都形同虚设，整座城市只剩下帮派和家族黑帮统治一样。那当然不是真的，不过家族式犯罪等问题也确实存在，所以说柏林有这些问题也并非全无根据。此外，单从城市生活氛围（Lebensgefühl）来说，我觉得这里给人的感觉就算跟科隆这样的其他德国大城市比起来，也截然不同。",
+      "en": "And there the city is sometimes portrayed as if there were practically no law and order left here, as if the laws no longer applied and only gangs and clans ruled the city. That's not true, though of course it is true that clan crime and such exist. So it's not completely untrue that Berlin has these problems. Yeah, and just in terms of the overall vibe (Lebensgefühl), I'd also say it simply feels different even from another big German city like Cologne."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 756,
+      "time": "12:36",
+      "de": "Es ist ein bisschen wilder hier, ein bisschen dynamischer, ein bisschen lebendiger. Wobei das auch nicht für jeden Stadtteil gilt. Es gibt Stadtteile, es gibt auch U-Bahn-Linien und S-Bahn-Linien, da sieht man so richtig die volle Breite von Berlin. Und es gibt aber auch Orte – also wenn ich so, keine Ahnung, nach Zehlendorf oder Steglitz fahre oder so, so dieses alte West-Berlin –, da fühle ich mich schon so wie in Westdeutschland. Das könnte auch irgendwie Kölner Umland sein. Oder es könnte irgendwo in Nordrhein-Westfalen sein.",
+      "zh": "这里显得更野性一点、更有活力、更生机勃勃。不过这也不是每个城区都如此。有些街区、还有某些地铁和城铁线路，坐一趟就能把柏林的千姿百态尽收眼底。但同时也有一些地方——比如我要是去策伦多夫（Zehlendorf）或施泰格利茨（Steglitz）之类老西柏林的区域——我在那儿就真的有种身处西德的感觉，仿佛置身科隆周边，或者北莱茵-威斯特法伦州的某个角落。",
+      "en": "It's a bit wilder here, a bit more dynamic, a bit livelier. Although that doesn't apply to every district either. There are districts, and U-Bahn and S-Bahn lines too, where you really see the full spectrum of Berlin. And then there are also places—like when I go to, I don't know, Zehlendorf or Steglitz or somewhere in that old West Berlin—where I really feel like I'm in West Germany. It could just as easily be the outskirts of Cologne, or somewhere in North Rhine-Westphalia."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 791,
+      "time": "13:11",
+      "de": "Da fühle ich mich schon oft erinnert an diese ... Also ich habe so ein Gefühl in mir drin, so die alte BRD, also Bundesrepublik Deutschland, die ich noch so aus meiner Kindheit kenne. Wo irgendwie, weiß ich nicht, da gibt es einen Supermarkt, da gibt es ein Kaufhaus. Und ja, es ist interessant, weil es schon wirklich ganz unterschiedlich ist, je nachdem, wo man ist in Berlin. Genau, Berlin hat eigentlich kein Stadtzentrum. Denn Berlin war früher mal ein Zusammenschluss aus ganz vielen kleineren Städten oder Dörfern.",
+      "zh": "在那儿我经常会想起……心里就会浮现出一种童年记忆里“老联邦德国（BRD）”的感觉。怎么说呢，那儿有个超市、有座百货商场。确实很有意思，因为你在柏林待的地方不同，感受到的画风完全不一样。没错，柏林严格来说并没有单一的市中心，因为柏林历史上是由许许多多小城镇和村庄合并而成的。",
+      "en": "There I'm often reminded of that... I get this feeling inside, like the old FRG—Federal Republic of Germany—that I still remember from my childhood. Where, I don't know, there's a supermarket, there's a department store. And yeah, it's interesting because it really is completely different depending on where you are in Berlin. Exactly, Berlin doesn't really have a single city center, because Berlin used to be an amalgamation of lots of smaller towns and villages."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 828,
+      "time": "13:48",
+      "de": "Ist es heute auch noch, aber ist es jetzt offiziell eine Stadt? Jetzt ist es eine Stadt, aber es gibt eben diese Kieze in Berlin, diese Stadtteile. Und die haben alle einen eigenen Charakter und oft ein eigenes Zentrum. Ja, genau. Zweite Frage. Wollen wir noch mehr dazu erklären? Ach so, ja, was denn? Also man könnte so sagen, wenn du dir zum Beispiel Berlin-Mitte anguckst – also wir sind jetzt auch in Berlin-Mitte, aber in dem Teil, sage ich mal, wo die Leute shoppen und essen gehen –, dann gibt es Berlin-Mitte, wo nur Touristen sind.",
+      "zh": "现在其实也还是这样，只是官方上算同一座城市了吧？现在是一座城市了，但柏林保留着一个个叫做“Kiez”的街区，每个街区都有自己独特的气质，而且往往各有各的中心。是的，没错。第二个问题——哎，咱们还要再多介绍点吗？哦对，讲什么呢？打个比方，如果你看柏林米特区（Berlin-Mitte）——我们现在也身在米特区，但算是在人们逛街吃饭的那一片——而在米特区的另一片，则全都是游客。",
+      "en": "It still is today, though officially it's one city now, right? Now it's one city, but Berlin has these Kieze, these neighborhoods. And they all have their own character and often their own center. Yeah, exactly. Second question—or do we want to explain more about this? Oh right, what else? Well, you could say that if you look at Berlin-Mitte, for instance—we're in Berlin-Mitte right now too, in the part where people go shopping and eating—and then there's the part of Berlin-Mitte where there are only tourists."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 860,
+      "time": "14:20",
+      "de": "Also so alles zwischen dem Berliner Dom und dem Brandenburger Tor, da bewegen sich eigentlich lokale Berliner höchstens zum Arbeiten. Ansonsten vermeidet man diesen Bereich, weil das die Touri-Szene ist, oder da sind die Touris vor allem. Und dann würde ich sagen, viele von den Teilen aus dem Osten – bzw. na ja, es ist nicht nur Osten, Friedrichshain und Prenzlauer Berg sind vielleicht so die bekanntesten, aber natürlich auch Neukölln und Kreuzberg, das gehörte eigentlich zu West-Berlin –, das sind so die hippen Stadtteile, wo einfach sehr viel Fluktuation ist.",
+      "zh": "也就是柏林大教堂到勃兰登堡门之间的整片区域，当地柏林人除了上班基本不会去，平时都会绕着走，因为那里是游客扎堆的地方。另外，原东柏林的不少城区——好吧也不光是东边，弗里德里希斯海因（Friedrichshain）和普伦茨劳贝格（Prenzlauer Berg）大概是最出名的，当然还有本来属于西柏林的新克尔恩（Neukölln）和克罗伊茨贝格（Kreuzberg）——这些都是非常时髦的街区，人口流动性极大。",
+      "en": "So basically everything between the Berlin Cathedral and the Brandenburg Gate—local Berliners really only go there for work at most. Otherwise you avoid that area because that's the tourist scene, or mostly tourists are there. And then I'd say a lot of the eastern parts—well, not just the east, Friedrichshain and Prenzlauer Berg are maybe the best known, plus of course Neukölln and Kreuzberg, which actually belonged to West Berlin—those are the trendy districts where there's just a huge amount of turnover."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 900,
+      "time": "15:00",
+      "de": "Also sehr viele Leute ziehen dahin, sehr viele Leute ziehen weg und da ist einfach super viel in Bewegung. Und dann gibt es halt noch so viele von den älteren West-Berliner Stadtteilen, wo nicht so viel Bewegung ist. Also es gibt wirklich alle Dynamiken. Zweite Frage von Matthias: „Welche Rolle spielt Berlin eurer Meinung nach für die europäische Identität?“ Für die europäische Identität? Boah, das finde ich gar nicht so einfach selber zu beantworten. Ja, es ist super wichtig. Also ich finde es immer ein bisschen arrogant zu sagen, Berlin ist der Mittelpunkt Europas, weil dann ...",
+      "zh": "也就是说，每天都有很多人搬进去、也有很多人搬出去，一切都在高速流动。而与此同时，还有许多老西柏林城区相对安静稳定。所以各种节奏和活力在这里都能见到。Matthias 的第二个问题是：“在你们看来，柏林对欧洲认同扮演着怎样的角色？”对欧洲认同？哇，这个问题我自己都觉得不太好回答。嗯，它肯定非常重要。不过我一直觉得说“柏林是欧洲中心”有点狂妄自大，因为那样……",
+      "en": "So lots of people move in, lots of people move away, and there's just so much in motion. And then there are still so many of the older West Berlin districts where there isn't as much movement. So you really have every kind of dynamic. Second question from Matthias: \"In your opinion, what role does Berlin play for European identity?\" For European identity? Whoa, I don't find that easy to answer myself at all. Yeah, it's super important. I always find it a bit arrogant to say Berlin is the center of Europe, because then..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 937,
+      "time": "15:37",
+      "de": "Wer sagt denn das? Es wird oft gesagt, aber da ignoriert man natürlich so ein bisschen den Osten Europas. Na ja, in dem Sinne, dass hier Ost und West zusammenkamen in der früheren Teilung, also das kannst du natürlich schon sehen. Aber es ist natürlich schon so, dass – also ich sage mal – Deutschland und Frankreich zusammen ja sehr ausschlaggebend waren in der Gründung der EU, wenn ich das richtig verstanden habe. Und natürlich sitzt die deutsche Regierung in Berlin. Und natürlich ist irgendwie die deutsche ...",
+      "zh": "谁这么说过啊？经常有人这么说呀，但那样显然有点忽略东欧的存在了。好吧，如果从历史上东西方阵营曾在这里分裂又交汇的角度来看，倒确实能理解。不过话说回来，如果我没记错的话，德国和法国当年在欧盟的建立过程中起到了非常关键的决定性作用。而德国政府就设在柏林，德国的……",
+      "en": "Who says that? People say it often, though of course that kind of ignores Eastern Europe. Well, in the sense that East and West came together here during the former division, you can certainly see that. Still, it is true that Germany and France together were very decisive in founding the EU, if I've understood that correctly. And of course the German government is based in Berlin. And of course somehow the German..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 970,
+      "time": "16:10",
+      "de": "Wie war die Frage noch mal? „Welche Rolle spielt Berlin für die europäische Identität?“ Ich würde eher sagen: Welche Rolle spielt die europäische Identität in Berlin? Das ist auch eine interessante Frage. Ja, dann beantworte die Frage! Weil ich denke schon, dass sich viele Leute in Berlin – also insgesamt in Deutschland würde ich sagen –, dass sehr viele Leute sich mit der Idee Europas identifizieren. Auch weil es so eine positive Weiterentwicklung ist von all den schlimmen Sachen, die man in Berlin vor allem sieht.",
+      "zh": "刚才问题是什么来着？“柏林对欧洲认同扮演着怎样的角色？”我倒更想反过来问：欧洲认同在柏林扮演着怎样的角色？这也是个很有意思的问题。那你来回答吧！因为我觉得在柏林——乃至整个德国——有非常多的人认同“欧洲”这一理念。某种程度上，是因为它是走出历史上那些惨痛灾难之后的一种积极演进，而那些沉重历史在柏林尤为随处可见。",
+      "en": "What was the question again? \"What role does Berlin play for European identity?\" I'd rather ask: What role does European identity play in Berlin? That's an interesting question too. Well, go ahead and answer it! Because I really think that many people in Berlin—and in Germany overall, I'd say—strongly identify with the idea of Europe. Partly because it represents such a positive step forward from all the terrible things that are especially visible in Berlin."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1005,
+      "time": "16:45",
+      "de": "Also erst mal der Zweite Weltkrieg, die Naziherrschaft, aber auch der Kalte Krieg. Und es gab ja jahrzehntelang nur Schlechtes und Bedrohung. Und ich finde, die EU ist aus der Sicht von vielen Deutschen auch die positive Entwicklung: So, wir haben heute einen Staatenverbund, wir haben keinen Krieg mehr miteinander mit diesen Staaten in Europa. Und das ist so ein Friedensmodell, die EU. Und das finde ich schön. Und deshalb ist wahrscheinlich Berlin wichtig für die europäische Identität, aber auch die europäische Identität wichtig für Berlin.",
+      "zh": "首先是第二次世界大战和纳粹统治，接着又是冷战。整整几十年里充斥着苦难与威胁。我觉得在许多德国人眼里，欧盟正是一种积极的出路：如今我们组成了国家联盟，这些欧洲国家之间不再兵戎相见。欧盟就像一个和平典范，我觉得这很美好。所以柏林或许对欧洲认同很重要，而欧洲认同对柏林同样重要。",
+      "en": "First of all, World War II and Nazi rule, and then the Cold War too. For decades there was just hardship and threat. And I think from the perspective of many Germans, the EU is that positive development: today we have a union of states, we no longer wage war against one another among these European nations. The EU is a peace model, and I think that's wonderful. So Berlin is probably important for European identity, and European identity is also important for Berlin."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1038,
+      "time": "17:18",
+      "de": "Eine Frage noch von Matthias: „Was unterscheidet Berlin von anderen europäischen Hauptstädten?“ Sehr viel. Berlin hat ziemlich viel Platz. Also Berlin, auch durch diese ganzen Stadtteile, verteilt sich das sehr in die Breite. Und ich finde, man fühlt sich hier nicht so gedrängt. Also London zum Beispiel ist natürlich noch viel größer von der Fläche insgesamt gesehen und auch von der Einwohnerzahl. Aber das ganze Arbeitsleben fokussiert sich ja auf das Zentrum von London. Und das fühlt sich einfach wahnsinnig eng an.",
+      "zh": "Matthias 还有最后一个问题：“柏林和其他欧洲首都相比有什么不同？”不同之处可太多了。柏林空间非常开阔。加上这么多分散的城区，整座城市是向四周铺开的，我觉得住在这儿不会觉得特别拥挤局促。拿伦敦举例，无论总面积还是人口当然都比柏林大得多，但整个职场生活全都高度集中在伦敦市中心，感觉就非常压抑拥挤。",
+      "en": "One more question from Matthias: \"What sets Berlin apart from other European capitals?\" Quite a lot. Berlin has a fair amount of space. Also because of all these districts, Berlin spreads out very broadly. And I think you don't feel as cramped here. London, for instance, is of course much bigger in total area and population, too, but the entire working life is concentrated in central London. And that just feels insanely tight."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1078,
+      "time": "17:58",
+      "de": "Und das hat man in Berlin-Mitte nicht, dieses Gefühl, finde ich. Also hier ist immer noch sehr viel Platz und Luft. Ja, das stimmt. Und es ist auch einfach ... als Berlin geteilt war, gab es einfach auch sehr viele Flächen, die nicht besetzt waren von irgendwas. Die waren Grenzzone oder die waren teilweise auch noch gar nicht renoviert nach dem Zweiten Weltkrieg. Und langsam – ich glaube, viele Menschen in Berlin spüren eine Trauer und Wehmut, weil mittlerweile alles zugebaut wird.",
+      "zh": "我觉得就算在柏林米特区，也不会有那种压迫感，这里依然有充足的空间和呼吸感。没错。而且以前柏林分裂的时候，留下了大片未被占用的空地——要么是边境隔离带，要么是二战后一直没有修复重建的区域。不过如今大家也在慢慢感到一丝惋惜与惆怅（Wehmut），因为现在这些空地正一块块被盖满大楼。",
+      "en": "And I don't think you get that feeling in Berlin-Mitte. There's still plenty of room and breathing space here. Yeah, that's true. And it's also just that when Berlin was divided, there were tons of open spaces that weren't occupied by anything—they were border zones or areas that hadn't even been rebuilt after World War II. And slowly—I think many people in Berlin feel a sense of sadness and wistfulness because everything is getting built up now."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1109,
+      "time": "18:29",
+      "de": "Aber trotzdem gibt es immer noch verhältnismäßig viel freie Flächen. Und das habe ich auch schon von Leuten gehört, die aus London nach Berlin gezogen sind, dass sie das Gefühl haben, diese Stadt ist langsamer, grüner, ruhiger. Für Deutsche – also alle Deutschen, die aus irgendeiner anderen Stadt nach Berlin ziehen – ist Berlin hektisch, laut, groß, chaotisch. Aber ich fand es interessant, dann zu hören, wenn jemand aus London nach Berlin zieht, dass er das als ruhig, als eine Beruhigung und Entschleunigung empfindet.",
+      "zh": "但即便如此，柏林的空地比例依然算高的。我听不少从伦敦搬来柏林的人说过，他们觉得这座城市更慢、更绿、更安静。对于从德国其他城市搬来柏林的德国人来说，柏林显得匆忙、喧闹、庞大又混乱；可听到从伦敦搬来的人反而把这里当作一种安宁和“慢生活（Entschleunigung）”，我觉得特别有意思。",
+      "en": "Even so, there is still comparatively a lot of open space. And I've heard from people who moved from London to Berlin that they feel this city is slower, greener, quieter. For Germans—pretty much any German moving to Berlin from another city—Berlin feels hectic, loud, huge, chaotic. So I found it really interesting to hear that when someone moves from London to Berlin, they experience it as calm, soothing, and a slowdown."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1142,
+      "time": "19:02",
+      "de": "Könnt ihr uns ja mal schreiben, für die, die aus anderen europäischen Städten gekommen sind, wie ihr das empfindet! Und wir empfinden natürlich, dass alles teurer wird, auch in Berlin: das Essen, die Mieten und so weiter. Aber verglichen mit London und Paris ist Berlin wahnsinnig günstig nach wie vor. Also günstiger wohnen kann man in Wien, die haben natürlich einfach sehr viel sozialen Wohnbau. Aber ansonsten, obwohl es hier immer teurer wird, ist es noch viel, viel günstiger als in den meisten anderen europäischen Hauptstädten, würde ich sagen, oder?",
+      "zh": "从其他欧洲城市搬来柏林的朋友，欢迎写信告诉我们你们的感受！当然，我们自己也切身感受到柏林的物价越来越贵，吃饭、房租等等都在涨。但和伦敦、巴黎比起来，柏林依然便宜得惊人。要说住得更实惠，维也纳算一个，毕竟那里有大量社会保障性住房。除此之外，尽管柏林一直在涨价，但我觉得它还是比绝大多数欧洲首都便宜得多，你说呢？",
+      "en": "Feel free to write to us, those of you who came from other European cities, and tell us how you perceive it! And of course we feel that everything is getting more expensive in Berlin too—food, rents, and so on. Still, compared to London and Paris, Berlin remains insanely affordable. You can live more cheaply in Vienna, where they simply have a huge amount of social housing. Otherwise, even though it keeps getting pricier here, I'd say it's still much, much cheaper than most other European capitals, right?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1183,
+      "time": "19:43",
+      "de": "Ja, kommt drauf an, wo. Also in Warschau kannst du bestimmt günstiger wohnen, ne? Also in Prag vielleicht auch, weiß ich nicht – im Verhältnis zu Einkommen und Wohnkosten bin ich mir gar nicht so sicher, wie günstig. Berlin ist schon sehr teuer geworden in den letzten Jahren. Also es ist schon krass, finde ich: Die Preise haben sich fast verdoppelt oder mehr, seitdem wir hier wohnen – das sind jetzt zwölf Jahre. Und ich weiß ja, dass es vor zwölf Jahren schon teuer war, und mir damals schon die Leute gesagt haben: „Boah, vor zehn Jahren hat es wieder nur die Hälfte gekostet.“",
+      "zh": "嗯，得看跟哪儿比。华沙住起来肯定更便宜吧？布拉格也许也是，不过算上收入和住房成本的比例，我还真不太确定到底有多便宜。柏林这几年确实贵了太多，我觉得挺夸张的：从我们搬来算起——现在已经十二年了——房租几乎翻了一倍甚至不止。而且我清楚记得十二年前大家就已经在喊贵了，当时人们就对我说：“天哪，十年前房租才只有现在一半呢！”",
+      "en": "Well, it depends where. You can definitely live more cheaply in Warsaw, right? Maybe in Prague too, I don't know—relative to income and housing costs, I'm not even sure how cheap it really is. Berlin has definitely become very expensive in recent years. I think it's pretty wild: prices have almost doubled or more since we've lived here, which is twelve years now. And I remember it already felt expensive twelve years ago, and people back then were already telling me, \"Whoa, ten years ago it only cost half as much.\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1213,
+      "time": "20:13",
+      "de": "Also ich würde fast glauben, wenn man das statistisch sieht, dass Berlin einfach sich am schnellsten vervielfacht hat, also die Mietkosten. Aber vielleicht auch, weil wir sehr niedrig eingestiegen sind, ne? Ja. Cari, du hast gerade ein Video gemacht, nicht über Berlin, sondern über deine Heimatstadt und meine Heimatstadt Münster. Und spezifisch geht es in deinem Video ums Fahrradfahren, denn in Münster wird sehr viel Fahrrad gefahren. Korrekt. Und zu diesem Thema hat uns Yara aus Syrien eine Nachricht geschickt.",
+      "zh": "如果看统计数据，我几乎敢肯定柏林是房租翻倍速度最快的城市——当然也许是因为当初起点太低了。是的。Cari，你最近刚拍了一期视频，不是关于柏林，而是关于你和我的共同故乡明斯特（Münster），而且专门讲骑自行车，因为明斯特骑车的人特别多。没错。围绕这个话题，来自叙利亚的 Yara 给咱们发来了一条留言。",
+      "en": "So I'd almost believe that, statistically speaking, Berlin is where rents have multiplied the fastest—though maybe also because we started out at a very low baseline, right? Yeah. Cari, you just made a video, not about Berlin, but about your hometown and my hometown, Münster. Specifically, your video is about cycling, because people cycle a ton in Münster. Correct. And on that topic, Yara from Syria sent us a message."
+    },
+    {
+      "type": "question",
+      "start_sec": 1251,
+      "time": "20:51",
+      "de": "Thema 3: Hörerfrage von Yara – Angst vor großen Fahrrädern & Rejection-Therapie",
+      "zh": "话题三：听众 Yara 来信——害怕大号自行车与“拒绝疗法”",
+      "en": "Topic 3: Listener Question from Yara – Fear of Big Bikes & Rejection Therapy"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1251,
+      "time": "20:51",
+      "de": "Yara wohnt seit eineinhalb Jahren in Deutschland in einem Dorf und ist seit vielen, vielen Jahren kein Fahrrad mehr gefahren. Und Yara schreibt: „Als Kind hatte ich einen Unfall und habe deshalb große Angst vor großen Fahrrädern.“ Ich persönlich kann das sehr gut nachvollziehen. Ich bin als Kind mal von einem Pferd gefallen und möchte mich seitdem auch auf keinen Fall noch mal auf ein Pferd setzen. Und Yara schreibt weiter: „Aber ich wollte unbedingt wieder Fahrrad fahren. Deshalb habe ich mir ein kleines Fahrrad, 20 Zoll, von einem jungen Mädchen über Kleinanzeigen gekauft.“",
+      "zh": "Yara 在德国的一个村庄生活了一年半，已经很多很多年没骑过自行车了。她写道：“小时候我出过一次事故，所以对大号自行车非常害怕。”我个人太能感同身受了，我小时候也从马上摔下来过，从那以后说什么也不想再骑马了。Yara 接着写道：“但我特别想重新学会骑车，于是在二手平台 Kleinanzeigen 上从一个小女孩那儿买了一辆 20 寸的小自行车。”",
+      "en": "Yara has been living in a village in Germany for a year and a half and hasn't ridden a bicycle in many, many years. And Yara writes: \"As a child I had an accident, so I'm very afraid of big bicycles.\" Personally, I can totally relate to that. I fell off a horse once as a kid and ever since then I have zero desire to ever get back on a horse. And Yara continues: \"Still, I really wanted to ride a bike again. So I bought a small 20-inch bicycle from a young girl on Kleinanzeigen.\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1290,
+      "time": "21:30",
+      "de": "„Ich dachte, dass das niemanden kümmern würde, weil es heute viele kompakte Modelle gibt. Außerdem passt es mir gut, da ich zwar 33 Jahre alt, aber nur 1,50 Meter groß bin. Ich war glücklich und motiviert, dass ich meine Angst überwinden könnte und später vielleicht auf ein großes Fahrrad wechseln könnte.“ Da ist sie wieder, die Überwindung der Angst, finde ich gut! Jetzt wird die Geschichte traurig: „Leider habe ich unterwegs einen Mann getroffen, der mich ausgelacht und gesagt hat: ‚Oh, großes Fahrrad!‘“",
+      "zh": "“我原以为没人会在意，因为现在市面上有很多小巧的车型。而且这辆车很适合我，虽然我 33 岁了，但身高只有一米五。我本来既开心又有动力，觉得自己可以克服恐惧，以后说不定还能换大一点的车。”看，又是克服恐惧，我太赞赏这种精神了！可接下来故事变伤心了：“可惜在路上我遇到一个男人，他嘲笑我，还阴阳怪气地说：‘哟，好大一辆车啊！’”",
+      "en": "\"I thought nobody would care, because there are lots of compact models nowadays. Plus it fits me well, since I'm 33 years old but only 1.50 meters tall. I was happy and motivated that I might overcome my fear and maybe switch to a larger bike later.\" There it is again, overcoming fear—I love that! Now the story gets sad: \"Unfortunately, on the way I ran into a man who laughed at me and said, 'Oh, big bike!'\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1324,
+      "time": "22:04",
+      "de": "„Ich wollte mich davon nicht ärgern lassen, aber kurz darauf hat eine ältere Dame laut gelacht und gesagt: ‚Was für ein kleines Fahrrad!‘ Jetzt bin ich sehr enttäuscht, es ist mir unangenehm und ich möchte nie wieder Fahrrad fahren.“ Oh nein! „Ist es wirklich so auffällig, wenn man mit einem kleinen Fahrrad unterwegs ist? Soll ich trotzdem versuchen, ein größeres Fahrrad zu kaufen, wenn ich es mir leisten kann, und es einfach mal probieren?“ Es ist komisch, oder? Was sind das für Leute da in deinem Dorf?",
+      "zh": "“我本来不想因为这件事生气，可没过多久，一位老太太又哈哈大笑说：‘好小一辆自行车啊！’现在我特别沮丧，觉得很尴尬，再也不想骑车了。”天哪，太可惜了！“骑小号自行车上路真的这么扎眼吗？我是不是还是应该等攒够钱买一辆大一点的车，直接试着骑骑看？”这事真离谱对吧？你们村里那些都是些什么人啊？",
+      "en": "\"I didn't want to let that bother me, but shortly afterward an older lady laughed out loud and said, 'What a tiny bike!' Now I'm really disappointed, I feel embarrassed, and I never want to ride a bike again.\" Oh no! \"Does it really stand out that much when you ride a small bike? Should I still try to buy a bigger bike when I can afford it and just give it a try?\" That's so weird, right? What kind of people are those in your village?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1353,
+      "time": "22:33",
+      "de": "Vor allem frage ich mich: Wenn das Fahrrad jetzt offensichtlich nach einem Kinderfahrrad aussieht, okay – aber selbst dann, wer kommentiert denn andere Fahrräder? Da würde ich sagen: Kümmer dich um deinen eigenen Dreck! Ja, also Menschen, die so etwas dann kommentieren, auch noch laut, die haben ganz offensichtlich irgendwelche Persönlichkeitsdefizite, die sie ausgleichen müssen. Ja, die versuchen sich irgendwie größer zu machen. Das kann man einfach nur bemitleiden und ignorieren.",
+      "zh": "我最纳闷的是：就算那辆车明摆着像童车，好吧——可就算那样，谁会闲着没事去评头论足别人的自行车啊？换作我早就回一句：少管闲事，管好你自己那一摊烂事吧！是啊，会对这种事大声冷嘲热讽的人，显然自己人格上有某种缺陷，需要靠贬低别人来找平衡。对，他们是在借此抬高自己。对这种人你只能报以同情，然后直接无视。",
+      "en": "Above all, I wonder: even if the bike obviously looks like a kids' bike, okay—even then, who goes around commenting on other people's bikes? I'd say: mind your own damn business! Yeah, people who feel the need to comment on something like that—out loud, no less—clearly have some personality deficits they're trying to compensate for. Yeah, they're trying to make themselves feel bigger somehow. You can really only pity them and ignore them."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1385,
+      "time": "23:05",
+      "de": "Absolut. Vor allem denke ich, dass das nicht so unnormal ist. Also vielleicht liegt es auch daran, dass es ein kleines Dorf ist, keine Ahnung. Aber es gibt ja zum Beispiel auch Klappräder, ne? Hast du schon mal darüber nachgedacht, ein Klapprad zu kaufen? Nein, ich habe ja ein ganz leichtes Rennrad. Das kann ich überall, alle Treppen hoch und runter tragen. Aber nicht in den Zug mitnehmen? Nicht ohne Extraticket in den Zug. Und deswegen kaufen sich viele Pendler – also Menschen, die jeden Tag zur Arbeit müssen mit dem Zug ...",
+      "zh": "完全赞同。更何况我觉得这根本没什么不正常的。也许只是因为小村庄里少见多怪吧，说不准。再说了，市面上不还有折叠自行车（Klapprad）嘛？你有没有考虑过买一辆折叠车？没有，我有一辆特别轻的公路车，不管什么楼梯我都能轻松扛上扛下。但它没法免费带上火车吧？不买额外车票确实不能上火车。所以很多通勤族——也就是每天要坐火车上下班的人……",
+      "en": "Absolutely. Above all, I don't think it's even that unusual. Maybe it's also because it's a small village, who knows. Still, there are folding bikes (Klappräder), for example, right? Have you ever thought about buying a folding bike? No, I have a super lightweight road bike that I can carry up and down any stairs. Can't take it on the train though? Not without an extra ticket on the train. And that's why lots of commuters—people who take the train to work every day..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1416,
+      "time": "23:36",
+      "de": "Ja. Die kaufen sich dann so ein Klapprad, damit sie mit dem Zug zum Bahnhof fahren und dann das Rad einfach einklappen. Und dann gilt es als Koffer sozusagen. Genau. Und diese Klappräder, die sind auch relativ klein und haben auch sehr kleine Reifen und sehen eigentlich auch so ein bisschen aus wie Kinderfahrräder. Aber ich habe noch nie gesehen, dass jemand sich darüber lustig macht. Die sieht man eigentlich häufig auf der Straße. Also, Yara, ich möchte dir erst mal ganz viel Mut machen.",
+      "zh": "对，他们就会买这种折叠车，坐火车到车站后把车一折就行，这样就相当于行李箱了。没错。而且这种折叠车本身个头也比较小、轮胎也很小，看着确实也有点像童车。但我从没见过谁去嘲笑折叠车，大街上经常能看到。所以，Yara，我首先想给你打打气、给你满满的勇气！",
+      "en": "Yeah. They buy a folding bike so they can take it to the station, fold it up, and then it basically counts as luggage. Exactly. And those folding bikes are also fairly small with very small tires, and they actually look a bit like kids' bikes too. Yet I've never seen anyone make fun of them—you see them on the street all the time. So, Yara, first of all I want to give you lots of encouragement."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1441,
+      "time": "24:01",
+      "de": "Fahrradfahren ist toll und Ängste überwinden ist auch toll. Scheiß auf die anderen Leute! Geh weiter Fahrradfahren. Und wenn die Leute doof gucken, dann fahr halt außerhalb von dem Dorf erst mal rum, bis du ein bisschen Selbstbewusstsein sammelst, und dann geht es weiter. Ist doch toll. Also du hast doch eine super Lösung schon gefunden, und die anderen Leute, die muss man einfach ausblenden. Kennst du dieses Genre in den sozialen Medien, so Instagram, TikTok – Exposure-Therapie? Oder wie heißt es?",
+      "zh": "骑自行车是很棒的事，克服恐惧更是了不起的事。管他别人怎么说！继续骑你的车！要是别人眼神怪怪的，你就先去村外骑一骑，攒足点自信再慢慢骑回来。这多好啊，你本来就已经找到了绝佳的解决办法，至于旁人的目光，直接屏蔽掉（ausblenden）就好。你听说过社交媒体上——像 Instagram、TikTok 上——流行的一种视频类型吗？叫“暴露疗法”还是叫什么来着？",
+      "en": "Cycling is awesome, and overcoming fears is awesome too. Screw what other people think! Keep riding your bike. And if people stare weirdly, just ride around outside the village for a bit until you build up some confidence, and then keep going. It's great! You've already found a fantastic solution, and you just have to tune out other people. Do you know that genre on social media—Instagram, TikTok—exposure therapy? Or what's it called?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1475,
+      "time": "24:35",
+      "de": "Rejection-Therapie. Kennst du das? Rejection-Therapie. Das ist quasi so ein Trend oder so ein Genre, wo Menschen sich das quasi antrainieren wollen, dass es ihnen egal ist, was andere Menschen über sie denken. Und um dahin zu kommen, setzen sie sich so Challenges, 30 Tage oder 100 Tage, und machen jeden Tag irgendetwas total Bescheuertes, wo dann in der Öffentlichkeit Menschen sie angucken oder lachen, um sich das abzutrainieren, um einfach zu merken: Ich kann mich auch irgendwie, weiß ich nicht, in Badehose auf die Straße stellen und singen und tanzen und die Leute werden gucken, aber ich sterbe davon nicht.",
+      "zh": "“拒绝疗法（Rejection-Therapie）”，你听说过吗？就是一种潮流或视频类型，人们刻意训练自己不在乎旁人的眼光。为了达到这个境界，他们给自己立下 30 天或 100 天挑战，每天在公共场合做一件特别蠢的事，任凭路人侧目或发笑，借此帮自己戒掉（abtrainieren）怕丢脸的毛病，从而切身体会到：哪怕我穿着泳裤站大街上载歌载舞，大家顶多看两眼，我又不会少块肉。",
+      "en": "Rejection Therapy. Have you heard of that? Rejection Therapy. It's basically a trend or genre where people try to train themselves not to care what others think of them. To get there, they set themselves challenges—30 days or 100 days—and every day they do something totally ridiculous in public where people stare or laugh at them, in order to unlearn that sensitivity and simply realize: I could stand in the street in swim trunks singing and dancing, and people will look, but I won't die from it."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1518,
+      "time": "25:18",
+      "de": "Also das dem Nervensystem so langsam, aber sicher anzutrainieren. Ja, toll. Das ist ein Genre, was ich verpasst habe auf Instagram. Ich kann es echt empfehlen. Aber ich finde das gut. Ja, ich finde, das sollten wir alle machen. Dieses ständig Angst davor zu haben, was andere denken, das macht viel mehr kaputt als alles andere. Und ich würde mir einfach wünschen ... Ich glaube, das ist auch das, warum viele Leute Berlin toll finden, um wieder zu der Frage von Matthias zu kommen: Hier würde niemand lachen.",
+      "zh": "就是一步步、稳稳地把这种心态刻进自己的神经系统里。哇，真不错，我居然在 Instagram 上错过了这个类型。我真心推荐你看看。我觉得这挺有意义的。没错，我觉得咱们每个人都该练一练。成天害怕别人怎么看自己，比什么都消耗人、毁掉事情。说到这儿再回到 Matthias 的问题，我想这也正是很多人喜欢柏林的原因：在这儿，压根没人会笑话你。",
+      "en": "So slowly but surely training your nervous system to handle it. Yeah, awesome. That's a genre I missed on Instagram. I can really recommend it. I think it's great. Yeah, I think we should all do it. Constantly being afraid of what others think ruins way more than anything else. And I'd just wish... Actually, coming back to Matthias's question, I think that's also why so many people love Berlin: nobody here would laugh."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1549,
+      "time": "25:49",
+      "de": "Niemand lacht über irgendwas, weil du siehst wirklich alles. Du siehst alles jeden Tag. Wenn du mal durch Berlin einfach drei Stunden mit der U-Bahn oder S-Bahn fährst, dann hast du wirklich alles gesehen. Ja, ich kann da noch mal den Instagram-Kanal – wie heißt der? – „Das ist Berlin, Bitch“ empfehlen. Ja, das verlinken wir noch mal. Da sieht man, was alles so im Alltag passiert in Berlin. Ist auch nicht alles immer nur lustig. Nee, sind auch oft halt viele Schockmomente dabei.",
+      "zh": "没人会大惊小怪或嘲笑任何事，因为在这儿你什么场面没见过？每天都在见世面。只要你在柏林坐三小时地铁或城铁，人间百态你基本全看遍了。对了，我可以再推荐一个 Instagram 账号——叫什么来着？——“Das ist Berlin, Bitch”。对，我们把链接放简介里。上面全是柏林日常发生的奇闻轶事。不过也不全都是搞笑的。嗯，里头也经常有不少令人震惊的瞬间。",
+      "en": "Nobody laughs at anything, because you truly see it all. You see everything every single day. If you just ride the U-Bahn or S-Bahn through Berlin for three hours, you've really seen it all. Yeah, I can recommend that Instagram account again—what's it called?—\"Das ist Berlin, Bitch.\" Yeah, we'll link it again. It shows everything that happens in everyday life in Berlin. It's not always just funny either. No, there are often plenty of shocking moments in there too."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1584,
+      "time": "26:24",
+      "de": "Da sieht man dann vielleicht auch wieder, wie Berlin so manchmal ist. Aber ja, also im Dorf – da stimmt dieses Vorurteil schon auch –, da wird viel gejudged. Also da haben die Leute immer eine Meinung zu allem. Und „Was, die Nachbarn haben irgendwie die Hecke schon ein Jahr nicht mehr geschnitten?“ und so. Das gehört zum Leben auf dem Dorf dazu, aber da darf man sich keine Gedanken drüber machen. Ja. Okay. Dann haben wir noch eine Frage von Wero bekommen. Wero schreibt: „Stimmt das, dass die Schweizer nicht so freundlich sind – generell, aber insbesondere gegenüber den Deutschen?“",
+      "zh": "从那儿也能看出柏林有时是什么画风。不过回到村庄生活，那个刻板印象确实不假——村里人特别爱评头论足（gejudged），什么事都要发表一番意见，比如“什么，邻居家的树篱居然一整年没修剪了？”之类的。这就是乡村生活的一部分，但千万别往心里去。是的。好，接下来我们还有听众 Wero 的提问。Wero 写道：“听说瑞士人不太友好——总体如此，尤其是对德国人——这是真的吗？”",
+      "en": "That shows you how Berlin can be sometimes too. But yeah, in a village—that stereotype is somewhat true—people judge a lot. People always have an opinion about everything. Like, \"What, the neighbors haven't trimmed their hedge in a whole year?\" and stuff like that. That's just part of village life, but you can't let it get to you. Right. Okay. Then we also got a question from Wero. Wero writes: \"Is it true that Swiss people aren't very friendly—in general, and especially toward Germans?\""
+    },
+    {
+      "type": "question",
+      "start_sec": 1625,
+      "time": "27:05",
+      "de": "Thema 4: Hörerfrage von Wero – Das Verhältnis zwischen Schweizern und Deutschen",
+      "zh": "话题四：听众 Wero 来信——瑞士人与德国人之间的关系",
+      "en": "Topic 4: Listener Question from Wero – The Relationship Between Swiss and Germans"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1625,
+      "time": "27:05",
+      "de": "„Vor ein paar Tagen bin ich auf die gleiche Frage auf Reddit gestoßen und man liest schlimme Erfahrungen von Deutschen, die in der Schweiz wohnen. Auch in einer Reportage ist das zu erfahren“, und dann verlinkt Wero noch ein Video. Ja, und in diesem Video wird davon berichtet, dass viele Deutsche, die in die Schweiz ziehen, dann relativ schnell auch wieder zurückziehen nach Deutschland. Die Hälfte der Deutschen, die in die Schweiz migrieren, sind innerhalb von fünf Jahren wieder weg, also zurück nach Deutschland.",
+      "zh": "“几天前我在 Reddit 上也刷到同样的问题，看到许多住在瑞士的德国人写下很糟糕的经历。一篇新闻报道里也提到了这点。”接着 Wero 还附了一个视频链接。没错，那个视频报道说，许多移居瑞士的德国人没过多久又搬回德国了。移民到瑞士的德国人中，有一半会在五年内离开、重新回到德国。",
+      "en": "\"A few days ago I came across the same question on Reddit, and you read bad experiences from Germans living in Switzerland. You can also learn about it in a news report,\" and then Wero links a video. Yeah, and that video reports that many Germans who move to Switzerland move back to Germany relatively quickly. Half of the Germans who migrate to Switzerland leave again within five years and return to Germany."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1660,
+      "time": "27:40",
+      "de": "So wie du. So wie ich! Auch ich bin mal in die Schweiz gezogen und war dann aber nur eineinhalb Jahre da. Weißt du, warum das so ist, Manuel? Weil die meisten Deutschen nur in die Schweiz ziehen – so wie du –, um viel Geld zu verdienen, und nicht, weil sie die Schweiz so toll finden. Diese Anschuldigung weise ich zurück! Es ist natürlich ganz nett, dass man da so gut verdient. Es stimmt schon, es ist auch ein Grund für viele Deutsche, dass man da gut verdient. Und wenn das der Hauptgrund ist, ist es ja vielleicht auch keine Überraschung, dass man sich dann nicht so krass da integriert.",
+      "zh": "就像你一样。就像我一样！我也曾搬去过瑞士，但只在那里待了一年半。Manuel，你知道这是为什么吗？因为大多数德国人搬去瑞士——就跟你一样——纯粹是为了挣大钱，而不是因为真心喜欢瑞士。这个指控我坚决驳回！当然，那边薪水高确实挺香的。不可否认，收入高确实是很多德国人去那儿的原因之一。如果赚钱成了主要动机，那最后没怎么深度融入当地，或许也就不足为奇了。",
+      "en": "Just like you. Just like me! I also moved to Switzerland once and only stayed for a year and a half. Do you know why that is, Manuel? Because most Germans only move to Switzerland—just like you—to earn lots of money, not because they think Switzerland is so great. I reject that accusation! Of course it's quite nice that you earn so well there. It's true, earning good money is indeed a reason for many Germans. And if that's the main reason, then maybe it's no surprise that you don't integrate all that deeply."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1697,
+      "time": "28:17",
+      "de": "Also in diesem Video, was Wero verlinkt hat, so eine Kurz-Minireportage, da gibt es Deutsche, die dann so berichten, dass sie da so richtig Ressentiments, so richtig Anfeindungen wahrgenommen haben, Witze gegen die Deutschen. Und ich muss sagen, ich kann das schon so ein bisschen nachvollziehen. Also ich habe keine wirklichen Ressentiments, also Anfeindungen oder so erfahren. Ich war auch in Basel, das ist sowieso ein Schmelztiegel, das ist sowieso eine Stadt ... Was ist ein Schmelztiegel?",
+      "zh": "在 Wero 附上的那段迷你短纪录片里，有几位德国人讲述说，自己在瑞士真切感受到了排斥情绪（Ressentiments）甚至敌意，还有针对德国人的嘲讽笑话。老实说，我多少能理解他们的感受。我自己倒没遇到过真正的敌意或排斥，而且我当年住在巴塞尔，那里本来就是个大熔炉（Schmelztiegel），本来就是座……什么是“大熔炉（Schmelztiegel）”？",
+      "en": "So in that video Wero linked, a short mini-documentary, there are Germans reporting that they really felt resentment and outright hostility, jokes against Germans. And I have to say, I can relate to that a bit. Personally, I didn't experience real resentment or hostility. I was also in Basel, which is a melting pot anyway, a city... What is a melting pot (Schmelztiegel)?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1731,
+      "time": "28:51",
+      "de": "Ja, es ist so ein Bild, eine Metapher für einen Ort, wo Menschen aus vielen unterschiedlichen Orten leben. Und in Basel leben vor allem Schweizer, Deutsche, Franzosen und Italiener in dieser Stadt, weil sie geografisch an all diesen Ländern angrenzt. Aber es ist schon so, dass ich zwar viele nette Bekanntschaften hatte zu Schweizern und Schweizerinnen, aber so wirkliche Freunde habe ich nicht gefunden in der Zeit. Beziehungsweise ich habe ein paar Freunde gefunden, das waren aber dann auch Deutsche.",
+      "zh": "这是一个比喻，用来形容汇集了来自五湖四海不同地方人群的所在。巴塞尔住着大量瑞士人、德国人、法国人和意大利人，因为地理位置上紧挨着这些国家。不过话虽如此，那段时间我虽然结识了不少友善的瑞士熟人，却没交到什么真正的铁哥们——或者说我确实交到了几个朋友，但结果全都是德国人。",
+      "en": "Yeah, it's an image, a metaphor for a place where people from many different places live together. And in Basel especially, Swiss, Germans, French, and Italians live in the city because geographically it borders those countries. Still, it is true that while I made plenty of nice acquaintances among Swiss people, I didn't really make close friends during that time. Or rather, I did make a few friends, except they turned out to be Germans too."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1769,
+      "time": "29:29",
+      "de": "Aber du warst auch nur eineinhalb Jahre da. Es waren nur eineinhalb Jahre, aber es kam mir schon so vor. Also es gibt schon so eine Dynamik, da muss man aber auch wirklich beide Seiten sehen. Die Deutschen haben gegenüber der Schweiz eine gewisse Arroganz. Die Schweiz kommt bei uns eigentlich nicht vor. Die kommt bei uns in den Nachrichten so gut wie nicht vor. Wir sprechen nicht viel über die Schweiz – das ist halt „die kleine Schweiz“, interessiert uns nicht so wirklich. Deutschland ist in der Schweiz permanent präsent.",
+      "zh": "可你也才待了一年半呀。是只有一年半，但我当时确实有这种感觉。这中间确实存在一种微妙的互动关系，不过得两面来看。德国人面对瑞士时往往带着某种傲慢——瑞士在德国人的视野里几乎毫无存在感，我们的新闻里很少报道瑞士，平时也不太聊瑞士，总觉得不过是“小小的瑞士”，不太关心。但反过来，德国在瑞士却无处不在。",
+      "en": "But you were only there for a year and a half. It was only a year and a half, yet it really felt that way to me. There definitely is a certain dynamic, though you really have to look at both sides. Germans have a certain arrogance toward Switzerland. Switzerland barely shows up for us—it's hardly ever in our news, we don't talk much about it, it's just \"little Switzerland,\" we're not really interested. Germany, on the other hand, is permanently present in Switzerland."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1800,
+      "time": "30:00",
+      "de": "Also das deutsche Fernsehen läuft in der Schweiz. Die deutschen Nachrichten spielen da eine Rolle. Und die Menschen aus der Schweiz müssen in der Schule Hochdeutsch sprechen – „Schriftdeutsch“ nennen sie das – und haben da so eine negative Konnotation: Das müssen sie in der Schule sprechen. Und dann diese Differenz – da ist einfach so ein Gefühl: Wenn jetzt Deutsche in die Schweiz kommen, dann müssen ja die Menschen dort switchen, weil wir ja kein Schweizerdeutsch können. Das heißt, sie müssen dann für uns ihre Sprache wechseln, oder ihren Dialekt.",
+      "zh": "瑞士的电视里放着德国台，德国新闻在当地很有分量。而且瑞士人在学校里必须说标准德语——他们称之为“书面德语（Schriftdeutsch）”——因此这种语言在他们心里往往带着一种负面联想，就像上学时被迫要说的话。再加上这种不对称：一旦德国人来到瑞士，当地人就不得不切换语言，因为我们听不懂也说不了瑞士德语。也就是说，他们得迁就我们去切换自己的语言或方言。",
+      "en": "German TV airs in Switzerland; German news plays a big role there. And people from Switzerland have to speak Standard German in school—they call it \"Schriftdeutsch\" (written German)—so it carries a bit of a negative connotation, as the language they were forced to speak at school. And then there's this asymmetry, this feeling that when Germans come to Switzerland, locals have to switch because we don't speak Swiss German. That means they have to switch their language—or their dialect—for us."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1839,
+      "time": "30:39",
+      "de": "Und das ist einfach keine gute Grundvoraussetzung. Erst mal ist das einfach keine gute Dynamik. Und wenn dann noch so dieses Gefühl ist, dass die Deutschen so ein bisschen arrogant sind, dann kann ich das schon auch verstehen, dass man dann lieber unter sich bleibt. Ja, ich kann es auch ein bisschen nachvollziehen. Also du sagst, es geht von beiden Seiten aus. Wahrscheinlich könnte man das auch ändern, wenn man da jetzt jahrelang lebt. Auf jeden Fall. Da wird man bestimmt auch Freunde finden, oder?",
+      "zh": "这本身就不是个好的起点，一开始的关系张力就不太顺畅。如果再加上瑞士人觉得德国人有点傲慢，那我也完全能理解他们为什么宁愿待在自己的圈子里（unter sich bleiben）。嗯，我也多少能理解。所以你的意思是这是双向造成的。要是真在那边住上好些年，说不定也能改变吧？那肯定可以，时间长了一定能交到朋友的，对吧？",
+      "en": "And that's simply not a great starting condition. Right off the bat, it's just not a great dynamic. And if on top of that there's this impression that Germans are a bit arrogant, I can totally understand why locals prefer to stick to their own group. Yeah, I can understand it a bit too. So you're saying it comes from both sides. Probably you could change that if you lived there for years. Definitely. You'd surely make friends eventually, right?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1868,
+      "time": "31:08",
+      "de": "Natürlich. Und in diesem Video – das fand ich jetzt eine ganz interessante Perspektive noch mal – gibt es nämlich ein Interview mit dem Komiker Kaya Yanar. Kennst du den? Der wohnt auch in der Schweiz, oder? Genau. Das ist nämlich ein Deutscher, der in die Schweiz migriert ist mit seiner Familie und sich da sehr gut integriert hat und sich wohlfühlt. Und der sagt, dass er in Deutschland, obwohl er in Deutschland geboren und aufgewachsen ist, nach wie vor als Türke wahrgenommen wird, weil seine Familie türkischstämmig ist.",
+      "zh": "那当然。而且在那个视频里——我觉得这个视角特别有意思——还采访了喜剧演员 Kaya Yanar，你认识他吧？他也住在瑞士对不对？没错！他是一位带着家人移居瑞士的德国人，在那里融入得特别好、过得很舒心。他说，在德国，尽管他土生土长，却因为家人有土耳其血统而一直被当作“土耳其人”。",
+      "en": "Of course. And in that video—I thought this was another really interesting perspective—there's an interview with the comedian Kaya Yanar. Do you know him? He lives in Switzerland too, right? Exactly. He's a German who migrated to Switzerland with his family, integrated really well, and feels very comfortable there. And he says that in Germany, even though he was born and raised in Germany, he is still perceived as Turkish because his family is of Turkish origin."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari, Manuel & Kaya Yanar (Einspieler)",
+      "start_sec": 1904,
+      "time": "31:44",
+      "de": "Und in der Schweiz wird er aber als Deutscher wahrgenommen. Kleiner Einspieler: „Mir ist auch bewusst, dass es anderen Leuten, die in die Schweiz eingewandert sind, dass die nicht so positive Erfahrungen gemacht haben. Aber genauso ging es mir ja auch in Deutschland als Türke. Hier zähle ich ja als Deutscher. Interessant: Hier habe ich meine Integration vollendet. Ich bin in Deutschland geboren, ich habe den deutschen Pass. Ich habe einen erfolgreichen Weg – Integration und, keine Ahnung, Karriere, nach Karrierestandards sehr viel erreicht.“",
+      "zh": "可一到了瑞士，他反倒被当作“德国人”了。来听一小段录音：“我也很清楚，其他移民到瑞士的人未必都有这么正面的经历。但我在德国作为‘土耳其人’时，遭遇的也是一模一样的事。而在这儿，我算作德国人！有意思吧：我在瑞士终于完成了作为德国人的融入。我生在德国，拿着德国护照，一路走来事业有成，无论从融入程度还是职业成就标准来看，都取得了很大成绩。”",
+      "en": "Whereas in Switzerland, he's perceived as German. Quick audio clip: \"I'm well aware that other people who immigrated to Switzerland haven't had such positive experiences. But I went through the exact same thing in Germany as a Turk. Here, I count as German. Interesting: here I've completed my integration. I was born in Germany, I have a German passport. I've had a successful path—integration and, I don't know, career-wise, achieved a lot by career standards.\""
+    },
+    {
+      "type": "host",
+      "speaker": "Kaya Yanar (Einspieler)",
+      "start_sec": 1945,
+      "time": "32:25",
+      "de": "„Und trotzdem ist es immer noch ‚der Deutschtürke‘. Kaum komme ich in die Schweiz, bin ich ‚der Deutsche‘. Das heißt, liebe türkischen Mitbürger, falls ihr das in Deutschland mitbekommt: Wenn ihr als Deutscher angesehen werden wollt, müsst ihr auswandern!“",
+      "zh": "“可即便如此，我依然还是‘德籍土耳其人’。结果一踏进瑞士，我立马成了‘那个德国人’。也就是说，亲爱的土耳其裔同胞们，如果你们在德国听到了这番话：要想被当成真正的德国人，你们得移民出国才行！”",
+      "en": "\"And yet it's still always 'the German-Turk.' The moment I arrive in Switzerland, I'm 'the German.' So, dear Turkish fellow citizens, if you're hearing this in Germany: if you want to be seen as German, you have to emigrate!\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1959,
+      "time": "32:39",
+      "de": "Das ist doch spannend, oder? Sehr spannend, ja. Also vielleicht ist es auch ganz gesund, wenn man mal irgendwo hinzieht, wo man nicht sofort integriert wird und wo man sich ein bisschen anstrengen muss. Vielleicht tut uns das auch ganz gut mal. Uns Deutschen, meinst du? Genau. Also diese Anspruchshaltung – „Ich ziehe da hin und sofort müssen alle irgendwie offen für mich sein und meinen Dialekt sprechen und dann noch mit mir befreundet sein“ – ist ja irgendwie auch ... Das stimmt. Und man vergisst natürlich – ich glaube, man hat als Deutscher vielleicht dieses Gefühl: Erst mal weiß man wenig, und zweitens denkt man: „Ach, wir sind ja total ähnlich.“",
+      "zh": "这观点太耐人寻味了，对吧？确实非常有意思。也许搬去一个不会立刻接纳你、需要自己稍微下点功夫去融入的地方，对人来说反倒挺健康的。说不定对咱们来说也是件好事。你是指我们德国人吗？没错。那种理所当然的心态（Anspruchshaltung）——“我搬过去，大家就必须立刻向我敞开怀抱、迁就我说我的语言、还得跟我交朋友”——其实也挺……说得太对了。而且作为德国人，我们往往会忽略一点：首先对瑞士了解甚少，其次又总觉得“哎呀，咱们两国不是差不多嘛”。",
+      "en": "Isn't that fascinating? Really fascinating, yes. Maybe it's actually quite healthy to move somewhere where you're not immediately integrated and where you have to put in a bit of effort. Maybe that does us some good too. Us Germans, you mean? Exactly. That sense of entitlement—\"I move there and immediately everyone has to be open to me, speak my variety of German, and become friends with me\"—is kind of... That's true. And of course, as a German you easily forget—first, you don't know much, and second, you think, \"Oh, we're totally similar anyway.\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1994,
+      "time": "33:14",
+      "de": "„Wir sprechen ja die gleiche Sprache“ oder so, und dadurch verkennt man so ein bisschen den Kulturunterschied. Und da kann ich mir schon vorstellen, dass das auch arrogant rüberkommt, während die Schweizer genau wissen, was die Unterschiede sind zwischen Deutschland und der Schweiz. Weil sie damit aufwachsen, wissen die Deutschen das vielleicht nicht und gehen dann vielleicht mit Missverständnissen und ein bisschen tollpatschig da hin. Genau. Toll, das waren spannende Fragen.",
+      "zh": "觉得“咱们反正说同一种语言嘛”，结果反而低估了文化差异。我完全能想象这种态度在对方眼里会显得很傲慢——毕竟瑞士人从小耳濡目染，一清二楚德瑞之间的区别，而德国人却浑然不知，于是带着各种误解，笨手笨脚地闯了进去。没错。太棒了，今天这些问题都很精彩。",
+      "en": "\"We speak the same language\" and all that, so you end up underestimating the cultural differences. And I can totally imagine that coming across as arrogant, whereas Swiss people know exactly what the differences between Germany and Switzerland are because they grow up with them, while Germans might not know and go there full of misunderstandings and acting a bit clumsy. Exactly. Awesome, those were exciting questions."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 2022,
+      "time": "33:42",
+      "de": "Ihr könnt uns Fragen schicken auf easygerman.fm – einfach ganz nach unten scrollen –, und wir quatschen jetzt noch ein bisschen weiter in unserer Aftershow. Die hört ihr, wenn ihr ein Mitglied seid von Easy German. Damit unterstützt ihr unsere Arbeit und bekommt gleichzeitig zu jeder Episode eine Aftershow. Manchmal quatschen wir da noch viel, viel länger weiter und manchmal auch nur ganz kurz, aber es ist immer witzig. Lasst euch überraschen. Bis bald, Cari! Ciao!",
+      "zh": "大家可以在 easygerman.fm 上给我们发问题——只要一路往下滑到页面底部就行。接下来我们要在“节目后谈（Aftershow）”里继续多聊一会儿。只要成为 Easy German 会员就能收听！这不仅能支持我们的工作，每期节目还能额外解锁一段后谈。有时我们会在里面聊很久很久，有时也只聊一小会儿，但每次都特别有趣。敬请期待吧！回头见，Cari！拜拜！",
+      "en": "You can send us questions on easygerman.fm—just scroll all the way to the bottom—and now we're going to keep chatting a bit more in our Aftershow. You can listen to it if you're a member of Easy German. That supports our work and at the same time gets you an Aftershow for every episode. Sometimes we keep chatting for much, much longer, and sometimes just briefly, but it's always fun. Let yourself be surprised. See you soon, Cari! Ciao!"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 2061,
+      "time": "34:21",
+      "de": "[Outro-Musik] (ASR: Copyright WDR 2021)",
+      "zh": "[片尾音乐]（注：原音频此处为片尾音乐，语音识别自动生成的误识文本为“Copyright WDR 2021”）",
+      "en": "[Outro music] (Note: ASR artifact \"Copyright WDR 2021\" generated over the closing music)"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "die Platzangst",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-",
+      "meaning_de": "umgangssprachlich für Klaustrophobie: starke Angst in engen, geschlossenen Räumen (fachsprachlich eigentlich Angst vor weiten, offenen Plätzen)",
+      "meaning_zh": "幽闭恐惧症（德语口语常用义，即害怕狭窄封闭空间；医学专业术语中原本指广场恐惧症）",
+      "meaning_en": "claustrophobia (colloquial German usage; clinically agoraphobia)",
+      "quote_de": "[03:18] Dabei hast du nur Platzangst. Klaustrophobie. Warte mal, Platzangst ist, wenn man Angst vor Enge hat oder vor großen Plätzen?",
+      "example_de": "Da mein Bruder unter Platzangst leidet, nimmt er im Hochhaus lieber die Treppe statt des engen Aufzugs.",
+      "example_zh": "因为我哥哥有幽闭恐惧症，在高楼里他宁愿走楼梯也不坐狭窄的电梯。",
+      "example_en": "Since my brother suffers from claustrophobia, he prefers taking the stairs instead of the cramped elevator in high-rise buildings.",
+      "ipa": "ˈplat͡sˌʔaŋst",
+      "audio_url": "https://www.dwds.de/audio/114/die_Platzangst.mp3",
+      "audio_source": "dwds",
+      "context_sec": 196,
+      "context_time": "03:16"
+    },
+    {
+      "word": "die Einweisung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "eine praktische Erklärung oder Einführung, wie ein Gerät, eine Aufgabe oder ein Notfallablauf richtig gehandhabt wird",
+      "meaning_zh": "操作说明，安全讲解，上岗指导",
+      "meaning_en": "briefing, instruction, onboarding/orientation",
+      "quote_de": "[04:37] Genau, ich habe auch eine Einweisung bekommen, wie ich im Fall eines Notfalls die Tür aufmache, richtig.",
+      "example_de": "Vor dem ersten Arbeitstag erhielten alle neuen Praktikanten eine gründliche Einweisung in die Sicherheitsvorschriften.",
+      "example_zh": "在第一天上班前，所有新实习生都接受了关于安全规程的详细指导。",
+      "example_en": "Before their first day of work, all new interns received a thorough briefing on the safety regulations.",
+      "ipa": "ˈaɪ̯nˌvaɪ̯zʊŋ",
+      "audio_url": "https://www.dwds.de/audio/012/die_Einweisung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 275,
+      "context_time": "04:35"
+    },
+    {
+      "word": "verriegeln",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine Tür, ein Fenster oder einen Zugang fest abschließen bzw. mit einem Riegel sichern",
+      "meaning_zh": "插上门闩，锁死，紧锁",
+      "meaning_en": "to bolt, to lock securely",
+      "quote_de": "[04:37] Ich glaube, dass die Türen in Flugzeugen nicht verriegelt sind von innen.",
+      "example_de": "Bevor sie ins Bett geht, überprüft sie jedes Mal, ob die Haustür richtig verriegelt ist.",
+      "example_zh": "她每次上床睡觉前都要检查大门是否已经锁紧。",
+      "example_en": "Before going to bed, she checks every time whether the front door is properly locked.",
+      "ipa": "fɛɐ̯ˈʁiːɡl̩n",
+      "audio_url": "https://www.dwds.de/audio/036/verriegeln.mp3",
+      "audio_source": "dwds",
+      "context_sec": 275,
+      "context_time": "04:35"
+    },
+    {
+      "word": "die Flugscham",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-",
+      "meaning_de": "das schlechte Gewissen, wenn man trotz der hohen Umwelt- und Klimabelastung mit dem Flugzeug reist",
+      "meaning_zh": "飞行羞耻（因坐飞机碳排放高、污染环境而产生的愧疚感）",
+      "meaning_en": "flight shame (guilt over flying due to its environmental impact)",
+      "quote_de": "[07:20] Deine Phobien sind Spinnen, Arachnophobie, enge Sitzplätze und Fliegen, Flugphobie und Flugscham.",
+      "example_de": "Aus Flugscham entscheiden sich immer mehr Reisende innerhalb Europas für den Nachtzug statt für Kurzstreckenflüge.",
+      "example_zh": "出于“飞行羞耻”，越来越多在欧洲境内旅行的人选择夜班火车而非短途航班。",
+      "example_en": "Out of flight shame, more and more travelers within Europe are choosing night trains instead of short-haul flights.",
+      "ipa": "ˈfluːkʃaːm",
+      "audio_url": "https://www.dwds.de/audio/123/die_Flugscham.mp3",
+      "audio_source": "dwds",
+      "context_sec": 438,
+      "context_time": "07:18"
+    },
+    {
+      "word": "eine Angst überwinden",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine bestehende Furcht durch Mut und Übung besiegen und hinter sich lassen",
+      "meaning_zh": "克服恐惧",
+      "meaning_en": "to overcome a fear",
+      "quote_de": "[08:02] Das ist aber eine Angst, die ich überwinden möchte. Also daran will ich irgendwann arbeiten.",
+      "example_de": "Mit viel Geduld und Unterstützung ihrer Freunde konnte sie schließlich ihre Angst vor öffentlichen Vorträgen überwinden.",
+      "example_zh": "凭借充分的耐心和朋友的支持，她最终克服了当众演讲的恐惧。",
+      "example_en": "With lots of patience and support from her friends, she was finally able to overcome her fear of public speaking.",
+      "audio_url": "audio/vocab/eine_angst_ueberwinden_bbc38c.m4a",
+      "audio_source": "tts",
+      "context_sec": 480,
+      "context_time": "08:00"
+    },
+    {
+      "word": "hinterher sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit einer Aufgabe, einem Zeitplan oder Nachrichten im Rückstand sein und noch etwas aufholen müssen",
+      "meaning_zh": "进度滞后，落后于计划（常与 mit + Dativ 连用）",
+      "meaning_en": "to be behind schedule, to be lagging behind",
+      "quote_de": "[09:03] Es tut uns leid, dass wir manchmal etwas hinterher sind, ... dass wir manchmal länger brauchen, um eure Fragen hier im Podcast zu beantworten.",
+      "example_de": "Nach dem Urlaub bin ich mit meinen E-Mails total hinterher und brauche zwei Tage, um alles abzuarbeiten.",
+      "example_zh": "度完假回来后我的邮件积压了一大堆、进度严重滞后，得花两天才能全部处理完。",
+      "example_en": "After my vacation I'm totally behind on my emails and need two days to catch up on everything.",
+      "audio_url": "audio/vocab/hinterher_sein_0949df.m4a",
+      "audio_source": "tts",
+      "context_sec": 541,
+      "context_time": "09:01"
+    },
+    {
+      "word": "die Boulevardmedien",
+      "pos": "Nomen (Pl.)",
+      "article": "die (Pl.)",
+      "plural": "Pl.",
+      "meaning_de": "sensationsorientierte Zeitungen, Zeitschriften oder Portale (z. B. die Bild-Zeitung / Springerpresse), die Themen oft zugespitzt und emotional darstellen",
+      "meaning_zh": "通俗小报，八卦媒体，耸人听闻的大众传媒",
+      "meaning_en": "tabloid media, sensationalist press",
+      "quote_de": "[11:25] Was ist Springerpresse? So Bild-Zeitung und so, das sind diese Boulevard-Medien.",
+      "example_de": "In den Boulevardmedien werden komplexe politische Debatten oft stark vereinfacht und skandalisiert.",
+      "example_zh": "在通俗小报媒体中，复杂的政治辩论常常被极度简化并被刻意炒作成丑闻。",
+      "example_en": "In the tabloid media, complex political debates are often heavily oversimplified and sensationalized.",
+      "audio_url": "audio/vocab/die_boulevardmedien_e55ca7.m4a",
+      "audio_source": "tts",
+      "context_sec": 683,
+      "context_time": "11:23"
+    },
+    {
+      "word": "das Lebensgefühl",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-e",
+      "meaning_de": "die emotionale Grundstimmung oder Art und Weise, wie man das Leben an einem bestimmten Ort oder in einer Epoche erfährt",
+      "meaning_zh": "生活氛围，生活体验，城市气质",
+      "meaning_en": "attitude toward life, vibe, sense of living",
+      "quote_de": "[12:01] Ja, und einfach vom Lebensgefühl her würde ich auch sagen, es ist einfach ein anderes Gefühl als selbst eine andere große Stadt wie Köln.",
+      "example_de": "Viele Touristen verlieben sich in das entspannte mediterrane Lebensgefühl im Süden Italiens.",
+      "example_zh": "许多游客都爱上了意大利南部那种轻松惬意的地中海生活氛围。",
+      "example_en": "Many tourists fall in love with the relaxed Mediterranean way of life in southern Italy.",
+      "ipa": "ˈleːbn̩sɡəˌfyːl",
+      "audio_url": "https://www.dwds.de/audio/007/das_Lebensgefuehl.mp3",
+      "audio_source": "dwds",
+      "context_sec": 719,
+      "context_time": "11:59"
+    },
+    {
+      "word": "der Zusammenschluss",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-̈e",
+      "meaning_de": "die Vereinigung mehrerer zuvor eigenständiger Orte, Organisationen oder Unternehmen zu einer größeren Einheit",
+      "meaning_zh": "合并，联合，联盟",
+      "meaning_en": "merger, union, amalgamation",
+      "quote_de": "[13:11] Denn Berlin war früher mal ein Zusammenschluss aus ganz vielen kleineren Städten oder Dörfern.",
+      "example_de": "Durch den Zusammenschluss der beiden kleinen Vereine entstand der größte Sportclub der Region.",
+      "example_zh": "通过这两家小型俱乐部的合并，诞生了该地区规模最大的体育俱乐部。",
+      "example_en": "Through the merger of the two small associations, the largest sports club in the region was created.",
+      "ipa": "t͡suˈzamənˌʃlʊs",
+      "audio_url": "https://www.dwds.de/audio/004/der_Zusammenschluss.mp3",
+      "audio_source": "dwds",
+      "context_sec": 789,
+      "context_time": "13:09"
+    },
+    {
+      "word": "der Kiez",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "besonders in Berlin gebräuchlicher Ausdruck für ein überschaubares Stadtviertel mit eigenem Charakter und starkem Gemeinschaftsgefühl",
+      "meaning_zh": "街区，社区（尤指柏林富有烟火气与独特个性的片区）",
+      "meaning_en": "neighborhood, local quarter (quintessential Berlin term)",
+      "quote_de": "[13:48] Jetzt ist es eine Stadt, aber es gibt eben diese Kieze in Berlin, diese Stadtteile. Und die haben alle einen eigenen Charakter.",
+      "example_de": "In unserem Kiez gibt es gleich drei kleine Bäckereien, ein Programmkino und am Samstag einen Wochenmarkt.",
+      "example_zh": "我们这个街区就有三家小面包房、一家独立艺术影院，周六还有露天市集。",
+      "example_en": "In our neighborhood there are three small bakeries, an arthouse cinema, and a weekly market on Saturdays.",
+      "ipa": "kiːʦ",
+      "audio_url": "https://www.dwds.de/audio/010/der_Kiez.mp3",
+      "audio_source": "dwds",
+      "context_sec": 826,
+      "context_time": "13:46"
+    },
+    {
+      "word": "die Fluktuation",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "ständiger Wechsel bzw. häufiges Kommen und Gehen von Bewohnern, Mitarbeitenden oder Mitgliedern",
+      "meaning_zh": "人员流动性，频繁更替，波动",
+      "meaning_en": "turnover, fluctuation (of residents or staff)",
+      "quote_de": "[14:20] Das sind so die hippen Stadtteile, wo einfach sehr viel Fluktuation ist.",
+      "example_de": "In der Gastronomie herrscht oft eine hohe Fluktuation, weil viele Studierende dort nur vorübergehend jobben.",
+      "example_zh": "餐饮行业的人员流动性通常很高，因为许多大学生只是在那里临时打工。",
+      "example_en": "There is often high staff turnover in the hospitality industry because many students only work there temporarily.",
+      "ipa": "flʊktuaˈt͡si̯oːn",
+      "audio_url": "https://www.dwds.de/audio/011/die_Fluktuation.mp3",
+      "audio_source": "dwds",
+      "context_sec": 858,
+      "context_time": "14:18"
+    },
+    {
+      "word": "ausschlaggebend",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "entscheidend oder maßgeblich dafür, dass etwas auf eine bestimmte Weise geschieht",
+      "meaning_zh": "决定性的，起关键作用的",
+      "meaning_en": "decisive, crucial, key",
+      "quote_de": "[15:37] Deutschland und Frankreich zusammen ja sehr ausschlaggebend waren in der Gründung der EU, wenn ich das richtig verstanden habe.",
+      "example_de": "Für meine Entscheidung, die Stelle anzunehmen, war vor allem das freundliche Team ausschlaggebend.",
+      "example_zh": "让我决定接受这份工作最关键的因素，首先是友善的团队氛围。",
+      "example_en": "The friendly team was the decisive factor in my decision to accept the job.",
+      "ipa": "ˈaʊ̯sʃlaːkˌɡeːbn̩t",
+      "audio_url": "https://www.dwds.de/audio/007/ausschlaggebend.mp3",
+      "audio_source": "dwds",
+      "context_sec": 935,
+      "context_time": "15:35"
+    },
+    {
+      "word": "die Wehmut",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-",
+      "meaning_de": "eine stille, sanfte Traurigkeit und Sehnsucht beim Gedanken an etwas Vergangenes oder Verlorenes",
+      "meaning_zh": "惆怅，淡淡的哀愁，怀旧感伤",
+      "meaning_en": "wistfulness, melancholy, bittersweet nostalgia",
+      "quote_de": "[17:58] Ich glaube, viele Menschen in Berlin spüren eine Trauer und Wehmut, weil mittlerweile alles zugebaut wird.",
+      "example_de": "Mit einer gewissen Wehmut blickte sie am letzten Studientag noch einmal durch das Fenster des alten Hörsaals.",
+      "example_zh": "在大学生活的最后一天，她带着几分惆怅再次望向老阶梯教室的窗外。",
+      "example_en": "With a certain wistfulness, she looked out the window of the old lecture hall one last time on her final day of university.",
+      "ipa": "ˈveːmuːt",
+      "audio_url": "https://www.dwds.de/audio/009/die_Wehmut.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1076,
+      "context_time": "17:56"
+    },
+    {
+      "word": "die Entschleunigung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "das bewusste Verlangsamen des Alltags- oder Lebenstempos, um Stress und Hektik abzubauen",
+      "meaning_zh": "减速，慢生活，放缓节奏",
+      "meaning_en": "deceleration, slowing down",
+      "quote_de": "[18:29] Wenn jemand aus London nach Berlin zieht, dass er das als ruhig, als eine Beruhigung und Entschleunigung empfindet.",
+      "example_de": "Eine Woche ohne Smartphone in den Bergen war für mich die perfekte Entschleunigung.",
+      "example_zh": "在山里度过不碰手机的一周，对我来说是完美的慢生活体验。",
+      "example_en": "A week without a smartphone in the mountains was the perfect way for me to slow down.",
+      "ipa": "ɛntˈʃlɔɪ̯nɪgʊŋ",
+      "audio_url": "https://www.dwds.de/audio/099/die_Entschleunigung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1107,
+      "context_time": "18:27"
+    },
+    {
+      "word": "sich vervielfachen",
+      "pos": "Verb (refl.)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "um ein Mehrfaches ansteigen oder deutlich größer werden",
+      "meaning_zh": "成倍增长，大幅翻倍",
+      "meaning_en": "to multiply, to increase manifold",
+      "quote_de": "[20:13] Dass Berlin einfach sich am schnellsten vervielfacht hat, also die Mietkosten.",
+      "example_de": "Innerhalb von fünf Jahren hat sich die Zahl der Online-Bestellungen in dem Unternehmen vervielfacht.",
+      "example_zh": "短短五年内，这家公司的线上订单量成倍增长。",
+      "example_en": "Within five years, the number of online orders at the company multiplied.",
+      "ipa": "fɛɐ̯ˈfiːlˌfaxn̩",
+      "audio_url": "https://www.dwds.de/audio/023/vervielfachen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1211,
+      "context_time": "20:11"
+    },
+    {
+      "word": "sich um seinen eigenen Dreck kümmern",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "derbe umgangssprachliche Aufforderung, sich nicht ungefragt in die Angelegenheiten anderer Menschen einzumischen",
+      "meaning_zh": "管好你自己的破事、少管闲事（较直白口语）",
+      "meaning_en": "to mind one's own damn business (colloquial/blunt)",
+      "quote_de": "[22:33] Wer kommentiert denn andere Fahrräder? Da würde ich sagen: Kümmer dich um deinen eigenen Dreck!",
+      "example_de": "Als der Nachbar sich ständig über unseren Garten beschwerte, meinte mein Vater genervt, er solle sich um seinen eigenen Dreck kümmern.",
+      "example_zh": "邻居老是对我们家的花园指手画脚，我爸不耐烦地说让他管好自己的事得了。",
+      "example_en": "When the neighbor kept complaining about our garden, my dad said in annoyance that he should mind his own damn business.",
+      "audio_url": "audio/vocab/sich_um_seinen_eigenen_dreck_kuemmer_31b1ac.m4a",
+      "audio_source": "tts",
+      "context_sec": 1351,
+      "context_time": "22:31"
+    },
+    {
+      "word": "das Klapprad",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-̈er",
+      "meaning_de": "ein kompaktes Fahrrad mit Scharnieren im Rahmen, das sich zusammenklappen und kostenlos im Zug mitnehmen lässt",
+      "meaning_zh": "折叠自行车",
+      "meaning_en": "folding bicycle",
+      "quote_de": "[23:05] Hast du schon mal darüber nachgedacht, ein Klapprad zu kaufen?",
+      "example_de": "Mit einem Klapprad kann man den Weg zum Bahnhof fahren und es im ICE gratis als Gepäckstück verstauen.",
+      "example_zh": "骑折叠车去火车站特别方便，上了城际快车还可以免费当作行李放起来。",
+      "example_en": "With a folding bike, you can ride to the station and stow it for free as luggage on the ICE train.",
+      "ipa": "ˈklapʀaːt",
+      "audio_url": "audio/vocab/das_klapprad_26f940.m4a",
+      "audio_source": "tts",
+      "context_sec": 1383,
+      "context_time": "23:03"
+    },
+    {
+      "word": "ausblenden",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Störendes, Unangenehmes oder die Meinungen anderer bewusst ignorieren und nicht an sich heranlassen",
+      "meaning_zh": "屏蔽，忽略，不去理会（亦可指画面淡出）",
+      "meaning_en": "to tune out, to block out, to ignore",
+      "quote_de": "[24:01] Also du hast doch eine super Lösung schon gefunden, und die anderen Leute, die muss man einfach ausblenden.",
+      "example_de": "Im Großraumbüro setze ich oft Kopfhörer auf, um die Hintergrundgeräusche komplett auszublenden.",
+      "example_zh": "在开放式办公室里，我经常戴上耳机把背景噪音彻底屏蔽掉。",
+      "example_en": "In the open-plan office, I often put on headphones to completely block out the background noise.",
+      "ipa": "ˈaʊ̯sblɛndn̩",
+      "audio_url": "https://www.dwds.de/audio/026/ausblenden.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1439,
+      "context_time": "23:59"
+    },
+    {
+      "word": "sich etwas abtrainieren",
+      "pos": "Verb (refl.)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine unerwünschte Angewohnheit, Reaktion oder Angst durch bewusstes Üben loswerden",
+      "meaning_zh": "通过练习戒掉、改掉（某种习惯或敏感反应）",
+      "meaning_en": "to train oneself out of something, to unlearn a habit/reaction",
+      "quote_de": "[24:35] Und machen jeden Tag irgendetwas total Bescheuertes, wo dann in der Öffentlichkeit Menschen sie angucken oder lachen, um sich das abzutrainieren.",
+      "example_de": "Ich versuche mir gerade abzutrainieren, vor dem Schlafengehen noch ständig aufs Handy zu schauen.",
+      "example_zh": "我现在正努力改掉睡前老是刷手机的习惯。",
+      "example_en": "I'm currently trying to break myself of the habit of constantly checking my phone before going to sleep.",
+      "audio_url": "audio/vocab/sich_etwas_abtrainieren_0aaba5.m4a",
+      "audio_source": "tts",
+      "context_sec": 1473,
+      "context_time": "24:33"
+    },
+    {
+      "word": "eine Anschuldigung zurückweisen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "einen Vorwurf entschieden ablehnen und erklären, dass er nicht zutrifft",
+      "meaning_zh": "驳回指控，坚决否认某项指责",
+      "meaning_en": "to reject/dismiss an accusation",
+      "quote_de": "[27:40] Diese Anschuldigung weise ich zurück! Es ist natürlich ganz nett, dass man da so gut verdient.",
+      "example_de": "Die Firmensprecherin wies alle Anschuldigungen wegen angeblicher Datenschutzverstöße entschieden zurück.",
+      "example_zh": "公司发言人坚决驳回了有关涉嫌违反数据保护规定的所有指控。",
+      "example_en": "The company spokesperson firmly rejected all accusations of alleged data protection violations.",
+      "audio_url": "audio/vocab/eine_anschuldigung_zurueckweisen_bc0d3c.m4a",
+      "audio_source": "tts",
+      "context_sec": 1658,
+      "context_time": "27:38"
+    },
+    {
+      "word": "das Ressentiment",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s",
+      "meaning_de": "tief sitzende, oft gefühlsmäßige Abneigung, Groll oder Vorurteil gegenüber bestimmten Gruppen oder Personen (meist im Plural gebraucht)",
+      "meaning_zh": "积怨，排斥心理，抵触情绪，成见（常用复数 Ressentiments）",
+      "meaning_en": "resentment, deep-seated prejudice (often plural)",
+      "quote_de": "[28:17] Da gibt es Deutsche, die dann so berichten, dass sie da so richtig Ressentiments, so richtig Anfeindungen wahrgenommen haben.",
+      "example_de": "Persönliche Begegnungen und offener Austausch helfen am besten dabei, gegenseitige Ressentiments abzubauen.",
+      "example_zh": "面对面的交流与坦诚沟通最有助于消除彼此之间的隔阂与成见。",
+      "example_en": "Personal encounters and open dialogue are the best way to break down mutual resentments.",
+      "ipa": "ʁɛsɑ̃tiˈmɑ̃ː",
+      "audio_url": "https://www.dwds.de/audio/111/das_Ressentiment_1.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1695,
+      "context_time": "28:15"
+    },
+    {
+      "word": "der Schmelztiegel",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-",
+      "meaning_de": "Metapher für eine Stadt oder Region, in der Menschen vieler verschiedener Kulturen, Sprachen und Herkünfte zusammenleben",
+      "meaning_zh": "大熔炉（比喻多元文化与不同族群交融之地）",
+      "meaning_en": "melting pot",
+      "quote_de": "[28:51] Ich war auch in Basel, das ist sowieso ein Schmelztiegel ... eine Metapher für einen Ort, wo Menschen aus vielen unterschiedlichen Orten leben.",
+      "example_de": "New York gilt seit über einem Jahrhundert als kultureller Schmelztiegel unzähliger Nationen.",
+      "example_zh": "一个多世纪以来，纽约一直被视为汇聚无数民族的文化大熔炉。",
+      "example_en": "For over a century, New York has been considered a cultural melting pot of countless nationalities.",
+      "ipa": "ˈʃmɛlt͡sˌtiːɡl̩",
+      "audio_url": "https://www.dwds.de/audio/019/der_Schmelztiegel.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1729,
+      "context_time": "28:49"
+    },
+    {
+      "word": "unter sich bleiben",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "in der eigenen vertrauten Gruppe bleiben und wenig Kontakt zu Außenstehenden suchen",
+      "meaning_zh": "待在自己圈子里，不与外人来往",
+      "meaning_en": "to keep to oneself, to stick to one's own group",
+      "quote_de": "[30:39] Dann kann ich das schon auch verstehen, dass man dann lieber unter sich bleibt.",
+      "example_de": "Bei internationalen Konferenzen neigen manche Gruppen leider dazu, in den Pausen lieber unter sich zu bleiben.",
+      "example_zh": "在国际会议上，有些小团体在茶歇时往往还是习惯待在自己的小圈子里。",
+      "example_en": "At international conferences, some groups unfortunately tend to prefer sticking to themselves during the breaks.",
+      "audio_url": "audio/vocab/unter_sich_bleiben_d9789b.m4a",
+      "audio_source": "tts",
+      "context_sec": 1837,
+      "context_time": "30:37"
+    },
+    {
+      "word": "die Anspruchshaltung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "die innere Einstellung, bestimmte Rechte, Rücksichtnahme oder Vorteile als selbstverständlich zu erwarten",
+      "meaning_zh": "理所当然的心态，索取姿态，过高要求",
+      "meaning_en": "sense of entitlement, demanding attitude",
+      "quote_de": "[32:39] Also diese Anspruchshaltung – „Ich ziehe da hin und sofort müssen alle irgendwie offen für mich sein“ ...",
+      "example_de": "Wer mit einer übertriebenen Anspruchshaltung ins Ausland zieht, erlebt im Alltag oft unnötige Enttäuschungen.",
+      "example_zh": "带着过分理所当然的心态移居国外的人，在日常生活中往往会遭遇不必要的失望。",
+      "example_en": "Anyone who moves abroad with an exaggerated sense of entitlement often experiences unnecessary disappointments in everyday life.",
+      "audio_url": "https://www.dwds.de/audio/093/die_Anspruchshaltung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1957,
+      "context_time": "32:37"
+    }
+  ],
+  "exercises": {
+    "source_note": "精选自测练习（基于 Easy German 第 715 期音频与转写）",
+    "sections": [
+      {
+        "title_de": "I. Hörverständnis: Was wird im Podcast gesagt? Kreuzen Sie die richtige Antwort an.",
+        "title_zh": "一、听力理解：请根据播客内容选择正确答案",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Was hat Cari durch ihre Flüge in diesem Jahr über ihre eigene Angst beim Fliegen herausgefunden?",
+            "prompt_zh": "今年坐了几次飞机后，Cari 对自己坐飞机时的恐惧有了什么新发现？",
+            "options": [
+              "Dass sie vor allem Platzangst (Klaustrophobie) hat und sich mit viel Platz und schnellem Internet im Flugzeug deutlich wohler fühlt.",
+              "Dass sie überhaupt keine Flugscham mehr empfindet, solange sie in der ersten Reihe sitzt.",
+              "Dass Billig-Airlines ihr deutlich besser gefallen als große Airlines wie Air France."
+            ],
+            "answer": "Dass sie vor allem Platzangst (Klaustrophobie) hat und sich mit viel Platz und schnellem Internet im Flugzeug deutlich wohler fühlt.",
+            "explanation_zh": "Cari 对比了法航紧急出口宽敞座位且有高速网络的去程与瑞安航空拥挤的返程后意识到，自己与其说是单纯恐飞，不如说更多是有幽闭恐惧症（Platzangst）。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wie beschreiben Cari und Manuel Berlin im Vergleich zu anderen deutschen Städten und europäischen Hauptstädten?",
+            "prompt_zh": "与其他德国城市和欧洲首都相比，Cari 和 Manuel 是如何形容柏林的？",
+            "options": [
+              "Berlin ist eine typisch deutsche Stadt mit einem einzigen engen Stadtzentrum wie London.",
+              "Berlin ist keine typisch deutsche Stadt, sondern eine vielfältige Metropole aus vielen eigenständigen Kiezen mit vergleichsweise viel Platz – trotz stark gestiegener Mieten.",
+              "Berlin gilt für Menschen aus London als extrem hektisch, laut und teurer als Paris."
+            ],
+            "answer": "Berlin ist keine typisch deutsche Stadt, sondern eine vielfältige Metropole aus vielen eigenständigen Kiezen mit vergleichsweise viel Platz – trotz stark gestiegener Mieten.",
+            "explanation_zh": "两人认为柏林绝非典型德国城市，而是由多个各具特色的街区（Kieze）合并而成的多元大都市；虽然近年房租几乎翻倍，但相较伦敦和巴黎空间更开阔、节奏更慢、生活成本仍相对较低。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Warum ist die Hörerin Yara enttäuscht und möchte nicht mehr Fahrrad fahren – und was raten Cari und Manuel ihr?",
+            "prompt_zh": "为什么听众 Yara 感到沮丧不想再骑车了？Cari 和 Manuel 给了她什么建议？",
+            "options": [
+              "Ihr kleines Fahrrad ist kaputtgegangen, deshalb raten sie ihr sofort zum Kauf eines Rennrads.",
+              "Zwei Personen in ihrem Dorf haben sie wegen ihres kleinen 20-Zoll-Fahrrads ausgelacht; Cari und Manuel ermutigen sie, weiterzufahren und die Kommentare auszublenden.",
+              "Sie darf in ihrem Dorf gar nicht mit einem 20-Zoll-Fahrrad fahren, deshalb empfehlen sie ihr einen Zugpass."
+            ],
+            "answer": "Zwei Personen in ihrem Dorf haben sie wegen ihres kleinen 20-Zoll-Fahrrads ausgelacht; Cari und Manuel ermutigen sie, weiterzufahren und die Kommentare auszublenden.",
+            "explanation_zh": "Yara 因童年阴影且身高 1.50 米买了辆 20 寸小车练手，却遭村里两名路人嘲笑；Cari 和 Manuel 批评路人没素质，举折叠车为例鼓励她别理闲言碎语、继续勇敢骑车。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Welche Gründe nennt Manuel dafür, dass die Dynamik zwischen Deutschen und Schweizern manchmal schwierig ist?",
+            "prompt_zh": "Manuel 认为导致德国人和瑞士人之间关系有时比较微妙的原因有哪些？",
+            "options": [
+              "Viele Schweizer sprechen überhaupt kein Hochdeutsch und wollen gar keine Deutschen im Land sehen.",
+              "Deutschland ist in der Schweiz ständig präsent, während viele Deutsche wenig über die Schweiz wissen, etwas arrogant wirken und erwarten, dass Schweizer für sie auf Schriftdeutsch wechseln.",
+              "In Basel gibt es keine internationalen Einwohner, weshalb Ausländer dort grundsätzlich isoliert bleiben."
+            ],
+            "answer": "Deutschland ist in der Schweiz ständig präsent, während viele Deutsche wenig über die Schweiz wissen, etwas arrogant wirken und erwarten, dass Schweizer für sie auf Schriftdeutsch wechseln.",
+            "explanation_zh": "Manuel 指出这种摩擦是双向不对称造成的：德国在瑞士媒体与生活中无处不在，瑞士人又不得不为德国人切换成带有学校记忆的书面德语，而许多德国人却对瑞士知之甚少、容易显得傲慢且带有理所当然的心态。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Welche ironische Beobachtung teilt der Komiker Kaya Yanar im Einspieler über sein Leben in der Schweiz?",
+            "prompt_zh": "喜剧演员 Kaya Yanar 在播客播放的音频片段中分享了自己移居瑞士后的什么讽刺观察？",
+            "options": [
+              "Obwohl er in Deutschland geboren ist, wird er dort noch immer als „Deutschtürke“ gesehen – erst nach dem Auswandern in die Schweiz gilt er plötzlich als „der Deutsche“.",
+              "Er hat in der Schweiz sofort perfekt Schweizerdeutsch gelernt und wird dort nun für einen gebürtigen Schweizer gehalten.",
+              "Er möchte so schnell wie möglich nach Deutschland zurückkehren, weil er sich in der Schweiz nicht integriert fühlt."
+            ],
+            "answer": "Obwohl er in Deutschland geboren ist, wird er dort noch immer als „Deutschtürke“ gesehen – erst nach dem Auswandern in die Schweiz gilt er plötzlich als „der Deutsche“.",
+            "explanation_zh": "Kaya Yanar 幽默地调侃道：他在德国出生、持德国护照且事业有成，但在德国仍常被贴上“德籍土耳其人”标签；反倒移民瑞士后，大家一律把他当作“德国人”，他笑称想被当成德国人就得先移民出国。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Lückentext: Ergänzen Sie die Sätze mit den passenden Ausdrücken aus dem Wortkasten!",
+        "title_zh": "二、选词填空：请从词库中选出合适词汇填入空白处",
+        "type": "cloze",
+        "word_bank": [
+          "Anspruchshaltung",
+          "ausblenden",
+          "ausschlaggebend",
+          "Entschleunigung",
+          "Schmelztiegel",
+          "überwinden"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Cari möchte eines Tages ihre Angst vor tiefem Wasser _______, damit sie entspannt im Meer schwimmen kann.",
+            "answer": "überwinden",
+            "explanation_zh": "eine Angst überwinden 意为“克服恐惧”，此处接在情态动词 möchte 后用原形。"
+          },
+          {
+            "number": 2,
+            "text_de": "Deutschland und Frankreich waren historisch gesehen besonders _______ für die Gründung der Europäischen Union.",
+            "answer": "ausschlaggebend",
+            "explanation_zh": "ausschlaggebend für etwas sein 意为“对某事起决定性作用”。"
+          },
+          {
+            "number": 3,
+            "text_de": "Wer aus einer extrem dichten Metropole wie London nach Berlin zieht, empfindet das Berliner Tempo manchmal sogar als _______.",
+            "answer": "Entschleunigung",
+            "explanation_zh": "die Entschleunigung 意为“减速、放缓生活节奏”，对应伦敦居民搬到柏林后的感受。"
+          },
+          {
+            "number": 4,
+            "text_de": "Cari rät Yara, die dummen Kommentare der Dorfbewohner einfach zu _______ und stolz weiter Fahrrad zu fahren.",
+            "answer": "ausblenden",
+            "explanation_zh": "etwas ausblenden 意为“屏蔽、不去理会（令人烦恼的言论或噪音）”，此处与 zu 构成带 zu 不定式。"
+          },
+          {
+            "number": 5,
+            "text_de": "Weil in Basel Schweizer, Deutsche, Franzosen und Italiener eng zusammenleben, bezeichnet Manuel die Stadt als einen echten _______.",
+            "answer": "Schmelztiegel",
+            "explanation_zh": "der Schmelztiegel 意为“大熔炉”，比喻多元文化和不同国家人群交融的城市。"
+          },
+          {
+            "number": 6,
+            "text_de": "Wenn man in ein anderes Land zieht, sollte man nicht mit der _______ auftreten, dass sich sofort alle nach einem richten.",
+            "answer": "Anspruchshaltung",
+            "explanation_zh": "die Anspruchshaltung 意为“理所当然的心态、高姿态的要求”。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Redewendungen zuordnen: Verbinden Sie jeden Ausdruck aus der Episode mit der passenden Erklärung.",
+        "title_zh": "三、表达匹配：将本期播客中的地道惯用语与正确德语释义连线",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "hinterher sein",
+            "match": "c. mit Aufgaben, Antworten oder Terminen im zeitlichen Rückstand sein.",
+            "meaning_zh": "进度滞后、落后于计划",
+            "answer": "1 c",
+            "explanation_zh": "Manuel 在“听众来信”开场时为团队有时回复提问较慢致歉，用到 „dass wir manchmal etwas hinterher sind“。"
+          },
+          {
+            "number": 2,
+            "term": "sich um seinen eigenen Dreck kümmern",
+            "match": "e. sich nicht ungefragt in fremde Angelegenheiten einmischen, sondern auf sich selbst achten.",
+            "meaning_zh": "管好自己的事、少管闲事",
+            "answer": "2 e",
+            "explanation_zh": "Cari 听说村里有人嘲笑 Yara 的小自行车时脱口而出的直白口语表达。"
+          },
+          {
+            "number": 3,
+            "term": "sich etwas abtrainieren",
+            "match": "a. eine störende Gewohnheit oder Angst durch gezielte Übung wieder verlernen.",
+            "meaning_zh": "通过训练改掉、戒除（某种反应或习惯）",
+            "answer": "3 a",
+            "explanation_zh": "Manuel 介绍“拒绝疗法（Rejection-Therapie）”时，形容人们通过每天在公共场合做蠢事来戒掉对他人目光的过度敏感。"
+          },
+          {
+            "number": 4,
+            "term": "eine Anschuldigung zurückweisen",
+            "match": "d. einen Vorwurf energisch abstreiten und als unbegründet ablehnen.",
+            "meaning_zh": "驳回指控、坚决否认指责",
+            "answer": "4 d",
+            "explanation_zh": "Cari 调侃 Manuel 当年搬去瑞士只是为了赚大钱，Manuel 笑着一本正经地回应 „Diese Anschuldigung weise ich zurück!“。"
+          },
+          {
+            "number": 5,
+            "term": "unter sich bleiben",
+            "match": "b. im vertrauten Kreis der eigenen Gruppe verharren und Abstand zu Außenstehenden halten.",
+            "meaning_zh": "待在自己的圈子里、不与外人深交",
+            "answer": "5 b",
+            "explanation_zh": "Manuel 分析德瑞关系时表示，如果瑞士人觉得德国人傲慢又得迁就他们切换语言，就不难理解当地人宁愿待在自己圈子里。"
+          }
+        ]
+      }
+    ]
+  }
+}
