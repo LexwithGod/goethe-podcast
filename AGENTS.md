@@ -55,9 +55,12 @@ All code, episode data, PDFs, HTML builds, and context changes MUST be tracked a
   - Metadata snapshot of Nov–Dec 2026 episodes (`#707`–`#716`) lives in `easygerman_rss_meta.json`.
 - Compare discovered episodes against `episodes.json` (`channels[].episodes[]`).
 
-## 4. Build & Verify Command
+## 4. Build, Verify & Auto-Deploy (CI/CD)
 
 ```bash
 python3 enrich_pronunciation.py   # Populate DWDS MP3, IPA, fallback .m4a, and podcast context timestamps
 python3 build.py                  # Merge data/ep_*.json -> episodes.json & rebuild standalone index.html
 ```
+
+- **Cloud Deployment (`GitHub Pages`)**: Every `git push origin main` automatically triggers `.github/workflows/deploy-pages.yml`, which rebuilds `index.html`, packages `audio/` (relative paths `audio/vocab/*.m4a`), and publishes the updated reader to `https://lexwithgod.github.io/goethe-podcast/`.
+- Keep all external audio/media URLs on HTTPS and all local assets on relative paths (`audio/vocab/...`) so both local `file://` opening and `https://lexwithgod.github.io/goethe-podcast/` work seamlessly.

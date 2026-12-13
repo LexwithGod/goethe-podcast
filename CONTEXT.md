@@ -4,7 +4,9 @@ Last synced: 2026-12-13
 
 ## 1. Project Identity
 
-- **Repository**: `git@github.com:LexwithGod/goethe-podcast.git` (GitHub account: `LexwithGod`)
+- **Repository**: `git@github.com:LexwithGod/goethe-podcast.git` (GitHub account: `LexwithGod`, visibility: **Public**, changed from Private per user confirmation to enable GitHub Pages on Free plan)
+- **Live Cloud URL (GitHub Pages)**: `https://lexwithgod.github.io/goethe-podcast/`
+- **CI/CD Workflow**: `.github/workflows/deploy-pages.yml` — triggered automatically on every push to `main` (and manual `workflow_dispatch`); runs `python3 build.py`, packages `index.html`, `audio/`, and `.nojekyll` into `_site/`, and deploys via `actions/upload-pages-artifact@v3` + `actions/deploy-pages@v4`.
 - **Commit Identity**: `LexwithGod <112611327+LexwithGod@users.noreply.github.com>` (GitHub email privacy enabled)
 - **Local Directory (macOS)**: `/Users/bytedance/.gemini/antigravity/scratch/goethe-podcast`
 - **Desktop Archive Mirror (optional, machine-local)**: `/Users/bytedance/Desktop/podcast script`
@@ -71,6 +73,9 @@ Each episode file in `data/ep_XX.json` must follow this schema:
 
 ## 5. Changelog
 
+- **2026-12-13 (GitHub Actions CI/CD → GitHub Pages Cloud Deployment)**:
+  - Added `.github/workflows/deploy-pages.yml` to automatically build (`python3 build.py`) and deploy `index.html` + `audio/` to GitHub Pages on every push to `main` (and `workflow_dispatch`).
+  - Changed `LexwithGod/goethe-podcast` visibility from Private to Public per user confirmation, enabled GitHub Pages with Source = **GitHub Actions**, and verified live cloud access at `https://lexwithgod.github.io/goethe-podcast/`.
 - **2026-12-13 (Easy German Nov 2026 Complete: `#707`–`#713` Added)**:
   - Batch-transcribed on Apple Metal GPU (`faster-whisper` batched 28s clips), translated (DE/ZH/EN), enriched (DWDS studio MP3 + Wiktionary IPA + local `.m4a` + 100% ASR context jumps), and added all remaining 7 November 2026 Easy German episodes (`#707`–`#713`). Total archive now spans **25 full episodes** (Goethe: 15, Easy German: 10).
 - **2026-12-13 (Sentence-Level Audio Seek & Persistent Resume)**:
