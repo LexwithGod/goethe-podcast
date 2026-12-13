@@ -1497,8 +1497,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           state.showAnswers = false;
           localStorage.setItem("goethe-pod-channel", c.id);
           if (state.episodeId) saveLastEp(c.id, state.episodeId);
-          const targetProg = getEpProgress(state.episodeId);
-          pendingAutoPlayOnRender = Boolean(targetProg && !targetProg.completed && targetProg.time >= 1);
+          pendingAutoPlayOnRender = false;
           document.getElementById("match-toast").classList.remove("visible");
           renderSidebar();
           renderContent();
@@ -1552,8 +1551,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           state.episodeId = ep.id;
           state.showAnswers = false;
           saveLastEp(state.channelId, ep.id);
-          const targetProg = getEpProgress(ep.id);
-          pendingAutoPlayOnRender = Boolean(targetProg && !targetProg.completed && targetProg.time >= 1);
+          pendingAutoPlayOnRender = false;
           document.getElementById("match-toast").classList.remove("visible");
           renderSidebar();
           renderContent();

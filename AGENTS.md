@@ -32,7 +32,7 @@ All code, episode data, PDFs, HTML builds, and context changes MUST be tracked a
   - For Easy German (official transcripts are paywalled), transcribe the free public RSS MP3 locally using `faster-whisper` (`small`, Apple Silicon `device="mps"`, `compute_type="float16"`, `vad_filter=False`) and lightly fix obvious ASR typos while preserving exact spoken German.
   - Provide idiomatic Chinese (`zh`) and natural English (`en`) translations for every block.
 - **Top Sticky Audio Player & Persistent Progress**:
-  - Every episode must include `audio_url` (direct `.mp3` from the official RSS feed), `preload="metadata"`, clickable transcript timestamps, and **per-episode persistent resume** (`localStorage` `de-podcast-progress-v1` & `de-podcast-last-ep-v1`) so unfinished episodes automatically restore/resume at the exact saved position across episode switches and page revisits (and mark `✓ 已听完` when finished).
+  - Every episode must include `audio_url` (direct `.mp3` from the official RSS feed), `preload="metadata"`, clickable transcript timestamps, and **per-episode persistent resume** (`localStorage` `de-podcast-progress-v1` & `de-podcast-last-ep-v1`) so unfinished episodes automatically park the scrubber bar at the exact saved position across episode switches and page revisits **without auto-playing** (and mark `✓ 已听完` when finished).
 - **Selection & Sentence-Click Cross-Language Alignment + Audio Seek**:
   - Clicking any sentence in `index.html` highlights the aligned DE/ZH/EN sentences AND (with `🎯 点句跳转` enabled by default) jumps audio playback directly to that sentence's start boundary (`. ! ?`). Drag-selecting text highlights and scrolls to the matching translation without interrupting playback.
 - **Vocabulary List (`vocabulary`)**:
