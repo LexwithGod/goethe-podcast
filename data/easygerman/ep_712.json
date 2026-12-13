@@ -1,0 +1,1069 @@
+{
+  "id": "eg-712",
+  "number": 712,
+  "channel": "easygerman",
+  "title_de": "712: Die meisten Unfälle passieren im Haushalt",
+  "title_zh": "第 712 期：大多数意外都发生在家里",
+  "title_en": "712: Most Accidents Happen at Home",
+  "host": "Cari & Manuel",
+  "guest": "",
+  "duration": "30:26",
+  "pub_date": "2026-11-21",
+  "audio_url": "https://easy-german.cdn.svmaudio.com/secure/af6cfb97-64a0-421a-aeab-b7531633e485/egp712.mp3?dest-id=3776181",
+  "episode_link": "https://www.easygerman.fm/712",
+  "source_pdf": "ASR 转写（Easy German 官方免费音频）",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-13",
+  "summary_zh": "本期节目中，Manuel 刚结束职业安全培训（Arbeitsschutzschulung）归来，与 Cari 畅聊德国职场安全制度的“双面性”——既保护了雇员权益，也伴随着繁琐的文书规定——并分享了一个印证德国俗语的冷知识：大多数意外（包括致命事故）其实发生在家里和交通出行中，而非工作场所。接着在“这很有趣（Das ist interessant）”板块，两人结合团队趣事与一篇关于 Z 世代语言演变的研究报道，解析为何在德语里说 „bitte“ 有时反倒显得急躁甚至略带命令口吻，而改用第二虚拟式（Konjunktiv II）或搭配 „vielleicht“ 会礼貌得多。随后在“听众来信（评论特辑）”环节，来自美国、定居瑞士的听众 Patricia 分享了瑞士人“直勾勾盯人（Starren）”的爆笑文化观察，两人由此探讨了美德瑞三国在眼神接触上的不同边界，Cari 还顺势送上一堂超实用的德语字母 R 发音小课堂（区分“小舌音 R”与音节末尾读成类似 A 的弱化 R）。节目最后，两人带听众“走进幕后”，坦诚回应了关于播客插播广告、为何暂未开启平台自动 AI 逐字稿，以及面向低收入国家学习者的会员折扣机制，并分享了各自付费支持的宝藏播客与 YouTuber。",
+  "summary_en": "In this episode, Manuel returns from his workplace safety training (Arbeitsschutzschulung) and chats with Cari about the pros and cons of Germany's strict safety regulations and employee protections—sharing a surprising statistic that confirms an old German saying: most accidents actually happen at home and in traffic rather than at work. Next, in 'Das ist interessant,' they draw on a real Easy German team anecdote and a study on Gen Z speech habits to explain why saying 'bitte' in German can sometimes sound impatient or pushy, and why using the subjunctive (Konjunktiv II) or 'vielleicht' sounds much more polite. Then, in a special comment edition of 'Eure Fragen,' American listener Patricia shares a funny story about being stared at in Switzerland, sparking a discussion on cultural boundaries around eye contact—and prompting Cari to give a practical pronunciation tip on the two different ways 'R' is pronounced in German. Finally, Cari and Manuel offer a candid look behind the scenes: explaining why free episodes contain ads, why they keep automated AI transcripts turned off on podcast apps, how listeners in lower-income countries can request membership discounts, and which podcasts and YouTubers they personally pay to support.",
+  "blocks": [
+    {
+      "type": "question",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Einleitung & Manuels Arbeitsschutzschulung: Die meisten Unfälle passieren im Haushalt",
+      "zh": "开场与 Manuel 的职业安全培训：大多数意外都发生在家里",
+      "en": "Intro & Manuel's Workplace Safety Training: Most Accidents Happen at Home"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Hallo, willkommen zurück im Easy German Podcast. Heute wieder mit dem Dream Team, Cari und Manuel. Da bin ich wieder. Manuel, du bist zurück von der Schulung für Arbeitsschutz. Du hast gehört, wie Janusz und ich hier versucht haben, die Menschen zu entertainen. Natürlich, das habt ihr auch geschafft. Es war sehr interessant, vor allem die Aftershow. Da ging's noch mal richtig zur Sache. Da hat man gemerkt, Janusz und du, ihr habt manchmal unterschiedliche politische Meinungen. Und haltet das aber auch aus. Ja, das muss man auch in einer Ehe. Was ist die Aftershow für alle, die das noch nie gehört haben? Wir quatschen …",
+      "zh": "大家好，欢迎回到 Easy German 播客。今天又是“梦之队”组合——Cari 和 Manuel。我回来啦！Manuel，你刚从职业安全培训班回来。你听了上期 Janusz 和我在这里努力逗大家开心的节目了吧。那当然，你们也确实做到了。非常有意思，尤其是 Aftershow（正片后的闲聊环节）。那里面聊得可真是针锋相对、火力全开啊。能明显感觉出来，Janusz 和你有时候政治观点不太一样。不过你们也能坦然包容这种分歧。是啊，婚姻里本来就得能承受这些。给从来没听过的朋友们介绍一下，什么是 Aftershow 呢？就是我们会在……",
+      "en": "Hello, welcome back to the Easy German Podcast. Today once again with the dream team, Cari and Manuel. I'm back. Manuel, you're back from your workplace safety training. You heard how Janusz and I tried to entertain everyone here. Of course, and you succeeded too. It was very interesting, especially the Aftershow. Things really heated up there. You could tell that you and Janusz sometimes have different political opinions—and yet you can handle that. Yeah, you have to be able to in a marriage. What is the Aftershow for everyone who has never heard of it? We chat…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 56,
+      "time": "00:56",
+      "de": "… nach jeder Episode ungeskriptet – also nicht, dass unsere Episoden sonderlich geskriptet sind. Aber unvorbereitet. Genau, da reden wir einfach weiter als kleinen Bonus für diejenigen, die uns als Mitglied unterstützen. Einer von vielen Vorteilen, die man hat als Mitglied, dass man ein bisschen mehr Content bekommt. Und ja, da haben Janusz und ich richtig … Ja, ich fand, du hast es am Ende richtig schön noch mal zusammengefasst. Es war auch lang. Und am Ende hast du gesagt: „Janusz, du hast jetzt in diesen 20 Minuten gesagt, dass du links bist, dass du rechts bist und dass du in der Mitte bist.“ Er vereint alle politischen Richtungen in sich. Das fand ich sehr schön. Ja, das ist ja doch schön. Und also, während wir hier Quatsch gelabert haben, warst du auf einer Schulung für Arbeitsschutz? Ja, Sicherheit auf der Arbeit. Ja, und was hast du gelernt? Sehr viel. Also, ich wollte nicht zu dieser Schulung gehen …",
+      "zh": "……每期节目结束后毫无脚本地继续聊——倒也不是说我们正片就多有脚本啦。但 Aftershow 是完全没准备的。没错，我们就是直接接着往下聊，算是送给支持我们的会员朋友的一份小福利。这也是成为会员的众多好处之一，能多听点额外内容。而且对，那天 Janusz 和我聊得可真……对，我觉得你最后总结得特别精妙。那段也挺长的。最后你说：“Janusz，你在这短短 20 分钟里先说自己偏左，又说自己偏右，还说自己在中间。”他简直集所有政治派别于一身！我觉得这点特棒。是啊，那确实挺好的。言归正传，在我们这儿胡侃瞎聊的时候，你是去参加职业安全培训了？对，工作场所安全培训。那你都学到了什么？学了可多东西了！说实话，一开始我根本不想去这个培训……",
+      "en": "…unscripted after every episode—not that our episodes are particularly scripted anyway. But unprepared. Exactly, we just keep talking as a little bonus for those who support us as members. One of many perks you get as a member is getting a bit more content. And yeah, Janusz and I really… Yeah, I thought you summed it up really nicely at the end. It was pretty long too. And at the end you said: 'Janusz, in these 20 minutes you've said that you're left-wing, that you're right-wing, and that you're in the center.' He unites all political directions within himself. I thought that was lovely. Yeah, that really is nice. So anyway, while we were talking nonsense here, you were at a workplace safety training? Yes, safety at work. And what did you learn? A whole lot. Well, I didn't want to go to this training…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 112,
+      "time": "01:52",
+      "de": "… mich nicht interessiert. Aber dann, kleiner Lifehack: einfach sagen, hey, das ist ein Thema, da weiß ich nicht viel drüber. Und wenn ich jetzt einfach neugierig bin, dann wird es ja vielleicht auch schön. Und so war es dann auch. Also in Deutschland, es hat so eine schöne und eine nervige Komponente. Die schöne Komponente ist: Unfälle kann man verhindern, indem man zum Beispiel sich weiterbildet, sich gegenseitig darauf hinweist: „Hey, diese Leiter solltest du anders hinstellen“, indem man Kabel und elektrische Geräte überprüft. Das ist ja eigentlich genau dein Thema. Und so weiter. Ja, also ich finde es eigentlich gut, wenn man dafür sorgt, dass man gesund bleibt, und darum geht es ja im Kern. Ja. Die Kehrseite oder das Negative ist: In Deutschland wird alles …",
+      "zh": "……因为我觉得这事儿挺无聊的。但后来我用了个小窍门（Lifehack）：干脆跟自己说，嘿，这是个我不太了解的领域，要是我现在干脆带着好奇心去听，说不定还挺有意思呢。结果还真是这样！在德国，职业安全这件事有好的一面，也有烦人的一面。好的一面在于：意外是可以预防的，比如通过进修学习，或者同事间互相提醒“嘿，这梯子你得换个摆法”，还有定期检查电线和电器设备。哎这其实不正是你的菜嘛！还有其他种种。对，我觉得想办法保障大家平平安安、健健康康的，这本身是件好事，说到底核心也就是这个。没错。但它的反面——或者说消极的一面在于：在德国，凡事都要……",
+      "en": "…didn't interest me. But then, little life hack: just tell yourself, hey, this is a topic I don't know much about. And if I'm simply curious now, maybe it'll actually be nice. And that's how it turned out. So in Germany, it has both a nice and an annoying component. The nice component is: you can prevent accidents, for example by continuing your education, pointing things out to each other like 'Hey, you should place that ladder differently,' and checking cables and electrical devices. That's actually right up your alley. And so on. Yeah, I actually think it's good to make sure people stay healthy, and at its core that's what it's about. Yes. The flip side or the negative part is: in Germany, everything gets…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 168,
+      "time": "02:48",
+      "de": "… in eine Regel gekippt, in ein Gesetz, in eine … Es muss alles nachgewiesen werden, es muss unterschrieben werden, es muss dokumentiert und Unfälle müssen eingetragen werden. Und wenn das nicht im richtigen Buch oder Formular geschieht, dann bezahlt hinterher die Versicherung nicht. Und also diese ganze Bürokratie, das ist schon krass, was wir da also in Deutschland … amerikanische Firmen, das ist ja im Firmenkontext. Wir müssen das machen, weil wir eine Firma sind. Und das ist in anderen Ländern mit Sicherheit nicht so, da gibt es nicht so viele Vorschriften, glaube ich. Ja, aber da gibt es dann auch nicht so viele Arbeitnehmerrechte. Das fällt mir direkt ein. Ich habe mir eine Doku über Tesla, glaube ich, geguckt. Da habe ich – oder über Elon Musk, weiß ich nicht mehr. Ich glaube, ich habe die auch …",
+      "zh": "……全塞进规章制度里、写进法律里、变成各种条条框框……样样都得留存凭证，样样都得签字画押，必须记录在案，发生事故还必须登记。而且要是没记在正确的登记簿或表格里，事后保险公司就不给赔付。所以这一整套官僚程序，真的挺夸张的，我们在德国这边……像美国公司什么的，这些规定都是在企业语境下的。我们因为是一家公司，就必须这么做。而在其他国家肯定不是这样，我觉得他们没这么多条文规定。是呀，不过那些地方也就没有这么多雇员权益了。我立马就想到这一点。我之前看过一部好像是讲特斯拉的纪录片——也可能是讲埃隆·马斯克的，记不太清了。我记得我好像也……",
+      "en": "…dumped into a rule, into a law, into a… Everything has to be proven, everything has to be signed, everything has to be documented, and accidents have to be logged. And if that doesn't happen in the right book or form, the insurance won't pay afterward. So all this bureaucracy, it's pretty intense what we have in Germany… American companies, this is in a corporate context. We have to do this because we're a company. And in other countries it's definitely not like that, I don't think there are so many regulations. Yeah, but then there aren't as many employee rights there either. That immediately comes to mind. I watched a documentary about Tesla, I think—or about Elon Musk, I don't remember anymore. I think I also…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 224,
+      "time": "03:44",
+      "de": "… hier empfohlen. Da wurde jemand interviewt, der hat sich in einem Werk, in einer Fabrik, irgendwie – ich glaube sogar einen Finger abgetrennt an einer Maschine, und am nächsten Tag wurde erwartet, dass er wieder arbeitet. In Deutschland ist es auch nicht so schlecht, dass es dann so Unfallversicherungen und so was alles gibt. Aber ein Fun Fact, das fand ich wirklich interessant: Wir haben so ein Diagramm gesehen, prozentual, prozentuell – ich weiß nie, ob es prozentual oder prozentuell heißt. Prozentual gesehen: In welchen Bereichen finden die meisten Unfälle statt und dann noch mal untergliedert die meisten tödlichen Unfälle? Und die beiden riesigen Kategorien sind Verkehr – klar, Autounfälle, Fahrradunfälle, kann man sich vorstellen – und was ist der zweite riesige …",
+      "zh": "……在节目里推荐过那部片子。里面采访了一个人，他在工厂车间干活时好像在机器上把一根手指都切断了，结果第二天公司居然指望他照常回来上班！这么一比，德国有工伤事故保险之类的保障其实也挺不错的。不过有个冷知识（Fun Fact），我觉得特别有意思：我们在课上看到一张图表，按百分比来看——prozentual 还是 prozentuell，我老记不清到底该说 prozentual 还是 prozentuell。按比例来看：大多数意外事故都发生在哪些领域？再细分一下，大多数致命事故又发生在哪里？排在最前面的两大巨头类别，一个是交通——这很明显，车祸、自行车事故，大家都能想到——那第二大类别是什么呢……",
+      "en": "…recommended it here. Someone was interviewed who worked in a plant, in a factory, and somehow—I think he even severed a finger on a machine, and the next day he was expected to work again. So in Germany it's not so bad that there's accident insurance and all that. But one fun fact that I found really interesting: we saw a chart showing, percentage-wise—prozentual, prozentuell, I never know whether it's prozentual or prozentuell. Percentage-wise: in which areas do the most accidents happen, and then broken down further, the most fatal accidents? And the two huge categories are traffic—obviously, car accidents, bicycle accidents, you can imagine—and what is the second huge…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 280,
+      "time": "04:40",
+      "de": "Also sind es jetzt nur Unfälle oder Erkrankungen? Nee, Unfälle. Genau, das ist ein wichtiger Unterschied. Also ein Unfall ist immer plötzlich und von außen. Eine Erkrankung kommt von innen meistens und kann auch langsam passieren. Ein Unfall ist plötzlich und von außen. Okay. Weil ich hätte jetzt gedacht, warum werden die meisten Leute krank bei der Arbeit, ist, glaube ich, dann auch … Da gibt es noch andere Gründe, ne? Genau. Unfälle. Unfälle … Strom?",
+      "zh": "等等，这统计的只是意外事故，还是也包括疾病？不，只算意外事故。没错，这是个很重要的区分：意外事故永远是突发的、由外部因素引起的；而疾病大多源于身体内部，而且可能是慢慢发展出来的。意外事故则是突发的、外来的。行吧。因为我刚才差点以为是“为什么大多数人在工作中生病”，那应该就……那背后还有别的原因，对吧？没错。只说意外事故。意外事故……触电？",
+      "en": "Wait, is this only accidents or also illnesses? No, accidents. Exactly, that's an important distinction. An accident is always sudden and from the outside. An illness mostly comes from the inside and can also happen slowly. An accident is sudden and external. Okay. Because I was about to think about why most people get sick at work, which is probably also… There are other reasons for that, right? Exactly. Accidents. Accidents… electricity?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 308,
+      "time": "05:08",
+      "de": "Strom? Nee, ich meine den Bereich im Leben. Also Strom, ja, da passieren viele Unfälle. Zu Hause im Haushalt! Ja, das wusste ich. Das hat meine Mama damals immer schon mir gesagt. Das ist so ein Spruch in Deutschland: „Die meisten Unfälle passieren im Haushalt.“ Und das stimmt auch. Haushalt und Verkehr. Und auf der Arbeit ist prozentual gesehen ein viel, viel kleinerer Bereich. Und deswegen sollten wir also vielleicht …",
+      "zh": "触电？不是，我指的是生活的哪个领域。当然电这一块确实也常出意外。在家里，居家生活中！啊，这个我知道！我妈妈当年就老跟我这么说。德国有句俗话叫“大多数意外都发生在家里（Die meisten Unfälle passieren im Haushalt）”。而且这还真是真的。就是居家和交通这两大块。而工作场所按比例来看，其实是小得多得多的一块。所以正因如此，我们也许应该……",
+      "en": "Electricity? No, I mean the area of life. Well electricity, yes, lots of accidents happen there. At home, in the household! Oh, I knew that. My mom used to tell me that all the time. It's a classic saying in Germany: 'Most accidents happen in the household.' And it's actually true. Household and traffic. And at work, percentage-wise, is a much, much smaller share. And that's why we should maybe…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 336,
+      "time": "05:36",
+      "de": "… auch im privaten Leben darauf achten, dass wir uns nicht auf zum Beispiel Stühle mit Rollen stellen, wenn wir was vom Regal oben holen wollen oder so. Ist jetzt ein dummes Beispiel, aber Treppen! Die meisten Leute – oder sehr viele Unfälle – passieren auf Treppen. Menschen fallen von Treppen, weil sie sich nicht festhalten und dann aufs Handy gucken oder so. Wow. Und das kann natürlich auf der Arbeit passieren, kann aber auch im Haushalt passieren. Hast du denn vielleicht so einen Tipp für uns, wie wir sicherer im …",
+      "zh": "……在私人生活中也多加小心，比如说想从高处架子上拿东西时，别踩在带滑轮的椅子上之类的。这个例子可能听着有点傻，但还有楼梯！绝大多数人——或者说非常多的意外——都发生在楼梯上。人们从楼梯上摔下来，就是因为不扶扶手，还低头看手机之类的。哇哦。这种事当然可能在公司发生，但也同样可能在家里发生。那你有没有什么小贴士分享给大家，让我们在……",
+      "en": "…also pay attention in our private lives not to stand on, say, chairs with wheels when we want to grab something from the top shelf or whatever. That's a silly example, but stairs! Most people—or very many accidents—happen on stairs. People fall down stairs because they don't hold on and are looking at their phones or something. Wow. And of course that can happen at work, but it can also happen at home. Do you maybe have a tip for us on how to be safer in…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 364,
+      "time": "06:04",
+      "de": "… im Leben sind? Eine Sache, die du mitgenommen hast, wo du dachtest: „Aha, das ist gut zu merken.“ Ja, weiß ich nicht. Es sind wirklich diese zwei Sachen: so am Geländer festhalten, wenn man die Treppe runtergeht, oder nicht aufs Handy gucken; oder wenn man irgendwo hoch, irgendwo in die Höhe muss, dann auf eine stabile Leiter oder einen stabilen Stuhl und nicht …",
+      "zh": "……生活中更安全一点？有没有哪条是你这次学完带回来的、心里觉得“啊哈，这条很值得记住”的？嗯，我也说不上来，其实就是这两件事：下楼梯的时候扶着栏杆、别看手机；再有就是如果要往高处够东西，就踩稳固的梯子或结实的椅子，而不要踩……",
+      "en": "…in life? One thing you took away where you thought: 'Aha, that's good to remember.' Yeah, I don't know. It really is those two things: holding onto the handrail when going down stairs, or not looking at your phone; and when you need to get up high somewhere, use a sturdy ladder or a sturdy chair and not…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 392,
+      "time": "06:32",
+      "de": "… irgendwas mit Rollen. Ich stand in meinem Leben schon hundertmal auf irgendwelchen Stühlen mit Rollen. Und als junger Mensch denkt man sich halt: „Ja, aber ich bin ja vorsichtig, ich roll ja nicht rum.“ Ich wollte gerade sagen, ich bin noch nie auf einen Stuhl mit Rollen gestiegen und ich frag mich, wer das macht. Deswegen ist die Lebenserwartung von Frauen länger als die von Männern. Ja, weiß ich nicht. Einfach ein bisschen drüber nachdenken …",
+      "zh": "……任何带轮子的东西。我这辈子已经踩过一百回带滑轮的转椅了。年轻的时候心里总想着：“没事儿，我小心着呢，我又不会乱滑。”我刚想说呢，我长这么大从没踩过带轮子的椅子，我都纳闷到底是谁会干这种事！难怪女性的平均预期寿命比男性长呢。好吧，我也不知道。反正就是稍微多动脑子想一想……",
+      "en": "…anything with wheels. I've stood on chairs with wheels a hundred times in my life. And as a young person you just think: 'Well, I'm being careful, I won't roll around.' I was just about to say, I have never climbed onto a chair with wheels and I wonder who actually does that. That's why women's life expectancy is longer than men's. Yeah, I don't know. Just think about it for a second…"
+    },
+    {
+      "type": "question",
+      "start_sec": 420,
+      "time": "07:00",
+      "de": "Das ist interessant: Warum das Wort „bitte“ manchmal unhöflich klingt",
+      "zh": "这很有趣：为什么德语里的 „bitte“ 有时候听起来反而不礼貌",
+      "en": "That's Interesting: Why the Word 'bitte' Can Sometimes Sound Impolite"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 420,
+      "time": "07:00",
+      "de": "… [was] könnte hier schiefgehen, und das dann versuchen nicht zu machen. Ja, klingt super. Einfach schön zu Hause bleiben und nichts anfassen. Genau. Das ist interessant! Ich habe eine kleine Anekdote aus dem Leben bei Easy German, und zwar Robert, unser Videoproduzent. Der spricht ja Deutsch auf C1-Niveau, war auch schon hier zu Gast im Podcast, hat erzählt, wie er das geschafft hat. Und letztens haben wir irgendwas zusammen gedreht, ein Video. Und er hat gesagt zu mir: „Manuel, kannst du bitte das Mikro anmachen?“ Und ich weiß nicht wieso, aber in dem Moment hatte ich so ein Gefühl, dass das irgendwie nicht ganz so höflich …",
+      "zh": "……“这儿可能会出什么岔子”，然后尽量别去做那件事。嗯，听着太棒了，干脆乖乖待在家里什么都别碰得了！没错！进入“这很有趣”板块！我有一个来自 Easy German 日常工作的小趣事，主角是我们的视频制作人 Robert。他的德语水平已经达到 C1 了，之前也来我们播客做过客，分享过他是怎么做到的。前阵子我们俩一块拍一个视频，他对我说：“Manuel, kannst du bitte das Mikro anmachen?（Manuel，你能把麦克风打开一下吗，请？）”我也不知道为什么，就在那一瞬间我有种感觉，觉得这话听起来好像没那么礼貌……",
+      "en": "…what could go wrong here, and then try not to do it. Yeah, sounds great. Just stay nicely at home and don't touch anything. Exactly. That's interesting! I have a little anecdote from life at Easy German, specifically about Robert, our video producer. He speaks German at a C1 level, has also been a guest here on the podcast, and talked about how he achieved that. Recently we were filming something together, a video. And he said to me: 'Manuel, kannst du bitte das Mikro anmachen?' And I don't know why, but in that moment I had this feeling that it somehow wasn't quite as polite…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 476,
+      "time": "07:56",
+      "de": "… dass es [nicht so] höflich war, wie es sein könnte. Weil er schon auf so einem hohen Niveau spricht, dass dieses Sprachgefühl … dachte, ich gebe ihm diesen Tipp. Dann habe ich ihm den Tipp gegeben, nur basierend auf meinem Sprachgefühl, dass es höflicher wäre, wenn er sagt: „Könntest du das Mikro anmachen?“ – statt „Kannst du bitte das Mikro anmachen?“ Ja. Das war mein Gefühl. Und er hat dann gesagt: „Cool, danke, merke ich mir, guter Tipp.“",
+      "zh": "……没能像原本可以做到的那样礼貌。因为他德语水平已经很高了，到了拼语感（Sprachgefühl）的阶段，我就想把这个小建议分享给他。于是我纯凭自己的母语语感提醒了他一句：说 „Könntest du das Mikro anmachen?（你能不能把麦克风打开一下？）“ 会比 „Kannst du bitte das Mikro anmachen?“ 更礼貌。对，这就是我当时的直觉。然后他说：“酷，谢谢，我记下了，很好的建议。”",
+      "en": "…that it wasn't as polite as it could be. Since he already speaks at such a high level, where it's all about linguistic intuition, I thought I'd give him that tip. So I gave him the tip, based purely on my gut feeling for the language, that it would be more polite to say 'Könntest du das Mikro anmachen?' instead of 'Kannst du bitte das Mikro anmachen?' Yeah. That was my feeling. And he said: 'Cool, thanks, I'll remember that, good tip.'"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 504,
+      "time": "08:24",
+      "de": "Und dann habe ich jetzt einen Artikel gelesen, dass die Gen Z sich nicht mehr traut, „bitte“ zu sagen, weil das sich gerade verändert, dass das nicht mehr höflich klingt. Der Mitteldeutsche Rundfunk titelt: „Warum die Gen Z sich nicht traut, bitte zu sagen.“ „Bitte“ und „danke“ zu sagen, gehört für viele einfach zum guten Ton. Aber was wir, die alten Menschen, als höflich empfinden, verändert sich. Gerade jüngere Menschen drücken Höflichkeit anders aus als ältere Generationen. Das klassische „Bitte“ wird seltener verwendet. Stattdessen greifen viele junge Menschen auf andere Formulierungen zurück, etwa mit Worten wie „vielleicht“. „Könntest du vielleicht das Mikro anmachen?“ Ja, 100 Prozent! Spannend, oder? Aber ich habe das auch schon immer so empfunden, und lustigerweise, Manuel, guck mal, ich zeig dir jetzt mal meinen Bildschirm …",
+      "zh": "结果没过多久，我竟然读到一篇文章，说 Z 世代现在都不敢说 „bitte“ 了，因为语言习惯正在发生变化，它听起来不再那么礼貌了。中德广播公司（MDR）的标题就是：“为什么 Z 世代不敢说 bitte”。对很多人而言，把“请（bitte）”和“谢谢（danke）”挂在嘴边纯粹是基本礼仪（zum guten Ton gehören）。但我们这些“老年人”眼中的礼貌表达正在悄然改变。尤其是年轻人，他们表达礼貌的方式和老一辈不一样。传统的 „bitte“ 用得越来越少了。取而代之的是，许多年轻人转而使用其他措辞，比如加上 „vielleicht（也许、方便的话）“ 这样的词——“Könntest du vielleicht das Mikro anmachen?（你方便把麦克风打开一下吗？）”对，百分百就是这样！挺有意思的吧？不过我其实一直都这么觉得，而且巧了 Manuel，快看，我现在给你看一眼我的电脑屏幕……",
+      "en": "And then I just read an article saying that Gen Z no longer dares to say 'bitte' because it's currently changing and doesn't sound polite anymore. Mitteldeutscher Rundfunk headlines: 'Why Gen Z Doesn't Dare to Say bitte.' Saying 'please' and 'thank you' is simply good manners for many people. But what we—the old people—perceive as polite is changing. Younger people in particular express politeness differently from older generations. The classic 'bitte' is used less often. Instead, many young people fall back on other phrasings, such as words like 'vielleicht.' 'Könntest du vielleicht das Mikro anmachen?' Yes, 100 percent! Fascinating, right? But I've always felt that way too, and funnily enough, Manuel, look, I'll show you my screen right now…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 560,
+      "time": "09:20",
+      "de": "… habe ich genau darüber schon vor fünf Jahren ein Video gemacht. Auf dem Thumbnail ist das Wort „bitte“ dick durchgestrichen. Genau, das könnt ihr bei YouTube finden. Das heißt „How To Sound More Polite In German“. Und lustigerweise war der Anlass dabei auch, dass jemand zu mir „bitte“ gesagt hat. Und es war auch jemand, der kein Muttersprachler war, keine Muttersprachlerin. Und ich habe gedacht: „Ah, sie will höflich sein …“",
+      "zh": "……我早在五年前就专门拍过一期讲这个的视频！视频封面上 „bitte“ 这个词被粗粗地划掉了一道杠。对，大家在 YouTube 上还能搜到，标题叫《How To Sound More Polite In German（如何让你的德语听起来更有礼貌）》。而且说来也巧，当时我拍那期视频的起因，也是因为有人对我说了 „bitte“，对方同样不是德语母语者。我当时心里就在想：“啊，她是想表现得礼貌一点……”",
+      "en": "…I actually made a video about this exact topic five years ago. On the thumbnail, the word 'bitte' is boldly crossed out. Right, you can find it on YouTube. It's called 'How To Sound More Polite In German.' And funnily enough, the occasion back then was also that someone said 'bitte' to me. And it was also someone who wasn't a native speaker. And I thought: 'Ah, she wants to be polite…'"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 588,
+      "time": "09:48",
+      "de": "… und sagt „bitte“, aber in Wirklichkeit ist das „bitte“ nicht höflicher, sondern drängender. Ich weiß nicht mehr, was der Kontext war. Das war eine WhatsApp-Gruppe in unserem Haus und sie hat, glaube ich, gesagt: „Kann ich bitte mein Paket abholen?“ Und in dem Moment klingt das nicht so wie … Das klingt nicht höflich, sondern … Das klingt leicht aggressiv. So leicht als … „Jetzt kann ich bitte mein Paket haben?!“ Es ist mir also …",
+      "zh": "……所以才加了 „bitte“，但实际上这个 „bitte“ 并没有显得更客气，反而听起来更像在催促。具体来龙去脉我记不清了，好像是在我们楼里的 WhatsApp 群里，她说了一句：“Kann ich bitte mein Paket abholen?（我能去取一下我的包裹吗，请？）”结果在那个语境下听起来就不像……听着一点也不礼貌，反而……有点轻微的火药味。就好像在说：“我现在到底能不能把我的包裹拿走啊？！”所以我就觉得……",
+      "en": "…and says 'bitte,' yet in reality that 'bitte' isn't more polite, it's more pushy. I don't remember the exact context anymore. It was a WhatsApp group for our apartment building, and I think she said: 'Kann ich bitte mein Paket abholen?' And in that moment it doesn't sound like… It doesn't sound polite, rather… It sounds slightly aggressive. Slightly like… 'Can I please have my package now?!' So to me…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 616,
+      "time": "10:16",
+      "de": "Genau: „Ich warte jetzt schon seit drei Tagen. Kann ich es jetzt bitte haben?“ So klingt das ein bisschen. Genau. Es drückt auch eine Dringlichkeit aus oder so ein Sense of Urgency, würde man sagen, und nicht unbedingt eine Höflichkeit. Genau. Das ganze Video kann ich wahrscheinlich immer noch empfehlen – aus dem Jahr 2021 – und da erkläre ich dann aber auch, was die Optionen sind, um höflich zu klingen. Nämlich einmal „vielleicht“, wie du schon gesagt hast, und der Konjunkt …",
+      "zh": "没错，就像在说：“我都等了整整三天了！现在能给我了吗拜托？”听起来就有点那股味儿。确实。它表达的往往是一种紧迫感（Dringlichkeit），用英语说就是 Sense of Urgency，而不一定是在表达礼貌。完全同意。那期 2021 年的视频我现在大概依然可以推荐给大家，我在视频里也详细讲解了有哪些能让语气听起来更礼貌的替代方案：一个就是你刚才说的 „vielleicht“，另一个就是虚拟……",
+      "en": "Exactly: 'I've already been waiting for three days. Can I please have it now?' That's kind of what it sounds like. Exactly. It also expresses a sense of urgency, you'd say, rather than necessarily politeness. Right. I can probably still recommend the whole video—from 2021—where I also explain what the options are to sound polite. Namely 'vielleicht,' as you already said, and the subjunct…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 644,
+      "time": "10:44",
+      "de": "… Konjunktiv! „Könntest du …“ Und dann kannst du auch sagen: „Könntest du mir vielleicht helfen?“ Klingt besser als „Kannst du mir bitte helfen?“. „Kannst du mir bitte helfen?“ – das ist irgendwie fast schon so ein Befehl, ne? Aber „Könntest du mir helfen?“, weil das der Konjunktiv ist – und Konjunktiv drückt immer etwas aus, was nicht real ist –, klingt das höflicher, weil man eine Möglichkeit beschreibt und nicht eine echte Situation. Toll, verlinken wir euch.",
+      "zh": "……虚拟式（Konjunktiv）！比如 „Könntest du …“。而且你还可以连在一起说：“Könntest du mir vielleicht helfen?（你方便帮我一下吗？）”这听起来可比 „Kannst du mir bitte helfen?“ 好听多了。„Kannst du mir bitte helfen?“ 听着简直快成下命令了，对吧？但 „Könntest du mir helfen?“ 因为用了虚拟式——而虚拟式总是表达某种非现实的假设——所以听起来更委婉礼貌，因为你只是在描述一种可能性，而不是把对方架在现实的台面上下指令。太棒了，我们把视频链接放到节目简介里。",
+      "en": "…subjunctive! 'Könntest du…' And then you can also say: 'Könntest du mir vielleicht helfen?' Sounds better than 'Kannst du mir bitte helfen?' 'Kannst du mir bitte helfen?'—that's somehow almost like an order, right? But 'Könntest du mir helfen?'—because it's the subjunctive, and the subjunctive always expresses something that isn't real—sounds more polite, because you're describing a possibility rather than a real situation. Great, we'll link that for you."
+    },
+    {
+      "type": "question",
+      "start_sec": 672,
+      "time": "11:12",
+      "de": "Eure Fragen: Warum starren die Schweizer und Deutschen?",
+      "zh": "听众来信：为什么瑞士人和德国人喜欢“盯人看”？",
+      "en": "Your Questions: Why Do Swiss and German People Stare?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 672,
+      "time": "11:12",
+      "de": "Eure Fragen. So, von den sprachlichen Eigenheiten gehen wir zu den kulturellen Eigenheiten. Unsere Hörerin Patricia aus den USA lebt in der Schweiz und hat uns eine Sprachnachricht geschickt: „Relativ am Anfang ist mir etwas aufgefallen. Die Leute haben mich angestarrt. Nicht nur ein kurzer Blick, sondern richtig lange und intensiv, so als ob ich ein Tier im Zoo wäre. Das ist mir im Bus, in der Tram und auf der Straße passiert. Wenn ich Blickkontakt gemacht habe, haben sie einfach weitergestarrt. In den USA gilt das als extrem unhöflich. Deshalb war ich natürlich richtig genervt. Ich habe mich bei einer Freundin ausgeheult, die schon seit Jahren in Basel lebt. Sie hat nur gelacht und gesagt: ‚Schatz, die Schweizer starren, das ist völlig normal, überhaupt nicht unhöflich.‘“",
+      "zh": "接下来是“你们的问题”环节。好，我们从语言特性聊到文化特性。来自美国、目前定居瑞士的听众 Patricia 给我们发来了一条语音留言：“刚搬来没多久，我就注意到一件事：大家都在死死盯着我看！不是匆匆瞥一眼，而是实实在在又久又专注地盯着看，搞得我好像动物园里的动物似的。在公交车上、有轨电车上、大街上我都遇到过。就算我跟他们对上视线了，他们还是照盯不误。在美国，这种行为简直极度无礼，所以我当时当然特别恼火。我就找一位已经在巴塞尔住了好几年的女性朋友大吐苦水。结果她只是哈哈一笑说：‘亲爱的，瑞士人就是爱盯人看，这完全正常，一点也不是没礼貌。’”",
+      "en": "Your questions. So, from linguistic quirks we move on to cultural quirks. Our listener Patricia from the USA lives in Switzerland and sent us a voice message: 'Fairly early on, I noticed something. People were staring at me. Not just a quick glance, but really long and intensely, as if I were an animal in a zoo. It happened to me on the bus, on the tram, and on the street. When I made eye contact, they simply kept staring. In the USA that's considered extremely impolite, so of course I was really annoyed. I vented to a friend who has lived in Basel for years. She just laughed and said: \"Honey, the Swiss stare, that's completely normal, not impolite at all.\"'"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 756,
+      "time": "12:36",
+      "de": "„Also starre ich ihn an. Er starrt zurück. Wir schauen uns den ganzen Weg entgegen. Kein Lächeln, kein Nicken, nur stilles Starren. Genau in dem Moment, als wir aneinander vorbeigehen, setze ich ein großes, freundliches amerikanisches Grinsen auf. Er schaut leicht irritiert und lächelt nicht zurück. Ich bin weitergelaufen und dachte: Entweder ein kleiner kultureller Sieg oder ich habe einfach wieder einen Schweizer …“ Ja, das Thema Starren! Was ist das, Cari – „starren“? Also, wenn man jemanden sehr lange anguckt, also das Gefühl hat, dass der nicht die Augen wegnimmt.",
+      "zh": "“于是我就反过来盯着他看，他也盯着我回看。一路迎面走来，我们就这么大眼瞪小眼。没有微笑，没有点头，只有沉默的对视。就在我们擦肩而过的那一刹那，我瞬间挂上一个大大的、热情友好的美式露齿笑！他看起来略微有点错愕，根本没回我一个笑脸。我继续往前走，心里暗想：这要么是一场小小的文化胜利，要么我只不过又把一个瑞士人给（整懵了）……”哈哈，又是“盯人看（Starren）”这个经典话题！Cari，„starren“ 具体怎么解释呢？嗯，就是指非常长时间地盯着某个人看，让人感觉对方视线根本移不开。",
+      "en": "'So I stare at him. He stares back. We look at each other the whole way as we walk toward one another. No smile, no nod, just silent staring. At the exact moment we pass each other, I put on a big, friendly American grin. He looks slightly bewildered and doesn't smile back. I kept walking and thought: either a small cultural victory or I just confused another Swiss guy…' Yeah, the topic of staring! What does 'starren' mean, Cari? Well, when you look at someone for a very long time, so you get the feeling they aren't taking their eyes off you."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 840,
+      "time": "14:00",
+      "de": "Ich würde sagen, das ist die Definition: Wenn man jemanden so lange anguckt und nicht die Augen weggleiten lässt, dass es unangenehm wird – das ist eine negative Konnotation –, dann starrt diese Person. Und das ist, glaube ich, auch in Deutschland [so]. Also wir Deutschen machen das auch mehr als zum Beispiel Amerikaner. Wir haben auch schon mal ein Video … Auch dazu haben wir ein Video gemacht!",
+      "zh": "我觉得这就是最准确的定义了：当一个人一直盯着你看、不让视线自然移开，长到让你觉得浑身不自在的时候——这个词本身带有贬义色彩（negative Konnotation）——那就是在 „starren（死盯）“。而且我觉得德国其实也这样，咱们德国人比方说比起美国人，也更常这样看人。我们之前也拍过一期视频……就连这个话题我们都拍过视频！",
+      "en": "I'd say that's the definition: when you look at someone for so long without letting your eyes drift away that it becomes uncomfortable—it carries a negative connotation—then that person is staring. And I think that's true in Germany too. We Germans also do it more than Americans, for example. We've even made a video… We made a video about that too!"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 868,
+      "time": "14:28",
+      "de": "Und in der Schweiz ist das noch ein bisschen extremer, und dazu haben wir auch schon mal einen Podcast gemacht mit dem Titel „Warum starren die Schweizer?“. Da war es sogar im Titel! Das war eine Podcastaufnahme in Zürich – nee, in Basel! Live in Basel, wo Patricia lebt und ich mal gelebt habe. Da haben wir genau über dieses Thema schon mal gesprochen. Und was ist die kurze Zusammenfassung? Ja, und was ist die Frage jetzt überhaupt? Wieso „Eure Fragen“?",
+      "zh": "而在瑞士这种现象还要更夸张一点，关于这个我们以前还专门录过一期播客，标题就叫《为什么瑞士人爱盯人看？》——直接就放在标题里了！那是在苏黎世录的一期……不对，是在巴塞尔！就在 Patricia 现在居住、我以前也住过的巴塞尔现场录制的。当时我们就专门聊过这个话题。那简短总结一下是什么结论呢？哎等等，这条留言到底算什么问题呀？干嘛把它放到“你们的问题”里？",
+      "en": "And in Switzerland it's even a bit more extreme, and we actually did a podcast episode about that too titled 'Why Do the Swiss Stare?' It was even in the title! That was a podcast recording in Zurich—no, in Basel! Live in Basel, where Patricia lives and where I once lived. We talked about this exact topic there before. And what's the short summary? Wait, what's the question here anyway? Why is this in 'Your Questions'?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 896,
+      "time": "14:56",
+      "de": "Das war eigentlich ein Kommentar, den wir unter „Eure Fragen“ gepackt haben. Aber ich finde es eine sehr witzige Beobachtung. Ja. Aber es ist ja … Ich würde sagen, in jeder Kultur gibt es unterschiedliche Normen zum Thema: Wie nah kommt man sich? Also was ist eine persönliche Distanz? Und auch: Wie guckt man sich an? Und ich würde sagen, es gibt halt dann ein paar Extreme in manchen Kulturen …",
+      "zh": "这其实是一条听众评论，被我们顺手塞进“你们的问题”板块了。不过我觉得她这个观察特别逗。确实。不过说起来……我觉得每种文化对于“人与人之间靠多近合适（也就是个人社交距离）”，以及“人们之间怎么互相打量”都有不同的规范。而且我觉得，某些文化里就会走到比较极端的程度……",
+      "en": "That was actually a comment that we tucked under 'Your Questions.' But I think it's a very funny observation. Yeah. Still, I would say that in every culture there are different norms regarding how close you get to one another—like what personal space is—and also how you look at each other. And I'd say there are simply a few extremes in certain cultures…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 924,
+      "time": "15:24",
+      "de": "… [wir] Deutsche können auch in manche Länder fahren und fühlen uns dort unangenehm, weil es dort wiederum andere Sitten gibt. In den USA ist es, glaube ich, so, dass man viel auf den Boden guckt. Genau, und es ist ja auch nicht binär. Also natürlich gibt es in Deutschland und auch in der Schweiz auch eine Grenze, die irgendwann überschritten ist, wo man es auch in diesen Ländern als unangenehm oder unhöflich empfindet.",
+      "zh": "……我们德国人去到某些其他国家，也同样会觉得浑身不自在，因为那里又有截然不同的风俗习惯。我觉得在美国，大家走路好像经常低头看地面。没错，而且这事儿也不是非黑即白的。在德国和瑞士当然也同样存在一条界线，一旦越过了那条线，哪怕在这两个国家大家也会觉得很不舒服或者很不礼貌。",
+      "en": "…we Germans can also travel to certain countries and feel uncomfortable there because they in turn have different customs. In the USA, I think people look down at the ground a lot. Exactly, and it's not binary either. Of course there is also a boundary in Germany and in Switzerland that eventually gets crossed, where people in these countries also find it uncomfortable or rude."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 952,
+      "time": "15:52",
+      "de": "Die Grenze ist halt einfach nur woanders. In den USA bleibt man vielleicht maximal eine halbe Sekunde hängen bei einer Person und man hat sich das antrainiert, dann sofort weiterzuschauen – und wir bleiben halt vielleicht drei Sekunden hängen. Und wenn du noch länger eine Person die ganze Zeit in der U-Bahn anstarrst, dann ist man auch in Deutschland ein Creep. Es ist halt einfach eine andere Grenze. Ja, eine andere Grenze, das ist ganz gut. Manuel …",
+      "zh": "只不过那条界线画在不同的地方罢了。在美国，大家的视线可能最多只在某个人身上停留半秒钟，而且从小就练就了马上移开目光的本能；而我们可能就会多停留个三秒钟左右。可要是你盯得更久、坐地铁全程死死盯着某个人不放，那就算在德国也会被当成怪胎（Creep）的。说白了就是界线标准不同而已。对，“界线不同”这个说法特别贴切。对了 Manuel……",
+      "en": "The boundary is simply in a different place. In the USA your gaze maybe lingers on someone for half a second at most, and you've trained yourself to look away immediately—whereas we might linger for maybe three seconds. And if you keep staring at someone the whole time on the subway even longer than that, then you're a creep in Germany too. It's simply a different boundary. Yeah, a different boundary, that puts it really well. Manuel…"
+    },
+    {
+      "type": "question",
+      "start_sec": 980,
+      "time": "16:20",
+      "de": "Caris Aussprache-Tipp: Die zwei R-Laute im Deutschen",
+      "zh": "Cari 的发音小课堂：德语里字母 R 的两种读法",
+      "en": "Cari's Pronunciation Tip: The Two 'R' Sounds in German"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 980,
+      "time": "16:20",
+      "de": "Darf ich die Nachricht von Patricia – oder wahrscheinlich heißt sie „Patricia“ [englisch ausgesprochen] – noch dafür für ein Feedback zum Thema Aussprache nutzen? Ja, gerne! Denn mir ist etwas aufgefallen, was mir bei vielen englischen Muttersprachlern auffällt. Das deutsche R, das ist ja sehr schwierig zu lernen für manche Leute. Da werden wir irgendwann auch noch mal ein ganzes Video und auch einen ganzen Kurs zu machen, weil das gar nicht so einfach ist …",
+      "zh": "我可以借用 Patricia——或者按英语发音她大概叫“帕特里夏”——的这条语音留言，顺便做一点发音方面的反馈吗？当然可以，请讲！因为我注意到了一个在许多英语母语者身上很常见的问题。德语的字母 R 对很多人来说真的非常难学。以后我们肯定还要专门出一整期视频甚至一整套课程来讲它，因为这确实没那么简单……",
+      "en": "May I also use Patricia's message—or she's probably pronounced 'Patricia' in English—to give a bit of feedback on pronunciation? Yes, please do! Because I noticed something that I notice with many native English speakers. The German R is really difficult to learn for some people. One day we'll definitely make a whole video and even a whole course about it, because it really isn't that easy…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1008,
+      "time": "16:48",
+      "de": "… ist. Aber ich habe einen Tipp für alle, die das R lernen müssen oder die vielleicht das R ganz anders aussprechen, als man das in Deutschland ausspricht. Und der ist: Es gibt zwei Rs im Deutschen. Das eine wird ausgesprochen, das andere ist kaum hörbar. Das ist dann wie ein A so fast, oder? Genau! Ich sage mal ein paar Beispiele aus Patricias Nachricht. Zum Beispiel: „genervt“, „normal“, „entfernt“.",
+      "zh": "……但我有一个小技巧要送给所有必须攻克德语 R、或者目前 R 的读法和德国标准发音差别很大的学习者。这个秘诀就是：德语里其实有两种 R！一种是要清晰发出来的，另一种则几乎听不见。听起来差不多就像一个 A，对吧？完全正确！我拿 Patricia 留言里的几个词来举例子，比如：„genervt（恼火的）“、„normal（正常的）“、„entfernt（遥远的）“。",
+      "en": "…is. But I have a tip for everyone who has to learn the R or who perhaps pronounces the R very differently from how it's pronounced in Germany. And it is this: there are two Rs in German. One is pronounced, and the other is barely audible. That one's almost like an A, right? Exactly! Let me give a few examples from Patricia's message. For instance: 'genervt,' 'normal,' 'entfernt.'"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1036,
+      "time": "17:16",
+      "de": "Achtet mal auf das R. Man hört das quasi gar nicht. „Kleiner“, „herzlich“. Man sagt nicht „herrrzlich“, man sagt „herzlich“ – als wäre das wie ein A. Oder auch bei Wörtern wie „Mutter“, „Vater“. Man könnte auch M-U-T-T-A schreiben oder V-A-T-A. Und genau, es ist meistens dieses R, was am Ende von einer Silbe ist. Also zum Beispiel „gestarrt“. Da sagt man nicht „gestarrrt“ oder „gestarrt“ …",
+      "zh": "大家仔细听一下里面的 R，几乎完全听不出来！还有 „kleiner（更小的）“、„herzlich（衷心的）“。我们不会卷着舌头读成“herrrzlich”，而是读成 „heazlich“，就像那儿是个 A 一样。还有像 „Mutter（妈妈）“、„Vater（爸爸）“ 这样的词，简直可以拼成 M-U-T-T-A 或者 V-A-T-A。没错，通常就是出现在音节末尾的这种 R。再比如 „gestarrt（盯过）“，我们不会重重发成“gestarrrt”或美式卷舌的……",
+      "en": "Pay attention to the R. You basically don't hear it at all. 'Kleiner,' 'herzlich.' You don't say 'herrrzlich,' you say 'herzlich'—as if it were like an A. Or also in words like 'Mutter,' 'Vater.' You could practically spell it M-U-T-T-A or V-A-T-A. And exactly, it's mostly this R that sits at the end of a syllable. So for example 'gestarrt.' You don't say 'gestarrrt' or 'gestarrt'…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1064,
+      "time": "17:44",
+      "de": "… „gestarrt“ mit einer englischen oder amerikanischen Aussprache, sondern einfach nur „gestarrt“, als wären das zwei A nacheinander. Und ich weiß, das ist gar nicht so einfach zu lernen, aber wenn man das R lernt, finde ich, ist der erste Schritt zu lernen, dass es zwei unterschiedliche Rs gibt. Und immer, wenn es am Ende von einer Silbe ist, dann wird es quasi kaum ausgesprochen. Und das ist eigentlich super einfach für euch, dass ihr das R dann einfach weglasst. War das jetzt zu schnell?",
+      "zh": "……带英语或美式卷舌口音的 „gestarrt“，而是简简单单读成 „gestaat“，就好像两个 A 连在一起一样。我知道这学起来没那么容易，但我觉得学习德语 R 的第一步，就是要明白德语里有两种截然不同的 R。凡是它出现在音节末尾的时候，就几乎不按辅音 R 发出来。这对大家来说其实超级简单——遇到这种位置，干脆把 R 省略弱化掉就行了！我刚才讲得是不是太快了？",
+      "en": "…'gestarrt' with an English or American pronunciation, just simply 'gestarrt,' as if there were two As in a row. And I know it's not that easy to learn, but when learning the R, I think the first step is learning that there are two different Rs. And whenever it's at the end of a syllable, it's basically barely pronounced. And that's actually super easy for you—you can just leave the R out there. Was that too fast?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1092,
+      "time": "18:12",
+      "de": "Okay, war gut erklärt. Also es gibt das R, was so gegurgelt wird. Und es gibt das R, was man zwar liest, aber wenn man es spricht, sollte man sich eigentlich eher ein A da denken oder gar nichts. Genau. Und vielleicht an dem Wort „starren“ kann man das gut sehen. „Starren“, da sind sogar zwei R in der Mitte. Und die sind in der Mitte vom Wort – das wird ausgesprochen. Aber „gestarrt“, da ist das R am Ende …",
+      "zh": "没有，解释得特别清楚！也就是说，一种是喉咙里像漱口那样发出来的“小舌音 R”，另一种是虽然拼写里看得见，但读的时候其实该把它想象成一个 A，或者干脆不发辅音。完全正确！拿 „starren（盯看）“ 这个词就能看得很清楚：„starren“ 中间甚至有两个 R，因为它们在词的中间（后面跟着元音），所以要发出来；但变成过去分词 „gestarrt“ 之后，R 落到了音节末尾……",
+      "en": "Okay, that was well explained. So there's the R that's kind of gargled in the throat. And there's the R that you see when reading, but when you speak it, you should really think of an A there or nothing at all. Exactly. And you can see that really well in the word 'starren.' In 'starren' there are even two Rs in the middle. And they're in the middle of the word—so it's pronounced. But in 'gestarrt,' the R is at the end…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1120,
+      "time": "18:40",
+      "de": "… sogar zwei R am Ende von der Silbe, und man spricht es nicht aus. Ich habe noch ein einfacheres Beispiel, was ich gerade jemandem gegeben habe, nämlich das Verb „hören“. „Ich höre den Podcast.“ Da hört man „hören“, da ist das R ganz klar. Aber es gibt – also eine Leiter ist hoch, und dann gibt es „höher“. Die ist dann noch höher, und da ist das R ganz am Ende, und da wird das R nicht ausgesprochen. Es wird wie ein A ausgesprochen. Genau. Also „hören“, „höher“. Oder wie „gehört“, also die Vergangenheit. Ja! „Ich höre“, da hört man das R; „ich habe gehört“, da hört man eigentlich ein Ö und ein A: „gehöat“. Top! Da haben wir wieder hier Tipps gegeben, du, das glaubst du gar nicht. Danke, Patricia! Wir machen weiter mit – wir machen heute „Eure Fragen: Kommentar-Edition“. Das ist auch keine wirkliche Frage gewesen, aber ich habe ein paar Kommentare von euch …",
+      "zh": "……哪怕音节末尾有两个 R，也一样不按小舌音发出来。我这儿还有个更简单的例子，刚给别人讲过，就是动词 „hören（听）“。“Ich höre den Podcast.（我在听播客。）”这里的 „hören“ 就能听得很清楚，R 非常明显。但是另外还有个词——比方说梯子很高（hoch），更高是 „höher“——这里的 R 在词尾，就不发辅音 R，而是读成类似 A 的音。对，对比一下：„hören“ 和 „höher“。或者拿过去分词 „gehört“ 来比也行！对呀！„ich höre“ 里能听到 R，而 „ich habe gehört“ 里实际听到的是 Ö 加一个 A，像“gehöat”。太棒了！瞧咱们今天又送出了多干货的技巧，简直不敢信！谢谢 Patricia！我们继续——今天做的是“你们的问题：评论特辑”。刚才那条其实也不算真正的问题，但我还搜集了一些大家写的评论……",
+      "en": "…even two Rs at the end of the syllable, and you don't pronounce it. I have an even simpler example that I just gave someone, namely the verb 'hören.' 'Ich höre den Podcast.' There you hear 'hören,' the R is very clear. But then—a ladder is high, and then there's 'höher.' That's even higher, and the R is right at the end, so the R isn't pronounced. It's pronounced like an A. Exactly. So 'hören,' 'höher.' Or like 'gehört,' the past tense. Yes! 'Ich höre,' you hear the R; 'ich habe gehört,' you actually hear an Ö and an A: 'gehöat.' Awesome! Look at the tips we're giving out here again, you wouldn't believe it. Thanks, Patricia! We're continuing with—today we're doing 'Your Questions: Comment Edition.' That wasn't really a question either, but I've read a few comments from you…"
+    },
+    {
+      "type": "question",
+      "start_sec": 1176,
+      "time": "19:36",
+      "de": "Blick hinter die Kulissen: Podcast-Werbung, KI-Transkripte & Mitgliedschaften",
+      "zh": "走进幕后：播客广告、AI 自动逐字稿与会员支持",
+      "en": "Behind the Scenes: Podcast Ads, AI Transcripts & Memberships"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1176,
+      "time": "19:36",
+      "de": "… gelesen. Zum Beispiel auf Spotify kann man ja mittlerweile zu jeder Episode Kommentare schreiben. Auf unserer Website kann man das auch. Und da habe ich ein paar Kommentare gefunden zu zwei Themen, die wir hier mal aufgreifen wollten. Das erste Thema ist das Thema Werbung. Zum Beispiel schreibt jemand: „Oh my god, the ads are so annoying. Please consider the user experience while trying to make money.“",
+      "zh": "……现在比如在 Spotify 上已经可以给每期播客写评论了，在我们官网上也可以。我在评论区看到好几条集中在两个话题上的留言，今天想借这里回应一下。第一个话题就是“广告”。比如有人留言说：“天哪，广告太烦人了！你们赚钱的同时麻烦也考虑一下用户体验好不好。”",
+      "en": "…read. For example, on Spotify you can now write comments on every episode. You can do that on our website too. And I found a few comments on two topics that we wanted to address here. The first topic is advertising. For example, someone writes: 'Oh my god, the ads are so annoying. Please consider the user experience while trying to make money.'"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1204,
+      "time": "20:04",
+      "de": "Und da geht es nicht so sehr um die Werbung, die wir hier manchmal machen, die wir selbst einsprechen, sondern bei uns läuft auch manchmal Werbung von externen Firmen, so eine Art Radiowerbung sozusagen. Das sind dann meistens so ganz kurze Spots für manchmal auch Produkte, die vielleicht nichts mit Deutschlernen zu tun haben. Und das ist nur auf Spotify? Nein, das läuft überall, aber auf Spotify kann man kommentieren, da sehe ich diese Kommentare. Aber das hört ihr vielleicht auch in Apple Podcasts oder egal, wo ihr uns zuhört, wenn ihr kein Mitglied seid. Also das ist vielleicht mal so der erste Punkt oder das erste, was uns wichtig ist zu sagen: Ich persönlich bin auch kein Fan von Werbung in Podcasts. Und wenn ich das …",
+      "zh": "这里大家吐槽的主要还不是我们自己口播的那种赞助广告，而是节目里有时会插播外部公司的广告，有点类似电台广告。通常是些很短的广告插片，推广的有时甚至是跟德语学习毫无关系的产品。这只在 Spotify 上才有吗？不，各个平台都有，只不过 Spotify 支持评论，所以我都在那儿看到这些留言。只要你不是会员，不管你在 Apple Podcasts 还是别的什么平台听我们节目，可能都会听到这些广告。所以第一点、也是我们很想坦诚说明的一点是：我自己个人其实也不是播客广告的粉丝。只要条件允许……",
+      "en": "And that's not so much about the ads we sometimes read out ourselves here, rather we also sometimes have ads from external companies running, a kind of radio ad, so to speak. Those are usually very short spots, sometimes for products that might have nothing to do with learning German. And is that only on Spotify? No, it runs everywhere, it's just that on Spotify you can comment, so that's where I see these comments. But you might hear them on Apple Podcasts or wherever you listen to us if you're not a member. So maybe the first point—or the first thing that's important for us to say—is: personally, I'm not a fan of ads in podcasts either. And when I…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1260,
+      "time": "21:00",
+      "de": "… das kann, dann skipp ich die meistens, vor allem wenn ich die schon mal gehört hab oder die Firma schon kenne. Aber wenn es die Möglichkeit gibt, zu bezahlen – einen kleinen monatlichen Beitrag, damit ich die Werbung nicht hören muss und außerdem die Menschen, die diesen Podcast machen, dann unterstützen kann, dass sie das weitermachen können –, dann mach ich das. Also ich hab drei Podcasts, für die ich Geld bezahle. Und das geht bei uns auch! Wenn ihr ein Mitglied …",
+      "zh": "……我能跳过的时候，我一般也会直接快进跳过，特别是以前听过或者已经知道那家公司的广告。但如果有付费选项——每个月交一点小钱，既不用听广告，又能顺便支持做播客的创作者，让他们能把节目继续做下去——那我就会选择付费。我自己就付费订阅了三个播客。我们这里也同样提供这个选项！只要你成为 Easy German 的会员……",
+      "en": "…can, I usually skip them, especially if I've already heard them before or already know the company. But when there's an option to pay—a small monthly fee so I don't have to hear the ads and can also support the people making the podcast so they can keep doing it—then I do that. I actually have three podcasts that I pay money for. And you can do that with us too! When you're a member…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1288,
+      "time": "21:28",
+      "de": "… seid von Easy German, bekommt ihr ganz viele Sachen, aber ihr bekommt dann eben auch einen Podcast-Feed ohne Werbung. Komplett ohne Werbung! Komplett ohne Werbung – auch ohne Werbung für uns selbst. Ja, das ist einfach so, ne? Wir produzieren eigentlich einen Großteil unserer Sachen kostenlos: zwei Videos, zwei Podcast-Episoden pro Woche. Und natürlich müssen wir irgendwovon leben. Wir sind auch nicht immer Fans von der Werbung. Auf YouTube läuft ja auch Werbung, da diskutieren wir auch …",
+      "zh": "……就能获得一大堆学习资源，而且还会拿到一个无广告专属播客订阅源。彻彻底底没有广告！完全无广告——连我们给自己打的广告都没有。是啊，现实就是这样嘛，对吧？我们绝大多数内容其实都是免费制作发布的：每周两期视频、两期播客。我们当然也得靠点什么维持生计。我们自己也不总是喜欢广告。YouTube 上同样也有广告，我们内部也经常讨论……",
+      "en": "…of Easy German, you get lots of things, including a podcast feed without ads. Completely ad-free! Completely ad-free—not even ads for ourselves. Yeah, that's just how it is, right? We actually produce the majority of our stuff for free: two videos, two podcast episodes per week. And of course we have to make a living somehow. We're not always fans of ads either. There are ads on YouTube too, and we discuss that as well…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1316,
+      "time": "21:56",
+      "de": "… weil man kann auch mehr oder weniger Werbung laufen lassen. Und wir nehmen auch euer Feedback ernst, wenn es kommt. Aber gleichzeitig ist es auch so, dass wir das Geld auch brauchen, um die ganze Produktion hier zu unterhalten. Weil wir sind nicht nur zu zweit, wir haben ein ganzes Team. Und die schneiden das, transkribieren das, übersetzen das. Wir stecken sehr viel Arbeit in unsere Sachen. Und deswegen sind sie auch vielleicht so gut oder populär.",
+      "zh": "……因为广告放多放少其实是可以调节的。收到大家的反馈时，我们也都非常认真对待。但与此同时，我们也确实需要这笔收入来维持整个制作体系的运转。因为我们可不只是两个人单打独斗，我们有一整支团队：剪辑、听写逐字稿、翻译，全都需要人手。我们在每一期内容里都投入了大量心血，也许正因如此，节目才这么优质、这么受欢迎。",
+      "en": "…because you can run more or fewer ads. And we really do take your feedback seriously when it comes in. But at the same time, we also need the money to sustain the entire production here. Because it's not just the two of us—we have a whole team. And they edit it, transcribe it, translate it. We put a lot of work into our stuff. And maybe that's also why it's so good or popular."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1344,
+      "time": "22:24",
+      "de": "Wenn Werbung nervt: Entweder ihr skippt sie – das geht immer, in den meisten Podcast-Apps gibt es da auch einen Button extra für – oder ihr werdet ein Easy-German-Mitglied, und das hilft uns auch am meisten. Also mit Werbung verdienen wir ein bisschen Geld, aber wenn ihr uns wirklich unterstützen wollt, dann werdet ihr ein Mitglied. Und du hast jetzt gerade schon gesagt, unsere Episoden, unsere Videos werden transkribiert, und bei dem Podcast ist es so, dass ja zum Beispiel Spotify und Apple mittlerweile bei vielen Podcasts so ein automatisches Transkript, so ein KI-Transkript anzeigen. Ja. Und das ist bei uns aktuell ausgeschaltet, und auch da gibt es viele Kommentare dazu. Lies mal einen Kommentar vor! Ja, da habe ich jetzt keinen rausgesucht, aber da gibt es zum Beispiel: „Wie kann ich das Transkript kostenlos bekommen?“ oder „Bitte …“",
+      "zh": "如果觉得广告烦人，大家有两个办法：要么直接快进跳过——这随时都可以，大多数播客 App 里还专门配了快进按钮——要么成为 Easy German 会员，而且后者对我们的帮助也是最大的。靠广告我们只能挣一点点钱，但如果大家真的想支持我们，加入会员才是最实在的。另外你刚才也提到了，我们的播客和视频都会制作逐字稿；而现在 Spotify 和 Apple 之类的平台给很多播客都上线了自动生成的 AI 逐字稿功能。对。目前我们在后台把这个功能关掉了，关于这点评论区也有不少留言。念一条听听！嗯，我没挑具体某一条，但经常有类似“我怎么才能免费拿到逐字稿？”或者“麻烦……”",
+      "en": "If ads annoy you: either skip them—that's always possible, most podcast apps even have a dedicated button for it—or become an Easy German member, which also helps us the most. We make a little money from ads, sure, but if you really want to support us, becoming a member is the way. And you just mentioned that our episodes and videos are transcribed, and with the podcast, platforms like Spotify and Apple now display an automatic transcript, an AI transcript, for many podcasts. Yes. And we currently have that turned off, and there are lots of comments about that too. Read one out! Well, I didn't pick a specific one, but there are things like 'How can I get the transcript for free?' or 'Please…'"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1400,
+      "time": "23:20",
+      "de": "… macht die Untertitel an.“ Da kommen regelmäßig Kommentare. Und da geht es natürlich einmal darum, dass wir das Transkript auch anbieten für Mitglieder. Das ist quasi etwas, wo wir viel Arbeit reinstecken und was wir auch verkaufen sozusagen an die Mitglieder. Aber der andere Aspekt ist ja auch: Wollen wir fehlerhafte Transkripte anschalten? Weil das, finde ich, ist – es ist halt noch mal eine andere Frage. Bei YouTube, bei TikTok und so kannst du ja auch Autotranskripte anschalten. Und ich finde das immer schrecklich, vor allem wenn ich das sehe bei richtig großen Kanälen, die das teilweise sogar fest in den Videos drin haben, aber mit KI erstellt haben, und da einfach richtig dicke Rechtschreibfehler drin sind. Und wir sind halt noch ein Deutschlern-Podcast. Das heißt, wir wollen eigentlich keine …",
+      "zh": "……“把字幕打开吧。”这类评论隔三差五就会出现。这背后当然有两层考量：一方面，逐字稿本身就是我们提供给会员的核心服务，我们在上面投入了大量精力，某种意义上也是面向会员付费售卖的产品。但另一方面同样重要：我们真的想开启满是错误的自动逐字稿吗？我觉得这又是另一个层面的问题了。在 YouTube、TikTok 这些平台上也可以开自动字幕，我每次看了都觉得惨不忍睹——尤其是一些体量很大的博主，甚至把 AI 生成的字幕直接硬压进视频画面里，结果里面满是离谱的拼写错误！而我们归根结底是一档德语学习播客，所以我们实在不想放出……",
+      "en": "…turn the subtitles on.' Those comments come in regularly. And of course, on one hand it's about the fact that we offer the transcript to our members—it's something we put a lot of work into and essentially sell to members. But the other aspect is: do we want to turn on faulty transcripts? Because I think that's a whole separate question. On YouTube, TikTok and so on you can turn on auto-transcripts too. And I always find it awful, especially when I see it on really big channels that sometimes even burn AI-generated captions right into their videos, and there are just glaring spelling mistakes in them. And on top of that, we're a German-learning podcast. That means we really don't want…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1456,
+      "time": "24:16",
+      "de": "… Transkripte mit Fehlern haben, und das ist auch ein Grund, warum wir das ausschalten. Ja, also man muss natürlich sagen, dass das besser wird tatsächlich und dass diese automatisch generierten Transkripte in den Podcast-Apps immer besser werden. Das sehe ich schon auch, und vielleicht verändern wir das auch irgendwann. Aber wie du schon gesagt hast, wir bieten ja ein Transkript an für unsere Mitglieder, das definitiv korrekt ist. Wir haben das dann also korrigiert, und es ist auch interaktiv, es hat eine Übersetzungsfunktion und so weiter, und ja, das ist unser Angebot für euch. Und wenn man sich unsere Mitgliedschaft anschaut und sagt: „Ja, ist alles nett, aber ich kann das überhaupt nicht bezahlen“ – Cari, was ist dann? Dann kann man sich melden und um ein Angebot – oder wie sagt man? …",
+      "zh": "……带有错误的逐字稿，这也是我们关闭自动转写的原因之一。嗯，当然也得承认，这项技术确实在进步，播客 App 里自动生成的逐字稿质量越来越高了。这点我也看在眼里，也许将来哪天我们也会调整策略。但就像你刚才说的，我们为会员提供的是百分百经过人工校对、准确无误的逐字稿，而且还支持交互功能、词句翻译等等，这就是我们为大家打造的产品。那如果有人看了我们的会员介绍，心里觉得：“听起来都很棒，可我根本负担不起啊”——Cari，遇到这种情况怎么办呢？那就可以联系我们，申请一份特别优惠——或者该怎么说来着？……",
+      "en": "…transcripts with errors, and that's another reason why we turn it off. Yes, though of course you have to admit that it really is getting better, and these automatically generated transcripts in podcast apps are improving all the time. I do see that, and maybe we'll change that at some point. But as you already said, we offer our members a transcript that is definitely accurate. We've proofread it, and it's also interactive, it has a translation feature and so on, and yes, that's our offer to you. And if someone looks at our membership and says: 'Yeah, that's all nice, but I simply cannot afford it'—Cari, what then? Then you can get in touch and ask for a special offer—or how do you say?…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1512,
+      "time": "25:12",
+      "de": "… um einen Discount bitten! Also wir haben tatsächlich auch Angebote für Menschen, die weniger Geld haben, vor allem wenn ihr aus Ländern kommt, wo … 15 Euro kostet unsere Mitgliedschaft regulär, und 12 Euro, wenn man eine Jahresmitgliedschaft abschließt. Aber ich weiß, dass 15 Euro in manchen Ländern, die uns hier zuhören, wie zum Beispiel – weiß nicht – Vietnam oder Marokko oder Brasilien, dass das viel Geld ist. Und für euch bieten wir tatsächlich auch, ja – wie nennt man das auf Deutsch – Rabatte? Genau, also wir machen das so ein bisschen individuell. Es gibt ein Formular, da schreibt ihr uns einfach eine kurze Nachricht, und dann meldet sich jemand aus unserem Team zurück und wir versuchen immer eine Lösung zu finden. Wir verlinken euch das einfach mal in den Shownotes, und wenn ihr da noch Fragen oder Anmerkungen habt, dann meldet euch. Schreibt uns unbedingt! Manuel, jetzt will ich – und vielleicht auch einige Zuhörer wollen jetzt aber auch noch …",
+      "zh": "……申请个折扣（Discount）！是的，我们确实为手头没那么宽裕的朋友准备了优惠方案，尤其是对于来自某些国家的学习者来说——我们的会员原价是每月 15 欧元，按年订阅的话是每月 12 欧元。但我非常清楚，在很多收听我们节目的国家，比如说越南、摩洛哥或者巴西，15 欧元是一笔不小的开销。针对这些情况，我们也确实提供——德语怎么说来着——折扣（Rabatte）！对，我们都是按个人情况灵活处理的。网上有个表单，大家只要给我们写几句简短留言，我们团队的同事就会回复你，我们总会尽力找到一个合适的解决方案。我们把链接放到本期 Shownotes 里，如果大家还有任何疑问或建议，千万别客气，一定写信告诉我们！Manuel，现在我——估计还有不少听众——都特别……",
+      "en": "…ask for a discount! So we actually do have options for people with less money, especially if you come from countries where… Our membership normally costs 15 euros, and 12 euros if you sign up for an annual membership. But I know that 15 euros in some countries where people listen to us—like, I don't know, Vietnam or Morocco or Brazil—is a lot of money. And for you we actually also offer—what's the German word—Rabatte (discounts)? Exactly, we handle it somewhat individually. There's a form where you just write us a short message, someone from our team gets back to you, and we always try to find a solution. We'll just link that in the show notes, and if you have any more questions or remarks, reach out to us. Definitely write to us! Manuel, now I—and probably some listeners too—really want to…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1568,
+      "time": "26:08",
+      "de": "… noch dringend wissen: Was sind denn die drei Podcasts, für die Manuel Salmann zahlt? Es sind bestimmt irgendwelche nerdigen Tech-Podcasts! Ja, das ist korrekt. Ich bezahle für den „Accidental Tech Podcast“. Der hat auch ein Membership-Programm, so wie wir. Worum geht's da? Um zufällige Tech-Tipps? Ja, meistens, ehrlich gesagt, um Apple, aber auch um andere Tech-Sachen. Der zweite ist „Dithering“ …",
+      "zh": "……迫切想知道：Manuel Salmann 自己掏钱订阅的那三档播客究竟是什么呀？我猜肯定全是极客范儿的科技播客！哈哈，完全猜中！第一个我付费的是《Accidental Tech Podcast》，他们跟我们一样也有会员计划。那是聊什么的？随机科技小技巧吗？嗯，说实话大部分时间都在聊苹果（Apple），但也聊其他科技圈的事儿。第二个叫《Dithering》……",
+      "en": "…urgently know: what are the three podcasts that Manuel Salmann pays for? They're definitely some nerdy tech podcasts! Yes, that is correct. I pay for the 'Accidental Tech Podcast.' They also have a membership program, just like us. What's it about? Accidental tech tips? Yeah, mostly Apple, to be honest, but also other tech stuff. The second one is 'Dithering'…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1596,
+      "time": "26:36",
+      "de": "… also auch Technik und Tech-Branche und … Noch nie gehört. Ja, ist … ja, ist sehr nischig. Und dann gibt es ein Podcast-Netzwerk, ein deutschsprachiges. Das hab ich auch schon öfter mal erwähnt, oder Podcasts aus diesem Netzwerk. „Metaebene“ heißt das Netzwerk, von Tim Pritlove. Der wird auch manchmal der deutsche Podcast-Gott genannt, weil der hat schon …",
+      "zh": "……同样也是聊技术和科技行业的……完全没听说过。是啊，确实非常小众（nischig）。第三个是一个德语播客联盟，我以前也提过好几次，或者提过它旗下的节目。这个播客网络叫 „Metaebene“，创始人是 Tim Pritlove。他有时候甚至被称为“德国播客之神”，因为他早在……",
+      "en": "…so also technology and the tech industry and… Never heard of it. Yeah, it's… yeah, it's very niche. And then there's a German-language podcast network. I've mentioned it quite a few times before, or podcasts from that network. The network is called 'Metaebene,' by Tim Pritlove. He's sometimes even called the German podcast god, because he already started…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1624,
+      "time": "27:04",
+      "de": "… in den 80ern oder so angefangen – oder nicht ganz, aber der war ganz früh dabei mit Podcasts in Deutschland, und der hat ganz viele interessante Podcasts. Also ich höre zum Beispiel „Logbuch:Netzpolitik“ – den habe ich schon mal gehört – und „Freak Show“. Und der macht tatsächlich nur spendenbasiert, also der macht gar keine Werbung und bittet seine Hörer:innen explizit mit, das möglich zu machen. Und das finde ich auch ein sehr schönes Modell. Der ist allerdings halt auch alleine unterwegs. Wir haben halt mittlerweile eine Firma mit ein paar Dutzend Angestellten. Ja, ich will das gar nicht werten in die eine oder andere Richtung. Ich finde es einfach toll, dass er das macht und das so schafft, rein spendenbasiert, und deswegen spende ich da. Kann sich bei uns ja auch noch ändern: Wenn jetzt hier ganz viele Leute Mitglied werden, vielleicht …",
+      "zh": "……八十年代左右就开始做播客了——好吧没那么早，反正他是德国最早一批做播客的先驱，旗下有好多特别有意思的节目。我常听的有《Logbuch:Netzpolitik（网络政治日志）》——这个我听过！——还有《Freak Show》。而且他居然是纯靠听众打赏赞助（spendenbasiert）运作的，一条广告都不接，只是明确呼吁听众一起出力让节目能办下去。我觉得这种模式也特别美好。不过话说回来，他是一个人单干，而我们如今已经是一家拥有好几十名员工的公司了。对，我并不是想评判哪种模式更高尚。我只是单纯佩服他能做到全靠打赏撑起节目，所以我一直给他捐款。说不定我们以后也会变呢：要是现在有一大波听众加入会员，说不定哪天……",
+      "en": "…back in the '80s or something—well not quite, but he was involved with podcasts in Germany very early on, and he has tons of interesting podcasts. For example, I listen to 'Logbuch:Netzpolitik'—I've heard of that one—and 'Freak Show.' And he actually operates purely on donations, so he doesn't run any ads at all and explicitly asks his listeners to help make it possible. I think that's a very nice model too. Though he is working solo, of course, whereas we now have a company with a few dozen employees. Yeah, I don't want to judge it one way or the other. I just think it's awesome that he does it and pulls it off purely through donations, and that's why I donate there. That could still change for us too: if loads of people become members now, maybe…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1680,
+      "time": "28:00",
+      "de": "… dann schalten wir die Werbung ab! Sagen wir irgendwann: „Das brauchen wir jetzt nicht mehr.“ Also es ist jetzt nicht so, dass wir da immer nur auf das meiste Geld aus sind. Nein, genau. Und es ist ja auch für uns … also Mitgliedschaften sind so viel entspannter für uns. Der Werbemarkt, da muss man immer hoffen, dass da Werbung kommt. Und meistens sind es dann – also wir haben ja ein paar feste Partner, die wir auch gerne bewerben, weil wir die Produkte kennen. Aber bei den anderen Sachen sind es ja auch oft Produkte – also diese fertigen Werbungen –, die wir teilweise gar nicht kennen. Ich finde es interessant: Ich höre auch einige Podcasts, die keine Mitgliedschaft haben, wo ich bereit wäre zu zahlen, aber die machen nur Werbung. Und [ich denke:] „Ich schick euch gerne mal 10 Euro pro Monat, weil ich höre euch echt gerne!“ Es gibt ja unterschiedliche Modelle. Ich hab tatsächlich keinen Podcast, den ich unterstütze, aber zwei YouTuber, die ich gerne mag, und die kriegen auch jeden Monat [Geld].",
+      "zh": "……我们就把广告彻底关掉！等哪天说一句：“我们现在不需要靠广告啦。”我们绝对不是那种只盯着捞最多钱的人。对，没错！而且对我们来说，会员模式其实也省心太多了。广告市场起起伏伏，你老得提心吊胆地盼着有广告主来下单。虽然我们有几个固定合作伙伴，大家都很乐意帮他们推广，因为我们了解他们的产品；但那些系统自动插播的现成广告，很多产品我们自己压根都不认识。我觉得挺有意思的是，我也听过一些没开通会员制的播客，我明明很愿意掏钱支持，可他们偏偏只接广告。我心里就想：“我很乐意每个月给你们转 10 欧元啊，因为我真的特别爱听你们的节目！”总之各有各的商业模式吧。我自己其实没有付费支持的播客，但我赞助了两位我特别喜欢的 YouTuber，每个月都会给他们打钱。",
+      "en": "…then we'll turn off the ads! Someday we'll say: 'We don't need that anymore.' It's really not like we're always just out to squeeze out the most money. No, exactly. And for us too, memberships are so much more relaxed. With the ad market, you always have to hope that ads come in. We do have a few regular partners whom we genuinely like promoting because we know their products. But with the other stuff—these pre-recorded ads—they're often products we don't even know ourselves. I find it interesting: I also listen to several podcasts that don't have a membership where I'd be willing to pay, yet they only run ads. And I'm like: 'I'd gladly send you 10 euros a month because I really love listening to you!' There are different models, of course. I actually don't support any podcast, but I support two YouTubers I really like, and they get money from me every month."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1736,
+      "time": "28:56",
+      "de": "Wer denn? Einmal Matt D'Avella. Ah ja, der Minimalist! Minimalist, macht so Produktivitätssachen. Das wäre eigentlich was für dich. Ich finde den auch ganz gut, manchmal schaue ich mir den an. Und Luke Korns – der ist einer meiner Lieblings-YouTuber, der macht irgendwie immer nur so zwei Videos pro Jahr und geht so ganz tief in so Stories rein und ist eigentlich so eine Art – weiß nicht – so eine Mischung zwischen Reportagen und …",
+      "zh": "都是谁呀？一个是 Matt D'Avella。啊对，那个极简主义者！对，极简主义博主，经常做效率提升类内容。其实他挺合你胃口的。我也觉得他挺不错，有时候会看他的视频。另一个是 Luke Korns，他是我最喜欢的 YouTuber 之一，一年差不多只出两支视频，但每次都把故事挖得特别深，风格怎么说呢，有点像是深度纪实报道和……",
+      "en": "Who? First, Matt D'Avella. Oh yeah, the minimalist! Minimalist, does productivity stuff. He'd actually be right up your alley. I think he's pretty good too, I watch him sometimes. And Luke Korns—he's one of my favorite YouTubers, he somehow only makes like two videos a year and dives super deep into stories, and it's kind of—I don't know—a mix between documentaries and…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1764,
+      "time": "29:24",
+      "de": "… und Vlog, und macht das sehr persönlich. Und das finde ich einfach toll, dass er sich das gönnt, nicht jede Woche produzieren zu müssen, sondern einfach sagt: „Nee, ich mach nur das, was mich wirklich interessiert. Ich arbeite einfach wochenlang an einem Video.“ Und ich finde das unterstützenswert. Toll! Cari, das war ein interessanter Blick hinter die Kulissen. Wir sind schon wieder fertig, fürchte ich. Die Zeit geht schnell um! Wir haben doch gerade erst angefangen. Wir haben heute viel gelernt über das …",
+      "zh": "……和 Vlog 的结合体，拍得非常私人化、非常真诚。我特别欣赏他敢给自己留出这份自由，不逼着自己每周周更，而是干脆说：“不，我只拍我真正感兴趣的东西，我可以花上好几个礼拜潜心打磨一支视频。”我觉得这样的创作者非常值得支持。太棒了！Cari，今天真是一次很有意思的“幕后揭秘”啊。恐怕我们这期又要结束了。时间过得也太快了吧！我们不是才刚刚开始聊嘛！不过咱们今天学了可真不少，聊了……",
+      "en": "…and a vlog, and makes it very personal. And I just think it's wonderful that he allows himself not to have to produce every single week, instead simply saying: 'No, I only make what truly interests me. I just work on one video for weeks.' And I find that worth supporting. Awesome! Cari, that was an interesting look behind the scenes. We're already done again, I'm afraid. Time flies! We only just started. Today we learned a lot about…"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1792,
+      "time": "29:52",
+      "de": "… das Wort „bitte“, über Arbeitsschutz, über R – über die Aussprache von R –, über Werbung und Transkripte und über Starren. Ja, das stimmt. Das sind doch viele Themen, würde ich sagen, in einer Episode. Das sind viele Themen! Und das alles kostenlos – mit Werbung! Bis bald! Tschüss!",
+      "zh": "……„bitte“ 这个词、职业安全、字母 R——也就是 R 的发音、广告与逐字稿，还有“盯人看”。没错，这一期里装的话题确实够丰富的！话题太丰富了！而且这一切全都免费奉送——附带广告哦！回头见！拜拜！",
+      "en": "…the word 'bitte,' about workplace safety, about R—about the pronunciation of R—about ads and transcripts, and about staring. Yes, that's true. That really is a lot of topics in one episode, I'd say. That is a lot of topics! And all of it for free—with ads! See you soon! Bye!"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "richtig zur Sache gehen",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "intensiv, lebhaft, hitzig oder energisch ablaufen (z. B. eine Diskussion oder ein Streit)",
+      "meaning_zh": "进入白热化；聊得火力全开/针锋相对；真刀真枪地干起来",
+      "meaning_en": "to really heat up; to get intense / get down to business",
+      "quote_de": "[00:00] Es war sehr interessant, vor allem die Aftershow. Da ging's noch mal richtig zur Sache.",
+      "example_de": "In der politischen Talkshow ging es gestern Abend beim Thema Steuern richtig zur Sache.",
+      "example_zh": "昨晚的政治脱口秀谈到税收问题时，现场辩论进入了白热化。",
+      "example_en": "On the political talk show last night, things really heated up over the topic of taxes.",
+      "audio_url": "audio/vocab/richtig_zur_sache_gehen_63296b.m4a",
+      "audio_source": "tts",
+      "context_sec": 0,
+      "context_time": "00:00"
+    },
+    {
+      "word": "aushalten",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas Unangenehmes, Schwieriges oder Widersprüchliches ertragen und akzeptieren können",
+      "meaning_zh": "承受；忍受；包容（分歧等）",
+      "meaning_en": "to endure; to put up with; to tolerate (differences)",
+      "quote_de": "[00:00] Da hat man gemerkt, Janusz und du, ihr habt manchmal unterschiedliche politische Meinungen. Und haltet das aber auch aus.",
+      "example_de": "In einer guten Freundschaft muss man es auch mal aushalten können, wenn man nicht einer Meinung ist.",
+      "example_zh": "在一段真挚的友谊中，有时也得能包容彼此意见不一致的情况。",
+      "example_en": "In a good friendship you also have to be able to tolerate not being of the same opinion.",
+      "ipa": "ˈaʊ̯shaltn̩",
+      "audio_url": "https://www.dwds.de/audio/007/aushalten.mp3",
+      "audio_source": "dwds",
+      "context_sec": 0,
+      "context_time": "00:00"
+    },
+    {
+      "word": "Arbeitsschutz",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-es, (nur Sg.)",
+      "meaning_de": "Maßnahmen und gesetzliche Vorschriften zum Schutz von Gesundheit und Sicherheit der Beschäftigten am Arbeitsplatz",
+      "meaning_zh": "劳动保护；职业安全",
+      "meaning_en": "occupational safety; workplace safety",
+      "quote_de": "[00:00] Manuel, du bist zurück von der Schulung für Arbeitsschutz.",
+      "example_de": "In Deutschland verpflichtet das Gesetz Unternehmen dazu, regelmäßig Schulungen zum Thema Arbeitsschutz durchzuführen.",
+      "example_zh": "在德国，法律要求企业定期开展职业安全培训。",
+      "example_en": "In Germany, the law obliges companies to conduct regular training sessions on occupational safety.",
+      "ipa": "ˈaʁbaɪ̯tsˌʃʊʦ",
+      "audio_url": "https://www.dwds.de/audio/014/der_Arbeitsschutz.mp3",
+      "audio_source": "dwds",
+      "context_sec": 0,
+      "context_time": "00:00"
+    },
+    {
+      "word": "Kehrseite",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -n",
+      "meaning_de": "die negative, problematische Seite einer Sache (oft: die Kehrseite der Medaille)",
+      "meaning_zh": "反面；弊端；不利的一面",
+      "meaning_en": "flip side; downside; reverse side",
+      "quote_de": "[01:52] Die Kehrseite oder das Negative ist: In Deutschland wird alles …",
+      "example_de": "Homeoffice bietet viel Flexibilität, doch die Kehrseite ist, dass man manchmal kaum noch soziale Kontakte hat.",
+      "example_zh": "居家办公提供了极大的灵活性，但弊端在于有时几乎没什么社交接触。",
+      "example_en": "Working from home offers a lot of flexibility, but the flip side is that you sometimes barely have any social contact.",
+      "ipa": "ˈkeːɐ̯zaɪ̯tə",
+      "audio_url": "https://www.dwds.de/audio/008/die_Kehrseite.mp3",
+      "audio_source": "dwds",
+      "context_sec": 110,
+      "context_time": "01:50"
+    },
+    {
+      "word": "nachweisen",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "durch Dokumente, Belege oder Fakten beweisen und belegen",
+      "meaning_zh": "证明；出示凭证；证实",
+      "meaning_en": "to prove; to document; to provide evidence of",
+      "quote_de": "[02:48] Es muss alles nachgewiesen werden, es muss unterschrieben werden, es muss dokumentiert und Unfälle müssen eingetragen werden.",
+      "example_de": "Für die Bewerbung an der Universität müssen internationale Studierende Deutschkenntnisse auf C1-Niveau nachweisen.",
+      "example_zh": "申请德国大学时，国际学生必须出具 C1 级别的德语水平证明。",
+      "example_en": "To apply to the university, international students must prove German language skills at the C1 level.",
+      "ipa": "ˈnaːxˌvaɪ̯zn̩",
+      "audio_url": "https://www.dwds.de/audio/004/nachweisen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 166,
+      "context_time": "02:46"
+    },
+    {
+      "word": "Vorschrift",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "eine verbindliche Regel, Anordnung oder gesetzliche Bestimmung",
+      "meaning_zh": "规定；规章；条文",
+      "meaning_en": "regulation; rule; requirement",
+      "quote_de": "[02:48] Und das ist in anderen Ländern mit Sicherheit nicht so, da gibt es nicht so viele Vorschriften, glaube ich.",
+      "example_de": "Auf der Baustelle gelten strenge Vorschriften: Ohne Schutzhelm darf niemand das Gelände betreten.",
+      "example_zh": "建筑工地上实行严格的规定：不戴安全帽任何人不得入内。",
+      "example_en": "Strict regulations apply on the construction site: nobody is allowed onto the premises without a hard hat.",
+      "ipa": "ˈfoːɐ̯ʃʀɪft",
+      "audio_url": "https://www.dwds.de/audio/005/die_Vorschrift.mp3",
+      "audio_source": "dwds",
+      "context_sec": 166,
+      "context_time": "02:46"
+    },
+    {
+      "word": "Arbeitnehmerrecht",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-(e)s, -e (meist Pl.)",
+      "meaning_de": "gesetzlich garantierte Schutz- und Mitbestimmungsrechte von Angestellten gegenüber Arbeitgebern",
+      "meaning_zh": "雇员权益；劳动者权利",
+      "meaning_en": "employee right; workers' right",
+      "quote_de": "[02:48] Ja, aber da gibt es dann auch nicht so viele Arbeitnehmerrechte.",
+      "example_de": "Starke Gewerkschaften setzen sich seit Jahrzehnten für faire Löhne und umfassende Arbeitnehmerrechte ein.",
+      "example_zh": "强大的工会几十年来一直致力于争取公平薪酬和全面的劳动者权益。",
+      "example_en": "Strong trade unions have been advocating for fair wages and comprehensive workers' rights for decades.",
+      "audio_url": "audio/vocab/das_arbeitnehmerrecht_402c05.m4a",
+      "audio_source": "tts",
+      "context_sec": 166,
+      "context_time": "02:46"
+    },
+    {
+      "word": "prozentual",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "in Prozenten ausgedrückt; anteilmäßig betrachtet",
+      "meaning_zh": "按百分比的；按比例来看的",
+      "meaning_en": "percentage-wise; in percentage terms",
+      "quote_de": "[03:44] Prozentual gesehen: In welchen Bereichen finden die meisten Unfälle statt und dann noch mal untergliedert die meisten tödlichen Unfälle?",
+      "example_de": "Prozentual gesehen geben junge Haushalte heute deutlich mehr Geld für Miete aus als vor zwanzig Jahren.",
+      "example_zh": "按比例来看，如今的年轻家庭花在房租上的钱明显高于二十年前。",
+      "example_en": "Percentage-wise, young households today spend significantly more money on rent than twenty years ago.",
+      "ipa": "pʁot͡sɛntuˈaːl",
+      "audio_url": "https://www.dwds.de/audio/121/prozentual.mp3",
+      "audio_source": "dwds",
+      "context_sec": 222,
+      "context_time": "03:42"
+    },
+    {
+      "word": "Die meisten Unfälle passieren im Haushalt",
+      "pos": "Redensart",
+      "article": "",
+      "plural": "",
+      "meaning_de": "bekannter deutscher Spruch, der darauf hinweist, dass die größten Alltagsgefahren oft zu Hause lauern",
+      "meaning_zh": "大多数意外都发生在家里（德国常见俗语）",
+      "meaning_en": "Most accidents happen at home (well-known German saying)",
+      "quote_de": "[05:08] Das ist so ein Spruch in Deutschland: „Die meisten Unfälle passieren im Haushalt.“ Und das stimmt auch.",
+      "example_de": "Sei vorsichtig auf der wackeligen Leiter – du weißt doch, die meisten Unfälle passieren im Haushalt!",
+      "example_zh": "踩在那架摇晃的梯子上小心点——你懂的，大多数意外都发生在家里！",
+      "example_en": "Be careful on that wobbly ladder—you know, most accidents happen at home!",
+      "audio_url": "audio/vocab/die_meisten_unfaelle_passieren_im_ha_dab454.m4a",
+      "audio_source": "tts",
+      "context_sec": 306,
+      "context_time": "05:06"
+    },
+    {
+      "word": "Geländer",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-s, -",
+      "meaning_de": "eine brusthohe Absperrung oder Haltestange an Treppen, Balkonen oder Brücken",
+      "meaning_zh": "栏杆；楼梯扶手",
+      "meaning_en": "railing; handrail; banister",
+      "quote_de": "[06:04] Es sind wirklich diese zwei Sachen: so am Geländer festhalten, wenn man die Treppe runtergeht, oder nicht aufs Handy gucken …",
+      "example_de": "Als die Stufen im Winter vereist waren, hielt sie sich beim Hinuntergehen fest am Geländer fest.",
+      "example_zh": "冬天台阶结冰时，她下楼紧紧扶着栏杆。",
+      "example_en": "When the steps were icy in winter, she held tightly onto the handrail while walking down.",
+      "ipa": "ɡəˈlɛndɐ",
+      "audio_url": "https://www.dwds.de/audio/011/das_Gelaender.mp3",
+      "audio_source": "dwds",
+      "context_sec": 362,
+      "context_time": "06:02"
+    },
+    {
+      "word": "Lebenserwartung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "die statistisch zu erwartende durchschnittliche Lebensdauer eines Menschen",
+      "meaning_zh": "预期寿命；平均寿命",
+      "meaning_en": "life expectancy",
+      "quote_de": "[06:32] Deswegen ist die Lebenserwartung von Frauen länger als die von Männern.",
+      "example_de": "Dank besserer medizinischer Versorgung ist die durchschnittliche Lebenserwartung in vielen Ländern stark gestiegen.",
+      "example_zh": "得益于更完善的医疗保障，许多国家的平均预期寿命大幅提高。",
+      "example_en": "Thanks to better medical care, average life expectancy has risen sharply in many countries.",
+      "ipa": "ˈleːbn̩sʔɛɐ̯ˌvaʁtʊŋ",
+      "audio_url": "https://www.dwds.de/audio/007/die_Lebenserwartung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 390,
+      "context_time": "06:30"
+    },
+    {
+      "word": "Sprachgefühl",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-(e)s, (nur Sg.)",
+      "meaning_de": "das intuitive Gespür dafür, was in einer Sprache korrekt, natürlich oder stilistisch angemessen klingt",
+      "meaning_zh": "语感；对语言的直觉把握",
+      "meaning_en": "feeling for language; linguistic intuition",
+      "quote_de": "[07:56] Dann habe ich ihm den Tipp gegeben, nur basierend auf meinem Sprachgefühl, dass es höflicher wäre, wenn er sagt …",
+      "example_de": "Durch viel Hören und Lesen entwickelt man beim Deutschlernen allmählich ein sicheres Sprachgefühl.",
+      "example_zh": "在学德语时，通过大量听力和阅读，人会逐渐培养出敏锐的语感。",
+      "example_en": "Through lots of listening and reading, you gradually develop a solid feeling for the language when learning German.",
+      "ipa": "ˈʃpʁaːxɡəˌfyːl",
+      "audio_url": "https://www.dwds.de/audio/030/das_Sprachgefuehl.mp3",
+      "audio_source": "dwds",
+      "context_sec": 474,
+      "context_time": "07:54"
+    },
+    {
+      "word": "zum guten Ton gehören",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "den allgemein anerkannten Regeln der Höflichkeit und des guten Benehmens entsprechen",
+      "meaning_zh": "属于基本礼节；符合社交礼仪；是起码的教养",
+      "meaning_en": "to be good manners; to be considered proper etiquette",
+      "quote_de": "[08:24] „Bitte“ und „danke“ zu sagen, gehört für viele einfach zum guten Ton.",
+      "example_de": "Wenn man zum Abendessen eingeladen wird, gehört es in Deutschland zum guten Ton, eine Kleinigkeit mitzubringen.",
+      "example_zh": "在德国受邀去别人家吃晚饭时，带份小礼物是起码的礼节。",
+      "example_en": "When you're invited to dinner in Germany, it's good manners to bring along a small gift.",
+      "audio_url": "audio/vocab/zum_guten_ton_gehoeren_8d5581.m4a",
+      "audio_source": "tts",
+      "context_sec": 502,
+      "context_time": "08:22"
+    },
+    {
+      "word": "zurückgreifen auf (+ Akk.)",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "auf ein vorhandenes Mittel, eine Alternative oder Erfahrung zurückkommen und es nutzen",
+      "meaning_zh": "转而使用；求助于；采用（某种替代方案或资源）",
+      "meaning_en": "to fall back on; to resort to; to draw upon",
+      "quote_de": "[08:24] Stattdessen greifen viele junge Menschen auf andere Formulierungen zurück, etwa mit Worten wie „vielleicht“.",
+      "example_de": "Da der Zug ausfiel, mussten wir kurzfristig auf den Fernbus zurückgreifen.",
+      "example_zh": "由于火车取消，我们不得不临时改乘长途大巴。",
+      "example_en": "Since the train was canceled, we had to fall back on the long-distance bus at short notice.",
+      "audio_url": "audio/vocab/zurueckgreifen_auf_b3a8b6.m4a",
+      "audio_source": "tts",
+      "context_sec": 502,
+      "context_time": "08:22"
+    },
+    {
+      "word": "Dringlichkeit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, (meist Sg.)",
+      "meaning_de": "der Zustand oder Eindruck, dass etwas sehr schnell, sofort und ohne Aufschub geschehen muss",
+      "meaning_zh": "紧迫性；急迫感",
+      "meaning_en": "urgency",
+      "quote_de": "[10:16] Es drückt auch eine Dringlichkeit aus oder so ein Sense of Urgency, würde man sagen, und nicht unbedingt eine Höflichkeit.",
+      "example_de": "Wegen der hohen Dringlichkeit des Projekts mussten wir das Meeting auf heute Nachmittag vorziehen.",
+      "example_zh": "由于该项目紧迫性很高，我们不得不把会议提前到今天下午。",
+      "example_en": "Because of the high urgency of the project, we had to move the meeting forward to this afternoon.",
+      "ipa": "ˈdʁɪŋlɪçkaɪ̯t",
+      "audio_url": "https://www.dwds.de/audio/008/die_Dringlichkeit.mp3",
+      "audio_source": "dwds",
+      "context_sec": 614,
+      "context_time": "10:14"
+    },
+    {
+      "word": "Eigenheit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "eine charakteristische, oft etwas ungewöhnliche Besonderheit einer Person, Sprache oder Kultur",
+      "meaning_zh": "特性；独特习性；怪癖",
+      "meaning_en": "quirk; peculiarity; characteristic trait",
+      "quote_de": "[11:12] So, von den sprachlichen Eigenheiten gehen wir zu den kulturellen Eigenheiten.",
+      "example_de": "Wer in ein neues Land zieht, lernt schnell die kleinen kulturellen Eigenheiten des Alltags kennen.",
+      "example_zh": "搬到一个新国家的人，很快就会见识到日常生活中各种小小的文化特性。",
+      "example_en": "Anyone moving to a new country quickly gets to know the little cultural quirks of everyday life.",
+      "ipa": "ˈaɪ̯ɡŋ̍haɪ̯t",
+      "audio_url": "https://www.dwds.de/audio/019/die_Eigenheit.mp3",
+      "audio_source": "dwds",
+      "context_sec": 670,
+      "context_time": "11:10"
+    },
+    {
+      "word": "anstarren",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden oder etwas lange, intensiv und unverwandt ansehen (oft unangenehm für die andere Person)",
+      "meaning_zh": "死死盯着看；直勾勾地盯住",
+      "meaning_en": "to stare at",
+      "quote_de": "[11:12] Relativ am Anfang ist mir etwas aufgefallen. Die Leute haben mich angestarrt.",
+      "example_de": "Es war ihr unangenehm, weil der Fremde gegenüber sie während der gesamten Bahnfahrt anstarrte.",
+      "example_zh": "她觉得浑身不自在，因为对面的陌生人整个乘车过程中一直死死盯着她看。",
+      "example_en": "She felt uncomfortable because the stranger sitting opposite stared at her throughout the entire train ride.",
+      "ipa": "ˈanˌʃtaʁən",
+      "audio_url": "https://www.dwds.de/audio/032/anstarren.mp3",
+      "audio_source": "dwds",
+      "context_sec": 670,
+      "context_time": "11:10"
+    },
+    {
+      "word": "sich ausheulen",
+      "pos": "Verb (trennbar, reflexiv)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "umgangssprachlich: bei jemandem seinen Kummer, Frust oder Ärger ausführlich loswerden (wörtlich: sich ausweinen)",
+      "meaning_zh": "（向某人）大吐苦水；倾诉委屈；痛痛快快哭一场",
+      "meaning_en": "to vent / cry on someone's shoulder; to pour one's heart out",
+      "quote_de": "[11:12] Ich habe mich bei einer Freundin ausgeheult, die schon seit Jahren in Basel lebt.",
+      "example_de": "Nach dem stressigen Arbeitstag musste ich mich erstmal am Telefon bei meinem besten Freund ausheulen.",
+      "example_zh": "经历了一天焦头烂额的工作后，我先得在电话里找最好的朋友大吐一番苦水。",
+      "example_en": "After the stressful workday, I first had to vent to my best friend on the phone.",
+      "audio_url": "https://www.dwds.de/audio/056/ausheulen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 670,
+      "context_time": "11:10"
+    },
+    {
+      "word": "ein Grinsen aufsetzen",
+      "pos": "Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "bewusst oder betont ein breites Lächeln/Grinsen zeigen",
+      "meaning_zh": "挂上笑容；刻意露出咧嘴大笑",
+      "meaning_en": "to put on a grin",
+      "quote_de": "[12:36] Genau in dem Moment, als wir aneinander vorbeigehen, setze ich ein großes, freundliches amerikanisches Grinsen auf.",
+      "example_de": "Obwohl er eigentlich nervös war, setzte er vor dem Publikum ein selbstbewusstes Grinsen auf.",
+      "example_zh": "尽管他心里其实很紧张，但在观众面前还是挂上了自信的笑容。",
+      "example_en": "Even though he was actually nervous, he put on a confident grin in front of the audience.",
+      "audio_url": "audio/vocab/ein_grinsen_aufsetzen_ba485f.m4a",
+      "audio_source": "tts",
+      "context_sec": 754,
+      "context_time": "12:34"
+    },
+    {
+      "word": "Konnotation",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-, -en",
+      "meaning_de": "die emotionale Nebenbedeutung, Wertung oder Assoziation, die ein Wort über seine Grundbedeutung hinaus mitschwingen lässt",
+      "meaning_zh": "（词语的）感情色彩；隐含意义；言外之意",
+      "meaning_en": "connotation",
+      "quote_de": "[14:00] Wenn man jemanden so lange anguckt und nicht die Augen weggleiten lässt, dass es unangenehm wird – das ist eine negative Konnotation –, dann starrt diese Person.",
+      "example_de": "Das Wort „ehrgeizig“ kann je nach Kontext sowohl eine positive als auch eine negative Konnotation haben.",
+      "example_zh": "“ehrgeizig（有野心的/有上进心的）”一词根据语境不同，既可以带褒义也可以带贬义色彩。",
+      "example_en": "Depending on the context, the word 'ehrgeizig' can carry either a positive or a negative connotation.",
+      "ipa": "kɔnotaˈt͡si̯oːn",
+      "audio_url": "https://www.dwds.de/audio/103/die_Konnotation.mp3",
+      "audio_source": "dwds",
+      "context_sec": 838,
+      "context_time": "13:58"
+    },
+    {
+      "word": "sich etwas antrainieren",
+      "pos": "Verb (trennbar, reflexiv)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich durch regelmäßige Übung oder Gewohnheit ein bestimmtes Verhalten oder eine Fähigkeit aneignen",
+      "meaning_zh": "通过反复练习养成（某种习惯或技能）",
+      "meaning_en": "to train oneself to do something; to acquire a habit through practice",
+      "quote_de": "[15:52] In den USA bleibt man vielleicht maximal eine halbe Sekunde hängen bei einer Person und man hat sich das antrainiert, dann sofort weiterzuschauen …",
+      "example_de": "Ich habe mir antrainiert, abends das Handy eine Stunde vor dem Schlafengehen wegzulegen.",
+      "example_zh": "我给自己养成了睡前一小时放下手机的习惯。",
+      "example_en": "I've trained myself to put my phone away an hour before going to sleep in the evening.",
+      "audio_url": "audio/vocab/sich_etwas_antrainieren_fd15fa.m4a",
+      "audio_source": "tts",
+      "context_sec": 950,
+      "context_time": "15:50"
+    },
+    {
+      "word": "etwas ernst nehmen",
+      "pos": "Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas als wichtig ansehen, gründlich prüfen und entsprechend darauf reagieren",
+      "meaning_zh": "认真对待某事；重视某事",
+      "meaning_en": "to take something seriously",
+      "quote_de": "[21:56] Und wir nehmen auch euer Feedback ernst, wenn es kommt.",
+      "example_de": "Das Unternehmen nimmt die Kritik der Kundinnen und Kunden sehr ernst und verbessert den Service.",
+      "example_zh": "这家公司非常重视顾客的批评意见，并正在改进服务。",
+      "example_en": "The company takes its customers' criticism very seriously and is improving its service.",
+      "audio_url": "audio/vocab/etwas_ernst_nehmen_f27c1c.m4a",
+      "audio_source": "tts",
+      "context_sec": 1314,
+      "context_time": "21:54"
+    },
+    {
+      "word": "auf etwas aus sein",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein bestimmtes Ziel verfolgen; es besonders auf etwas abgesehen haben",
+      "meaning_zh": "一心追求……；冲着……去的；图谋……",
+      "meaning_en": "to be after something; to be out for something",
+      "quote_de": "[28:00] Also es ist jetzt nicht so, dass wir da immer nur auf das meiste Geld aus sind.",
+      "example_de": "Er ist bei seiner Arbeit nicht nur auf schnellen Erfolg aus, sondern legt großen Wert auf Qualität.",
+      "example_zh": "他工作时并不只追求立竿见影的成功，而是非常看重质量。",
+      "example_en": "In his work he isn't just after quick success, he places great value on quality.",
+      "audio_url": "audio/vocab/auf_etwas_aus_sein_7143f4.m4a",
+      "audio_source": "tts",
+      "context_sec": 1678,
+      "context_time": "27:58"
+    },
+    {
+      "word": "ein Blick hinter die Kulissen",
+      "pos": "Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein Einblick in die verborgenen Abläufe, Hintergründe oder interne Arbeitsweise eines Projekts oder Unternehmens",
+      "meaning_zh": "走进幕后；一窥幕后真相/内部运作",
+      "meaning_en": "a look behind the scenes",
+      "quote_de": "[29:24] Cari, das war ein interessanter Blick hinter die Kulissen.",
+      "example_de": "Die Dokumentation bietet einen spannenden Blick hinter die Kulissen eines großen Opernhauses.",
+      "example_zh": "这部纪录片带领观众精彩地一窥大型歌剧院的幕后运作。",
+      "example_en": "The documentary offers a fascinating look behind the scenes of a major opera house.",
+      "audio_url": "audio/vocab/ein_blick_hinter_die_kulissen_a49db5.m4a",
+      "audio_source": "tts",
+      "context_sec": 1762,
+      "context_time": "29:22"
+    }
+  ],
+  "exercises": {
+    "source_note": "配套 B2/C1 综合练习（基于 Easy German #712 内容原创编撰）",
+    "sections": [
+      {
+        "title_de": "Teil I: Hör- und Leseverstehen (Multiple Choice)",
+        "title_zh": "第一部分：听读理解（单项选择）",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Was hat Manuel bei seiner Arbeitsschutzschulung besonders überrascht?",
+            "prompt_zh": "Manuel 在职业安全培训中对哪件事感到格外惊讶？",
+            "options": [
+              "A. Dass die meisten Unfälle im Büro passieren, weil dort zu viele Kabel liegen.",
+              "B. Dass prozentual gesehen die meisten Unfälle im Verkehr und im Haushalt passieren und nicht auf der Arbeit.",
+              "C. Dass es in Deutschland kaum Vorschriften oder Versicherungen für Arbeitsunfälle gibt."
+            ],
+            "answer": "B",
+            "explanation_zh": "Manuel 提到课上的统计图表显示，按比例来看绝大多数意外事故（包括致命事故）都发生在交通和家庭生活中，工作场所只占很小一部分，正好印证了德国俗语 „Die meisten Unfälle passieren im Haushalt“。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Warum kann das Wort „bitte“ in Sätzen wie „Kannst du bitte das Mikro anmachen?“ unhöflich wirken, und was empfehlen Cari und Manuel stattdessen?",
+            "prompt_zh": "为什么在 „Kannst du bitte das Mikro anmachen?“ 这样的句子里 „bitte“ 可能显得不礼貌？Cari 和 Manuel 推荐改用什么表达？",
+            "options": [
+              "A. Weil „bitte“ heute altmodisch ist und man stattdessen den Imperativ benutzen sollte.",
+              "B. Weil „bitte“ oft Dringlichkeit oder Ungeduld ausdrückt; höflicher klingen der Konjunktiv („Könntest du …?“) und abschwächende Wörter wie „vielleicht“.",
+              "C. Weil das Wort „bitte“ in Deutschland nur gegenüber älteren Menschen erlaubt ist."
+            ],
+            "answer": "B",
+            "explanation_zh": "两人指出，直接加 „bitte“ 往往带有催促感（drängender / Dringlichkeit），听起来甚至像下命令；而使用第二虚拟式（Könntest du ...）再搭配 „vielleicht“ 会显得更委婉客气。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Wie erklären Cari und Manuel den Unterschied beim Thema „Starren“ zwischen den USA, Deutschland und der Schweiz?",
+            "prompt_zh": "Cari 和 Manuel 如何解释美国、德国和瑞士在“盯人看（Starren）”问题上的文化差异？",
+            "options": [
+              "A. In Deutschland und der Schweiz gibt es überhaupt keine Grenze dafür, wie lange man jemanden anstarren darf.",
+              "B. Die soziale Grenze für Blickkontakt liegt einfach woanders: In den USA schaut man nach etwa einer halben Sekunde weg, im deutschsprachigen Raum oft erst nach ein paar Sekunden.",
+              "C. Schweizer starren nur Touristinnen aus den USA an, niemals Einheimische."
+            ],
+            "answer": "B",
+            "explanation_zh": "Manuel 强调这不是非黑即白的问题，德国和瑞士同样有让人不舒服的界线（比如在地铁里一直死盯也会被当成 Creep），只不过不同文化对正常目光停留时长的界线划分不同。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Welchen konkreten Tipp gibt Cari zur Aussprache des deutschen „R“?",
+            "prompt_zh": "Cari 针对德语字母 „R“ 的发音给出了什么具体建议？",
+            "options": [
+              "A. Man sollte jedes R in jedem deutschen Wort stark mit der Zunge rollen.",
+              "B. Es gibt zwei verschiedene Rs: Im Wortinneren vor einem Vokal (z. B. „hören“, „starren“) wird es ausgesprochen, am Ende einer Silbe (z. B. „gestarrt“, „Mutter“, „gehört“) klingt es dagegen fast wie ein A.",
+              "C. Das deutsche R wird immer genauso ausgesprochen wie das amerikanische R."
+            ],
+            "answer": "B",
+            "explanation_zh": "Cari 指出攻克德语 R 的第一步是分清两种 R：在音节开头或元音前（如 starren、hören）要发小舌音 R；而在音节末尾（如 gestarrt、Mutter、höher、gehört）则弱化为近似 A 的音，几乎听不到辅音 R。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Welche zwei Gründe nennen Cari und Manuel dafür, dass die automatischen KI-Transkripte auf Spotify und Apple Podcasts aktuell ausgeschaltet sind?",
+            "prompt_zh": "Cari 和 Manuel 提到目前在 Spotify 和 Apple Podcasts 关闭自动 AI 逐字稿的两个原因是什么？",
+            "options": [
+              "A. Erstens steckt das Team viel Arbeit in korrekte, interaktive Transkripte als Angebot für Mitglieder, und zweitens möchte ein Deutschlern-Podcast keine fehlerhaften Autotranskripte veröffentlichen.",
+              "B. Weil Spotify und Apple diese Funktion für deutschsprachige Podcasts technisch nicht unterstützen.",
+              "C. Weil Easy German überhaupt keine Transkripte für den Podcast erstellt."
+            ],
+            "answer": "A",
+            "explanation_zh": "一方面，经过人工校对的交互式逐字稿是面向付费会员的核心产品；另一方面，自动 AI 字幕经常出现拼写错误，作为一档德语学习播客，他们不希望给学习者展示带错误的文本。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil II: Wortschatz im Kontext (Lückentext)",
+        "title_zh": "第二部分：语境词汇填空（选词填空）",
+        "type": "cloze",
+        "word_bank": [
+          "Kehrseite",
+          "nachgewiesen",
+          "zurückgreifen",
+          "ausgeheult",
+          "antrainiert",
+          "ernst"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Manuel findet die Idee hinter dem Arbeitsschutz gut, doch die _______ ist seiner Meinung nach die riesige Bürokratie in Deutschland.",
+            "answer": "Kehrseite",
+            "explanation_zh": "die Kehrseite 意为“反面、弊端”，此处与定冠词 die 连用，指德国职业安全制度繁琐官僚的消极一面。"
+          },
+          {
+            "number": 2,
+            "text_de": "Im Firmenkontext muss jeder Unfall genau dokumentiert und _______ werden, damit die Versicherung später zahlt.",
+            "answer": "nachgewiesen",
+            "explanation_zh": "nachweisen 意为“证明、出示凭证”，此处为情态动词被动语态（muss ... nachgewiesen werden），需填第二分词 nachgewiesen。"
+          },
+          {
+            "number": 3,
+            "text_de": "Laut einem Artikel des MDR verwenden junge Menschen seltener „bitte“ und möchten lieber auf indirektere Formulierungen _______.",
+            "answer": "zurückgreifen",
+            "explanation_zh": "zurückgreifen auf (+ Akk.) 意为“转而使用、采用”，此处位于情态动词 möchten 之后，填不定式原形 zurückgreifen。"
+          },
+          {
+            "number": 4,
+            "text_de": "Weil Patricia vom intensiven Starren in der Schweiz genervt war, hat sie sich bei einer Freundin in Basel _______.",
+            "answer": "ausgeheult",
+            "explanation_zh": "sich bei jemandem ausheulen（口语）意为“向某人大吐苦水、倾诉委屈”，完成时需填第二分词 ausgeheult。"
+          },
+          {
+            "number": 5,
+            "text_de": "In den USA hat man sich kulturell _______, den Blickkontakt mit Fremden schon nach einer halben Sekunde wieder abzubrechen.",
+            "answer": "antrainiert",
+            "explanation_zh": "sich etwas antrainieren 意为“通过习惯养成、练就”，此处为完成时（hat man sich ... antrainiert），填第二分词 antrainiert。"
+          },
+          {
+            "number": 6,
+            "text_de": "Cari und Manuel betonen, dass sie das Feedback der Hörerinnen und Hörer zur Werbung sehr _______ nehmen.",
+            "answer": "ernst",
+            "explanation_zh": "etwas ernst nehmen 为固定搭配，意为“认真对待、重视某事”。"
+          }
+        ]
+      },
+      {
+        "title_de": "Teil III: Redewendungen & Ausdrücke zuordnen",
+        "title_zh": "第三部分：惯用语与核心表达配对",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "richtig zur Sache gehen",
+            "match": "sehr lebhaft, intensiv oder hitzig ablaufen",
+            "meaning_zh": "进入白热化；聊得火力全开、针锋相对",
+            "answer": "sehr lebhaft, intensiv oder hitzig ablaufen",
+            "explanation_zh": "Manuel 形容上一期会员 Aftershow 里 Cari 和 Janusz 讨论政治观点时“真刀真枪、聊得热火朝天”。"
+          },
+          {
+            "number": 2,
+            "term": "zum guten Ton gehören",
+            "match": "als selbstverständliche Regel der Höflichkeit gelten",
+            "meaning_zh": "属于基本礼节；符合社交礼仪",
+            "answer": "als selbstverständliche Regel der Höflichkeit gelten",
+            "explanation_zh": "MDR 报道中指出，对许多人而言说 „bitte“ 和 „danke“ 原本属于最基本的社交礼仪。"
+          },
+          {
+            "number": 3,
+            "term": "ein Grinsen aufsetzen",
+            "match": "bewusst ein sehr breites, deutliches Lächeln zeigen",
+            "meaning_zh": "刻意挂上灿烂的咧嘴大笑",
+            "answer": "bewusst ein sehr breites, deutliches Lächeln zeigen",
+            "explanation_zh": "听众 Patricia 讲述自己在与瑞士路人一路沉默对视后，擦肩而过时故意挂上一个热情的美式大笑。"
+          },
+          {
+            "number": 4,
+            "term": "auf etwas aus sein",
+            "match": "gezielt nach einem bestimmten Vorteil oder Ziel streben",
+            "meaning_zh": "一心追求……；冲着……去的",
+            "answer": "gezielt nach einem bestimmten Vorteil oder Ziel streben",
+            "explanation_zh": "Manuel 澄清团队并不是一味只冲着赚最多钱去的，只要会员足够多，他们很乐意关掉播客广告。"
+          },
+          {
+            "number": 5,
+            "term": "ein Blick hinter die Kulissen",
+            "match": "ein Einblick in interne Abläufe und Hintergründe eines Projekts",
+            "meaning_zh": "走进幕后；一窥内部运作",
+            "answer": "ein Einblick in interne Abläufe und Hintergründe eines Projekts",
+            "explanation_zh": "节目尾声 Manuel 总结这一段关于广告、逐字稿与商业模式的坦诚分享是一次有趣的“幕后揭秘”。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1130 @@
+{
+  "id": "eg-708",
+  "number": 708,
+  "channel": "easygerman",
+  "title_de": "708: So hilft eine Hebamme",
+  "title_zh": "第 708 期：助产士如何提供帮助",
+  "title_en": "708: How a Midwife Helps",
+  "host": "Cari",
+  "guest": "Izabela (Hebamme)",
+  "duration": "32:20",
+  "pub_date": "2026-11-07",
+  "audio_url": "https://easy-german.cdn.svmaudio.com/secure/af6cfb97-64a0-421a-aeab-b7531633e485/egp708.mp3?dest-id=3776181",
+  "episode_link": "https://www.easygerman.fm/708",
+  "source_pdf": "ASR 转写（Easy German 官方免费音频）",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-13",
+  "summary_zh": "本期 Easy German 播客由 Cari 主持，特别邀请了来自波兰、目前在德国执业的助产士兼播客听众 Izabela 做客，深入浅出地介绍德国的助产士制度与生育照护体系。Izabela 首先从词源聊起，解释了助产士（Hebamme）如何贯穿孕期产检（Vorsorge）、接生以及产后“月子期”（Wochenbett）的完整陪伴，并坦诚剖析了德国助产士人手短缺的现状——建议准妈妈们最晚在孕早期（第 12 周前）就通过个人网站或官方平台 ammely.de 着手寻找。随后两人细致探讨了初次面谈、跨文化分娩观念与新兴的“催眠分娩”（Hypnobirthing），厘清了妇科医生与助产士的产检分工，并重点解答了听众最关心的费用与分娩地点问题：在德国法定医保覆盖全部标准服务，而一对一接生的签约私人助产士（Beleghebamme）需额外支付待命费；医院则按专科配备分为 Level 1 至 Level 4。节目最后，Izabela 分享了服务外籍家庭时常见的语言障碍、行政手续误区，以及产后长达数月的密集上门家访与哺乳指导服务。",
+  "summary_en": "In this episode of the Easy German Podcast, Cari welcomes Izabela—a podcast listener from Poland who works as a midwife (Hebamme) in Germany—for a practical deep dive into midwifery and having a baby in Germany. Starting with the etymology of \"Hebamme,\" Izabela explains how midwives accompany families across prenatal care (Vorsorge), childbirth, and the postpartum recovery period (Wochenbett). She candidly addresses Germany's midwife shortage, advising expectant mothers to begin searching as early as the first trimester (by week 12) via personal websites or the official ammely.de platform. They discuss initial get-to-know-you meetings, cultural differences around birth, the growing interest in Hypnobirthing, and how checkups are divided between gynecologists and midwives. After a brief break about the Easy German Conversation Membership, Izabela clarifies health insurance coverage—statutory insurance pays for all standard care, while an affiliated on-call midwife (Beleghebamme) involves an extra standby fee—and breaks down German hospital tiers from Level 1 to Level 4. She wraps up by highlighting language barriers, bureaucratic hurdles for international families, and the extensive postnatal home visits and breastfeeding support available after birth.",
+  "blocks": [
+    {
+      "type": "question",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Thema 1: Zu Gast: Hebamme Izabela – Berufsbild, Geburt & Wochenbett",
+      "zh": "话题一：做客嘉宾助产士 Izabela——职业介绍、分娩与月子期（产褥期）",
+      "en": "Topic 1: Guest Midwife Izabela – The Profession, Childbirth & Postpartum Recovery"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Izabela",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Halli, hallo. Herzlich willkommen zurück im Easy German Podcast und Dzień dobry! Denn ich habe heute Besuch aus Polen und das ist nicht Janusz Hamerski, sondern wer bist du? Ich bin Izabela, ich bin Hebamme und ja, als Hebamme habe ich auch hier in Deutschland gestartet und da freue ich mich darüber zu reden. Und du bist auch Zuhörerin von unserem Podcast. Richtig. Das finden wir immer ganz besonders toll, wenn sich Menschen aus unserer Community melden und sagen: Hey, ich habe hier ein Thema, darüber habt ihr noch nie gesprochen und das ist aber auch wichtig für Menschen,",
+      "zh": "哈喽大家好！欢迎回到 Easy German 播客，Dzień dobry（波兰语：你好）！因为今天我迎来了一位来自波兰的客人，而且可不是 Janusz Hamerski 哦，那你是谁呢？我是 Izabela，是一名助产士，而且我也已经在德国开启了助产士的执业生涯，非常高兴能来聊聊这个话题。而且你还是我们播客的听众呢！没错。每当有社区里的听众主动联系我们说：“嘿，我这里有个你们从来没聊过的话题，而且这对……人群也很重要”，我们总是觉得特别棒——",
+      "en": "Hello everyone! Welcome back to the Easy German Podcast and Dzień dobry! Today I have a guest from Poland, and it's not Janusz Hamerski—so who are you? I'm Izabela, I'm a midwife, and yes, I've also started working as a midwife here in Germany, and I'm really excited to talk about it. And you're also a listener of our podcast. That's right. We always find it especially wonderful when people from our community reach out and say, hey, I have a topic you've never talked about before, and it's also important for people"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Izabela",
+      "start_sec": 56,
+      "time": "00:56",
+      "de": "die neu in Deutschland sind. Das hat Izabela gemacht. Ihr könnt das übrigens auch machen. Bei easygerman.org/yourstory oder youridea funktioniert auch. Da könnt ihr uns jederzeit eine Nachricht schreiben und sagen: Hey, hier bin ich, ich würde gerne mal über folgendes Thema sprechen. Und das hast du gemacht, Izabela. Und das hat mich total begeistert, denn du bist Hebamme in Deutschland. Und das ist heute auch Thema der Woche. Wir wollen heute mit dir darüber sprechen: Einmal, was ist das überhaupt für ein Beruf? Aber vor allem auch wollen wir Menschen helfen – jungen, werdenden Müttern und Familien, die vielleicht demnächst ein Kind bekommen möchten in Deutschland. Da hast du ein paar Tipps, wie das geht. Ja, total. Was ist denn überhaupt erst mal eine Hebamme? Ja, eine Hebamme,",
+      "zh": "对刚来到德国的人来说非常重要。Izabela 就这样联系了我们。顺便说一句，你们也可以这么做哦，访问 easygerman.org/yourstory 或者 youridea 都可以。你们随时可以在那里给我们发消息说：“嘿，我在这儿，我很想聊聊下面这个话题。”Izabela，你就是这么做的，而且这让我特别兴奋，因为你在德国当助产士。这也是我们今天的“本周话题”。今天我们想和你聊聊：首先，这到底是一份什么样的职业？但更重要的是，我们想帮助那些年轻的准妈妈和家庭——也许他们近期打算在德国生孩子。你肯定有不少实用建议告诉大家该怎么操作吧。是的，当然！那我们先从最基本的说起：到底什么是“助产士（Hebamme）”呢？嗯，助产士就是——",
+      "en": "who are new to Germany. That's what Izabela did. By the way, you can do that too—at easygerman.org/yourstory, or youridea works as well. You can write us a message anytime and say, hey, here I am, I'd love to talk about the following topic. And that's what you did, Izabela. And I was totally thrilled, because you're a midwife in Germany. And that's also our Topic of the Week today. We want to talk with you today about, first, what kind of profession this actually is. But above all, we want to help people—young, expectant mothers and families who might soon want to have a child in Germany. You've got some tips on how that works. Yes, totally. First of all, what actually is a midwife? Well, a midwife,"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 112,
+      "time": "01:52",
+      "de": "Hebamme, das ist eine Frau, die schwangere Frauen und frischgebackene Mamas und Familien begleitet, auf dem wirklich wunderbaren Weg, Eltern zu werden, und richtig schöne positive Erinnerungen, auch in schweren Momenten, danach zu haben. Hebamme, man kann das noch verstehen, „heben“ ist da mit drin – hebt ein Kind. Genau, genau. Also vom Heben kommt das. Und dann, ich denke, das ist auch so mit Umarmung gemeint, dass wir Beschützer von den Frauen und von Kindern sind. Und das Wort „Amme“ ist aus dem Althochdeutschen und heißt eigentlich Großmutter oder alte Frau. Vielleicht waren das früher die alten Frauen, die die Kinder gehoben haben. Es gibt aber auch männliche Hebammen. Ja, voll.",
+      "zh": "助产士是指在孕妇、新手妈妈和家庭踏上成为父母这段无比美妙的旅程时一路陪伴她们的女性，帮助她们即便在艰难时刻之后也能留下非常美好、积极的回忆。说到 Hebamme 这个词，我们还能看出词源来，里面包含了 heben（托起、抱起）——托起一个孩子。没错没错，就是来自 heben。而且我觉得这也带有一种拥抱、呵护的意味，象征着我们是女性和孩子的守护者。至于 Amme 这个词，它源自古高地德语，本意其实是祖母或年长的女性。也许古时候就是由年长的女性来接生、托起新生儿的。不过现在也有男性助产士对吧？对，完全有。",
+      "en": "a midwife is a woman who accompanies pregnant women, newly minted moms, and families on the truly wonderful journey of becoming parents, helping them come away with really lovely, positive memories even through difficult moments. With \"Hebamme,\" you can still tell—\"heben\" (to lift) is in there, lifting a child. Exactly, exactly. So it comes from \"heben.\" And then, I think it also carries the sense of an embrace, that we are protectors of women and children. And the word \"Amme\" comes from Old High German and actually means grandmother or older woman. Maybe back then it was the older women who lifted the babies. But there are also male midwives. Yes, totally."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 168,
+      "time": "02:48",
+      "de": "Die machen das richtig wunderbar. Okay, interessant. Seit wann bist du denn Hebamme? Ich bin Hebamme seit 2013. Ich habe den Abschluss in Polen gemacht mit Bachelor. Und ja, dann habe ich ein paar Jahre gearbeitet in dem Beruf. Daneben habe ich noch mein Masterstudium als Pädagogin abgeschlossen, damit ich ein bisschen mehr die Frauen unterstützen kann. Da hat mir etwas auch gefehlt.",
+      "zh": "他们做得非常棒。好有意思！那你从什么时候开始当助产士的呢？我从 2013 年起就是助产士了。我在波兰拿到了本科学位，然后在这个行业工作了几年。与此同时，我还完成了教育学硕士学位，以便能给女性提供更多方面的支持。因为我之前觉得自己还欠缺一点这方面的东西——",
+      "en": "They do a truly wonderful job. Okay, interesting. How long have you been a midwife? I've been a midwife since 2013. I graduated in Poland with a bachelor's degree. And yes, then I worked in the profession for a few years. Alongside that, I also completed my master's degree in pedagogy so that I could support women a bit more. I felt like something was missing for me there,"
+    },
+    {
+      "type": "host",
+      "speaker": "Izabela & Cari",
+      "start_sec": 196,
+      "time": "03:16",
+      "de": "Also in den Hausbesuchen vor allem, wie entwickelt sich das Baby und was für Bedürfnisse hat die Familie. Und ja, das war richtig toll, dass ich so was gemacht habe. Das klingt richtig, richtig schön. Was macht denn eine Hebamme? Also viele kennen das wahrscheinlich als die Person, die hilft bei einer Geburt direkt. Also du führst die Geburt durch, das ist dann in der Regel ...",
+      "zh": "特别是在上门家访的时候，比如观察宝宝是如何发育的，以及这个家庭有哪些需求。所以能进修这个真的太棒了。听起来真是太美好了！那助产士具体都做些什么呢？很多人对助产士的印象，大概就是直接帮忙接生的那个人。也就是说由你来主导接生，通常情况下……",
+      "en": "especially during home visits—how the baby is developing and what needs the family has. And yes, it was really great that I did that. That sounds really, really lovely. So what does a midwife do? Many people probably know her as the person who helps directly during childbirth. So you conduct the birth, and usually there is..."
+    },
+    {
+      "type": "guest",
+      "speaker": "Cari & Izabela",
+      "start_sec": 224,
+      "time": "03:44",
+      "de": "kein Arzt, keine Ärztin dabei, sondern eine Hebamme führt die Geburt durch oder hilft den Frauen bei der Geburt. Richtig. Wir begleiten die Geburt von Anfang an bis zum Ende und tatsächlich bei der Geburt darf die Hebamme sein und am Ende eine zweite Hebamme oder ein Arzt zusätzlich, das machen wir, wenn das Kind kommt, als eine zusätzliche Hilfe, falls es gebraucht wird.",
+      "zh": "并没有男医生或女医生在场，而是由助产士来接生，或者协助女性分娩。没错。我们从头到尾陪伴整个分娩过程。事实上在德国分娩时必须有（法律规定由）助产士在场，到最后宝宝快出来的时候，通常会再叫来第二位助产士或者一位医生作为额外协助，以备不时之需。",
+      "en": "no doctor present, rather a midwife conducts the birth or helps the women give birth. Right. We accompany the birth from beginning to end, and actually at a birth there must be a midwife, and at the very end a second midwife or a doctor joins in—we do that when the baby is coming, as extra help in case it's needed."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 252,
+      "time": "04:12",
+      "de": "Und da dürfen es keine zwei Ärzte sein, sozusagen. Dann darf nur die Hebamme bei der Geburt helfen am Ende. Aber das heißt, da sind auch schon Ärzte, Ärztinnen anwesend bei der Geburt oder nicht immer? Ja, die sind anwesend. Wir klingeln, weil wir wissen, dass das Köpfchen schon kommt. Und bitten den Arzt zur Geburt, und in der Klinik kommt tatsächlich der Arzt",
+      "zh": "而且可以说，不能只有两位医生在场（而没有助产士），最后必须要有助产士来接生。不过这意思是，分娩时通常也会有医生在场，还是不一定呢？是的，他们会在场。当我们知道宝宝的头已经快出来时，就会按铃请医生过来接生，在医院里医生确实会过来，",
+      "en": "And so to speak, it can't just be two doctors—there has to be a midwife helping at the birth at the end. But does that mean doctors are already present during the birth, or not always? Yes, they are present. We ring the bell because we know the baby's little head is already coming, and ask the doctor to come for the delivery, and in the hospital the doctor really does come"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 280,
+      "time": "04:40",
+      "de": "und ist da bei der Entwicklung des Kindes anwesend. Aber wenn man eine Hausgeburt oder im Geburtshaus entbindet, dann kommt meistens die zweite Hebamme dazu. Sehr, sehr spannend. Aber eine Hebamme macht deutlich mehr als nur die Geburt selbst. Was machst du noch als Hebamme? Genau, wir können auch die ganze Schwangerschaft begleiten und auch im Wochenbett, also nach der Geburt, wir beraten",
+      "zh": "并在宝宝娩出的那一刻在场。但如果选择在家分娩（Hausgeburt）或在助产中心（Geburtshaus）分娩，那么通常是由第二位助产士过来协助。非常非常有意思！不过助产士的工作远不止接生本身。作为助产士，你还做些什么呢？没错，我们还可以全程陪伴整个孕期，并且在“月子期（Wochenbett）”，也就是产后阶段，为",
+      "en": "and is present as the baby is delivered. But if someone gives birth at home or in a birthing center, then usually a second midwife joins in. Very, very interesting. But a midwife does much more than just the birth itself. What else do you do as a midwife? Exactly, we can also accompany the entire pregnancy as well as the postpartum period—the \"Wochenbett,\" meaning after the birth—we advise"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela",
+      "start_sec": 308,
+      "time": "05:08",
+      "de": "die Frauen und die Familien auch in der Zeit. Wir können auch die ganze Vorsorge übernehmen, wenn die Frau sich dafür entscheidet. Es muss nicht so sein, dass jede Frau die Untersuchungen bei dem Arzt hat. Da gibt es so bestimmte Untersuchungen, die bei ihm stattfinden sollten. Aber alle anderen, die regelmäßig stattfinden, die können auch bei der Hebamme stattfinden, in der Hebammenpraxis oder einfach zu Hause,",
+      "zh": "产妇和家庭提供咨询指导。如果孕妇愿意的话，我们甚至可以承担全部的产前检查（Vorsorge）。并不一定每位孕妇都必须去医生那里做所有产检。虽然有几项特定的检查确实应该在医生那里做，但其他所有常规的定期检查，都可以在助产士那里完成——无论是在助产士诊所，还是直接上门在家里做，",
+      "en": "the women and families during that time as well. We can also take over the entire prenatal care if the woman chooses to do so. It doesn't have to be the case that every woman has all her checkups with a doctor. There are certain specific exams that should take place with the doctor. But all the other regular checkups can also take place with the midwife, in a midwifery practice or simply at home,"
+    },
+    {
+      "type": "host",
+      "speaker": "Izabela & Cari",
+      "start_sec": 336,
+      "time": "05:36",
+      "de": "wenn man das auch anbietet. Okay, das ist spannend. Izabela, jetzt haben wir schon einige Vokabeln gelernt, die wir vielleicht erklären müssen. Ich glaube, „die Geburt“, das ist noch das Wort, was die meisten kennen. Wenn ein Kind geboren wird, das ist die Geburt. Dann hast du das Wort „Wochenbett“ benutzt. Was bedeutet das? Ich glaube, das Wort kennen vielleicht auch viele Menschen gar nicht, die keine Kinder haben und die sich damit noch nie beschäftigt haben. Was ist ein Wochenbett?",
+      "zh": "只要助产士提供这项服务就行。哇，这太有意思了。Izabela，刚才我们已经学到了好几个可能需要解释一下的词汇。我想 die Geburt（分娩/出生）大多数人都认识，孩子降生就是 Geburt。接着你用到了 Wochenbett 这个词，它是什么意思呢？我觉得很多没有孩子、也从没了解过这方面内容的人，可能根本不认识这个词。什么是 Wochenbett？",
+      "en": "if the midwife offers that too. Okay, that's fascinating. Izabela, we've already learned quite a few vocabulary words that we should maybe explain. I think \"die Geburt\" (birth) is still a word most people know—when a child is born, that's \"die Geburt.\" Then you used the word \"Wochenbett.\" What does that mean? I think a lot of people who don't have kids and have never looked into this might not know that word at all. What is a \"Wochenbett\"?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela",
+      "start_sec": 364,
+      "time": "06:04",
+      "de": "Wochenbett, das ist die Zeit der Erholung für die Mutter und das Kind nach der Geburt. Wir begleiten die Frauen im frühen Wochenbett, sagen wir mal bis zum 10. Tag des Lebens, und ab dem elften Tag des Lebens fängt das späte Wochenbett an und wir begleiten die Frauen bis zur 12. Woche nach der Geburt. Da haben sie den Anspruch tatsächlich, die Besuche zu bekommen.",
+      "zh": "Wochenbett（产褥期/月子期）就是产后妈妈和宝宝休养恢复的时期。我们会在早期产褥期陪伴产妇，也就是宝宝出生后大约前 10 天；从第 11 天开始进入晚期产褥期，我们会一直陪伴到产后第 12 周。在这段时间内，产妇确实享有获得助产士上门探访的法定权利。",
+      "en": "\"Wochenbett\" (the postpartum period) is the time of recovery for the mother and child after the birth. We accompany women during the early postpartum period, let's say up to the 10th day of life, and starting on the eleventh day of life, the late postpartum period begins and we accompany women up to the 12th week after birth. During that time, they actually have a legal entitlement to receive those visits."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 392,
+      "time": "06:32",
+      "de": "Und ja, wenn man eine Hebamme hat, dann kann man auch das Ganze nutzen. Genau. Wir sagen so Wochenbett, dann vergleichen Frauen das irgendwie immer mit: Ja, dann muss man irgendwie nach der Geburt Wochen im Bett bleiben. Und da redet man über so einen Satz wie: Ja, eine Woche sollte man im Bett bleiben, eine Woche rund um das Bett, eine Woche raus aus dem Bett, damit man irgendwie langsam ankommt und nicht sofort irgendwie ins Leben startet, als ob nichts passiert wäre. Genau. Je nach Geburt brauchen die Frauen auch tatsächlich dann erst mal einige Zeit, um sich zu erholen. Das ist ja auch teilweise ein großer Eingriff in den Körper. Also je nachdem, wie eine Geburt abläuft, kann ja auch sein,",
+      "zh": "是的，只要你找到了助产士，就可以享受这一整套服务。没错。因为我们叫它 Wochenbett（字面意思是“几周卧床”），女性们总是会联想成：“哦，那生完孩子后是不是得在床上躺好几周呀？”这里还有一句俗话叫：“一周卧床休息，一周在床边活动，一周下床慢慢恢复”，这样产妇才能循序渐进地适应新角色，而不是像什么都没发生过一样立刻冲回日常生活。没错，根据分娩情况的不同，女性确实需要先花一段时间来恢复元气。毕竟分娩在某种程度上也是对身体的一次巨大考验和介入。视分娩过程而定，它可能会——",
+      "en": "And yes, if you have a midwife, then you can make use of all of that. Exactly. Because we call it \"Wochenbett\" (literally \"weeks-bed\"), women always kind of compare it to having to stay in bed for weeks after giving birth. And people talk about this saying: you should stay one week in bed, one week around the bed, and one week getting out of bed, so you slowly settle in and don't immediately jump back into everyday life as if nothing happened. Right. Depending on the birth, women really do need some time to recover first. After all, it's partly a major physical intervention on the body. So depending on how a birth goes, it can"
+    },
+    {
+      "type": "question",
+      "start_sec": 448,
+      "time": "07:28",
+      "de": "Thema 2: Wann und wie findet man eine Hebamme? Fachkräftemangel & Kennenlernen",
+      "zh": "话题二：何时以及如何寻找助产士？人手短缺现状与初次见面",
+      "en": "Topic 2: When and How to Find a Midwife? Staff Shortage & Getting to Know Each Other"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Izabela",
+      "start_sec": 448,
+      "time": "07:28",
+      "de": "mal ideal ablaufen, kann auch sehr anstrengend ablaufen und auch körperlich eine riesige Herausforderung sein. Fangen wir mal ganz viel früher an vor der Geburt. Wann kontaktiert man denn eigentlich eine Hebamme? Wann fängt das an? Super unterschiedlich. Ich denke, das ist auch streng davon abhängig, wo man wohnt, ob das eine richtig große Stadt ist oder irgendwie ein Dorf und da gibt es vielleicht weniger Hebammen,",
+      "zh": "有时非常顺利，有时也可能极其耗费体力，对身体构成巨大的挑战。那我们把时间线往回拉，从分娩之前很久说起吧。到底应该什么时候联系助产士？什么时候开始找呢？这因人而异、差别很大。我觉得这也高度取决于你住在哪里，是住在大城市，还是住在可能助产士较少的乡村——",
+      "en": "sometimes go ideally, and sometimes be very exhausting and a huge physical challenge. Let's start much earlier, before the birth. When do you actually contact a midwife? When does that begin? It varies a lot. I think it also strongly depends on where you live—whether it's a really big city or a village where there might be fewer midwives—"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 476,
+      "time": "07:56",
+      "de": "aber sowieso lohnt es sich tatsächlich, bis zur zwölften Woche, sage ich mal, schon mit der Suche zu starten. Zwölfte Woche, das ist noch ganz am Anfang. Ja, ganz am Anfang. Also das erste Trimenon an sich, das ist die Zeit, weil wir planen richtig im Voraus unsere Begleitungen pro Monat. Wir als Hebammen, wir sind auch nicht in der Lage, eine unendliche Zahl von Frauen zu begleiten, weil ja, die Woche ist auch irgendwie begrenzt und aus dem Grund sind unsere Kapazitäten ziemlich eng, sage ich mal. Und ja, je früher, desto besser, die Chancen steigen tatsächlich, die Hebamme auszuwählen, die uns wirklich passt, sage ich mal so, weil ... Aha, das ist der zweite Punkt. Man kann eine Hebamme selber auswählen. Wie findet man die denn überhaupt?",
+      "zh": "不过无论如何，我建议最晚在怀孕第 12 周之前就着手开始找。第 12 周，那还处于孕最早期呢！对，就是最早期，也就是孕早期（第一孕期）。因为我们每个月接多少位孕妇都是提前很早就规划好的。作为助产士，我们也不可能同时陪伴无限多位孕妇，毕竟一周的时间有限，所以我们的接诊名额非常紧张。而且确实是越早越好，这样选到真正合拍的助产士的几率也会大大提高，因为……啊哈，这就是第二个重点了：原来助产士是可以自己挑选的！那到底该怎么找呢？",
+      "en": "but either way, it's really worth starting the search by the twelfth week, I'd say. Twelfth week—that's still right at the beginning! Yes, right at the beginning. The first trimester itself, that's the time, because we plan our monthly caseloads well in advance. As midwives, we aren't able to care for an unlimited number of women, because a week only has so many hours, and for that reason our capacities are pretty tight, I'd say. And yes, the earlier the better—your chances actually go up of choosing the midwife who really fits you, because... Aha, that's the second point. You can choose a midwife yourself. How do you even find one?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela",
+      "start_sec": 532,
+      "time": "08:52",
+      "de": "Ja, meistens googeln die Frauen und das ist schon nicht so schlecht, weil viele Hebammen haben eigene Webseiten. Und die kann man auch direkt per E-Mail oder durch so ein Anfrageformular einfach kontaktieren. Aber es gibt auch so eine Plattform mit Hebammen vom Deutschen Hebammenverband und das heißt ammely.de. Da sind wir, man kann eine Hebamme durch eine Postleitzahl einfach suchen. Und somit kann man sie auch kontaktieren. Und ich denke, das ist der schnellste Weg am Anfang irgendwie, die Hebammen zu recherchieren: Wer ist in der Nähe und wer bietet was an? Weil das ist auch super unterschiedlich, wie die Hebamme ausgebildet ist, was für eine Weiterbildung sie dann noch dazu gemacht hat und ob sie noch extra Leistungen",
+      "zh": "嗯，大多数女性会直接用谷歌搜索，这办法其实还不错，因为很多助产士都有自己的个人网站，可以通过电子邮件或者在线咨询表单直接联系她们。此外，德国助产士协会（Deutscher Hebammenverband）还推出了一家专门的助产士平台，叫做 ammely.de。我们都在上面，只要输入邮政编码就能轻松搜索附近的助产士并直接联系。我觉得这是一开始查找助产士最快捷的方式：看看谁在附近、各自都提供什么服务。因为每位助产士受过的培训、额外参加过的进修课程，以及是否提供额外的特色服务，都有很大差别。",
+      "en": "Well, mostly women Google it, and that's actually not bad at all, because many midwives have their own websites. And you can easily contact them directly by email or through an inquiry form. But there's also a midwife platform run by the German Midwives Association, and it's called ammely.de. We're listed there, and you can simply search for a midwife by postal code and contact them that way. I think that's the fastest way at the start to research midwives—who is nearby and who offers what. Because it varies hugely how each midwife was trained, what further training she has done, and whether she offers extra services."
+    },
+    {
+      "type": "guest",
+      "speaker": "Cari & Izabela",
+      "start_sec": 588,
+      "time": "09:48",
+      "de": "anbietet. Okay. Ist das denn so, gibt es in Deutschland genug Hebammen? Nein. Nein. Es gibt tatsächlich Frauen, die verzweifelt noch anrufen und sagen: Also jede sagt mir ab, niemand hat Zeit für mich. Und das sind Frauen, die um die 25., 30. Schwangerschaftswoche eine Hebamme suchen. Und da haben sie wirklich Sorgen. Das ist genau das Problem. Wir sind nicht ausreichend. Wir reichen einfach nicht aus für alle Frauen, die schwanger sind. Manche Frauen wünschen sich auch keine Hebammenbegleitung, ganz bewusst. Aber die, die eine gute Hebammenbegleitung hatten, die empfehlen immer wieder, tatsächlich so eine Begleitung zu nutzen. Und warum wir nicht ausreichend sind, das ist auch noch ein Thema.",
+      "zh": "好吧。那实际情况是怎样，德国的助产士够用吗？不够，完全不够。真的有很多孕妇绝望地打来电话说：“每个人都拒绝我，没人为我有空。”尤其是那些到怀孕第 25、30 周才开始找助产士的孕妇，她们真的会非常焦虑。问题就在这里：我们的人手远远不够，根本满足不了所有孕妇的需求。当然，有些女性是有意识地选择不需要助产士陪伴；但凡是体验过优质助产士照护的妈妈，都会一再向别人推荐一定要找助产士。至于为什么我们人手不足，这又是另一个大话题了。",
+      "en": "Okay. So is it true—are there enough midwives in Germany? No. No. There really are women who call in desperation and say, everyone is turning me down, nobody has time for me. And those are women looking for a midwife around the 25th or 30th week of pregnancy, and they're genuinely worried. That's precisely the problem. There aren't enough of us. We simply aren't enough for all the women who are pregnant. Some women consciously choose not to have midwifery care, of course. But those who have had a good midwife always recommend taking advantage of it. And why there aren't enough of us is a whole topic in itself."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela",
+      "start_sec": 644,
+      "time": "10:44",
+      "de": "Ja, es gibt letztens auch weniger Geburten. Damit ist auch, ja, das ist ein begrenztes Budget, was ein Krankenhaus hat für Hebammen. Wir steigen auch in die Freiberuflichkeit ein und da versuchen wir irgendwie uns selbst zu entwickeln, das Geld zu verdienen, die Frauen tatsächlich in der Schwangerschaft und im Wochenbett zu begleiten, oder wir bieten irgendwelche Kurse an.",
+      "zh": "是的，近来出生率也有所下降，因此医院能分配给助产士的预算也很有限。我们中不少人会转向自由职业，试着自己开拓发展、谋生赚钱，专门在孕期和产褥期陪伴产妇，或者开设各类课程。",
+      "en": "Yes, recently there have also been fewer births. With that comes a limited budget that a hospital has for midwives. Many of us also go into freelance work, trying to develop ourselves professionally, earn our living, really accompany women through pregnancy and the postpartum period, or offer various courses."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela",
+      "start_sec": 672,
+      "time": "11:12",
+      "de": "Da gibt es auch andere Arbeitsplätze, wie im Gesundheitsamt zum Beispiel, kann man auch als eine Hebamme oder Familienhebamme arbeiten. Und so trennen sich die Wege irgendwie, denn es ist auch eine Arbeit, die nicht für jede Hebamme ist: Nicht jede Hebamme nach der Ausbildung wählt aus, im Krankenhaus zu bleiben, im Schichtsystem und die Frauen einfach ständig bei der Geburt zu begleiten.",
+      "zh": "此外还有其他就业岗位，比如在卫生局（Gesundheitsamt）也可以担任助产士或家庭助产士（Familienhebamme）。就这样，大家的职业道路各自分流了。毕竟在医院工作并不适合每一位助产士——并不是每个刚毕业的助产士都愿意留在医院里熬倒班制、日复一日不停地在产房接生。",
+      "en": "There are other workplaces too—for example at the public health department, where you can work as a midwife or a family midwife. And so our paths kind of diverge, because it's also a job that isn't for every midwife: not every midwife chooses after training to stay in a hospital working in shifts and constantly attending births."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Izabela",
+      "start_sec": 700,
+      "time": "11:40",
+      "de": "Okay, wir haben jetzt schon gelernt, dass es gar nicht so einfach ist, unter Umständen eine Hebamme zu finden. Gehen wir noch mal zurück. Nehmen wir mal an, man hat jetzt eine gefunden, möglichst früh. Ab wann beginnt dann die Arbeit mit der Hebamme? Ja, an sich kann das erste Treffen sofort stattfinden. Meistens warten wir aber so, bis die 8., 10., 12. Woche",
+      "zh": "好，我们刚才已经了解到，在某些情况下要找到一位助产士还真不容易。那我们再回到流程上：假设现在好不容易尽早找到了一位助产士，那么和助产士的合作从什么时候正式开始呢？其实原则上第一次见面马上就可以约。但大多数时候我们会等到第 8、第 10 或第 12 周",
+      "en": "Okay, so we've already learned that under certain circumstances it's not that easy to find a midwife. Let's step back. Suppose you've found one now, as early as possible. When does the work with the midwife actually start? Well, in principle the first meeting can take place right away. Usually, though, we wait until around the 8th, 10th, or 12th week"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela",
+      "start_sec": 728,
+      "time": "12:08",
+      "de": "da ist, und da haben wir so ein Kennenlerngespräch, wo wir uns vorstellen können, wo wir unseren Behandlungsvertrag auch erklären, wie wir arbeiten, wie wir erreichbar sind, was die Frau von uns erwarten kann und ja, ob es tatsächlich irgendwie vibet, sage ich mal so. Es muss ja viben. Viele Frauen wollen das. Und für uns Hebammen ist das auch wichtig, weil wir werden uns wirklich regelmäßig sehen. Und das ist eine ziemlich intime Beziehung, nenne ich das so. Sie wollen uns vertrauen. Und wir wollen auch als Hebammen, dass die Frauen unsere Beratung auch wahrnehmen und das, was wir anbieten, irgendwie auch ausprobieren.",
+      "zh": "左右，然后安排一次初次见面洽谈（Kennenlerngespräch）。在这场谈话中，我们会互相介绍，讲解我们的照护服务合同（Behandlungsvertrag），说明我们的工作方式、联系方式、孕妇可以对我们有什么期待，还有就是看看彼此气场合不合——用口语说就是“有没有感觉（viben）”。气场必须得合得来，很多女性都很看重这一点。对我们助产士来说同样很重要，因为以后我们会非常频繁地见面，这算得上是一种相当亲密的关系。她们需要能够信任我们，而我们作为助产士也希望产妇能够真正听取我们的建议，并愿意去尝试我们提供的方法。",
+      "en": "arrives, and then we have a get-to-know-you meeting where we can introduce ourselves, explain our care agreement, how we work, how to reach us, what the woman can expect from us, and yes, whether we actually \"vibe,\" as I'd put it. There has to be a good vibe. Many women want that. And for us midwives it's important too, because we're going to see each other really regularly. And it's a pretty intimate relationship, as I call it. They want to trust us, and as midwives we also want women to actually take our advice on board and try out the things we offer."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 784,
+      "time": "13:04",
+      "de": "Weil es ist super unterschiedlich. Es gibt viele Kulturen und in jeder Kultur sieht die Geburt und die damit verbundene Erholung danach total anders aus. Und wir wollen irgendwie so einen Zusammenpunkt finden und auch so ein bisschen schauen: Wie stellt sich die Frau das alles vor, die ganze Geburt und danach, wo sind die Ängste, wie ist so die Einstellung? Viele Frauen wollen eine Hebamme, die etwas mit Hypnobirthing zu tun hat. Mit was? Mit Hypnobirthing. Was ist denn das? Hypnobirthing, das ist so eine Methode der Geburtsvorbereitung, die an sich so eine Selbsthypnose, also so Meditationen zur Geburt anbietet.",
+      "zh": "因为每个人的情况差异极大。世界上有这么多不同的文化，在每种文化里，对分娩以及产后休养的观念都截然不同。我们希望能找到一个契合点，也了解一下这位准妈妈对整个分娩和产后有什么设想、她的恐惧在哪里、她的态度是怎样的。现在很多女性想找懂“催眠分娩（Hypnobirthing）”的助产士。懂什么？催眠分娩（Hypnobirthing）。那是什么呀？Hypnobirthing 是一种产前准备方法，本质上就是通过自我催眠，也就是针对分娩的冥想练习来帮助生产。",
+      "en": "Because it's hugely different from person to person. There are many cultures, and in every culture, childbirth and the recovery afterward look completely different. And we want to find some common ground and also see a bit how the woman imagines everything—the whole birth and what comes after, where her fears lie, what her attitude is. Many women want a midwife who does something with Hypnobirthing. With what? With Hypnobirthing. What is that? Hypnobirthing is a childbirth preparation method that essentially offers self-hypnosis—kind of like meditations for giving birth."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela",
+      "start_sec": 840,
+      "time": "14:00",
+      "de": "Und das bietet wieder so eine mentale Geburtsvorbereitung, wie man mit Ängsten umgehen kann, mit eigenen Empfindungen. Und auf dem Weg habe ich das auch entdeckt. Das ist super. Und jetzt bin ich auch gerade in Ausbildung, so einen Kurs anzubieten. Weil genau das, die Angst vor der Geburt, ist das Größte. Und das ist nicht nur die Vorbereitung",
+      "zh": "这又能提供一种心理层面的产前准备，教人如何应对恐惧、如何面对自己的身体感受。我在执业过程中也接触到了这个方法，觉得太棒了！我现在正接受相关培训，准备以后也开设这样的课程。因为对分娩的恐惧确实是最大的一道坎。产前准备不仅仅是",
+      "en": "And that in turn offers mental birth preparation—how to deal with fears and with your own sensations. I discovered that along my own path too. It's wonderful. And right now I'm actually in training to offer such a course myself. Because precisely that—the fear of childbirth—is the biggest thing. And preparation isn't just"
+    },
+    {
+      "type": "question",
+      "start_sec": 868,
+      "time": "14:28",
+      "de": "Thema 3: Vorsorgeuntersuchungen, Frauenarzt & Easy German Mitgliedschaft",
+      "zh": "话题三：产前检查、妇科医生分工与 Easy German 会员介绍",
+      "en": "Topic 3: Prenatal Checkups, Gynecologists & the Easy German Membership"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 868,
+      "time": "14:28",
+      "de": "mit Bewegung und alles kaufen, um im Wochenbett für das Baby alles zu haben. Aber das ist viel Kopf. Und mit dem Kopf will ich auch ein bisschen tiefer arbeiten und somit die Frauen auch ein bisschen von der anderen Seite noch unterstützen. Spannend. Wie oft trifft man denn eine Hebamme vor der Geburt? Ziemlich oft, je nachdem, ob man tatsächlich die Vorsorgeuntersuchungen bei ihr macht.",
+      "zh": "做做运动或者买齐月子期宝宝需要的所有东西，很多时候是心理和头脑层面的事。我也想在心理层面更深入地开展工作，从另一个维度给女性多一份支持。真有意思！那在分娩前，准妈妈大概会见助产士多少次呢？相当频繁，具体要看她是不是真的把产前检查也放在助产士这里做。",
+      "en": "exercising and buying everything to be ready for the baby during the postpartum period. A lot of it is in the mind. And I want to work a bit more deeply with the mind as well, and support women from that other angle too. Fascinating. How often do you meet with a midwife before the birth? Pretty often, depending on whether you actually do your prenatal checkups with her."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 896,
+      "time": "14:56",
+      "de": "Oder entscheidet man sich für die Schwangerschaftsbegleitung bei dem Frauenarzt, aber man möchte eine Hebamme, die die Schwangerschaft begleitet durch sogenannte „Hilfe bei Beschwerden“. Und somit kann man auch mit den Frauen die Treffen verabreden und manche Sachen besprechen, falls sie irgendwelche Unsicherheiten haben oder tatsächlich Beschwerden – und wie kann man irgendwie die Beschwerden lindern? Okay, da haben wir jetzt schon ganz viele neue Wörter gelernt. Aber okay, sag mal ungefähr: Trifft man sich dreimal vor der Geburt, fünfmal, zehnmal, zwanzigmal? Man kann so bis zwölfmal rechnen, dass die Treffen genau so stattfinden werden. Nur für eine Idee davon auch. Du hast jetzt verschiedene Wörter benutzt. Einmal Frauenarzt, Frauenärztin – das ist das gleiche wie Gynäkologe,",
+      "zh": "或者如果孕妇决定把主要孕期检查留在妇科医生那里，但依然希望有位助产士通过所谓的“不适症状协助（Hilfe bei Beschwerden）”来陪伴孕期，那我们也可以预约见面，在她们有任何不安或者真的出现身体不适时一起讨论，看看怎么缓解这些不适。好，我们这会儿又学了好多新词！不过先大概说个数字吧：分娩前大概见三次、五次、十次还是二十次呢？可以按最多十二次左右来算，大概就是这个频率，让大家心里有个概念。你刚才用了好几个词，一个是 Frauenarzt / Frauenärztin（妇科医生），其实就等于 Gynäkologe /",
+      "en": "Or someone decides to have their pregnancy monitored by a gynecologist, yet still wants a midwife to accompany the pregnancy through so-called \"help with pregnancy complaints.\" That way we can still schedule appointments with the women and talk through things if they have any uncertainties or actual symptoms—and how to relieve those symptoms. Okay, we've already learned so many new words here. But give us a rough idea: do you meet three times before the birth, five times, ten times, twenty times? You can reckon on up to about twelve meetings taking place—just to give you an idea. You've used several different words just now. First \"Frauenarzt, Frauenärztin\"—that's the same as \"Gynäkologe,\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Izabela",
+      "start_sec": 952,
+      "time": "15:52",
+      "de": "Gynäkologin – vielleicht als Hintergrund, dieses Wort Gynäkologe ist vielleicht ein bisschen international verständlich. Und dann hast du gesagt „Vorsorge“. Was sind denn Vorsorgeuntersuchungen, die man macht und wie oft macht man die? Und was kann man denn dann – also was kann man beim Gynäkologen, bei der Gynäkologin machen und was kann man bei dir machen? Ja, also wir haben die Vor- und Nachsorge,",
+      "zh": "Gynäkologin——顺便补充一下，Gynäkologe 这个词在国际上可能更容易听懂。然后你还提到了 Vorsorge（预防保健/产前检查）。产前检查具体包括哪些项目，多久做一次？还有哪些项目是在妇科医生那里做，哪些是在你这里做呢？嗯，我们分为产前检查（Vorsorge）和产后照护（Nachsorge），",
+      "en": "\"Gynäkologin\"—just as background, the word \"Gynäkologe\" might be a bit more internationally recognizable. And then you said \"Vorsorge\" (prenatal/preventive care). What kind of prenatal checkups do you do, and how often? And what can you have done at the gynecologist's versus with you? Right, so we have prenatal care and postnatal care,"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 980,
+      "time": "16:20",
+      "de": "vor der Geburt und nach der Geburt. Die Untersuchungen in der Schwangerschaft bezüglich Blutentnahmen, die nötig sind, um eine gesunde Schwangerschaft zu bestimmen. Oder Ultraschalluntersuchungen, die dazu gehören, um festzustellen, dass die Schwangerschaft sich richtig entwickelt. Und das kann eine Hebamme auch anbieten?",
+      "zh": "也就是分娩前和分娩后。孕期检查包括必要的抽血化验，用来确认孕期是否健康；还包括超声波（B超）检查，用来确认胎儿是否正常发育。这些项目助产士也可以做吗？",
+      "en": "before the birth and after the birth. The exams during pregnancy include blood draws that are needed to make sure it's a healthy pregnancy, or ultrasound examinations that are part of checking that the pregnancy is developing properly. And can a midwife offer those too?"
+    },
+    {
+      "type": "host",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1008,
+      "time": "16:48",
+      "de": "Die Ultraschalluntersuchungen sind bei dem Arzt normalerweise. Die gibt es so standardmäßig, Minimum drei. Wenn man mehr machen möchte, das machen auch die Frauenärzte. Und man kann auch jedes Mal, wenn man erscheint, beim Frauenarzt sein Foto bekommen. Das ist aber nicht nötig. Wir machen eine kurze Pause und reden in dieser Zeit über die Easy German Mitgliedschaft. Izabela, hast du schon mal gehört, dass es eine Easy German Mitgliedschaft gibt? Ja, hab ich gehört. Und du sprichst jetzt schon sehr gut Deutsch. Da können wir vielleicht noch mal eine andere Episode drüber machen, wie das so gut geklappt hat. Aber viele Leute, die neu in Deutschland sind, die brauchen erstmal Hilfe dabei, Deutsch zu lernen. Oder auch Leute, die im Ausland sind und vielleicht gar nicht so viel Kontakt haben zur deutschen Sprache. Für die haben wir die Easy German",
+      "zh": "超声波检查通常还是在医生那里做。标准流程下至少有三次。如果想多做几次，也是由妇科医生来做，而且每次去妇科医生那里都可以拿到一张宝宝的 B 超照片，不过其实并不是必需的。我们稍作休息，趁这个间隙聊一聊 Easy German 会员计划。Izabela，你之前听说过 Easy German 有会员计划吗？是的，听说过。而且你现在德语已经说得非常棒了，以后我们也许可以专门再做一期节目聊聊你是怎么把德语学得这么好的！不过有很多刚来德国的人一开始在学德语方面需要帮助，还有一些身在国外、平时没什么机会接触德语的朋友。正是为了他们，我们创办了 Easy German",
+      "en": "The ultrasound scans are normally done at the doctor's. As a standard, there are at least three. If you want more, gynecologists do those too, and you can even get a little photo every time you go to the gynecologist—though that's not strictly necessary. We'll take a short break and talk about the Easy German Membership. Izabela, have you ever heard that there's an Easy German Membership? Yes, I've heard of it. And you already speak very good German—maybe we can do another episode sometime on how that worked out so well! But many people who are new to Germany first need help learning German, or people living abroad who don't have much contact with the German language. For them, we created the Easy German"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 1064,
+      "time": "17:44",
+      "de": "Conversation Membership gegründet. Da treffen wir uns fast jeden Tag. Also man kann sich jeden Tag treffen. Man kann sich auch nur einmal die Woche treffen, je nachdem, wie oft man mitmachen möchte. Und man kann gemeinsam Deutsch sprechen üben und diese Angst überwinden, Deutsch zu sprechen. Das ist ein ganz wichtiger Moment. Wir sind da in einer tollen Gruppe, in einem geschützten Raum und wir sind oft in kleinen Gruppen. Also wir haben immer Zoom-Calls.",
+      "zh": "口语对话会员（Conversation Membership）。在那里我们几乎每天都会线上见面——你可以天天参加，也可以一周只参加一次，完全取决于你自己想多频繁地参与。大家可以一起练习说德语，克服开口说德语的恐惧，这真的是非常关键的一步。我们处在一个非常棒的社群和受保护的友善空间里，而且经常分成小组交流。也就是说，我们每次都是通过 Zoom 视频会议进行。",
+      "en": "Conversation Membership. We meet there almost every day—so you can join every day, or just once a week, depending on how often you'd like to participate. And you can practice speaking German together and overcome that fear of speaking German. That's a really crucial milestone. We're in a great group, in a safe space, and we're often in small groups. We always have Zoom calls."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 1092,
+      "time": "18:12",
+      "de": "Da sind viele Leute drin, aber dann gehen wir in eine kleine Gruppe mit drei oder vier Leuten und sprechen über bestimmte Themen, die wir vorher vorbereiten. Und das kann man mit uns machen. Fast täglich ist das möglich bei Easy German, von montags bis samstags. Und Zugang bekommt ihr tatsächlich über die Easy German Conversation Membership. Geht einfach mal auf easygerman.org. Und wenn ihr Lust habt, Deutsch sprechen zu üben, dann ...",
+      "zh": "虽然大房间里有很多人，但随后我们会分成三四个人的小组，围绕我们提前准备好的特定话题展开讨论。你们可以和我们一起练习，在 Easy German 从周一到周六几乎每天都有场次。只要加入 Easy German Conversation Membership 就能获得参与资格。直接访问 easygerman.org 吧，如果你们想练习德语口语，那就……",
+      "en": "There are lots of people in the main call, and then we break into small groups of three or four people and talk about specific topics that we prepare in advance. You can do that with us almost daily at Easy German, from Monday to Saturday. And you get access through the Easy German Conversation Membership. Just head over to easygerman.org, and if you feel like practicing speaking German, then..."
+    },
+    {
+      "type": "question",
+      "start_sec": 1120,
+      "time": "18:40",
+      "de": "Thema 4: Kostenübernahme durch die Krankenkasse, Beleghebamme & Geburtsorte (Level 1–4)",
+      "zh": "话题四：医保费用报销、签约私人助产士与分娩地点选择（医院 1 至 4 级）",
+      "en": "Topic 4: Health Insurance Coverage, On-Call Midwives & Birthplace Options (Levels 1–4)"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 1120,
+      "time": "18:40",
+      "de": "testet das einfach mal für einen Monat und schaut, ob das was für euch ist. Kommen wir mal zur Geburt. Wie ist das denn? Man hat sich jetzt vorbereitet, man hat alle Vorsorgeuntersuchungen gemacht. Ich schätze, man spricht das dann vorher ab: Welche Sachen macht man bei dir? Für welche Sachen geht man vielleicht zur Gynäkologin oder zum Gynäkologen? Jetzt steht die Geburt an. Wo bist du da? Bist du bei der Geburt",
+      "zh": "不妨先试用一个月，看看适不适合自己！好，我们回到分娩这个话题。情况是这样的：现在已经做好了准备，所有产前检查也都做完了——我猜之前肯定会商量好哪些项目在你这里做、哪些项目去妇科医生那里做。现在临产在即，那时候你在哪里呢？如果你在整个孕期一直陪伴一位孕妇，分娩的时候你也会",
+      "en": "just try it out for a month and see if it's right for you. Now let's get to the birth itself. How does it work? You've prepared, you've done all the prenatal checkups—I imagine you coordinate in advance which things you do with the midwife and which ones you go to the gynecologist for. Now the birth is coming up. Where are you then? Are you present at the birth"
+    },
+    {
+      "type": "guest",
+      "speaker": "Cari & Izabela",
+      "start_sec": 1148,
+      "time": "19:08",
+      "de": "dabei, wenn du eine Frau begleitest in der Schwangerschaft? Ja, also als Hebammen begleiten wir die Geburt. Ob die Hebamme, die eine Frau in der Schwangerschaft betreut, auch bei der Geburt anwesend ist, das ist auch ein bisschen abhängig davon, ob die Hebamme in der Klinik angestellt ist oder ist das eine Beleghebamme. Also wir haben der Hebamme bezahlt, dass sie tatsächlich bei unserer Geburt anwesend wird. Da gibt es ja ein paar Voraussetzungen, die dazu gehören. Aber ja, das ist auch so eine Möglichkeit. Genau. Okay, jetzt müssen wir erstmal technisch klären – das habe ich ja ganz vergessen zu fragen: Wer zahlt denn überhaupt eine Hebamme? Die Hebamme ist durch die Krankenkasse gecovert. Also wir haben die Leistungen, die zu den gesetzlichen Krankenkassen gehören. Und die Treffen",
+      "zh": "在场吗？嗯，作为助产士我们确实会陪伴分娩。不过，孕期照护你的那位助产士到时候是否也会亲自给你接生，这取决于她是医院的受雇助产士，还是所谓的“签约私人助产士（Beleghebamme）”——也就是产妇额外付费预约，确保分娩时由她本人亲自到场接生。这里面涉及一些前提条件，但这确实是一种选择。没错。好的，现在我们得先搞清楚一个实际问题——我刚才居然忘了问：助产士的费用到底是谁来付呢？助产士服务是由医疗保险（Krankenkasse）覆盖的！也就是说，这些服务属于法定医保的保障范围，那些常规的会面和照护",
+      "en": "when you've been accompanying a woman through pregnancy? Yes, as midwives we do attend births. Whether the exact midwife who cared for a woman during pregnancy is also present at the birth depends a bit on whether the midwife is employed at the hospital or is a \"Beleghebamme\" (an affiliated on-call midwife)—meaning you've paid the midwife to actually be there for your birth. There are a few prerequisites involved, but yes, that's one option too. Right. Okay, first we have to clarify the practical side—I completely forgot to ask: who actually pays for a midwife? Midwifery care is covered by health insurance. So we have services that belong to statutory health insurance, and those appointments"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1204,
+      "time": "20:04",
+      "de": "sind tatsächlich sozusagen for free. Wir können das Ganze nutzen, außer dass wir tatsächlich Extra-Leistungen buchen wollen. Oder wir haben die Beleghebamme, die eine Rufbereitschaftspauschale abrechnet, und das sind auch zusätzliche Kosten dazu. Aber normalerweise, wenn wir in einer Klinik entbinden, ist das alles über die Krankenkasse. Das ist erst mal gut zu wissen, weil das vielleicht nicht in allen Ländern so ist, oder? Ja, ja. Aber in Polen ist es auch so. Also man ist in Deutschland krankenversichert, man ist eigentlich pflichtkrankenversichert in Deutschland. Also fast alle Menschen müssen eine Krankenversicherung haben. Und das heißt eigentlich, dass auch die Geburtsvorbereitung, die Geburt und die Nachbereitung bezahlt wird. Und zwar alle Standardleistungen, die man braucht,",
+      "zh": "可以说实际上都是免费的！大家可以直接享受这一整套服务，除非你想额外预订自费项目，或者聘请了签约私人助产士，她们会收取一笔“随叫随到待命费（Rufbereitschaftspauschale）”，这就属于额外开支了。但正常情况下，如果你在医院分娩，全部费用都由医保承担。先知道这一点太重要了，因为并非所有国家都是如此吧？是的，不过在波兰也是这样的。也就是说，在德国大家都有医疗保险——在德国其实是强制参保的，几乎所有人都必须有医保。这意味着产前准备课程、分娩以及产后照护的费用都会被报销，所有必需的标准服务项目",
+      "en": "are basically free, so to speak. You can use all of it, unless you want to book extra services, or you have a \"Beleghebamme\" who charges an on-call standby fee, which is an additional cost. Normally, though, if you give birth in a hospital, it's all covered by health insurance. That's really good to know first off, because it might not be like that in all countries, right? Yes, yes—though in Poland it's like that too. So in Germany you have health insurance—in fact, health insurance is mandatory in Germany, almost everyone has to have it. And that basically means childbirth preparation, the birth itself, and postnatal care are paid for—all the standard services you need"
+    },
+    {
+      "type": "guest",
+      "speaker": "Cari & Izabela",
+      "start_sec": 1260,
+      "time": "21:00",
+      "de": "werden durch die Krankenkasse bezahlt. Wie funktioniert das bei dir? Du hast gesagt, du machst einen Vertrag mit der schwangeren Frau oder mit der Familie. An sich stellen wir uns so einen Behandlungsvertrag vor. Das ist nur für uns beide, damit die Frau auf der sicheren Seite ist, dass sie auch eine Datenschutzerklärung unterschrieben hat und solche Sachen. Da sieht sie einfach schwarz auf",
+      "zh": "都由医保公司支付。那在你这边具体是怎么操作的呢？你刚才说你会和孕妇或者家庭签一份合同。原则上我们会准备一份照护服务合同（Behandlungsvertrag），这只是我们双方之间的协议，好让孕妇安心、有保障，确认她也签署了隐私保护声明之类的文件。这样她就能白纸黑字地看清楚",
+      "en": "are paid for by the health insurance company. How does it work with you? You said you sign a contract with the pregnant woman or the family. Basically, we set up a care agreement. That's just between the two of us so that the woman is on the safe side, has signed a privacy policy and things like that. That way she sees clearly in black and"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1288,
+      "time": "21:28",
+      "de": "weiß, was für eine Begleitung sie unterschreibt. Und den Vertrag kann man auch kündigen. Also beide Seiten können sich irgendwie im Verlauf sagen: Nee, also die Hebamme entspricht mir nicht, und ich suche mir eine andere. Das ist jetzt nicht so, dass man bis zum Ende, weiß ich nicht, weinend mit Traumaerfahrung am Ende die Begleitung beenden möchte. Und du schickst dann die Rechnung an die Krankenkasse oder kriegst du dann die Krankenkassenkarte von der Schwangeren,",
+      "zh": "自己签的到底是怎样的照护服务。而且这份合同也是可以随时解除的。也就是说，在相处过程中双方都可以觉得：“不行，这位助产士不合我的意，我还是另找一位吧。”绝对不会说硬着头皮撑到最后，搞得哭哭啼啼、留下一段创伤经历才结束。那之后你是直接把账单寄给医保公司，还是从孕妇那里刷医保卡，",
+      "en": "white what kind of care she's signing up for. And you can cancel the contract too. Both sides can say along the way, no, this midwife isn't right for me, I'll look for another one. It's not like you have to stick it out to the bitter end in tears with a traumatic experience. And then do you send the bill to the health insurance company, or do you get the pregnant woman's health insurance card,"
+    },
+    {
+      "type": "guest",
+      "speaker": "Cari & Izabela",
+      "start_sec": 1316,
+      "time": "21:56",
+      "de": "oder wie ist das? Wir arbeiten meistens mit solchen Hebammensystemen, wo wir einfach die Daten der Patientin haben. Und das System stellt uns diese Rechnung. Die Frau muss einfach so einen Ausdruck unterschreiben, jedes Mal, wenn wir uns treffen. Und mit der Unterschrift ist es schon sicher, dass die Frau die Leistung bekommen hat. Das schicken wir der Krankenkasse. Und dann mit der Rechnung und dem Zettel sozusagen irgendwie im Verlauf",
+      "zh": "具体是怎么结算的呢？我们大多使用专门的助产士结算系统，里面录入了产妇的资料，系统会自动帮我们生成账单。每次见面时，孕妇只需要在一张打印出来的确认单上签个字就行了。有了这个签名，就证明孕妇确实接受了这项服务。接着我们把单据寄给医保公司，凭着账单和这张签字单，过一段时间",
+      "en": "or how does that work? We mostly work with specialized midwifery software systems where we simply store the patient's data, and the system generates the invoice for us. The woman just has to sign a printout each time we meet. With that signature, it's confirmed that the woman received the service. We send that to the health insurance company, and then with the invoice and that slip, in due course"
+    },
+    {
+      "type": "host",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1344,
+      "time": "22:24",
+      "de": "bekommen wir auch das Geld zurück. Spannend. Okay, das ist erst mal gut zu wissen: Wenn man in Deutschland ist, wird alles bezahlt. Es gibt aber Zusatzleistungen. Eine Sache, die du gerade genannt hast, ist die Beleghebamme. Da muss man also – oder kann man – privat aus eigener Tasche dann dafür zahlen, dass eine Hebamme oder die Hebamme, die man haben möchte, verfügbar ist bei der Geburt. Richtig, genau. Das passiert,",
+      "zh": "我们就能收到医保打过来的款项。真有意思！好，先知道这点很让人安心：在德国基础费用全部报销。不过也有额外增值服务。你刚才提到的一个例子就是签约私人助产士（Beleghebamme），也就是说你需要——或者说可以选择——自掏腰包付费，好让自己心仪的那位助产士在分娩时一定随时待命。对，完全正确。这种情况通常发生在",
+      "en": "we get reimbursed. Fascinating. Okay, that's really good to know first of all: if you're in Germany, everything is paid for. There are extra services, though. One thing you just mentioned is the \"Beleghebamme\"—so there you have to, or can, pay privately out of your own pocket so that the specific midwife you want is available for your birth. Right, exactly. That happens"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1372,
+      "time": "22:52",
+      "de": "wenn wir in der Klinik entbinden wollen, aber eine Eins-zu-eins-Betreuung sicher haben wollen. Normalerweise arbeiten angestellte Hebammen meistens im Schichtdienst. Also es kann passieren, wenn die Geburt länger dauert, dass wir ein, zwei oder drei Hebammen irgendwie im Verlauf kennenlernen werden. Wenn wir das vermeiden wollen, dann ist die Beleghebamme tatsächlich die Lösung. Oder wir wollen in einem Geburtshaus entbinden oder eine Hausgeburt erleben – da gibt es auch die freiberuflichen Hebammen, die auch diese Rufbereitschaftspauschale abrechnen müssen, um einfach für die Frauen verfügbar zu sein. Okay, welche Optionen gibt es denn? Woher weiß ich denn, wo ich die Geburt durchführen möchte und welche Wahl habe ich überhaupt als schwangere Frau? Wenn wir schon die Hebamme gefunden haben, dann können wir mit der Hebamme auch Geburtsorte als Möglichkeiten besprechen.",
+      "zh": "想在医院分娩、但又希望能确保“一对一专属照护”的时候。通常医院里的受雇助产士都是轮班工作的，所以如果产程比较长，过程中你可能会陆续换一两位甚至三位助产士。如果想避免换人，签约私人助产士确实就是解决方案。又或者如果你想在助产中心生，或者想体验居家分娩，那里的自由执业助产士同样需要收取这笔随叫随到待命费，好随时为你待命。好，那具体有哪些分娩地点可选呢？作为孕妇，我怎么知道自己想在哪里生，又到底有哪些选择呢？如果你已经找到了助产士，就可以和她一起探讨各种可能的分娩地点。",
+      "en": "when we want to give birth in a hospital but want guaranteed one-on-one care. Normally, employed hospital midwives work in shifts. So if labor takes longer, you might end up meeting one, two, or three different midwives along the way. If you want to avoid that, a \"Beleghebamme\" is really the solution. Or if you want to give birth in a birthing center or have a home birth, there are freelance midwives who also have to charge that on-call fee simply to stay available for the women. Okay, so what options are there? How do I know where I want to give birth, and what choices do I even have as a pregnant woman? Once you've found a midwife, you can discuss the different birthplace options together with her."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1428,
+      "time": "23:48",
+      "de": "Und dann gibt es tatsächlich die Möglichkeit, normal in einer Klinik zu entbinden. Aber da gibt es auch Unterschiede. Es gibt Krankenhäuser, die von Level 1 bis Level 4 erreichbar sind. Was heißt das, Level 1 bis Level 4? Ja, das bedeutet, dass die Kliniken mit Level 1 – das sind die Kliniken, die höchst spezialisiert sind. Und sie haben zum Beispiel ...",
+      "zh": "首先当然可以选择普通地在医院分娩，不过医院之间其实也有区别。德国的产科医院分为 Level 1 到 Level 4 四个等级。Level 1 到 Level 4 是什么意思呢？嗯，Level 1（一级围产中心）指的是专业化程度最高的顶级医院，比如它们配备了……",
+      "en": "And then there's of course the option to give birth normally in a hospital. But there are differences there too. There are hospitals ranked from Level 1 to Level 4. What does that mean, Level 1 to Level 4? Well, it means that Level 1 hospitals are the most highly specialized clinics. And they have, for example..."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1456,
+      "time": "24:16",
+      "de": "Da gibt es eine neonatologische Station, also für die Neugeborenen, die Schwierigkeiten mit dem Ankommen haben. Oder sie haben eine Frühchenstation – also frühgeborene Babys, nicht am Termin, haben auch eine Grundversorgung dabei. Wir haben Anästhesisten, wir haben so Schmerzlinderungsmöglichkeiten dabei mit PDA, also so eine Epidural an sich. Und was ist dann Level 4?",
+      "zh": "它们设有新生儿科病房，专门救治出生后适应困难的新生儿；或者设有早产儿重症监护室，让未足月早产的宝宝也能得到全面照护。那里随时有麻醉师驻守，也提供无痛分娩（PDA，即硬膜外麻醉）等镇痛方式。那 Level 4（四级医院）又是什么样的呢？",
+      "en": "They have a neonatal ward, for newborns who have trouble adjusting after birth. Or they have a premature baby unit, so preterm babies born before their due date receive full care right there. We have anesthesiologists, pain relief options like a PDA—an epidural. And what is Level 4 then?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Cari & Izabela",
+      "start_sec": 1484,
+      "time": "24:44",
+      "de": "Was ist das? Das sind Krankenhäuser, die genau das Angebot nicht haben. Also nur die Basics. Was haben die dann? Gesunde Schwangere, am Termin, also über der 37. Schwangerschaftswoche, sagen wir mal. Die Kinder müssen gesund sein, um dort entbinden zu können. Aber welche Leute sind da vor Ort? Sind da auch Ärztinnen dabei? Ja, da gibt es auch Ärzte,",
+      "zh": "那是什么概念？那就是不配备上述高阶科室、只提供基础产科服务的医院。那它们接诊什么人群呢？身体健康、足月的孕妇，比如说孕周超过 37 周的，而且宝宝必须一切健康才能在那里分娩。不过现场有哪些医护人员呢？也有女医生和男医生在吗？有的，那里也有医生，",
+      "en": "What's that? Those are hospitals that don't have those specialized departments—just the basics. Who do they take then? Healthy pregnant women at full term, meaning past the 37th week of pregnancy, let's say. The babies have to be healthy in order to give birth there. But what staff are on site? Are doctors there too? Yes, there are doctors there too,"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1512,
+      "time": "25:12",
+      "de": "da gibt es zum Beispiel keine Kinderstation. Also falls etwas mit dem Kind nach der Geburt passiert, dass es tatsächlich stationär aufgenommen werden sollte, dann gibt es meistens einen Transport in ein naheliegendes Krankenhaus, wo diese Station vorhanden ist. Kann ich mir dann selber das Krankenhaus aussuchen? Weil dann würde ich ja denken: Ich will immer Level 1, weil kann ja alles passieren. Ja, und so denken auch manche Frauen, dass sie auf der sicheren Seite sein möchten: Egal was, ich möchte alle dabei haben. Und natürlich können wir das selbst entscheiden. Je nach Krankenhaus gibt es auch so Elternabende, wo man sich informieren kann. Elternabende – also da geht man hin. Und ist das denn so, dass es genug Auswahl gibt, dass man sich selber entscheiden kann? Na klar. Also es ist nicht so, dass die Krankenhäuser auch super schnell ausgebucht sind? Nee, es geht auch nicht",
+      "zh": "只是比如没有儿科病房。所以万一宝宝出生后出现状况、真的需要住院观察，通常会转运到附近设有儿科病房的医院。那我可以自己挑选医院吗？因为要是我就会想：我肯定永远选 Level 1 呀，毕竟什么情况都可能发生。是的，确实有不少女性也是这么想的，想要万无一失——不管发生什么，希望所有科室的专家都在旁边。大家当然可以自己决定。很多医院还会举办准父母说明会（Elternabende），可以去现场了解情况。哦，准父母说明会，可以去参观了解。那医院的选择足够多，大家可以自由挑选吗？当然可以。不会像助产士那样医院也超快就被订满吧？不会的，其实根本不用",
+      "en": "there's just no pediatric ward, for example. So if something happens to the baby after birth and it actually needs to be admitted as an inpatient, there's usually a transfer to a nearby hospital that has that ward. Can I choose the hospital myself then? Because I'd think, I always want Level 1, since anything could happen. Yes, and quite a few women think that way too—they want to be on the safe side, no matter what, wanting everyone on hand. And of course you can decide for yourself. Depending on the hospital, there are also parent info evenings where you can learn more. Info evenings—so you just go there. And is there enough choice so you can pick for yourself? Of course. So it's not like hospitals get booked up super fast too? No, it's not even"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela",
+      "start_sec": 1568,
+      "time": "26:08",
+      "de": "darum, sich da irgendwie Gedanken zu machen, wenn ich ja unter Geburt bin, ob ich überhaupt da gebären kann. Selbst wenn eine Frau irgendwie das verpasst hat und sich nicht angemeldet hat – eine Frau unter der Geburt dürfen wir nicht irgendwie wegschicken. Sie wird sowieso angenommen. Es geht einfach um die Aufnahme der Patientin, das Kennenlernen und die erste Anamnese, damit die Frau ein bisschen",
+      "zh": "去担心临产时人家到底收不收自己。就算有孕妇错过了提前登记、根本没在医院建档，只要已经临产，我们绝不允许把产妇拒之门外，医院无论如何都会接收的。提前去登记主要是为了建档入院、彼此熟悉一下以及做首次病史采集（Anamnese），让产妇能稍微",
+      "en": "a matter of worrying when you're in labor whether you'll be allowed to give birth there. Even if a woman somehow missed registering in advance, we're not allowed to turn away a woman in labor—she'll be admitted either way. Registering beforehand is really just about patient intake, getting acquainted, and taking the initial medical history so that the woman can"
+    },
+    {
+      "type": "question",
+      "start_sec": 1596,
+      "time": "26:36",
+      "de": "Thema 5: Sprachbarrieren, Bürokratie & Nachsorge nach der Geburt",
+      "zh": "话题五：语言障碍、行政手续与产后居家照护",
+      "en": "Topic 5: Language Barriers, Bureaucracy & Postnatal Care at Home"
+    },
+    {
+      "type": "host",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1596,
+      "time": "26:36",
+      "de": "das Krankenhaus sieht, das Personal kennenlernt und sich ein bisschen wohler fühlt. Okay, Izabela, wir haben nur noch ein paar Minuten. Ich würde gerne mal von dir wissen – also du kommst selber nicht aus Deutschland und arbeitest auch mit vielen Frauen, die nicht aus Deutschland kommen: Was sind denn die größten Missverständnisse, wenn man in Deutschland ein Kind bekommt? Die Missverständnisse, ja, unter der Geburt ...",
+      "zh": "提前看看医院环境、认识一下医护人员，心里感觉更踏实舒服些。好的，Izabela，我们只剩几分钟时间了。我特别想问问你——你自己不是德国本土人，平时也服务过很多来自国外的孕妇：在德国生孩子，大家最大的误解通常有哪些呢？说到误解嘛，嗯，在分娩过程中……",
+      "en": "see the hospital, meet the staff, and feel a bit more comfortable. Okay, Izabela, we only have a few minutes left. I'd really love to know from you—since you're not originally from Germany yourself and also work with many women who aren't from Germany—what are the biggest misunderstandings when having a baby in Germany? Misunderstandings, well, during labor..."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1624,
+      "time": "27:04",
+      "de": "Da ist es auch schwer, irgendwie die gemeinsame Sprache zu finden. Wenn wir gar keine gemeinsame Sprache haben, dann haben wir tatsächlich nur Mimik, Gestik und das, was dazu gehört, um der Frau irgendwie unsere Erwartungen vorzustellen oder ein bisschen Anweisungen zu geben. Also ich denke, das ist die größte Herausforderung, mit der Frau wirklich die gemeinsame Sprache zu finden – und falls es tatsächlich überfordernd wird, die Frau wieder irgendwie zu beruhigen, damit sie wieder in Kontakt ist. Und Missverständnisse? Also Sachen, die Menschen vielleicht nicht wissen, wenn sie in Deutschland ein Kind bekommen? Ja, ich denke, das sind tatsächlich die Kosten. Manche denken tatsächlich, dass da noch etwas zu bezahlen ist.",
+      "zh": "有时候很难找到共同语言。如果我们完全没有共同语言，那就真的只能靠面部表情、手势和肢体语言来向产妇传达我们的意思或者给出一点引导。所以我认为最大的挑战其实是和产妇建立顺畅的沟通——万一她真的感到不知所措、压力过大时，还要想办法安抚她，让她重新找回状态、与我们保持联结。那误解呢？就是人们在德国生孩子时可能不了解的事情？嗯，我觉得首先真的是费用问题，有些人真的以为还需要自己额外花很多钱。",
+      "en": "It can also be hard to find a common language. When we don't share any language at all, we literally only have facial expressions, gestures, and everything that goes with them to convey what we expect or give simple instructions. So I think that's the biggest challenge: truly finding a common language with the woman, and if things become overwhelming, calming her down again so she stays connected with us. And misunderstandings—things people might not know when having a child in Germany? Yes, I think it really is the costs. Some people actually assume they still have to pay extra out of pocket."
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1680,
+      "time": "28:00",
+      "de": "Es gibt auch viel, was dazu gehört mit Bürokratie danach. Also Anmeldung des Kindes, Elterngeld, Elternzeit – wie soll was funktionieren, wann sollte man das alles anmelden? Also die ganze Doku-Checkliste, sage ich mal, die auch existiert, und alle Anträge, die zu stellen sind. Da haben wir tatsächlich auch mal eine hervorragende Episode aufgenommen, und zwar mit meiner Freundin Ursula",
+      "zh": "此外产后还伴随一大堆行政手续，比如给宝宝办理出生登记、申请父母津贴（Elterngeld）、育儿假（Elternzeit）——每项到底怎么操作、什么时候该去申报？也就是一长串文件清单和各种要提交的申请表。说到这个，我们以前还真录过一期特别精彩的节目，是和我的好朋友 Ursula 一起录的，",
+      "en": "There's also a lot of bureaucracy involved afterward—registering the child, parental allowance (Elterngeld), parental leave (Elternzeit)—how everything works and when to apply for it all. The whole paperwork checklist that exists, and all the applications that have to be filed. On that note, we actually recorded a fantastic episode once with my friend Ursula"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 1708,
+      "time": "28:28",
+      "de": "über das Thema „Kinder kriegen in Deutschland“. So heißt die Episode tatsächlich: Easy German Podcast Episode 258, verlinken wir in den Show Notes. Also wenn ihr da mehr erfahren wollt, dann könnt ihr das hören. Ich glaube, es gibt sogar insgesamt zwei Episoden zu dem Thema. Also was macht man denn dann nach der Schwangerschaft? Man kann Geld bekommen. Was kriegt man für Unterstützung durch den Staat? Das sind alles wichtige Themen.",
+      "zh": "主题就是《在德国生孩子》（Kinder kriegen in Deutschland）。那期节目真的就叫这个名字，是 Easy German 播客第 258 期，我们会把链接放在节目简介里。大家想了解更多的话可以去听听，我记得关于这个话题甚至一共有两期节目呢。比如孕期结束之后要办哪些事、可以领哪些补贴、国家提供什么扶持政策，这些全都是非常重要的话题。",
+      "en": "on the topic \"Having Kids in Germany.\" That's literally the title: Easy German Podcast Episode 258—we'll link it in the show notes. So if you want to learn more about that, you can give it a listen. I think there are even two episodes in total on that topic—what to do after pregnancy, what financial benefits you can receive, what state support is available. Those are all really important topics."
+    },
+    {
+      "type": "host",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1736,
+      "time": "28:56",
+      "de": "Ja, voll, voll. Also viele wissen nicht, dass die Frauen auch Haushaltshilfe, Mütterpflegerin als Hilfe bekommen können. Das ist auch spannend. Okay, noch einen, vielleicht einen Satz zum Abschluss – wir haben noch viel mehr zu erzählen, Izabela, aber leider haben wir immer nur eine halbe Stunde hier im Podcast: Was passiert nach der Geburt? Wie lang arbeitest du dann noch mit den Frauen zusammen? Ist das wahrscheinlich auch abhängig davon, wie die Geburt",
+      "zh": "对对，完全没错！而且很多人并不知道，产妇其实还可以申请家政帮手（Haushaltshilfe）或者产后母婴护理员（Mütterpflegerin）来帮忙。哇，这个也很有意思！好，最后再聊一点点——Izabela，我们还有好多内容可以讲，可惜播客每次只有半小时：宝宝出生之后会发生什么？你之后还会和产妇合作多久？这大概也取决于分娩情况",
+      "en": "Yes, totally, totally. Many people also don't know that women can get household help or a postnatal maternal caregiver as support. That's fascinating too. Okay, maybe one last point to wrap up—we have so much more to talk about, Izabela, but unfortunately we only ever have half an hour on the podcast: what happens after the birth? How long do you continue working with the women? Does that probably also depend on how the birth"
+    },
+    {
+      "type": "guest",
+      "speaker": "Cari & Izabela",
+      "start_sec": 1764,
+      "time": "29:24",
+      "de": "ist und wie es dem Kind geht, oder gibt es da so einen Standard? Es gibt ein paar Möglichkeiten an sich: Wenn wir in der Klinik entbinden, können wir ja ungefähr drei Tage im Krankenhaus bleiben, und da auf der Wochenbettstation begleiten wir die Frauen – oder eher auch die pflegerischen Kolleginnen begleiten die Patientinnen weiter. Man kann auch ambulant nach Hause gehen, also nach vier Stunden Überwachung nach der Geburt, wenn alles top gelaufen",
+      "zh": "以及宝宝的状况，还是说有一个标准流程？其实有好几种方式：如果在医院分娩，通常可以在医院住大约三天，在产科休养病房（Wochenbettstation）里由我们助产士，或者更多由护理同事继续照护产妇。不过也可以选择“门诊分娩（ambulant）”直接回家，也就是说产后观察四个小时，只要一切都非常顺利",
+      "en": "went and how the baby is doing, or is there a standard? There are a few options actually: if you give birth in a hospital, you can stay for about three days, and there on the maternity ward we—or mostly our nursing colleagues—continue caring for the patients. You can also go home as an outpatient (ambulant), meaning after four hours of monitoring following the birth, if everything went wonderfully,"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1792,
+      "time": "29:52",
+      "de": "ist, dann könnte man auch nach Hause gehen, wenn man eine Hebamme hat. Und dann begleitet die Hebamme die Familie weiter zu Hause. Und dann wahrscheinlich in den ersten Tagen ganz intensiv, weil dann sitzt man da plötzlich mit einem ganz, ganz kleinen Menschen und hat Angst, dass man was kaputt machen kann. Tatsächlich. Also die Krankenkasse hat auch so eine begrenzte Leistung, sagen wir mal in den ersten vier Tagen: Wir können sogar bis zu 120 Minuten bei der Frau abrechnen und das können wir auf zwei Kontakte verteilen,",
+      "zh": "只要你已经约好了助产士，就可以直接回家，然后由助产士上门在家里继续陪伴这个家庭。头几天肯定会照护得特别密集吧，因为突然间手里多了一个那么小小的人儿，总怕自己一不小心把宝宝弄伤了。确实如此！医保对头几天也有明确的报销额度：比如说在产后头四天，我们甚至可以每天向医保结算最多 120 分钟的服务时间，还可以拆分成两次上门探访，",
+      "en": "then you can go home if you have a midwife. And then the midwife continues supporting the family at home. Probably very intensively during the first few days, because suddenly you're sitting there with a tiny little human being and you're afraid you might break something. Indeed! Health insurance has a structured allowance—let's say in the first four days, we can even bill up to 120 minutes with the mother, and we can split that across two visits"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1820,
+      "time": "30:20",
+      "de": "wenn es gebraucht wäre, oder eine lange Visite einfach. Aber wir können sogar täglich in den ersten zehn Tagen die Frau besuchen. Okay. Dann können wir das irgendwie nach und nach reduzieren. Es gibt noch bis zu 16 Treffen, die wir bis zur 12. Woche des Lebens des Kindes machen können. Und dann haben wir noch acht Treffen bis neun Monate nach der Geburt, um so Laktationsprobleme zu besprechen, falls die Frau das braucht. Was für Probleme?",
+      "zh": "如果有需要的话，或者干脆做一次长时间的家访。而且在产后头十天里，我们甚至可以每天都上门探访产妇。哇。之后再逐渐减少频次：在宝宝出生后第 12 周之前，一共还有最多 16 次会面额度；除此之外，到产后 9 个月之内还有 8 次会面，用来在妈妈需要时讨论哺乳/泌乳问题（Laktationsprobleme）。什么问题？",
+      "en": "if needed, or simply one long visit. We can even visit the woman every single day during the first ten days. Okay. Then we can gradually reduce the frequency. There are up to 16 more visits we can do up until the 12th week of the baby's life. And after that, we still have eight sessions up to nine months after birth to discuss lactation issues if the mother needs it. What kind of issues?"
+    },
+    {
+      "type": "guest",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1848,
+      "time": "30:48",
+      "de": "Mit Stillen, weil da tatsächlich unser Milchweg nicht so wirklich gut läuft und man zu tun hat mit Milchstau oder Brustentzündung. Denn wir stehen auch zur Verfügung, die Frau hat acht Treffen, die sie nutzen kann, um eine Beratung zu bekommen. Ganz, ganz viele Themen. Und wir haben jetzt eigentlich nur an der Oberfläche gekratzt. Mich würde noch viel mehr interessieren, was noch alles dazugehört,",
+      "zh": "就是母乳喂养方面的问题，比如哺乳过程不太顺利，遇到堵奶（Milchstau）或者乳腺炎（Brustentzündung）之类的状况。我们同样随时提供支持，妈妈有 8 次咨询额度可以用来获得专业指导。真的有太多太多话题了，我们今天其实才刚刚触及皮毛。我还有好多地方特别想深入了解，",
+      "en": "With breastfeeding—when lactation isn't going smoothly and you're dealing with blocked milk ducts or mastitis. We're available for that too; the mother has eight sessions she can use to get guidance. So, so many topics—and we've really only scratched the surface today. I'd be interested in hearing so much more about everything that goes into this,"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Izabela",
+      "start_sec": 1876,
+      "time": "31:16",
+      "de": "noch mal weiterzusprechen. Ihr könnt Fragen stellen bei easygerman.fm – das ist unsere Seite. Oder wenn ihr ein Easy German Mitglied seid, dann haben wir tatsächlich auch einen eigenen Discord-Kanal, wo wir Fragen beantworten, wo wir Ideen posten können. Also stellt uns doch gerne mal eure Fragen. Und wenn es viele Fragen gibt, Izabela, würde ich sagen, kommst du einfach noch mal wieder. Sehr gerne. Und dann gehen wir noch viel weiter in die Tiefe. Toll.",
+      "zh": "真想接着聊下去！听众朋友们可以在我们的网站 easygerman.fm 上提问；如果你是 Easy German 会员，我们还有专门的 Discord 频道，可以在里面回答问题、分享选题灵感。所以欢迎大家踊跃提问！Izabela，如果大家的问题很多的话，不如你下次再来做客一次吧！非常乐意！到时候咱们就可以聊得更深入啦。太棒了！",
+      "en": "and talking further. You can ask questions at easygerman.fm—that's our website. Or if you're an Easy German member, we actually have our own Discord channel where we answer questions and where you can post ideas. So please feel free to send us your questions. And if there are lots of questions, Izabela, I'd say you should simply come back again! I'd love to. And then we'll go much deeper into it. Awesome."
+    },
+    {
+      "type": "host",
+      "speaker": "Izabela & Cari",
+      "start_sec": 1904,
+      "time": "31:44",
+      "de": "Da würde ich mich freuen. Danke, dass du heute hier warst, dass du dich gemeldet hast, überhaupt mit dem Thema, das wir noch nie besprochen haben hier im Podcast. Und wir quatschen jetzt noch mal ein paar Minuten weiter in der Aftershow. Die hört ihr auch als Easy German Mitglied, easygerman.org – da werdet ihr Mitglied. Danke, dass du da warst, Izabela. Danke schön. Und bis bald. Ciao.",
+      "zh": "我会非常开心的。谢谢你今天来做客，也谢谢你主动联系我们、带来了这个我们在播客里从未聊过的话题。接下来我们还会在 Aftershow（节后花絮）里再闲聊几分钟，加入 Easy German 会员就能收听哦，网址是 easygerman.org。谢谢你的到来，Izabela！非常感谢。回头见，拜拜！",
+      "en": "I'd be delighted. Thank you for being here today, and for reaching out in the first place with a topic we've never discussed before on the podcast. And we're going to chat for a few more minutes now in the Aftershow—you can listen to that as an Easy German member too at easygerman.org. Thanks for coming, Izabela! Thank you so much. See you soon. Ciao!"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "die Hebamme",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "Fachkraft, die Frauen und Familien während Schwangerschaft, Geburt und Wochenbett medizinisch und beratend begleitet",
+      "meaning_zh": "助产士",
+      "meaning_en": "midwife",
+      "quote_de": "[01:52] Hebamme, das ist eine Frau, die schwangere Frauen und frischgebackene Mamas und Familien begleitet.",
+      "example_de": "In Deutschland sollte man schon früh in der Schwangerschaft eine Hebamme suchen, da viele schnell ausgebucht sind.",
+      "example_zh": "在德国怀孕早期就应该开始找助产士，因为很多助产士很快就会被约满。",
+      "example_en": "In Germany, you should look for a midwife early in pregnancy since many get fully booked quickly.",
+      "ipa": "ˈheːpʔamə",
+      "audio_url": "https://www.dwds.de/audio/013/die_Hebamme_1.mp3",
+      "audio_source": "dwds",
+      "context_sec": 110,
+      "context_time": "01:50"
+    },
+    {
+      "word": "frischgebacken",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "gerade erst in eine neue Rolle gekommen (oft bei Eltern, Ehepaaren oder Absolventen)",
+      "meaning_zh": "新晋的，刚刚当上……的（如新手父母、新婚夫妇）",
+      "meaning_en": "newly minted, brand-new (e.g., new parents, newlyweds)",
+      "quote_de": "[01:52] Hebamme, das ist eine Frau, die schwangere Frauen und frischgebackene Mamas und Familien begleitet.",
+      "example_de": "Die frischgebackenen Eltern freuten sich riesig über das selbst gekochte Essen ihrer Nachbarn.",
+      "example_zh": "这对新手父母收到邻居亲手做的饭菜时开心极了。",
+      "example_en": "The brand-new parents were thrilled about the home-cooked meal from their neighbors.",
+      "ipa": "ˈfʀɪʃgəˌbakn̩",
+      "audio_url": "https://www.dwds.de/audio/120/frischgebacken.mp3",
+      "audio_source": "dwds",
+      "context_sec": 110,
+      "context_time": "01:50"
+    },
+    {
+      "word": "entbinden",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein Kind zur Welt bringen; (medizinisch gehoben) gebären",
+      "meaning_zh": "分娩，生产",
+      "meaning_en": "to give birth, to deliver (a baby)",
+      "quote_de": "[04:40] Aber wenn man eine Hausgeburt oder im Geburtshaus entbindet, dann kommt meistens die zweite Hebamme dazu.",
+      "example_de": "Viele Frauen überlegen lange, ob sie lieber in einer Klinik oder in einem Geburtshaus entbinden möchten.",
+      "example_zh": "很多女性会思考很久，自己是更愿意在医院还是在助产中心分娩。",
+      "example_en": "Many women think carefully about whether they would rather give birth in a hospital or in a birthing center.",
+      "ipa": "ɛntˈbɪndn̩",
+      "audio_url": "https://www.dwds.de/audio/015/entbinden.mp3",
+      "audio_source": "dwds",
+      "context_sec": 278,
+      "context_time": "04:38"
+    },
+    {
+      "word": "die Vorsorge",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "Sg.",
+      "meaning_de": "regelmäßige medizinische Untersuchungen und Maßnahmen zur frühzeitigen Gesundheitskontrolle",
+      "meaning_zh": "产前检查；预防保健，预先防备",
+      "meaning_en": "prenatal / preventive care, checkups",
+      "quote_de": "[05:08] Wir können auch die ganze Vorsorge übernehmen, wenn die Frau sich dafür entscheidet.",
+      "example_de": "Bei einer gesunden Schwangerschaft können viele Termine der Vorsorge im Wechsel beim Frauenarzt und bei der Hebamme stattfinden.",
+      "example_zh": "在孕期健康的情况下，许多产前检查可以由妇科医生和助产士交替进行。",
+      "example_en": "In a healthy pregnancy, many prenatal care appointments can alternate between the gynecologist and the midwife.",
+      "ipa": "ˈfoːɐ̯ˌzɔʁɡə",
+      "audio_url": "https://www.dwds.de/audio/005/die_Vorsorge.mp3",
+      "audio_source": "dwds",
+      "context_sec": 306,
+      "context_time": "05:06"
+    },
+    {
+      "word": "das Wochenbett",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-en (meist Sg.)",
+      "meaning_de": "die erste Zeit der körperlichen und seelischen Erholung für Mutter und Kind nach der Geburt (ca. 6–12 Wochen)",
+      "meaning_zh": "产褥期，月子期",
+      "meaning_en": "postpartum recovery period (confinement / lying-in period)",
+      "quote_de": "[06:04] Wochenbett, das ist die Zeit der Erholung für die Mutter und das Kind nach der Geburt.",
+      "example_de": "Im Wochenbett besucht die Hebamme die Familie zu Hause und schaut, ob es Mutter und Baby gut geht.",
+      "example_zh": "在产褥期，助产士会上门探访家庭，查看妈妈和宝宝的状况是否良好。",
+      "example_en": "During the postpartum period, the midwife visits the family at home to check that mother and baby are doing well.",
+      "ipa": "ˈvɔxn̩ˌbɛt",
+      "audio_url": "https://www.dwds.de/audio/032/das_Wochenbett.mp3",
+      "audio_source": "dwds",
+      "context_sec": 362,
+      "context_time": "06:02"
+    },
+    {
+      "word": "Anspruch auf etwas haben",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein gesetzlich oder vertraglich zustehendes Recht auf eine bestimmte Leistung besitzen",
+      "meaning_zh": "有权享有某事物，享有……的权利",
+      "meaning_en": "to be entitled to something, to have a right to something",
+      "quote_de": "[06:04] Da haben sie den Anspruch tatsächlich, die Besuche zu bekommen.",
+      "example_de": "Jede gesetzlich versicherte Frau in Deutschland hat Anspruch auf Hebammenhilfe vor und nach der Geburt.",
+      "example_zh": "在德国，每位参加法定医疗保险的女性都有权在产前和产后获得助产士服务。",
+      "example_en": "Every woman with statutory health insurance in Germany is entitled to midwifery care before and after birth.",
+      "audio_url": "audio/vocab/anspruch_auf_etwas_haben_399edc.m4a",
+      "audio_source": "tts",
+      "context_sec": 362,
+      "context_time": "06:02"
+    },
+    {
+      "word": "der Eingriff",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "medizinische Behandlung oder tiefgreifende Einwirkung auf den Körper (oder eine bestehende Ordnung)",
+      "meaning_zh": "干预，介入；（医学）手术，创伤性操作",
+      "meaning_en": "intervention, medical procedure",
+      "quote_de": "[06:32] Das ist ja auch teilweise ein großer Eingriff in den Körper.",
+      "example_de": "Nach einem operativen Eingriff wie einem Kaiserschnitt braucht der Körper besonders viel Ruhe.",
+      "example_zh": "经历剖宫产这样的手术干预后，身体尤其需要充分休息。",
+      "example_en": "After a surgical intervention like a cesarean section, the body needs plenty of rest.",
+      "ipa": "ˈaɪ̯ngʀɪf",
+      "audio_url": "https://www.dwds.de/audio/003/der_Eingriff.mp3",
+      "audio_source": "dwds",
+      "context_sec": 390,
+      "context_time": "06:30"
+    },
+    {
+      "word": "die Weiterbildung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "zusätzliche berufliche Qualifizierung nach einer abgeschlossenen Ausbildung oder einem Studium",
+      "meaning_zh": "进修，继续教育，在职深造",
+      "meaning_en": "further training, continuing professional education",
+      "quote_de": "[08:52] Weil das ist auch super unterschiedlich, wie die Hebamme ausgebildet ist, was für eine Weiterbildung sie dann noch dazu gemacht hat.",
+      "example_de": "Durch eine Weiterbildung in Akupunktur oder Hypnobirthing können Hebammen ihr Angebot erweitern.",
+      "example_zh": "通过进修针灸或催眠分娩等课程，助产士可以拓宽自己的服务范围。",
+      "example_en": "Through further training in acupuncture or hypnobirthing, midwives can expand the services they offer.",
+      "ipa": "ˈvaɪ̯tɐˌbɪldʊŋ",
+      "audio_url": "https://www.dwds.de/audio/003/die_Weiterbildung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 530,
+      "context_time": "08:50"
+    },
+    {
+      "word": "absagen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine Anfrage ablehnen oder einen geplanten Termin / eine Veranstaltung stornieren",
+      "meaning_zh": "拒绝，回绝；取消（预约、活动等）",
+      "meaning_en": "to decline, to turn down; to cancel",
+      "quote_de": "[09:48] Es gibt tatsächlich Frauen, die verzweifelt noch anrufen und sagen: Also jede sagt mir ab, niemand hat Zeit für mich.",
+      "example_de": "Leider musste mir die Praxis absagen, weil in diesem Monat keine freien Termine mehr verfügbar waren.",
+      "example_zh": "遗憾的是诊所不得不回绝了我，因为这个月已经没有空余的预约名额了。",
+      "example_en": "Unfortunately, the practice had to turn me down because there were no free appointments left this month.",
+      "ipa": "ˈapˌzaːɡn̩",
+      "audio_url": "https://www.dwds.de/audio/010/absagen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 586,
+      "context_time": "09:46"
+    },
+    {
+      "word": "die Freiberuflichkeit",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "Sg.",
+      "meaning_de": "selbstständige berufliche Tätigkeit ohne feste Anstellung bei einem Arbeitgeber",
+      "meaning_zh": "自由职业（状态），独立执业",
+      "meaning_en": "freelancing, self-employment (in a liberal profession)",
+      "quote_de": "[10:44] Wir steigen auch in die Freiberuflichkeit ein und da versuchen wir irgendwie uns selbst zu entwickeln.",
+      "example_de": "Der Schritt in die Freiberuflichkeit bietet mehr zeitliche Flexibilität, erfordert aber auch viel Organisationstalent.",
+      "example_zh": "迈向自由职业能带来更灵活的时间安排，但同时也需要很强的组织规划能力。",
+      "example_en": "Moving into freelancing offers greater scheduling flexibility, but it also requires strong organizational skills.",
+      "audio_url": "audio/vocab/die_freiberuflichkeit_5660fa.m4a",
+      "audio_source": "tts",
+      "context_sec": 642,
+      "context_time": "10:42"
+    },
+    {
+      "word": "das Schichtsystem",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-e",
+      "meaning_de": "Arbeitszeitmodell, bei dem Beschäftigte zu wechselnden Tages- und Nachtzeiten arbeiten (z. B. Früh-, Spät-, Nachtschicht)",
+      "meaning_zh": "轮班制，倒班制",
+      "meaning_en": "shift system, shift work schedule",
+      "quote_de": "[11:12] Nicht jede Hebamme nach der Ausbildung wählt aus, im Krankenhaus zu bleiben, im Schichtsystem.",
+      "example_de": "Die ständige Arbeit im Schichtsystem mit Nachtdiensten kann auf Dauer sehr belastend für das Familienleben sein.",
+      "example_zh": "长期在包含夜班的倒班制下工作，对家庭生活来说可能会造成很大负担。",
+      "example_en": "Constantly working in a shift system with night shifts can be very taxing on family life in the long run.",
+      "audio_url": "audio/vocab/das_schichtsystem_d2a3cf.m4a",
+      "audio_source": "tts",
+      "context_sec": 670,
+      "context_time": "11:10"
+    },
+    {
+      "word": "das Kennenlerngespräch",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-e",
+      "meaning_de": "erstes unverbindliches Treffen, um Erwartungen zu klären und zu prüfen, ob die Zusammenarbeit passt",
+      "meaning_zh": "初次见面洽谈，互相了解的面谈",
+      "meaning_en": "initial get-to-know-you meeting / consultation",
+      "quote_de": "[12:08] Und da haben wir so ein Kennenlerngespräch, wo wir uns vorstellen können, wo wir unseren Behandlungsvertrag auch erklären.",
+      "example_de": "Nach dem herzlichen Kennenlerngespräch war uns sofort klar, dass wir gut zusammenpassen.",
+      "example_zh": "经过那次热情融洽的初次面谈，我们立刻就确信彼此非常合拍。",
+      "example_en": "After the warm get-to-know-you meeting, it was immediately clear to us that we were a good match.",
+      "audio_url": "audio/vocab/das_kennenlerngespraech_074fd0.m4a",
+      "audio_source": "tts",
+      "context_sec": 726,
+      "context_time": "12:06"
+    },
+    {
+      "word": "Beschwerden lindern",
+      "pos": "Verb / Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "körperliche Schmerzen oder unangenehme Symptome abschwächen und erträglicher machen",
+      "meaning_zh": "缓解不适症状，减轻病痛",
+      "meaning_en": "to relieve / alleviate symptoms or discomfort",
+      "quote_de": "[14:56] Falls sie irgendwelche Unsicherheiten haben oder tatsächlich Beschwerden – und wie kann man irgendwie die Beschwerden lindern?",
+      "example_de": "Wärme, sanfte Bewegung und spezielle Atemübungen können Rückenschmerzen und andere Beschwerden wirksam lindern.",
+      "example_zh": "热敷、温和运动以及专门的呼吸练习能够有效缓解背痛及其他不适症状。",
+      "example_en": "Warmth, gentle movement, and special breathing exercises can effectively relieve back pain and other discomforts.",
+      "audio_url": "audio/vocab/beschwerden_lindern_94aa32.m4a",
+      "audio_source": "tts",
+      "context_sec": 894,
+      "context_time": "14:54"
+    },
+    {
+      "word": "die Ultraschalluntersuchung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "bildgebendes medizinisches Verfahren mittels Schallwellen, z. B. zur Kontrolle der kindlichen Entwicklung im Mutterleib",
+      "meaning_zh": "超声波检查，B超检查",
+      "meaning_en": "ultrasound examination / scan",
+      "quote_de": "[16:20] Oder Ultraschalluntersuchungen, die dazu gehören, um festzustellen, dass die Schwangerschaft sich richtig entwickelt.",
+      "example_de": "Während einer regulären Schwangerschaft bezahlt die Krankenkasse standardmäßig drei Ultraschalluntersuchungen beim Frauenarzt.",
+      "example_zh": "在正常孕期中，德国医保标准报销三次在妇科医生处进行的超声波检查。",
+      "example_en": "During a regular pregnancy, health insurance covers three standard ultrasound scans at the gynecologist's.",
+      "ipa": "ˈʊltʁaʃalʔʊntɐˌzuːxʊŋ",
+      "audio_url": "audio/vocab/die_ultraschalluntersuchung_188347.m4a",
+      "audio_source": "tts",
+      "context_sec": 978,
+      "context_time": "16:18"
+    },
+    {
+      "word": "die Beleghebamme",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "freiberufliche Hebamme mit Kooperationsvertrag in einer Klinik, die eine Schwangere exklusiv bei der Geburt begleitet",
+      "meaning_zh": "签约私人助产士（与特定医院合作，提供一对一接生服务）",
+      "meaning_en": "affiliated on-call midwife (private midwife with hospital privileges)",
+      "quote_de": "[19:08] Das ist auch ein bisschen abhängig davon, ob die Hebamme in der Klinik angestellt ist oder ist das eine Beleghebamme.",
+      "example_de": "Weil sie während der gesamten Geburt dieselbe vertraute Person an ihrer Seite haben wollte, entschied sie sich für eine Beleghebamme.",
+      "example_zh": "因为她希望整个分娩过程中始终有同一位熟悉信任的人陪在身边，所以她选择了一位签约私人助产士。",
+      "example_en": "Because she wanted the same trusted person by her side throughout the entire birth, she opted for an affiliated on-call midwife.",
+      "audio_url": "audio/vocab/die_beleghebamme_3d24fb.m4a",
+      "audio_source": "tts",
+      "context_sec": 1146,
+      "context_time": "19:06"
+    },
+    {
+      "word": "die Rufbereitschaftspauschale",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "fester Geldbetrag dafür, dass eine Fachkraft über mehrere Wochen rund um die Uhr telefonisch abrufbar bleibt",
+      "meaning_zh": "随叫随到待命费（固定包干费）",
+      "meaning_en": "on-call standby flat fee",
+      "quote_de": "[20:04] Oder wir haben die Beleghebamme, die eine Rufbereitschaftspauschale abrechnet, und das sind auch zusätzliche Kosten dazu.",
+      "example_de": "Einige gesetzliche Krankenkassen erstatten auf Antrag zumindest einen Teil der Rufbereitschaftspauschale.",
+      "example_zh": "部分法定医保公司在收到申请后，会至少报销一部分随叫随到待命费。",
+      "example_en": "Some statutory health insurance funds reimburse at least part of the on-call standby fee upon application.",
+      "audio_url": "audio/vocab/die_rufbereitschaftspauschale_7b29fe.m4a",
+      "audio_source": "tts",
+      "context_sec": 1202,
+      "context_time": "20:02"
+    },
+    {
+      "word": "auf der sicheren Seite sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "kein Risiko eingehen, gut abgesichert sein und vor unangenehmen Überraschungen geschützt bleiben",
+      "meaning_zh": "保险起见，万无一失，有保障",
+      "meaning_en": "to be on the safe side",
+      "quote_de": "[21:00] Das ist nur für uns beide, damit die Frau auf der sicheren Seite ist, dass sie auch eine Datenschutzerklärung unterschrieben hat.",
+      "example_de": "Melde dich am besten schon frühzeitig im Krankenhaus an – dann bist du auf der sicheren Seite.",
+      "example_zh": "你最好尽早去医院建档登记，这样就万无一失了。",
+      "example_en": "It's best to register at the hospital early—then you'll be on the safe side.",
+      "audio_url": "audio/vocab/auf_der_sicheren_seite_sein_721fae.m4a",
+      "audio_source": "tts",
+      "context_sec": 1258,
+      "context_time": "20:58"
+    },
+    {
+      "word": "schwarz auf weiß",
+      "pos": "Redewendung / Adverb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "schriftlich festgehalten, eindeutig dokumentiert und jederzeit nachweisbar",
+      "meaning_zh": "白纸黑字地，清清楚楚地（书面写明）",
+      "meaning_en": "in black and white (clearly written down)",
+      "quote_de": "[21:00] Da sieht sie einfach schwarz auf [21:28] weiß, was für eine Begleitung sie unterschreibt.",
+      "example_de": "Bei wichtigen Vereinbarungen habe ich alle Bedingungen gern schwarz auf weiß im Vertrag stehen.",
+      "example_zh": "签署重要协议时，我喜欢把所有条款都白纸黑字地写进合同里。",
+      "example_en": "With important agreements, I like to have all the terms written down in black and white in the contract.",
+      "audio_url": "audio/vocab/schwarz_auf_weiss_01413f.m4a",
+      "audio_source": "tts",
+      "context_sec": 1258,
+      "context_time": "20:58"
+    },
+    {
+      "word": "einen Vertrag kündigen",
+      "pos": "Verb / Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine schriftliche oder mündliche Vereinbarung offiziell beenden",
+      "meaning_zh": "解除合同，终止合约",
+      "meaning_en": "to cancel / terminate a contract",
+      "quote_de": "[21:28] Und den Vertrag kann man auch kündigen.",
+      "example_de": "Wenn das Vertrauensverhältnis nicht stimmt, können beide Seiten den Behandlungsvertrag jederzeit kündigen.",
+      "example_zh": "如果彼此之间无法建立信任，双方随时都可以解除照护服务合同。",
+      "example_en": "If the relationship of trust isn't right, either side can cancel the care agreement at any time.",
+      "audio_url": "audio/vocab/einen_vertrag_kuendigen_b7d6ff.m4a",
+      "audio_source": "tts",
+      "context_sec": 1286,
+      "context_time": "21:26"
+    },
+    {
+      "word": "aus eigener Tasche zahlen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Kosten selbst privat übernehmen, ohne dass Versicherung, Staat oder Arbeitgeber sie erstatten",
+      "meaning_zh": "自掏腰包，自费支付",
+      "meaning_en": "to pay out of one's own pocket",
+      "quote_de": "[22:24] Da muss man also – oder kann man – privat aus eigener Tasche dann dafür zahlen, dass eine Hebamme verfügbar ist.",
+      "example_de": "Zusätzliche Ultraschallfotos, die medizinisch nicht notwendig sind, müssen werdende Eltern meist aus eigener Tasche zahlen.",
+      "example_zh": "非医学必需的额外 B 超照片，准父母通常需要自掏腰包付费。",
+      "example_en": "Extra ultrasound photos that aren't medically necessary usually have to be paid for out of the expectant parents' own pocket.",
+      "audio_url": "audio/vocab/aus_eigener_tasche_zahlen_7e8679.m4a",
+      "audio_source": "tts",
+      "context_sec": 1342,
+      "context_time": "22:22"
+    },
+    {
+      "word": "stationär aufnehmen",
+      "pos": "Verb / Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "einen Patienten über Nacht oder für mehrere Tage zur Behandlung im Krankenhaus unterbringen",
+      "meaning_zh": "收治住院",
+      "meaning_en": "to admit as an inpatient (to a hospital)",
+      "quote_de": "[25:12] Also falls etwas mit dem Kind nach der Geburt passiert, dass es tatsächlich stationär aufgenommen werden sollte...",
+      "example_de": "Wegen des hohen Fiebers entschieden die Ärzte, das Kleinkind zur Beobachtung stationär aufzunehmen.",
+      "example_zh": "由于高烧不退，医生决定把这名幼儿收治住院观察。",
+      "example_en": "Because of the high fever, the doctors decided to admit the toddler as an inpatient for observation.",
+      "audio_url": "audio/vocab/stationaer_aufnehmen_5fa7ed.m4a",
+      "audio_source": "tts",
+      "context_sec": 1510,
+      "context_time": "25:10"
+    },
+    {
+      "word": "überfordernd",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "so anstrengend, komplex oder emotional intensiv, dass man sich nicht mehr gewachsen fühlt",
+      "meaning_zh": "令人不知所措的，让人不堪重负的",
+      "meaning_en": "overwhelming",
+      "quote_de": "[27:04] Und falls es tatsächlich überfordernd wird, die Frau wieder irgendwie zu beruhigen, damit sie wieder in Kontakt ist.",
+      "example_de": "Für Neuankömmlinge kann die deutsche Bürokratie rund um Elterngeld und Anträge anfangs ziemlich überfordernd wirken.",
+      "example_zh": "对于初来乍到的人而言，德国围绕父母津贴和各种申请表的行政手续一开始可能会让人觉得相当不知所措。",
+      "example_en": "For newcomers, German bureaucracy surrounding parental allowance and applications can seem quite overwhelming at first.",
+      "ipa": "yːbɐˈfɔʁdɐnt",
+      "audio_url": "https://www.dwds.de/audio/012/ueberfordern.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1622,
+      "context_time": "27:02"
+    },
+    {
+      "word": "ambulant",
+      "pos": "Adjektiv / Adverb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "medizinisch betreut, ohne über Nacht im Krankenhaus zu bleiben (Gegensatz zu stationär)",
+      "meaning_zh": "门诊的，不住院的（产后观察数小时即回家）",
+      "meaning_en": "outpatient (without an overnight hospital stay)",
+      "quote_de": "[29:24] Man kann auch ambulant nach Hause gehen, also nach vier Stunden Überwachung nach der Geburt.",
+      "example_de": "Da die Geburt völlig komplikationslos verlief, entschieden sie sich dafür, ambulant zu entbinden und am selben Abend nach Hause zu fahren.",
+      "example_zh": "由于分娩全程没有任何并发症，他们决定选择门诊分娩，当天晚上就回家休养。",
+      "example_en": "Since the birth went completely without complications, they chose an outpatient delivery and went home the same evening.",
+      "ipa": "ambuˈlant",
+      "audio_url": "https://www.dwds.de/audio/011/ambulant.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1762,
+      "context_time": "29:22"
+    },
+    {
+      "word": "nur an der Oberfläche kratzen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein umfangreiches Thema erst ganz kurz anreißen, ohne tief in die Details einzusteigen",
+      "meaning_zh": "只触及皮毛，浅尝辄止",
+      "meaning_en": "to only scratch the surface",
+      "quote_de": "[30:48] Ganz, ganz viele Themen. Und wir haben jetzt eigentlich nur an der Oberfläche gekratzt.",
+      "example_de": "In einer dreißigminütigen Podcastfolge können wir bei einem so großen Thema natürlich nur an der Oberfläche kratzen.",
+      "example_zh": "面对如此庞大的话题，在一期三十分钟的播客节目里我们自然只能触及皮毛。",
+      "example_en": "In a thirty-minute podcast episode, we can of course only scratch the surface of such a huge topic.",
+      "audio_url": "audio/vocab/nur_an_der_oberflaeche_kratzen_d46266.m4a",
+      "audio_source": "tts",
+      "context_sec": 1846,
+      "context_time": "30:46"
+    }
+  ],
+  "exercises": {
+    "source_note": "精选自测练习（基于 Easy German 第 708 期音频与转写）",
+    "sections": [
+      {
+        "title_de": "I. Hörverständnis: Was wird im Podcast gesagt? Kreuzen Sie die richtige Antwort an.",
+        "title_zh": "一、听力理解：请根据播客内容选择正确答案",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Wann empfiehlt Izabela werdenden Müttern in Deutschland, mit der Suche nach einer Hebamme zu beginnen?",
+            "prompt_zh": "Izabela 建议德国的准妈妈们何时开始寻找助产士？",
+            "options": [
+              "Erst ab der 30. Schwangerschaftswoche, wenn die Geburt kurz bevorsteht.",
+              "Schon sehr früh im ersten Trimenon (bis etwa zur 12. Schwangerschaftswoche), weil die Kapazitäten sehr knapp sind.",
+              "Erst nach der Geburt im Krankenhaus über das Gesundheitsamt."
+            ],
+            "answer": "Schon sehr früh im ersten Trimenon (bis etwa zur 12. Schwangerschaftswoche), weil die Kapazitäten sehr knapp sind.",
+            "explanation_zh": "Izabela 强调助产士每月的接诊名额都会提前规划且非常紧张，建议最晚在孕早期（第 12 周前）就开始寻找，以免到第 25 至 30 周时处处碰壁。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Was bedeutet der Begriff „Wochenbett“ und wie lange begleitet eine Hebamme die Familie danach regulär?",
+            "prompt_zh": "“Wochenbett”是什么意思？产后助产士常规可以陪伴家庭多久？",
+            "options": [
+              "Die Erholungszeit für Mutter und Kind nach der Geburt; reguläre Hausbesuche stehen der Mutter bis zur 12. Woche nach der Geburt zu (sowie weitere Stillberatungen bis zum 9. Monat).",
+              "Die verpflichtende Bettruhe von genau zwei Wochen im Krankenhaus vor dem Geburtstermin.",
+              "Ein spezieller Kurs zur mentalen Geburtsvorbereitung mit Meditation und Selbsthypnose."
+            ],
+            "answer": "Die Erholungszeit für Mutter und Kind nach der Geburt; reguläre Hausbesuche stehen der Mutter bis zur 12. Woche nach der Geburt zu (sowie weitere Stillberatungen bis zum 9. Monat).",
+            "explanation_zh": "Wochenbett 指产后妈妈与宝宝休养恢复的产褥期（月子期）：前 10 天为早期产褥期，第 11 天至第 12 周为晚期产褥期，产后 9 个月内还可额外享有 8 次哺乳咨询。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Wie funktioniert die Bezahlung einer Hebamme in Deutschland im Normalfall?",
+            "prompt_zh": "在德国，助产士的费用在正常情况下是如何支付的？",
+            "options": [
+              "Alle Hebammenleistungen müssen komplett privat aus eigener Tasche bezahlt werden.",
+              "Die gesetzliche Krankenkasse übernimmt die Standardleistungen (Vorbereitung, Geburt, Vor- und Nachsorge); nur Zusatzleistungen wie die Rufbereitschaftspauschale einer Beleghebamme kosten extra.",
+              "Nur die Geburt im Krankenhaus ist kostenlos, während alle Hausbesuche nach der Geburt privat abgerechnet werden."
+            ],
+            "answer": "Die gesetzliche Krankenkasse übernimmt die Standardleistungen (Vorbereitung, Geburt, Vor- und Nachsorge); nur Zusatzleistungen wie die Rufbereitschaftspauschale einer Beleghebamme kosten extra.",
+            "explanation_zh": "德国实行强制医保，所有标准助产士服务（产前检查、分娩、产后探访）均由法定医保承担；只有签约私人助产士（Beleghebamme）的待命费等额外项目才需要自费。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Wodurch unterscheidet sich eine Geburtsklinik mit Level 1 von einer Klinik mit Level 4?",
+            "prompt_zh": "德国的 Level 1 产科医院和 Level 4 产科医院有什么区别？",
+            "options": [
+              "Level-1-Kliniken sind höchst spezialisiert mit Neonatologie und Frühchenstation, während Level-4-Kliniken für gesunde Schwangere ab der 37. Woche gedacht sind und keine Kinderstation haben.",
+              "In Level-4-Kliniken dürfen nur Beleghebammen ohne Ärztinnen und Ärzte arbeiten.",
+              "Level-1-Kliniken nehmen ausschließlich privat versicherte Patientinnen auf."
+            ],
+            "answer": "Level-1-Kliniken sind höchst spezialisiert mit Neonatologie und Frühchenstation, während Level-4-Kliniken für gesunde Schwangere ab der 37. Woche gedacht sind und keine Kinderstation haben.",
+            "explanation_zh": "Level 1 医院专业化程度最高，配备新生儿科和早产儿病房；Level 4 医院提供基础产科服务，面向孕 37 周以上的健康足月孕妇，若宝宝需要住院则会转运至附近设儿科的医院。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Welche Herausforderungen und Wissenslücken begegnen Izabela besonders häufig bei Frauen, die nicht aus Deutschland kommen?",
+            "prompt_zh": "在服务非德国本土出生的孕妇时，Izabela 最常遇到哪些挑战与认知误区？",
+            "options": [
+              "Dass ausländische Frauen sich grundsätzlich nicht in deutschen Krankenhäusern anmelden dürfen.",
+              "Sprachbarrieren unter der Geburt sowie Unsicherheiten bei den Kosten, der Bürokratie (z. B. Elterngeld, Elternzeit) und unbekannten Hilfen wie Haushaltshilfe oder Mütterpflegerin.",
+              "Dass Hebammen in anderen europäischen Ländern wie Polen völlig unbekannt sind."
+            ],
+            "answer": "Sprachbarrieren unter der Geburt sowie Unsicherheiten bei den Kosten, der Bürokratie (z. B. Elterngeld, Elternzeit) und unbekannten Hilfen wie Haushaltshilfe oder Mütterpflegerin.",
+            "explanation_zh": "Izabela 指出，分娩时的语言障碍是一大挑战（有时只能靠表情和手势沟通）；同时很多外籍家庭误以为要自付很多费用，也不熟悉产后各类行政申请及家政帮手等福利。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Lückentext: Ergänzen Sie die Sätze mit den passenden Ausdrücken aus dem Wortkasten!",
+        "title_zh": "二、选词填空：请从词库中选出合适词汇填入空白处",
+        "type": "cloze",
+        "word_bank": [
+          "ambulant",
+          "aus eigener Tasche",
+          "Beleghebamme",
+          "lindern",
+          "schwarz auf weiß",
+          "Wochenbett"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Nach einer anstrengenden Geburt brauchen Mutter und Kind im _______ viel Ruhe, um sich langsam zu erholen.",
+            "answer": "Wochenbett",
+            "explanation_zh": "im Wochenbett 意为“在产褥期/月子期”，对应产后母婴休养恢复的阶段。"
+          },
+          {
+            "number": 2,
+            "text_de": "Mit gezielter Beratung und einfachen Übungen kann eine Hebamme typische Schwangerschaftsbeschwerden deutlich _______.",
+            "answer": "lindern",
+            "explanation_zh": "Beschwerden lindern 是高频医学搭配，意为“缓解不适症状”，与情态动词 kann 搭配用不定式。"
+          },
+          {
+            "number": 3,
+            "text_de": "Durch den schriftlichen Behandlungsvertrag sieht die werdende Mutter _______, welche Leistungen und Datenschutzregeln vereinbart wurden.",
+            "answer": "schwarz auf weiß",
+            "explanation_zh": "schwarz auf weiß 意为“白纸黑字地、清清楚楚地”，用来强调合同条款有书面依据。"
+          },
+          {
+            "number": 4,
+            "text_de": "Wer bei der Geburt in der Klinik unbedingt eine Eins-zu-eins-Betreuung durch dieselbe vertraute Person wünscht, sucht sich oft eine _______.",
+            "answer": "Beleghebamme",
+            "explanation_zh": "die Beleghebamme 指与医院合作的签约私人助产士，可避免因医院倒班而在产程中频繁换人。"
+          },
+          {
+            "number": 5,
+            "text_de": "Während die Krankenkasse alle Standardleistungen übernimmt, muss man bestimmte Zusatzleistungen wie die Rufbereitschaftspauschale häufig _______ bezahlen.",
+            "answer": "aus eigener Tasche",
+            "explanation_zh": "aus eigener Tasche bezahlen 意为“自掏腰包支付”，对应医保不涵盖的额外自费项目。"
+          },
+          {
+            "number": 6,
+            "text_de": "Wenn die Geburt komplikationslos verlaufen ist und eine Hebamme die Familie zu Hause betreut, kann man nach vier Stunden Überwachung auch _______ nach Hause gehen.",
+            "answer": "ambulant",
+            "explanation_zh": "ambulant 意为“门诊的、不住院的”，与住院（stationär）相对，指产后观察四小时即可回家休养。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Redewendungen zuordnen: Verbinden Sie jede Redewendung aus der Episode mit der passenden Erklärung.",
+        "title_zh": "三、表达匹配：将本期播客中的地道惯用语与正确德语释义连线",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "auf der sicheren Seite sein",
+            "match": "c. kein Risiko eingehen und gut abgesichert sein.",
+            "meaning_zh": "保险起见，万无一失，有保障",
+            "answer": "1 c",
+            "explanation_zh": "Izabela 在谈到签署服务合同和选择 Level 1 医院时两次用到此表达，表示“心里踏实、做好万全保障”。"
+          },
+          {
+            "number": 2,
+            "term": "schwarz auf weiß",
+            "match": "e. schriftlich festgehalten, eindeutig und jederzeit nachweisbar.",
+            "meaning_zh": "白纸黑字，有书面依据",
+            "answer": "2 e",
+            "explanation_zh": "源自白纸印黑字的字面意，常用于合同、协议、证明等正式或日常表达。"
+          },
+          {
+            "number": 3,
+            "term": "aus eigener Tasche zahlen",
+            "match": "a. die Kosten privat selbst übernehmen, statt sie erstattet zu bekommen.",
+            "meaning_zh": "自掏腰包，自费支付",
+            "answer": "3 a",
+            "explanation_zh": "Cari 用此语总结医保标准项目与自费增值服务（如 Beleghebamme）之间的费用区别。"
+          },
+          {
+            "number": 4,
+            "term": "Anspruch auf etwas haben",
+            "match": "d. ein gesetzlich oder vertraglich garantiertes Recht auf eine Leistung besitzen.",
+            "meaning_zh": "有权享有某事，享有……的法定权利",
+            "answer": "4 d",
+            "explanation_zh": "德国社会保障和医疗制度语境下的核心高频搭配，如 Anspruch auf Hebammenhilfe / Elterngeld haben。"
+          },
+          {
+            "number": 5,
+            "term": "nur an der Oberfläche kratzen",
+            "match": "b. ein komplexes Thema erst kurz anreißen, ohne tief ins Detail zu gehen.",
+            "meaning_zh": "只触及皮毛，浅尝辄止",
+            "answer": "5 b",
+            "explanation_zh": "节目尾声 Cari 用此表达感叹助产士与德国生育体系内容极为丰富，半小时还远远聊不完。"
+          }
+        ]
+      }
+    ]
+  }
+}

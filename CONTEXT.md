@@ -37,13 +37,18 @@ All 15 currently published episodes of Season 2 (*Sie verändern Deutschland*) a
 
 ### Channel 2: Easy German Podcast (`data/easygerman/ep_*.json`)
 
-- **RSS Feed**: `https://proxyfeed.svmaudio.com/feeds/easygerman/feed.xml` (snapshot in `easygerman_rss_meta.json`, 10 episodes published since Nov 2026: `#707`–`#716`).
-- **Completed (Pilot Batch — Latest 3 Episodes)**:
-  - `#716` (`2026-12-05`, 33:37): `data/easygerman/ep_716.json` — *Ich-Handbuch* (53 blocks, 24 vocab, 16 exercises)
-  - `#715` (`2026-12-01`, 34:24): `data/easygerman/ep_715.json` — *Berlin ist nicht Deutschland* (64 blocks, 24 vocab, 16 exercises)
-  - `#714` (`2026-11-28`, 30:26): `data/easygerman/ep_714.json` — *Die Jagd nach dem perfekten Tag* (53 blocks, 24 vocab, 16 exercises)
-- **Pending Nov 2026 Backlog (ready to process on user confirmation)**:
-  - `#713` (Außen hui, innen pfui), `#712` (Die meisten Unfälle passieren im Haushalt), `#711` (In Fahrt kommen), `#710` (Warum lebt Manuel so ordentlich?), `#709` (Unfreundlichkeitstrainings bei Aldi), `#708` (So hilft eine Hebamme), `#707` (Mit dem System befreundet).
+- **RSS Feed**: `https://proxyfeed.svmaudio.com/feeds/easygerman/feed.xml` (snapshot in `easygerman_rss_meta.json`, all 10 episodes published since Nov 2026 completed: `#707`–`#716`).
+- **Completed (10 / 10 Nov–Dec 2026 Episodes)**:
+  - `#716` (`2026-12-05`, 33:37): `data/easygerman/ep_716.json` — *Ich-Handbuch* (Cari & Janusz)
+  - `#715` (`2026-12-01`, 34:24): `data/easygerman/ep_715.json` — *Berlin ist nicht Deutschland* (Cari & Manuel)
+  - `#714` (`2026-11-28`, 30:26): `data/easygerman/ep_714.json` — *Die Jagd nach dem perfekten Tag* (Cari & Manuel)
+  - `#713` (`2026-11-24`, 33:22): `data/easygerman/ep_713.json` — *Außen hui, innen pfui* (Manuel & Erik)
+  - `#712` (`2026-11-21`, 30:26): `data/easygerman/ep_712.json` — *Die meisten Unfälle passieren im Haushalt* (Cari & Manuel)
+  - `#711` (`2026-11-17`, 32:34): `data/easygerman/ep_711.json` — *In Fahrt kommen* (Cari & Janusz)
+  - `#710` (`2026-11-14`, 30:59): `data/easygerman/ep_710.json` — *Warum lebt Manuel so ordentlich?* (Cari & Manuel)
+  - `#709` (`2026-11-10`, 34:04): `data/easygerman/ep_709.json` — *Unfreundlichkeitstrainings bei Aldi* (Cari & Manuel)
+  - `#708` (`2026-11-07`, 32:20): `data/easygerman/ep_708.json` — *So hilft eine Hebamme* (Cari & Izabela)
+  - `#707` (`2026-11-03`, 30:25): `data/easygerman/ep_707.json` — *Mit dem System befreundet* (Cari & Ivanka)
 
 ## 3. Data Schema (`data/ep_XX.json`)
 
@@ -66,6 +71,8 @@ Each episode file in `data/ep_XX.json` must follow this schema:
 
 ## 5. Changelog
 
+- **2026-12-13 (Easy German Nov 2026 Complete: `#707`–`#713` Added)**:
+  - Batch-transcribed on Apple Metal GPU (`faster-whisper` batched 28s clips), translated (DE/ZH/EN), enriched (DWDS studio MP3 + Wiktionary IPA + local `.m4a` + 100% ASR context jumps), and added all remaining 7 November 2026 Easy German episodes (`#707`–`#713`). Total archive now spans **25 full episodes** (Goethe: 15, Easy German: 10).
 - **2026-12-13 (Sentence-Level Audio Seek & Persistent Resume)**:
   - Added sentence-boundary click-to-seek (`🎯 点句跳转`, ON by default) in `build.py` / `index.html`: clicking any sentence in either channel (Goethe or Easy German) automatically computes that sentence's start timestamp (interpolated per sentence ending `. ! ?` within ASR `start_sec` blocks or Goethe `[Zeit: MM:SS]` anchors) and jumps/plays the audio right from the beginning of that sentence while highlighting the aligned DE/ZH/EN translation (drag-selecting text still aligns without interrupting audio).
   - Added per-episode persistent playback progress in `localStorage` (`de-podcast-progress-v1` + `de-podcast-last-ep-v1`): saves playback position continuously (`timeupdate`, `pause`, `seeked`, channel/episode switch, re-render, and `beforeunload`/`visibilitychange`), displays sidebar progress bars (`⏸ MM:SS` / `✓ 已听完`), remembers the last visited episode per channel, and automatically restores the scrubber bar to the saved position **without auto-playing** on episode/channel switch (plus `▶ 继续 MM:SS` & `↺ 重头` controls in the audio bar).

@@ -2,7 +2,7 @@
 
 本项目持续维护多档德语播客的完整三语精读学习资料，输出为单一可离线打开的交互式 HTML 阅读器（支持左侧一键切换栏目）：
 1. **歌德学院（Goethe-Institut）《kurz & bündig》** — 第二季《Sie verändern Deutschland》（15 期完整收录，B2/C1）
-2. **Easy German Podcast** — *Deutsch lernen mit Muttersprachlern*（2026 年 11 月起更新剧集，已上线最新 3 期 `#714`–`#716`，`#707`–`#713` 待按需补齐）
+2. **Easy German Podcast** — *Deutsch lernen mit Muttersprachlern*（2026 年 11 月以来全部 10 期完整收录：`#707`–`#716`）
 
 ## 核心特性
 

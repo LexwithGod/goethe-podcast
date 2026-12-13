@@ -1,0 +1,1109 @@
+{
+  "id": "eg-713",
+  "number": 713,
+  "channel": "easygerman",
+  "title_de": "713: Außen hui, innen pfui",
+  "title_zh": "第 713 期：金玉其外，败絮其中",
+  "title_en": "713: Shiny Outside, Rotten Inside (Außen hui, innen pfui)",
+  "host": "Manuel & Erik",
+  "guest": "",
+  "duration": "33:22",
+  "pub_date": "2026-11-24",
+  "audio_url": "https://easy-german.cdn.svmaudio.com/secure/af6cfb97-64a0-421a-aeab-b7531633e485/egp713.mp3?dest-id=3776181",
+  "episode_link": "https://www.easygerman.fm/713",
+  "source_pdf": "ASR 转写（Easy German 官方免费音频）",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-13",
+  "summary_zh": "本期 Easy German 播客由 Manuel 与团队里的德语教学专家 Erik 共同主持（Cari 正在摩洛哥旅行），集中解答听众发来的六个实用语言与文化问题：如何在德语中真诚地表达对丧亲或困境的哀悼与共情，避免干巴巴的客套话；近义动词 „nutzen“、„benutzen“ 与 „verwenden“ 在语境中的细微差别与固定搭配（并顺带体验了 Seedlang 的同义词小测验）；口语高频词 „mega“ 如何从希腊语词根与计量单位演变为表示“超级棒”的强化副词；为什么火车站广播和军队常把数字 2 念作 „zwo“（以及它的古高地德语阴性词形渊源）；德国人被问到 „Wie geht’s?“ 时是否真的每次都如实作答；最后以本周地道表达 „außen hui, innen pfui“（金玉其外，败絮其中）压轴收尾。",
+  "summary_en": "While Cari is traveling in Morocco, Manuel is joined by Easy German's resident language didactics specialist Erik to answer six listener questions about German language and culture. They explore how to express genuine empathy and condolences beyond the standard phrase \"mein herzliches Beileid,\" unpack the subtle differences and fixed collocations of \"nutzen,\" \"benutzen,\" and \"verwenden\" (including a quick Seedlang synonym quiz), trace how \"mega\" evolved from Ancient Greek and scientific units into a colloquial intensifier, explain why \"zwo\" is used instead of \"zwei\" in train announcements and its historical gendered origin, discuss whether Germans really always answer \"Wie geht's?\" honestly, and wrap up with the Expression of the Week: \"außen hui, innen pfui\" (shiny on the outside, rotten on the inside).",
+  "blocks": [
+    {
+      "type": "question",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Begrüßung & Frage 1: Wie drückt man auf Deutsch Empathie und Beileid nach einem Trauerfall aus?",
+      "zh": "开场与问题一：遇到丧亲或变故时，如何用德语表达哀悼与共情？",
+      "en": "Intro & Question 1: How do you express empathy and condolences in German after a loss?"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Herzlich willkommen zurück im Easy German Podcast. Mein Name ist Manuel und mir gegenüber sitzt schniefend … Ja, ich entschuldige mich im Voraus. Ich muss mir gleich Tempos holen. Hallo zusammen. Hallo, schön, dass du da bist. Tempo, das ist ja ein Markenname. Ist das hier Schleichwerbung? Ist nicht als solche intendiert. Genau, das hatten wir in einer früheren Podcast-Episode besprochen: Tempo als Markenname und gleichzeitig Bezeichnung für das Produkt selber. Ich hab kein Tempo hier. Taschentuch ist der generische Ausdruck. Ja, es ist Winter, noch genau ein Monat bis Weihnachten. Oh Gott.",
+      "zh": "热烈欢迎回到 Easy German 播客！我叫 Manuel，坐在我对面一边吸溜着鼻子的是……对，我先提前道个歉，待会儿我得去拿点 Tempo 纸巾。大家好！嗨，很高兴你能来。Tempo 可是一个品牌名啊，你这是在打植入广告吗？绝不是有意的。没错，我们在之前一期播客里聊过这个：Tempo 既是品牌名，同时也成了纸巾这类产品本身的代称。我手边没带 Tempo。Taschentuch（手帕纸/纸巾）才是通用词。是啊，冬天来了，离圣诞节正好只剩一个月了。天哪。",
+      "en": "Welcome back to the Easy German Podcast. My name is Manuel, and sitting across from me sniffling is... Yeah, I apologize in advance. I need to grab some Tempos in a moment. Hello everyone. Hello, nice to have you here. \"Tempo\" is a brand name, you know. Is this product placement? Not intended as such. Right, we talked about that in an earlier podcast episode: Tempo as a brand name that also serves as the name for the product itself. I don't have a Tempo here. \"Taschentuch\" is the generic term. Yes, it's winter—exactly one month left until Christmas. Oh God."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 56,
+      "time": "00:56",
+      "de": "Total surreal, ehrlich gesagt. Hast du schon Geschenke eingekauft? Nein, leider nicht. Das wird immer wieder kurz vor knapp, auf den letzten Drücker wird das gemacht. Auf den letzten Drücker. In letzter Minute sozusagen. Genau. Das Wetter in Berlin ist kalt und wechselt von grau bis manchmal ein paar Sonnenstrahlen. Und unsere liebe Cari hat eine kleine Reise unternommen, wie sie das so macht, nach Marokko. Einige von euch wissen das auch schon, da sie Cari und Matthias vielleicht auch schon getroffen haben auf ihrer Reise. Und in der nächsten Episode ist Cari wieder da und wird uns berichten. Beziehungsweise sie wird noch in Marokko sein, aber sie wird dann hier im Podcast berichten, wie die Reise so ist und die Begegnungen mit euch.",
+      "zh": "说实话，感觉太不真实了。你已经买好圣诞礼物了吗？唉，还没有。我每次都是拖到火烧眉毛、最后一刻才去买。“Auf den letzten Drücker”，也就是在最后一分钟的意思。没错。柏林现在天气很冷，大多时候灰蒙蒙的，偶尔才透出几缕阳光。而我们亲爱的 Cari 又像往常一样踏上了一趟小旅行，这次去了摩洛哥。你们当中有些人可能已经知道了，说不定还在旅途中偶遇了 Cari 和 Matthias。下一期节目 Cari 就会回来跟我们分享见闻。准确地说，那时她人还在摩洛哥，但她会在播客里连线讲述旅途近况以及和听众朋友们见面的故事。",
+      "en": "Totally surreal, honestly. Have you bought any presents yet? No, unfortunately not. That always gets done at the very last second, \"auf den letzten Drücker.\" \"Auf den letzten Drücker\"—at the last minute, so to speak. Exactly. The weather in Berlin is cold and alternates between gray and the occasional ray of sunshine. And our dear Cari has gone on a little trip, as she tends to do, to Morocco. Some of you already know this, since you might have even met Cari and Matthias on their trip. And in the next episode Cari will be back to tell us all about it. Or rather, she'll still be in Morocco, but she'll report here on the podcast about how the trip is going and her encounters with you all."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 112,
+      "time": "01:52",
+      "de": "Schön. Aber jetzt, lieber Erik, bist du hier. Ja. Und hast dich bereit erklärt, die Fragen zu beantworten, die wir hier so ein bisschen verschieben auf eine Liste, wo dahinter steht: „Vielleicht kann Erik die beantworten“, denn du bist der Didakt in unserem Team, der Chefdidakt, der Hauptdidakt. Nein, wir haben eigentlich keine solche Hierarchien. Du bist auch nicht der Einzige, der sich didaktisch auskennt natürlich bei uns.",
+      "zh": "真棒。不过今天呢，亲爱的 Erik，是你坐在这儿。是的。而且你欣然答应来解答那些平时被我们往清单后边推、备注着“也许 Erik 能回答”的问题，因为你是我们团队里的教学法专家——首席教学专家、总教学顾问！哈哈，没有啦，我们团队其实没有这种等级头衔。当然，在我们团队里也不是只有你一个人懂教学法。",
+      "en": "Lovely. But right now, dear Erik, you are here. Yes. And you agreed to answer the questions we kind of push onto a list with a note next to them saying \"Maybe Erik can answer this,\" because you're the didactics specialist on our team—the chief didacticist, the head didacticist. No, we don't actually have hierarchies like that. And of course you're not the only one on our team who knows about language didactics."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 140,
+      "time": "02:20",
+      "de": "Aber das sagen wir – ja, ja, müssen wir klarstellen. Ich bin nicht der absolute Megadidakt, aber ich beschäftige mich sehr gerne mit euren Fragen. Was hast du denn studiert? Germanistik und Anglistik im Bachelor, gefolgt von Deutsch als Fremdsprache im Master. Deutsch als Fremdsprache im Master, das reicht uns als Qualifikation. Und ja, ihr habt uns wie immer viele Fragen geschickt. Das geht auf easygerman.fm,",
+      "zh": "不过咱们还是得澄清一下，对对，得说清楚。我并不是什么无所不能的“超级教学大师”，但我确实非常乐意钻研大家的问题。你大学学的是什么专业来着？本科是日耳曼语言文学和英语语言文学，硕士念的是对外德语教学（Deutsch als Fremdsprache）。对外德语教学硕士，这个资历对我们来说完全够格了！没错，大家一如既往地给我们发来了很多问题。只要登录 easygerman.fm，",
+      "en": "Still, we have to—yeah, yeah, we have to make that clear. I'm not the ultimate mega-didacticist, but I do really enjoy digging into your questions. What did you study, actually? German studies and English studies for my bachelor's, followed by German as a Foreign Language for my master's. A master's in German as a Foreign Language—that's plenty of qualification for us. And yes, as always, you've sent us lots of questions. You can do that on easygerman.fm,"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 168,
+      "time": "02:48",
+      "de": "wenn ihr da ganz nach unten scrollt, könnt ihr uns eine Nachricht schreiben oder eine Sprachnachricht aufnehmen. Und da wollen wir mal schauen, was wir da heute zu besprechen haben. Klar. Unsere erste Frage kommt von Kaloti. Und Kaloti hat uns eine Sprachnachricht geschickt: „Ich habe drei Fremdsprachen gelernt und spreche sie fließend, eine davon ist Deutsch. Und ich habe das Gefühl, dass ich in allen drei Sprachen das gleiche Problem habe: Zum Beispiel wenn mir jemand sagt, dass er ein Familienmitglied verloren hat oder jemand gestorben ist oder das Haus abgebrannt ist – etwas Negatives –, weiß ich nicht wirklich, wie man reagieren kann, außer mit ‚mein herzliches Beileid‘. Es fühlt sich einfach so [leer] an.“",
+      "zh": "一直往下滑到底部，就可以给我们写留言或者录一段语音消息。那咱们就来看看今天要聊哪些问题吧。没问题。今天的第一个问题来自 Kaloti，Kaloti 给我们发来了一段语音留言：“我学了三门外语并且都能流利使用，其中一门是德语。但我感觉自己在这三门语言里都面临同样的难题：比如当有人告诉我，他们失去了亲人、有人去世了，或者家里遭遇火灾之类的坏事时，除了说一句‘mein herzliches Beileid’（请节哀顺变），我实在不知道该怎么回应，总觉得这话太干巴巴了。”",
+      "en": "if you scroll all the way to the bottom there, you can write us a message or record a voice message. So let's see what we have to discuss today. Sure. Our first question comes from Kaloti, and Kaloti sent us a voice message: \"I've learned three foreign languages and speak them fluently, one of them is German. And I feel like I have the same problem in all three languages: for example, when someone tells me they lost a family member, or someone passed away, or their house burned down—something negative—I don't really know how to respond except with 'mein herzliches Beileid.' It just feels so [empty].\""
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 224,
+      "time": "03:44",
+      "de": "Wow, eine super spannende Frage. Wie kann man Empathie aus… wie kann man sein Mitgefühl ausdrücken, wenn jemand eine schwere Zeit durchmacht, wenn etwas Schlimmes oder Trauriges passiert ist. Was kann man dann sagen? Die Beispiele von Kaloti waren, wenn vielleicht jemand gestorben ist oder eine Katastrophe passiert ist. Genau, das sind ja sehr negative, unangenehme Situationen und auch Muttersprachler",
+      "zh": "哇，这是一个特别值得探讨的问题：当别人正在经历艰难时期、发生了糟糕或悲痛的事情时，我们该如何表达共情与同情？这时候该说什么好呢？Kaloti 举的例子包括亲人离世或者遭遇灾难等情况。没错，这些都是非常沉重、令人难受的场合，其实就连德语母语者",
+      "en": "Wow, a super interesting question. How can you express empathy—how can you express your sympathy when someone is going through a hard time, when something terrible or sad has happened? What can you say then? Kaloti's examples were when someone has died or a disaster has happened. Exactly, those are very negative, uncomfortable situations, and even native speakers"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 280,
+      "time": "04:40",
+      "de": "haben, glaube ich, oft die Sorge in solchen Situationen oder machen sich Gedanken darüber, wie sie ihre Anteilnahme an der Situation des anderen zeigen. Also ich mach das zumindest auch, weil ich mir auch nie sicher bin, was sage ich jetzt eigentlich, wenn von jemandem, weiß ich nicht, der Opa gestorben ist oder so. Und dann gibt es – das hat ja Kaloti auch geschrieben – diesen Ausdruck, diesen Standardausdruck: „Mein herzliches Beileid.“ Ja, das ist so ein Standardding, da gibt es auch jede Menge Karten, die man kaufen kann. Wie heißen die? Trauerkarten, die man jemandem schickt. Da steht dann drauf „Mein herzliches Beileid“. Ich finde das Wort eigentlich ganz interessant: Beileid. Weil es bedeutet, da ist Leid, jemand leidet. „Mein Beileid“ ist: Ich teile dieses Leid. Das steckt da so mit drin, finde ich. Trotzdem ist das für mich eine totale Phrase.",
+      "zh": "我想在这种场合也常常会感到纠结或犯难，不知道该如何向对方的处境表达关切和慰问。至少我自己就是这样，因为我也从来拿不准，比如说某人的爷爷去世了，我到底该说些什么才好。然后就像 Kaloti 提到的那样，德语里有个标准说法：“Mein herzliches Beileid”（致以诚挚的哀悼 / 节哀顺变）。对，这就是个标准套话，市面上也能买到一大堆相应的卡片。那叫什么来着？吊唁卡（Trauerkarten），寄给逝者家属的，上面印着的就是“Mein herzliches Beileid”。其实我觉得 „Beileid“ 这个词本身挺有意思的，因为里面包含 „Leid“（痛苦），说明有人在承受痛苦，而 „Mein Beileid“ 的原意就是“我与你分担这份悲痛”。我觉得这层含义就藏在词里。话虽如此，对我而言它听起来还是太像一句套话了。",
+      "en": "often worry in such situations, I think, or wonder how to show their sympathy for the other person's situation. At least I do too, because I'm never quite sure what to actually say when, I don't know, someone's grandpa has died or something. And then there's—as Kaloti also mentioned—this expression, this standard phrase: \"Mein herzliches Beileid\" (my heartfelt condolences). Yeah, that's such a standard thing; there are also tons of cards you can buy. What are they called? Condolence cards (Trauerkarten) that you send someone, and they say \"Mein herzliches Beileid\" on them. I actually find the word \"Beileid\" quite interesting, because it means there is suffering (Leid), someone is suffering. \"Mein Beileid\" means \"I share in this suffering.\" I think that's embedded in the word. Still, to me it feels like a total cliché."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 336,
+      "time": "05:36",
+      "de": "Die ist einfach leer, die ist so wie „Mit freundlichen Grüßen“. Das ist einfach ein Standard, der im Grunde nichts bedeutet. Genau, du machst damit nichts falsch, aber du gehst eben auch nicht darüber hinaus und dementsprechend wollen wir dir und euch vielleicht ein paar Alternativen oder auch ergänzende Ausdrücke zeigen. Ich habe mir hier einige notiert, die ich gerne benutze in solchen Situationen.",
+      "zh": "它听起来空洞无物，就像书信结尾的“Mit freundlichen Grüßen”（此致敬礼）一样，只是一个基本上没什么实质分量的格式套话。没错，说这句话肯定不会出错，但也仅此而已、没能更进一步。所以今天我们想给你和各位听众分享一些替代说法或者补充表达。我在这儿记了几句我自己在这种场合很喜欢用的话。",
+      "en": "It's just empty—it's like \"Mit freundlichen Grüßen\" (kind regards). It's just a standard formula that basically doesn't mean anything. Right, you can't go wrong with it, but you're not going beyond the bare minimum either, and accordingly we want to show you and everyone else a few alternatives or complementary expressions. I've jotted down a few here that I like to use in such situations."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 364,
+      "time": "06:04",
+      "de": "Eins ist: „Sag mir, wenn du irgendwas brauchst.“ Finde ich gut. Ich habe aber tatsächlich gerade mit jemandem genau darüber gesprochen und was noch besser ist, ist, wenn man nicht anbietet „Sag mir, wenn du irgendwas brauchst“, denn jemand, der gerade in einer Krise ist oder in einer tiefen Trauer – darauf, also dieses Angebot anzunehmen, erfordert ziemlich viel Energie. Also man muss dann ja entscheiden: Was ist jetzt der Bereich, in dem ich Hilfe brauchen könnte, und kann ich der Person das zumuten und kann ich das überhaupt ausdrücken? Und was besser ist, ist direkt etwas spezifisch anzubieten. Nämlich zu sagen: „Darf ich dir diese Woche etwas kochen und vorbeibringen, damit du dich darum nicht kümmern musst?“ Oder: „Ist es okay, wenn ich für dich einkaufen gehe?“ Oder: „Möchtest du, dass ich am Samstag vorbeikomme und",
+      "zh": "第一句是：“Sag mir, wenn du irgendwas brauchst.”（如果你需要任何帮忙，尽管跟我说。）我觉得不错。不过我前阵子刚好跟人聊过这个话题，其实还有一种更好的做法，就是不要只笼统地说“有需要尽管说”。因为对于正处于危机或深切悲痛中的人来说，去接下这个提议本身就需要耗费很大精力——他得先琢磨自己到底哪方面需要帮忙、拜托对方会不会太麻烦人家、甚至得组织语言说出口。所以更好的方式是直接提出具体而明确的帮助，比如说：“这周我给你做点饭送过去好吗，这样你就不用操心吃饭了？”或者“我去帮你买趟菜行吗？”又或者“你希望我周六过来帮你",
+      "en": "One is: \"Sag mir, wenn du irgendwas brauchst\" (Let me know if you need anything). I think that's good. Actually, though, I was just talking to someone about this very thing, and what's even better is not offering \"Let me know if you need anything,\" because for someone who is currently in a crisis or deep grief, accepting that offer takes quite a lot of energy. You have to decide: what area could I use help in, is it fair to ask that of this person, and can I even put it into words? What's better is to directly offer something specific. Namely to say: \"May I cook something for you this week and drop it off so you don't have to worry about it?\" Or: \"Is it okay if I go grocery shopping for you?\" Or: \"Would you like me to come over on Saturday and"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 420,
+      "time": "07:00",
+      "de": "die Wohnung sauber mache?“ Also ein spezifisches Hilfsangebot ist noch besser als so ein generelles „Sag mir, wenn du was brauchst“. Oh ja, das ist natürlich besonders schön. Ja, genau. Und die anderen Alternativen, die gehen halt auch in eine ähnliche Richtung, sind aber auch keine spezifischen Hilfsangebote. Aber ja, beispielsweise: „Sag mir Bescheid, wenn du mal sprechen willst“ oder so – damit setzt du die Person nicht unter Druck,",
+      "zh": "把家里打扫一下吗？”也就是说，一个具体的帮助提议，比笼统地说一句“需要什么跟我说”还要更贴心。哦对，那当然格外暖心。是啊。至于其他的替代说法，大致方向也差不多，虽然不算具体的行动帮扶，但也挺好，比如：“Sag mir Bescheid, wenn du mal sprechen willst.”（什么时候想找人聊聊天，随时告诉我一声。）这样既不会给对方施加压力，",
+      "en": "clean the apartment?\" So a specific offer of help is even better than a general \"Let me know if you need anything.\" Oh yes, that's especially nice, of course. Yeah, exactly. And the other alternatives go in a similar direction, even though they aren't specific offers of help either. For example: \"Sag mir Bescheid, wenn du mal sprechen willst\" (Let me know if you ever feel like talking) or something like that—that way you don't put the person under pressure,"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 448,
+      "time": "07:28",
+      "de": "sondern zeigst halt, dass du da bist, wenn es nötig wäre. Das finde ich aber auch gut, weil ich glaub, viele Leute haben so eine Angst, etwas Falsches zu sagen oder wissen nicht, was sie sagen sollen und sagen dann lieber gar nichts oder sagen halt nur „Tut mir leid“ oder „Mein Beileid“. Aber anzubieten, dass man da reingeht, dass man darüber spricht – also, ich glaube, das ist fast wichtiger als das, was man genau",
+      "zh": "又能表明只要有需要，你一直都在。我觉得这句也很棒，因为很多人其实很怕说错话，或者根本不知道该说什么，结果干脆什么都不说，或者只丢下一句“我很遗憾”或“节哀顺变”。但主动敞开大门、表示愿意倾听对方谈论这件事——我觉得这甚至比你具体",
+      "en": "but instead show that you're there if needed. I think that's great too, because I believe many people are afraid of saying the wrong thing or don't know what to say, so they'd rather say nothing at all or just say \"I'm sorry\" or \"My condolences.\" Offering to step into that space and talk about it—I think that's almost more important than the exact words you"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 476,
+      "time": "07:56",
+      "de": "sagt, ist einfach zu sagen: „Hey, wenn du drüber sprechen möchtest, ich bin hier.“ Ja, ich denke auch, ich denke auch. Man fühlt sich gesehen in der Situation, das ist ja auch dann sehr viel wert, denke ich. Und der dritte Satz, der eigentlich dieselbe Absicht hat, ist: „Melde dich, melde dich einfach jederzeit, wenn du darüber sprechen willst“ oder so. Ja, das sind gute Ideen, und ich glaube, also was oft passiert auch in solchen Situationen, ist, dass Leute sagen „Das tut mir leid“, auch wenn jemand krank wird zum Beispiel: „Das tut mir leid.“ Und ich habe oft gehört, dass das dann halt viele Leute sagen und eher nicht so hilft. Und was vielleicht besser sein könnte, ist so was wie: „Das muss schwer sein.“ Oder: „Ich stelle mir vor, dass das sehr schwer für dich ist.“ Vielleicht auch mit einer Frage verbunden:",
+      "zh": "说了什么更重要，只要简单告诉对方：“嘿，如果你想聊聊这件事，我一直都在。”对，我也这么觉得。在这种处境下能够感到“被看见”，本身就非常珍贵。第三句话其实用意相同，就是：“Melde dich einfach jederzeit, wenn du darüber sprechen willst.”（不管什么时候你想聊，随时联系我。）嗯，这些主意都很棒。而且我觉得，在这种场合人们还常常说“Das tut mir leid”（我很抱歉/遗憾），比如别人生病的时候也说“Das tut mir leid”。我常听人讲，这句话太多人说了，其实帮不上什么忙。也许更好一点的说法是：“Das muss schwer sein.”（这一定很艰难吧。）或者“Ich stelle mir vor, dass das sehr schwer für dich ist.”（我能想象这对你来说一定非常煎熬。）或许还可以接上一句关心的提问：",
+      "en": "say—simply saying, \"Hey, if you want to talk about it, I'm here.\" Yeah, I think so too. Feeling seen in that situation is worth a great deal, I think. And the third sentence, which basically has the same intention, is: \"Melde dich einfach jederzeit, wenn du darüber sprechen willst\" (Just reach out anytime if you want to talk about it) or something like that. Yeah, those are good ideas, and I think what also often happens in such situations is that people say \"Das tut mir leid\" (I'm sorry), even when someone gets sick, for example: \"Das tut mir leid.\" And I've often heard that so many people say it that it doesn't really help much. What might be better is something like: \"Das muss schwer sein\" (That must be hard). Or: \"Ich stelle mir vor, dass das sehr schwer für dich ist\" (I imagine that must be very hard for you). Maybe combined with a question:"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 532,
+      "time": "08:52",
+      "de": "„Wie ist diese Erfahrung für dich? Wie ist das gerade für dich? Wie geht es dir?“ Also dieser Ausdruck von „Das tut mir leid“, das ist ja der gleiche Ausdruck wie eine Entschuldigung. Aber man hat diesen Zustand ja nicht geschaffen, warum entschuldigt man sich jetzt dafür? Ja, ja. Ist es besser, glaube ich, das offener zu machen und einfach zu fragen: „Wie geht es dir?“ Genau, man fühlt sich genau gesehen, es ist eine Form der",
+      "zh": "“这段经历对你来说是怎样的？你现在感觉如何？你还好吗？”因为“Das tut mir leid”这句话其实跟道歉用的是同一个表达，可这件事又不是你造成的，为什么要为此道歉呢？是啊。我觉得不如把对话敞开，直接真诚地问一句：“你现在怎么样？”没错，对方会感到真正被看见了，这是一种",
+      "en": "\"What is this experience like for you? How is this for you right now? How are you doing?\" You see, the expression \"Das tut mir leid\" is the exact same phrase as an apology. But you didn't cause this situation, so why are you apologizing for it? Yeah, yeah. I think it's better to keep it more open and simply ask: \"How are you doing?\" Exactly, you feel truly seen—it's a form of"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 560,
+      "time": "09:20",
+      "de": "Empathie, der gelebten Empathie. Und jetzt fällt mir gerade noch ein Beispiel ein, das würde ich noch kurz erzählen. Als ich mal krank war – da war ich in Thailand –, haben mir Studierende, die ich damals unterrichtet habe, einfach Essen vorbeigebracht. Und ich fand diese Geste einfach super schön, obwohl ich nicht mal danach gefragt habe. Und in der Situation habe ich mich tatsächlich auch empathisch behandelt und gesehen gefühlt.",
+      "zh": "共情，而且是付诸行动的共情。说到这儿我突然想起一个亲身经历，想简单分享一下。有一次我在泰国生病了，当时我教的大学生们直接给我送来了饭菜。我连提都没提，他们就这么做了，我觉得这个举动真是太暖心了。在那一刻，我真真切切地感受到了关怀，觉得自己是被牵挂、被看见的。",
+      "en": "empathy, of lived empathy. And right now another example just came to mind that I'd like to briefly share. Once when I was sick—I was in Thailand at the time—students I was teaching back then simply brought food over to me. And I found that gesture so wonderful, even though I hadn't even asked for it. And in that situation, I really did feel treated with empathy and truly seen."
+    },
+    {
+      "type": "question",
+      "start_sec": 588,
+      "time": "09:48",
+      "de": "Frage 2: Was ist der Unterschied zwischen „nutzen“, „benutzen“, „verwenden“ und „gebrauchen“? (inkl. Seedlang-Quiz)",
+      "zh": "问题二：“nutzen”、“benutzen”、“verwenden” 和 “gebrauchen” 有什么区别？（附 Seedlang 同义词测验）",
+      "en": "Question 2: What is the difference between \"nutzen,\" \"benutzen,\" \"verwenden,\" and \"gebrauchen\"? (incl. Seedlang quiz)"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 588,
+      "time": "09:48",
+      "de": "Und fand sie einfach super schön, es hat mir die Zeit zu Hause versüßt, sag ich mal. Schön. Hoffentlich helfen diese Ideen Kaloti in solchen Situationen – eine tolle Frage. Sehr interessant. Johan aus Südafrika hat uns zum Thema Synonyme eine Nachricht geschrieben: „Könnt ihr mir bitte erklären, wann ‚verwenden‘, ‚benutzen‘ oder ‚gebrauchen‘ verwendet, benutzt",
+      "zh": "我当时觉得这举动简直太棒了，可以说让我居家养病的日子都甜了不少。真暖啊。希望这些建议能帮到 Kaloti 应对类似的场合——真是个好问题！非常有意思。接下来，来自南非的 Johan 就同义词话题给我们发了条留言：“请问你们能解释一下，什么时候该 verwenden、benutzen 或者 gebrauchen 这三个词——‘verwenden’、‘benutzen’",
+      "en": "And I just found it super lovely; it sweetened my time stuck at home, let's say. Nice. Hopefully these ideas help Kaloti in such situations—a great question. Very interesting. Johan from South Africa sent us a message on the topic of synonyms: \"Could you please explain to me when 'verwenden,' 'benutzen,' or 'gebrauchen' is used [verwendet, benutzt,"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 616,
+      "time": "10:16",
+      "de": "beziehungsweise gebraucht wird?“ Eine, ja, eine lustige Frage. Also es geht um diese drei Wörter „verwenden“, „benutzen“ oder „gebrauchen“, die im Grunde ja alle „to use“ bedeuten. Wann benutzt man welches dieser Verben? Wahnsinnig schwierig, auch für mich als Muttersprachler. Ich musste mich wirklich hinsetzen und eine Weile darüber nachdenken, weil es gar nicht so leicht ist, da eine klare Antwort zu geben.",
+      "zh": "还是 gebraucht’呢？”哈哈，这提问方式真俏皮。其实就是关于 „verwenden“、„benutzen“ 和 „gebrauchen“ 这三个词，它们基本上都相当于英语的 “to use”（使用）。到底什么时候该用哪个动词呢？这题可太难了，连我作为母语者都觉得棘手。我真的得坐下来认真琢磨好一会儿，因为要给出一个一刀切的清晰答案实在不容易。",
+      "en": "or gebraucht]?\" A funny question, haha. So it's about these three words \"verwenden,\" \"benutzen,\" and \"gebrauchen,\" which all basically mean \"to use.\" When do you use which of these verbs? Incredibly difficult, even for me as a native speaker. I really had to sit down and think about it for a while, because it's not easy at all to give a clear-cut answer."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 644,
+      "time": "10:44",
+      "de": "Schauen wir uns vielleicht mal drei Beispiele an. Genau, man kann sagen: „Ich nutze mein Handy“, funktioniert, grammatisch korrekt. „Ich benutze mein Handy“, kann man auch sagen. Und „Ich verwende mein Handy“, kann man genauso sagen. Das heißt, alle diese Sätze funktionieren grammatikalisch und haben eine sehr ähnliche Bedeutung. Es gibt aber je nach Kontext dann doch Bedeutungsnuancen oder Unterschiede, die wir uns anschauen können. Und es gibt tatsächlich auch gewisse Ausdrücke,",
+      "zh": "不如我们先看三个例句吧。对，你可以说：“Ich nutze mein Handy.”（我用我的手机）——完全成立，语法正确。“Ich benutze mein Handy.”也可以这么说。还有“Ich verwende mein Handy.”同样没问题。也就是说，这些句子在语法上全都行得通，而且意思非常接近。不过根据语境的不同，它们之间还是存在语义上的细微差别，我们可以一起来分析一下。而且确实有一些固定的表达，",
+      "en": "Maybe let's look at three examples. Right, you can say: \"Ich nutze mein Handy\" (I use my phone)—works, grammatically correct. \"Ich benutze mein Handy\"—you can say that too. And \"Ich verwende mein Handy\"—you can say that just as well. That means all of these sentences work grammatically and have a very similar meaning. Depending on the context, however, there are nuances of meaning or differences that we can look at. And there actually are certain expressions"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 672,
+      "time": "11:12",
+      "de": "in denen das eine Verb funktioniert und das andere nicht. Okay, das heißt, die sind nicht immer exakt synonym, nicht immer exakt austauschbar. Genau, genau. Ich kann direkt ein paar Beispiele zeigen, die interessant sind – ein paar Ausdrücke, wo das eigentlich fest ist, welches Verb man benutzt. Zum Beispiel „eine Gelegenheit nutzen“ oder „eine Chance nutzen“. Ah ja, eine Chance kann man nicht „be-nutzen“, man muss sie „nutzen“. Genau, genau. Das klingt sonst komisch. Man kann sie auch nicht „verwenden“. Weil eine Chance – ist jetzt meine Vermutung – kein Gegenstand ist, den man anfassen kann, sondern eher so ein Konzept. Genau, etwas Abstraktes, um das es da geht. Dann so was wie: ja, „das gute Wetter nutzen“. „Wir nutzen das gute Wetter heute für eine Fahrradtour“ oder so. Kann man wieder nicht anfassen, das gute Wetter. Ist wieder was Abstraktes oder was nicht",
+      "zh": "在那些表达里只能用其中一个动词，换另一个就不行。明白了，也就是说它们并不总是完全等义、不能随时随便互换。没错没错。我可以直接举几个很有意思的例子，这些都是动词基本定死了的固定搭配。比如 „eine Gelegenheit nutzen“（抓住机会）或 „eine Chance nutzen“（把握机遇）。啊对，机会不能说 „benutzen“，必须说 „nutzen“。没错，不然听起来会很奇怪，也不能说 „verwenden“。我猜是因为“机会”并不是一个伸手能摸到的具体物品，而更像一个概念吧？对，它指向的是抽象事物。再比如 „das gute Wetter nutzen“（趁着好天气）：“我们今天趁着好天气去骑行吧”之类的。好天气同样摸不着，也属于抽象的或者非",
+      "en": "where one verb works and the other doesn't. Okay, so they aren't always exact synonyms, not always strictly interchangeable. Exactly, exactly. I can show a few interesting examples right away—a few expressions where it's basically fixed which verb you use. For instance, \"eine Gelegenheit nutzen\" (to seize an opportunity) or \"eine Chance nutzen\" (to take a chance). Ah yes, you can't \"be-nutzen\" a chance, you have to \"nutzen\" it. Exactly. Otherwise it sounds weird. You can't \"verwenden\" it either. Because a chance—this is my guess—isn't a physical object you can touch, it's more of a concept. Right, it's something abstract we're dealing with. Then something like, yeah, \"das gute Wetter nutzen\" (to take advantage of the good weather). \"We're making use of the good weather today for a bike ride\" or something. Again, you can't touch good weather. Once again it's something abstract or non-"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 728,
+      "time": "12:08",
+      "de": "nicht materiell ist. Genau, so kann man sich das gut merken. Dann so was wie: „Ich muss mal die Toilette benutzen.“ Ich glaube, zwischen „nutzen“ und „benutzen“ ist der Unterschied, dass man – also wenn man etwas benutzt, ist der Fokus auf dieser einen Benutzung. Nee, ja doch: „Ich muss mal die Toilette benutzen“, jetzt um das eine Mal. Aber ich kann gleichzeitig sagen: „Als Mensch nutze ich regelmäßig die Toilette.“ Aber in diesem Moment muss ich die Toilette benutzen. Ja, genau. So kann man es – ja, würde ich auch so sagen. Und das Gleiche gilt auch für zum Beispiel, ja, den Aufzug: „Wir müssen den Aufzug jetzt benutzen“ oder so. Also auch so praktische Sachen, die man eben praktisch macht, oder ein Werkzeug benutzt man auch, einen Schraubenzieher –",
+      "zh": "非物质的东西。对，这么记就很好记。然后再看这种例子：“Ich muss mal die Toilette benutzen.”（我得去上一下厕所。）我觉得 „nutzen“ 和 „benutzen“ 之间的区别在于，当你说 „benutzen“ 时，焦点落在这一次具体的使用动作上。嗯，没错，“我得去用一下厕所”指的就是眼下这一次。但同时我也可以说：“作为一个人，我经常使用（nutze）厕所。”可就在当下这一刻，我必须 „benutzen“ 厕所。对对，可以这么说，我也赞同。同样的道理也适用于电梯，比如：“我们现在得坐（benutzen）电梯。”也就是日常生活中实际动手操作的事物，用工具比如螺丝刀的时候也说 „benutzen“——",
+      "en": "non-material. Right, that's a good way to remember it. Then something like: \"Ich muss mal die Toilette benutzen\" (I need to use the restroom). I think the difference between \"nutzen\" and \"benutzen\" is that when you \"benutzen\" something, the focus is on that one specific instance of use. Yeah, right: \"I need to use the toilet,\" meaning right now, this one time. Yet at the same time I can say, \"As a human being, I regularly use (nutze) the toilet.\" But in this moment I have to \"benutzen\" the toilet. Yes, exactly. I'd say it that way too. And the same applies to, say, the elevator: \"We have to use (benutzen) the elevator right now\" or so. So practical everyday things you actually operate, or you also \"benutzen\" a tool, like a screwdriver—"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 784,
+      "time": "13:04",
+      "de": "alles so praktische Sachen im Alltag. In dem Moment. Also ich kann sagen: „Ich habe das Bein gebrochen, deswegen benutze ich heute den Aufzug.“ Aber ich kann allgemein sagen: „In meinem Gebäude gibt es zwar einen Aufzug, aber ich nutze den nie oder fast nie.“ Da geht es dann nicht um den spezifischen Moment. Ja, genau. Und ja, ihr seht, das ist manchmal ein bisschen schwammig und schwierig. Und in vielen Fällen kann man die auch austauschbar benutzen und man wird euch trotzdem verstehen, oft wird auch keiner komisch gucken, weil die teilweise einfach auch austauschbar funktionieren, würde ich sagen. Deshalb ist es so eine tricky Frage tatsächlich. Ich habe hier noch mal kurz zusammengefasst – Regeln, aber die sind sehr, sind Tendenzen, es sind keine klaren Regeln: „Nutzen“, das benutzt man, wenn man von etwas profitiert oder einen Vorteil von",
+      "zh": "都是日常生活里很实在的东西，而且强调当下那一刻。比如我可以说：“我腿摔断了，所以我今天坐（benutze）电梯。”但如果泛泛而言，我可以说：“我住的楼里虽然有电梯，但我从来不用或者几乎不用（nutze）。”那里就不针对某一个具体时刻了。没错。大家也看出来了，这当中的界限有时候确实有点模糊、挺难拿捏的。而且在很多情况下它们其实可以互换，别人照样能听懂，往往也不会觉得哪里别扭，因为从某种程度上说它们本来就能通用。所以这确实是个很棘手的问题。我在这儿简单总结了几条——与其说是死规矩，不如说是使用倾向：„nutzen“ 通常用于你从某事物中受益、获得好处的时候，",
+      "en": "all those practical everyday things. In that moment. So I can say, \"I broke my leg, so I'm using (benutze) the elevator today.\" But speaking generally I can say, \"There is an elevator in my building, but I never or almost never use (nutze) it.\" That's not about one specific moment. Yes, exactly. And well, as you can see, it's sometimes a bit fuzzy and difficult. In many cases you can also use them interchangeably and people will still understand you; often nobody will even look at you funny, because to some extent they really do work interchangeably, I'd say. That's why it's actually such a tricky question. I've briefly summarized it here—rules, well, they're really tendencies, not strict rules: \"nutzen\" is used when you benefit or gain an advantage from"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 840,
+      "time": "14:00",
+      "de": "etwas hat. Also „ich nutze meine Chance“ zum Beispiel, das hatten wir schon. Dann „benutzen“ ist: Ich mache etwas praktisch, ich nutze gerade ein Werkzeug, ein Gerät oder einen Gegenstand, um irgendwas zu machen. „Ich benutze ein Gerät.“ Genau. Und „verwenden“ benutzt man oft für bestimmte Zwecke oder Ziele, wenn man etwas für einen bestimmten Zweck benutzt. Also: „Ich verwende jetzt gerade dieses Mikrofon – ich verwende das, um einen Podcast jetzt aufzunehmen.“ Ja, ich finde, „verwenden“ klingt auch einfach ein bisschen offizieller, ein bisschen weniger umgangssprachlich. Man würde vielleicht in einer Anleitung schreiben: „Dieses Mikrofon bitte nur in Innenräumen verwenden, nicht draußen“ oder so. „Es ist nicht wasserfest, also nur drinnen verwenden.“ Da würde man",
+      "zh": "比如刚才讲过的 „ich nutze meine Chance“（我把握住机会）。接着 „benutzen“ 指的是实际操作某样东西，也就是我正在使用一件工具、一台设备或一个物体去干点什么，比如 „Ich benutze ein Gerät.“（我使用一台设备。）没错。而 „verwenden“ 常常用于带有特定目的或用途的场景，也就是为了实现某个具体目标而使用某物，比如：“我现在正在 verwenden 这支麦克风，我用它来录制一期播客。”对，而且我觉得 „verwenden“ 听起来也稍微正式、书面一些，没那么口语化。比如说明书上可能会写：“本麦克风请仅在室内使用（verwenden），切勿在室外使用。”或者“本品不防水，因此仅限室内使用（verwenden）。”在那儿一般就",
+      "en": "something. Like \"ich nutze meine Chance\" (I'm taking my chance), for example—we already had that. Then \"benutzen\" is: I'm doing something practical; I'm currently using a tool, a device, or an object to do something. \"Ich benutze ein Gerät\" (I'm using a device). Exactly. And \"verwenden\" is often used for specific purposes or goals, when you use something for a particular purpose. So: \"I'm using (verwende) this microphone right now—I'm using it in order to record a podcast.\" Yeah, I also think \"verwenden\" simply sounds a bit more official, a little less colloquial. In an instruction manual you might write: \"Please use (verwenden) this microphone indoors only, not outdoors\" or something like that. \"It is not waterproof, so use (verwenden) indoors only.\" There you probably"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 896,
+      "time": "14:56",
+      "de": "dann vielleicht nicht „benutzen“ schreiben. Aber beides hätte die gleiche Bedeutung. Genau, noch eine weitere Ebene. Es ist auf jeden Fall kompliziert. Also mein Tipp für euch: Merkt euch auf jeden Fall die festen Verbindungen, die wir gerade angesprochen hatten, zum Beispiel „eine Chance nutzen“ oder „das gute Wetter nutzen“, weil da ist es wirklich doof, wenn ihr das falsche Verb benutzt. In vielen anderen Fällen seid ihr aber relativ flexibel und müsst euch nicht so viele Gedanken darüber machen.",
+      "zh": "不太会写 „benutzen“，尽管两者的意思是一样的。对，这又多了一层语体色彩。总之确实挺复杂的。所以我给大家的建议是：一定要牢记我们刚才提到的那些固定搭配，比如 „eine Chance nutzen“ 或者 „das gute Wetter nutzen“，因为在这些地方用错动词真的会很别扭。至于其他大多数场合，其实弹性很大，不用为此过度纠结。",
+      "en": "wouldn't write \"benutzen.\" Though both would have the same meaning. Exactly, yet another layer. It's definitely complicated. So my tip for you all: definitely memorize the fixed collocations we just talked about, like \"eine Chance nutzen\" or \"das gute Wetter nutzen,\" because in those cases it really does sound awkward if you use the wrong verb. In many other cases, however, you're relatively flexible and don't need to stress about it too much."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 924,
+      "time": "15:24",
+      "de": "Erik, kennst du die App Seedlang? Schon mal davon gehört, ja. Was ist Seedlang? Seedlang ist eine tolle App zum Deutschlernen. Genau, eine Sprachlern-App. Mittlerweile gibt es auch Französisch und Spanisch. Aber an der deutschen Version von Seedlang haben wir – das Easy German Team – ganz aktiv mitgewirkt. Es gibt dort auch Videos mit uns und es gibt viele Funktionen in Seedlang, die euch beim Deutschlernen unterstützen und helfen. Aber eine ganz besonders hilfreiche Funktion ist der Vokabeltrainer, mit dem ihr euer Vokabular verbessern könnt. Und unter anderem gibt es da, passend zum Thema von eben, auch eine Sektion „Synonyme üben“. Wollen wir das mal zusammen ausprobieren?",
+      "zh": "Erik，你知道 Seedlang 这款应用吗？听说过，嗯。Seedlang 是什么呢？Seedlang 是一款很棒的德语学习应用。没错，是一款语言学习 App，现在也上线了法语和西班牙语课程。不过在 Seedlang 的德语版本里，我们 Easy German 团队全程深度参与了制作。里面不仅有我们录制的视频，还有很多能辅助大家学德语的实用功能。其中特别好用的一项就是词汇训练器，能帮大家扩充词汇量。而且刚好契合我们刚才聊的话题，里面还有专门的“同义词练习”板块。咱俩要不要现在一起试玩一下？",
+      "en": "Erik, do you know the app Seedlang? Heard of it before, yeah. What is Seedlang? Seedlang is a great app for learning German. Exactly, a language-learning app. By now it also has French and Spanish. But we—the Easy German team—actively helped create the German version of Seedlang. There are videos featuring us in there too, and lots of features in Seedlang that support and help you learn German. One especially helpful feature is the vocabulary trainer, which you can use to improve your vocabulary. And fittingly for the topic we just discussed, there's also a \"Practice Synonyms\" section. Shall we try it out together?"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 980,
+      "time": "16:20",
+      "de": "Okay, „Practice Synonyms“. „Verraten.“ „Verraten.“ Okay, also jedes Wort in Seedlang ist auch ein Video. Man sieht auch eine Person, die dieses Wort benutzt, und das Verb „verraten“. Da gibt es jetzt vier Optionen. Welche dieser vier Optionen ist ein Synonym? „Zurückziehen“, „verbieten“, „hüten“ oder „verpfeifen“? Das dürfte „verpfeifen“ sein. Testen wir mal. „Verpfeifen.“ „Verpfeifen.“ Ja, korrekt! Sehr gut. Das ist schon ein hohes Niveau. Total. „To snitch on.“ Okay, probieren wir mal noch eins. „Stöhnen.“ „Stöhnen.“ Okay, „stöhnen“. Vier Optionen: „seufzen“, „gähnen“, „husten“ oder „entkernen“. Ich würde sagen, das ist …",
+      "zh": "好，“练习同义词”。第一个词：“verraten”（出卖、告密）。好的，Seedlang 里的每个单词都配有一段视频，能看到真人演示这个词的发音和用法，这个动词是 „verraten“。现在有四个选项，哪一个是它的同义词呢？„zurückziehen“（撤回）、„verbieten“（禁止）、„hüten“（守护）还是 „verpfeifen“（告发/打小报告）？应该是 „verpfeifen“。咱们点一下试试。“Verpfeifen.”“Verpfeifen.”答对了！太棒了！这词汇难度已经相当高了。确实，就是英语里的 “to snitch on”。好，咱们再来试一题。“Stöhnen.”（呻吟、叹气）四个选项：„seufzen“（叹息）、„gähnen“（打哈欠）、„husten“（咳嗽）还是 „entkernen“（去核）。我觉得答案是……",
+      "en": "Okay, \"Practice Synonyms.\" \"Verraten.\" \"Verraten.\" Okay, so every word in Seedlang is also a video. You actually see a person using the word—here, the verb \"verraten\" (to betray / rat out). Now there are four options. Which of these four options is a synonym? \"Zurückziehen\" (withdraw), \"verbieten\" (forbid), \"hüten\" (guard), or \"verpfeifen\" (snitch on)? That should be \"verpfeifen.\" Let's test it. \"Verpfeifen.\" \"Verpfeifen.\" Yes, correct! Very good. That's already quite an advanced level. Totally. \"To snitch on.\" Okay, let's try one more. \"Stöhnen.\" \"Stöhnen.\" Okay, \"stöhnen\" (to groan). Four options: \"seufzen\" (to sigh), \"gähnen\" (to yawn), \"husten\" (to cough), or \"entkernen\" (to pit/core). I would say that's..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1036,
+      "time": "17:16",
+      "de": "Nummer eins, „seufzen“. „Seufzen.“ „Seufzen.“ Na guck, da haben wir Cari gehört, wie sie die richtige Antwort vorträgt. Ich finde, das ist eine super Funktion. Es aktiviert, finde ich, noch mal eine andere Sektion im Gehirn, wenn man nicht die Übersetzung lernt, sondern die Synonyme, die Verbindungen untereinander. Mhm. Ihr könnt Seedlang kostenlos ausprobieren und benutzen – oder verwenden",
+      "zh": "第一个，„seufzen“（叹气）。“Seufzen.”“Seufzen.”瞧，咱们刚才还听到 Cari 念出了正确答案！我觉得这个功能太赞了。我觉得当你不是靠死记翻译、而是通过同义词和词与词之间的关联去记忆时，大脑里完全不同的区域会被激活。嗯嗯。大家可以免费试用并 „benutzen“ Seedlang——或者说 „verwenden“",
+      "en": "Number one, \"seufzen.\" \"Seufzen.\" \"Seufzen.\" Look at that, we just heard Cari reading out the correct answer. I think that's a fantastic feature. I feel like it activates a whole different section of your brain when you don't just learn translations, but synonyms and the connections between words. Mhm. You can try out and use (benutzen) Seedlang for free—or \"verwenden\""
+    },
+    {
+      "type": "question",
+      "start_sec": 1064,
+      "time": "17:44",
+      "de": "Frage 3 & 4: Woher kommt „mega“ als Synonym für „sehr gut“ und warum sagt man manchmal „zwo“ statt „zwei“?",
+      "zh": "问题三与四：“mega”怎么成了“非常好”的同义词？为什么有时把“zwei”念成“zwo”？",
+      "en": "Questions 3 & 4: Where does \"mega\" as a synonym for \"very good\" come from, and why do people sometimes say \"zwo\" instead of \"zwei\"?"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1064,
+      "time": "17:44",
+      "de": "oder nutzen – auf seedlang.com oder einfach im App Store oder Play Store nach Seedlang suchen. Probiert das einfach mal aus. Der Link ist auch in den Shownotes. So, weiter geht’s im Text: Seo aus Südkorea hat uns geschrieben. Das ist lustig, weil „Mega“ ja tatsächlich eine Einheit ist. Aber wir benutzen das eher als Synonym für „gut“. Ja, genau, genau. Und ich kann auch kurz was zum Ursprung sagen. Also es kommt aus dem Altgriechischen und bedeutet dort so was wie „groß“. Macht ja schon mal Sinn. Und ja, wir kennen das aus Wörtern wie „Megawatt“ in dieser Einheit. Und da bedeutet es eine Million. Also ein Megawatt sind dann eine Million Watt, vermute ich. Das waren so",
+      "zh": "或者 „nutzen“ Seedlang——访问 seedlang.com，或者直接在 App Store 和 Play Store 里搜索 Seedlang 即可。大家不妨试试看，链接也放在节目简介里了。好，接着往下看！来自韩国的 Seo 给我们发来留言（问 „mega“ 这个词怎么来的）。这挺有意思的，因为 „Mega“ 确实是一个计量单位前缀，可我们在日常德语里却常拿它当“很好”的同义词。对对对。我可以简单讲讲它的词源。它来自古希腊语，原本的意思就是“大”，这听起来就挺合情理。而且我们也熟悉像 „Megawatt“（兆瓦）这类带单位的词，在计量单位里它表示“一百万”，所以一兆瓦大概就是一百万瓦特。这些大概就是",
+      "en": "or \"nutzen\"—at seedlang.com or simply by searching for Seedlang in the App Store or Play Store. Just give it a try. The link is also in the show notes. All right, moving right along: Seo from South Korea wrote to us. That's funny, because \"mega\" actually is a unit prefix, yet we use it more as a synonym for \"good.\" Yes, exactly. And I can briefly say something about its origin. It comes from Ancient Greek and means something like \"big\" or \"great.\" That already makes sense. And yes, we know it from words like \"Megawatt\" as a unit, where it means one million. So one megawatt is one million watts, I suppose. Those were kind of"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1148,
+      "time": "19:08",
+      "de": "die ersten Wörter, in denen das im Deutschen benutzt wurde. Dann kamen andere Wörter dazu, zum Beispiel „Megastar“. Madonna ist ein Megastar. Also sie ist ein sehr, sehr bekannter Star. Ja, ein Star mal eine Million. So wichtig ist sie. Genau. Und dazu kurz dieser kleine Exkurs: Wir Menschen, wenn wir sprechen, wir wollen ja gerne Sachen immer besonders konkret beschreiben. Und wenn wir sehr begeistert von etwas",
+      "zh": "德语里最早用到这个词缀的一批词。后来又出现了其他词，比如 „Megastar“（超级巨星）。麦当娜就是一位 Megastar，意思就是非常非常出名的明星。哈哈，一个明星乘以一百万，她就是这么有分量！没错。顺便插一句小科普：我们人类在说话时，总是喜欢把事物描绘得特别形象、有冲击力。而当我们对某样东西非常激动、赞叹不已时，",
+      "en": "the first words in which it was used in German. Then other words joined in, for example \"Megastar.\" Madonna is a megastar—meaning she's a very, very famous star. Yeah, a star times a million. That's how important she is. Exactly. And a quick little digression on that: when we humans speak, we always like to describe things really vividly. And when we're very enthusiastic about something,"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1176,
+      "time": "19:36",
+      "de": "sind, haben wir vielleicht irgendwann das Gefühl, die Wörter, die wir haben, die reichen nicht aus, um zu beschreiben, wie begeistert wir von etwas sind oder wie toll wir etwas finden. Das heißt, wir haben dann irgendwann das Bedürfnis, ein neues Wort zu benutzen, um diese noch größere Stufe der Begeisterung auszudrücken. Und das ist dann der Punkt, wo solche Wörter dann benutzt werden, um noch mal etwas zu steigern. Also weil „super“ nicht mehr reicht, sagen wir ja dann irgendwann: „Das ist so ausgelutscht“, also das irgendwie",
+      "zh": "到了某个时候，我们可能会觉得手头现有的词已经不够劲了，不足以传达我们有多兴奋或者觉得某件事有多棒。于是就会产生一种需求，想找个新词来表达更高一级的赞叹。这时候就会搬出这类词来进一步加强语气。也就是说，因为 „super“ 已经不够用了，我们慢慢就会觉得“这词用烂了（ausgelutscht）”，也就是说它",
+      "en": "at some point we may feel that the words we already have aren't enough to describe how excited we are or how awesome we find it. That means eventually we feel the need to use a new word to express an even higher level of enthusiasm. And that's the point where words like this get brought in to intensify things even further. So because \"super\" isn't enough anymore, at some point we feel like, \"That's so overused (ausgelutscht),\" meaning it"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1204,
+      "time": "20:04",
+      "de": "ist zu verbreitet, und dann kommt irgendwie ein neues Wort. Ich meine, wir sprechen ja hier auch jedes Jahr über das Jugendwort des Jahres und da sieht man es ja dann auch, dass neue Wörter irgendwie reinkommen. Genau, das ist total spannend, das zu beobachten. Und ich finde den Gedanken, den Seo hatte – also warum es nicht „Giga“ ist, sondern „Mega“: Also ich würde sagen, es kann auch irgendwann „Giga“ sein.",
+      "zh": "太司空见惯了，然后就会冒出某个新词。你看我们每年也都在节目里聊“年度青少年热词”，从中就能看到新词汇是怎样源源不断涌进语言的。对，观察这种演变特别有意思。至于 Seo 提到的那个想法——为什么流行的是 „Mega“ 而不是 „Giga“（吉/十亿）——我觉得以后说不定哪天也会轮到 „Giga“。",
+      "en": "is too widespread, and then some new word comes along. I mean, we talk about the Youth Word of the Year here every year too, and you can see how new words keep coming in. Exactly, it's super fascinating to observe. And as for the thought Seo had—why it's \"mega\" and not \"giga\"—I'd say it could totally be \"giga\" at some point too."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1232,
+      "time": "20:32",
+      "de": "Ich glaube schon, dass das auch schon in der Jugendsprache ist. Ja, kann gut sein. Oder „giga“ meistens in Kombination mit irgendwas anderem, aber dass das gar nicht vorkommt, stimmt auch nicht. Ja, würde ich auch sagen, so was wie „das ist gigageil“, das klingt auch schon mal mega gut. „Gigageil“ klingt mega gut. Gut, ja, du bist ja noch deutlich jünger als ich, da vertraue ich dir da. Ich kenne mich auch aus mit dem Jugendwortschatz. Und auch ganz kurz zur Grammatik:",
+      "zh": "我觉得其实在青少年用语里已经有人这么说了。嗯，很有可能。或者 „giga“ 多半是跟别的词组合着用，但要说完全没出现过，那也不对。对，我也这么觉得，像 „das ist gigageil“（这简直爽爆了）听起来就已经 „mega gut“（超级赞）了！“Gigageil”听起来“mega gut”！哈哈行吧，你比我年轻多了，这方面我信你的。我对青少年热词也是门儿清的。再顺带快速提一句语法用法：",
+      "en": "I actually think that's already in youth slang. Yeah, could well be. Or \"giga\" is mostly used in combination with something else, though saying it doesn't occur at all isn't true either. Right, I'd say so too—something like \"das ist gigageil\" (that's giga-awesome) already sounds mega good. \"Gigageil\" sounds mega good! Well, you're noticeably younger than I am, so I'll trust you on that. I know my way around youth vocabulary too. And very briefly on the grammar:"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1260,
+      "time": "21:00",
+      "de": "Wir können „mega“ kombinieren mit anderen Adverbien, also wir sagen „mega gut“. Statt „gut“, es ist „mega gut“. Wir können es aber auch ohne andere Wörter benutzen, wie zum Beispiel: „Das Essen schmeckt mega.“ Mega, mega Antwort, Erik! Ian aus den USA hat uns eine Sprachnachricht geschickt und ich glaube, es geht schon wieder so in die Richtung von Synonymen oder gleichen Bedeutungen.",
+      "zh": "我们可以把 „mega“ 和其他副词或形容词搭配使用，比如不说 „gut“，而说 „mega gut“（超级好）。但也可以单独用它、后面不接别的词，比如：“Das Essen schmeckt mega.”（这顿饭味道绝了！）太赞了，超级棒（mega）的解答，Erik！接下来，来自美国的 Ian 给我们发了一段语音消息，我觉得这个问题又有点偏向同义词或同义表达的方向了。",
+      "en": "We can combine \"mega\" with other adverbs or adjectives, so we say \"mega gut\"—instead of \"gut,\" it's \"mega gut.\" But we can also use it without any other words, for example: \"Das Essen schmeckt mega\" (The food tastes mega/amazing). Mega, mega answer, Erik! Ian from the US sent us a voice message, and I think it's going in the direction of synonyms or equivalent meanings once again."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1288,
+      "time": "21:28",
+      "de": "Die Sendung heute hat ein Thema, ich merke schon. [Sprachnachricht Ian:] „… über Bad Krozingen. Abfahrt um 18 Uhr 20. Vorsicht bei der Einfahrt! Auf jeden Fall vielen Dank für alles, was ihr tut. Tschüss!“ Ian, ich sehe eine Zukunft für dich als Sprecher bei der Bahn! Habe ich auch gedacht. Aber das stimmt: die Durchsagen bei der Bahn, da kommt manchmal „Vorsicht auf Gleis zwo“, nicht „auf Gleis zwei“. In der Tat, und",
+      "zh": "我发现了，今天这期节目还真挺有主题性的。[Ian 语音模仿德国铁路广播：]“……途经巴特克罗青根（Bad Krozingen），发车时间 18 点 20 分，列车进站，请注意安全！（问为什么火车站常把 2 念成 zwo）总之非常感谢你们所做的一切，拜拜！”Ian，我看你将来完全可以去德国铁路当播音员啊！我也是这么想的！不过说真的，火车站广播里确实常常会听到 „Vorsicht auf Gleis zwo“（2 号站台请注意），而不是 „auf Gleis zwei“。千真万确，而且",
+      "en": "Today's show definitely has a theme, I can tell. [Ian's voice message:] \"...via Bad Krozingen. Departure at 6:20 p.m. Stand clear as the train arrives! In any case, thank you so much for everything you do. Bye!\" Ian, I see a future for you as a Deutsche Bahn announcer! I thought the exact same thing. But it's true: in train announcements, you sometimes hear \"Vorsicht auf Gleis zwo\" (Caution on platform zwo), not \"auf Gleis zwei.\" Indeed, and"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1344,
+      "time": "22:24",
+      "de": "den Grund dafür – also erst mal machen wir den Grund und dann die Geschichte dahinter vielleicht. Sehr gerne. Der Grund ist: Bei so Durchsagen, wenn es am Bahnhof auch mal lauter ist, klingen „zwei“ und „drei“ schnell mal gleich. Also man kann das dann vielleicht nicht mehr so hören und im Zweifel ist es ein Problem, wenn man das falsche Gleis hört. Verstehe, das ist wie mit „Juni“ und „Juli“:",
+      "zh": "背后的原因呢——咱们先讲实用原因，再聊聊它的历史渊源吧？求之不得！原因是这样的：在火车站这种比较嘈杂的环境里听广播时，„zwei“（2）和 „drei“（3）很容易听混。也就是说可能听不清到底是哪个，万一听错了站台可就麻烦了。明白了，这就像 „Juni“（六月）和 „Juli“（七月）一样：",
+      "en": "as for the reason—well, first let's do the reason and then maybe the history behind it. Gladly. The reason is: in announcements like that, when it's noisy at the train station, \"zwei\" and \"drei\" quickly sound the same. So you might not be able to hear it clearly anymore, and in a pinch it's a real problem if you hear the wrong platform. I see—that's just like with \"Juni\" and \"Juli\":"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1372,
+      "time": "22:52",
+      "de": "Da sagt man manchmal, wenn man telefoniert oder so und ein Datum vereinbart, dann sagt man „Juno“. Ja, „der dritte Juno“, nicht „Juli“. Und so hält man das auseinander, damit man nicht Juni und Juli verwechselt. Und so ist es auch mit der Zwei und der Drei. Weil es gibt keine „Dro“, die gibt’s nicht. Das heißt, wenn man das O hört, dann weiß man: Ah, die Zwei ist gemeint! Ganz genau. Und es gibt heute nicht mehr so viele Kontexte, wo man das benutzt,",
+      "zh": "有时候打电话约日期，人们会把六月念成 „Juno“，比如“der dritte Juno”（六月三日），以免跟 „Juli“ 弄混，这样就能把它们区分开。2 和 3 也是同样的道理：因为根本不存在 „Dro“ 这个词，所以只要听到元音 O，你立刻就能确定：“啊，说的是 2！”完全正确。如今使用 „zwo“ 的场合已经不多了，",
+      "en": "Sometimes when you're on the phone setting a date, people say \"Juno\"—like \"the third of Juno,\" not \"Juli.\" That's how you tell them apart so you don't mix up June and July. And it's the same with two and three. Because there is no \"dro\"—that doesn't exist. That means when you hear the \"o\" sound, you know: ah, it means two! Spot on. And today there aren't that many contexts left where it's used,"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1400,
+      "time": "23:20",
+      "de": "aber halt Bahnhofsdurchsagen ist so ein Kontext, und dann ja so bei der Bundeswehr, beim Militär, wo klare Kommunikation wichtig ist, wird man auch mal „zwo“ hören, oder wenn man eine Nummer buchstabiert oder so, könnte ich mir noch vorstellen, dass ich dann auch mal „zwo“ sage. Wie ist es bei dir? Benutzt du „zwo“ im eigenen Alltagsdeutsch? Ich glaube nicht, aber super spannend diese Erklärung, weil ich hätte jetzt irgendwie damit gerechnet, dass das einfach was mit dem Dialekt zu tun hat. Also ich habe zum Beispiel gerade gestern zwei Leute draußen berlinern gehört und die haben dann immer „jenau“ gesagt. Nicht „genau“, sondern „jenau“. Das ist halt der Berliner Dialekt, wo aus dem G ein J wird. Aber die „Zwo“ hat tatsächlich eine Funktion. Es ist nicht nur Dialekt. Genau. Und interessanterweise hat es aber mit Dialekten zu tun",
+      "zh": "但火车站广播就是其中之一；还有联邦国防军、军队里，清晰无误的通信至关重要，所以也会经常听到 „zwo“；或者在逐位报一串数字的时候，我想我自己有时也可能会说 „zwo“。你呢？你平时日常说德语会用 „zwo“ 吗？我好像不会，但这个解释太有意思了！因为我本来以为它纯粹是方言现象。比如就在昨天，我在外面听到两个人说柏林话，他们老把 „genau“ 念成 „jenau“，这就是柏林方言里字母 G 发成 J 的特点。但 „zwo“ 竟然是有实际区分功能的，不只是方言！没错，但有趣的是，它最初确实也跟方言有关——",
+      "en": "but train station announcements are one such context, and then in the Bundeswehr, the military, where clear communication is vital, you'll hear \"zwo\" too; or when reading out a number digit by digit, I could imagine saying \"zwo\" myself sometimes. What about you? Do you use \"zwo\" in your own everyday German? I don't think so, but that explanation is super fascinating, because I would have somehow assumed it just had to do with dialect. For instance, just yesterday I heard two people speaking Berlin dialect outside, and they kept saying \"jenau\"—not \"genau,\" but \"jenau.\" That's just Berlin dialect, where a G turns into a J. But \"zwo\" actually serves a function; it's not just dialect. Exactly. And interestingly, it actually did have to do with dialects"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1456,
+      "time": "24:16",
+      "de": "ursprünglich, und zwar in den hochdeutschen Dialekten hat man damit markiert, ob etwas weiblich oder männlich ist. Also man sagte früher: „Das sind zwene Männer“, aber man sagte: „Das sind zwo Frauen“, um zu zeigen: männlich und weiblich. Also daher kommt ursprünglich diese Form „zwo“. Und irgendwann ist die dann aber übrig geblieben und man benutzt die nur noch",
+      "zh": "最开始在高地德语方言里，人们是用不同的数词形式来区分性别（阳性、阴性、中性）的。以前人们说“两个男人”是 „zwene Männer“，而说“两个女人”则是 „zwo Frauen“，以此标明阳性和阴性。这就是 „zwo“ 这种形式最初的由来。后来这个词形阴差阳错地保留了下来，现在人们就只用它来",
+      "en": "originally: in High German dialects, it was used to mark whether something was feminine or masculine. Back in the day people would say \"das sind zwene Männer\" (two men), but \"das sind zwo Frauen\" (two women) to indicate masculine and feminine. So that's where the form \"zwo\" originally comes from. And eventually it remained as a vestige, and nowadays people only use it"
+    },
+    {
+      "type": "question",
+      "start_sec": 1484,
+      "time": "24:44",
+      "de": "Frage 5: Antworten die Deutschen wirklich immer ehrlich auf die Frage „Wie geht’s?“",
+      "zh": "问题五：德国人被问到“最近怎么样（Wie geht’s?）”时，真的总是如实作答吗？",
+      "en": "Question 5: Do Germans really always answer \"Wie geht's?\" honestly?"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1484,
+      "time": "24:44",
+      "de": "eben um die von der Drei abzugrenzen, und ja, das ist dann heute die Funktion davon. Super spannend, was du alles weißt! Ja, mega spannend. Unsere nächste Frage kommt von Jeff, ebenfalls aus den USA: „Hallo Cari, hallo Manuel und Easy German Team! Ich heiße Jeff und ich komme aus den USA. Ich habe eine Frage an euch: Ich höre häufig, wie Deutsche kritisieren, dass Amerikaner oberflächlich sind, weil wir eigentlich keine detaillierte Antwort erwarten, wenn wir ‚How are you?‘ sagen. Sie verstehen nicht, dass es wie eine Begrüßung funktioniert, als eine Art Anerkennung der Person. Die erwartete Antwort ist ‚Fine, and you?‘ Ich glaube, im Französischen und im Spanischen funktioniert das genauso.",
+      "zh": "把 2 和 3 区分开，这就是它如今的功能了。你懂的东西也太多了吧，真长见识！对，超级有意思。下一个问题来自同样住在美国的 Jeff：“Cari 你好，Manuel 你好，Easy German 团队大家好！我叫 Jeff，来自美国。我有个问题想请教你们：我常听到德国人批评美国人很肤浅，因为我们说‘How are you?’的时候其实并不期待对方给出详细回答。他们不理解这句话在我们这里就像打招呼一样，只是对对方存在的一种礼貌致意。标准回答就是‘Fine, and you?’。我觉得在法语和西班牙语里也是这么运作的。",
+      "en": "precisely to distinguish it from three, and yeah, that's its function today. Super fascinating, all the things you know! Yeah, mega fascinating. Our next question comes from Jeff, also from the US: \"Hello Cari, hello Manuel, and the Easy German team! My name is Jeff and I'm from the USA. I have a question for you: I often hear Germans criticizing Americans as superficial because we don't actually expect a detailed answer when we say 'How are you?' They don't understand that it functions like a greeting, as a kind of acknowledgment of the person. The expected answer is 'Fine, and you?' I believe it works the exact same way in French and Spanish."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1540,
+      "time": "25:40",
+      "de": "Wenn es mir wirklich schlecht geht, würde ich das nur einem sehr engen Freund sagen. Was denkt ihr denn, wenn ihr jemanden fragt: ‚Wie geht’s?‘ Erwartet ihr dann wirklich: ‚Ich habe Kopfschmerzen, ich bin traurig, meine Pflanze ist eingegangen‘ und so weiter? Danke sehr. Tschüss!“ Da habe ich direkt eine Anekdote von heute Morgen, denn wir hatten heute Morgen ein Gespräch",
+      "zh": "如果我真的状态很差，我只会跟非常亲密的朋友说。那你们德国人问别人‘Wie geht’s?’的时候心里到底怎么想的呢？你们真的期待对方回答‘我头疼、我很难过、我养的植物枯死了’之类的吗？非常感谢，拜拜！”说到这儿，我手头就有一件今天早上刚发生的小插曲！因为我们今天早上刚跟人开了一场会，",
+      "en": "If I'm really doing badly, I'd only tell a very close friend. So what do you guys actually think when you ask someone 'Wie geht's?' Do you really expect 'I have a headache, I'm sad, my plant died,' and so on? Thank you very much. Bye!\" I actually have an anecdote right from this morning, because we had a conversation this morning"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1568,
+      "time": "26:08",
+      "de": "mit einem Berater, sag ich mal. Also ich will jetzt mal anonymisieren, aber es war ein Gespräch, für das wir Geld bezahlt haben. Es war im Arbeitskontext. Wir sind nicht befreundet. Es gibt auf jeden Fall eine gewisse professionelle Distanz. Und wir haben das Gespräch begonnen mit: „Wie geht’s? So, lange nicht miteinander gesprochen, wie geht’s?“",
+      "zh": "对象算是一位顾问吧。我这里做一下匿名处理，总之是一场我们付费咨询的工作会谈。是在纯粹的职场语境下，我们并不是私交朋友，彼此之间肯定保持着一定的职业距离。会谈一开始我们就寒暄了一句：“最近怎么样？好久没聊了，近来可好？”",
+      "en": "with a consultant, let's say. I want to keep it anonymous, of course, but it was a conversation we paid money for. It was in a work context. We aren't friends. There is definitely a certain professional distance. And we started the conversation with: \"How are you doing? It's been a while since we last spoke—how's it going?\""
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1596,
+      "time": "26:36",
+      "de": "Und diese Person hat uns dann geantwortet: „Im Großen und Ganzen ganz gut. Aber es ist gerade sehr viel zu tun. Und der Urlaub ist deswegen ausgefallen oder musste verschoben werden.“ Und die Person fühlt sich ja doch so ein bisschen urlaubsreif gerade und überarbeitet. Und hat das Gefühl, dass sie bald eine Pause braucht. Also, das ist jetzt mal so grob zusammengefasst.",
+      "zh": "结果对方是这么回答我们的：“总体来说还不错，不过最近手头事情特别多，假期因此泡汤了或者不得不往后推。”而且对方坦言自己现在确实有点累得急需休假（urlaubsreif）、工作超负荷了，觉得自己很快就需要歇一歇。我这只是大致概括了一下对方的原话。",
+      "en": "And this person answered us: \"By and large quite well. But there's a ton of work to do right now. And because of that, vacation fell through or had to be postponed.\" And the person does feel a bit in need of a vacation (urlaubsreif) right now and overworked, and feels like they need a break soon. So, that's roughly summarized."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1624,
+      "time": "27:04",
+      "de": "Aber ein perfektes Beispiel dafür, dass in Deutschland auf die Frage „Wie geht’s?“ auch in so einem Umfeld dann manchmal die Wahrheit erzählt wird. Und nicht einfach nur ein „Danke, gut, los geht’s“, sondern da kamen dann persönliche Details als Antwort. Sehr interessantes Beispiel. Ja, das finde ich interessant. Wäre das auch so gewesen, wenn ihr euch heute zum ersten Mal getroffen hättet? Oder ist das, weil ihr euch jetzt schon ein bisschen kennt? Das wahrscheinlich nicht. Wir kennen uns schon seit vielen Jahren und wir sind auch per du. Also es ist schon eine Vertrauensbasis da. Aber wir sind jetzt, wie gesagt, auch nicht befreundet. Wir würden jetzt nicht zusammen ein Bier trinken gehen wahrscheinlich. Aber es stimmt, wenn es jetzt das erste Gespräch gewesen wäre, würde ich vermuten, dass sie nicht so ins Detail gegangen wäre.",
+      "zh": "但这正是一个绝佳的例子，说明在德国，哪怕是在这样的工作场合，被问到 „Wie geht’s?“ 时，人们有时也会讲真话——不只是简单回一句“谢谢很好，咱们开始吧”，而是真的会带出一些个人近况的细节。这个例子太有意思了！是啊。不过如果你们今天是初次见面，对方也会这么说吗？还是因为你们彼此已经认识一阵子了？初次见面的话大概不会。我们已经认识好多年了，平时也互相用 „du“ 称呼，所以之间已经有了一定的信任基础。但正如我所说，我们也算不上私交朋友，平时大概不会约着一块儿去喝啤酒。不过你说得对，如果是第一次谈话，我猜对方应该不会聊得这么细。",
+      "en": "But it's a perfect example of how in Germany, even in that kind of setting, people sometimes tell the truth in response to \"Wie geht's?\" Not just a quick \"Good, thanks, let's get started,\" but actual personal details came back as an answer. Very interesting example. Yeah, I find that interesting. Would it have been like that if you'd met for the very first time today? Or is it because you already know each other a bit? Probably not. We've known each other for many years and we're on a first-name basis (per du). So there is already a foundation of trust. Still, as I said, we're not friends—we probably wouldn't go grab a beer together. But you're right, if it had been our very first conversation, I'd guess they wouldn't have gone into such detail."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1680,
+      "time": "28:00",
+      "de": "Aber es ist schön zu sehen, dass auch in so formelleren Arbeitssituationen das dann durchaus auch mal angebracht ist und auch akzeptiert ist und vielleicht auch nett ist, mal kurz was Persönliches zu erfahren. Solange man wahrscheinlich eine gewisse Grenze auch nicht überschreitet, oder? Also alles würde man auch nicht auf den Tisch packen. Genau, aber die Grenze ist, glaube ich, in Deutschland schon eine andere als in den USA. Also dieses, dass es nur eine Floskel ist und nur so eine Konvention, das stimmt in",
+      "zh": "不过看到即使在比较正式的工作场合，稍微分享一点个人近况也是得体、被接受、甚至挺有人情味的，感觉还挺好的。前提大概是不要越过某种分寸线吧？肯定也不会把什么隐私都全盘托出。没错，但我觉得德国这条分寸线确实跟美国不太一样。也就是说，认为 „Wie geht’s?“ 纯粹只是句客套话或社交礼仪，这在",
+      "en": "Still, it's nice to see that even in more formal work situations, it can be completely appropriate and accepted—and maybe even pleasant—to briefly hear something personal. As long as you probably don't cross a certain boundary, right? You wouldn't put everything on the table either. Right, but I think that boundary in Germany really is in a different place than in the US. This idea that it's purely an empty phrase and nothing but a convention simply isn't true in"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1708,
+      "time": "28:28",
+      "de": "Deutschland einfach nicht. Das ist manchmal so, aber es kann durchaus passieren, dass man ein bisschen mehr zurückbekommt auf diese Frage „Wie geht’s dir?“. Ja, das kann passieren und das finde ich auch teilweise nett, und ich finde, man kann es auch so ein bisschen steuern als die Person, die gefragt wird. Also wenn du zum Beispiel mich fragst: „Wie geht’s?“, sag ich vielleicht: „Ja, ganz okay“ oder „Ja, geht, geht,",
+      "zh": "德国并不成立。有时候它确实只是寒暄，但你完全有可能在问出 „Wie geht’s dir?“ 之后，收获比预期多得多的真实回复。对，确实可能这样，而且我有时还挺喜欢这种感觉。另外我觉得，作为被问的那一方，你也可以稍微掌控一下对话的走向。比如说你问我“怎么样？”，我可能会回一句“还行吧”或者“凑合，马马",
+      "en": "Germany. Sometimes it is, sure, but it can definitely happen that you get a bit more back in response to \"Wie geht's dir?\" Yeah, that can happen, and I partly find it nice too—and I think you can also steer it a little as the person being asked. For example, if you ask me \"Wie geht's?\" I might say, \"Yeah, pretty okay\" or \"Yeah, so-so,"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1736,
+      "time": "28:56",
+      "de": "geht so.“ Damit lass ich dir dann auch noch die Möglichkeit, entweder nachzuhaken oder zu sagen: „Okay, gut zu wissen.“ Also wie weit sich das Gespräch dann entwickelt oder wie tief man geht, entscheidet sich ja auch dann im Gespräch noch. Man muss dann nicht unbedingt, wenn man nicht möchte, das noch breittreten. Man kann aber ins Detail gehen. Wenn das gerade passt, wenn man Zeit hat, wenn man sich vertraut, dann ist das durchaus in Ordnung, denke ich. Stimmt. Ja. Aber es ist ein guter Punkt von Jeff. Das gehört dann sowohl zum Sprachlichen als auch zum interkulturellen Verständnis dazu: Was ist die Bedeutung hinter dieser Frage, und dass das eben in vielen Ländern eher nur, so wie Jeff gesagt hat, eine Anerkennung der Person ist, eine Begrüßung. Und in Deutschland kann es das sein, ist es auch oft – deswegen finde ich es auch Quatsch, sich darüber aufzuregen, dass das in den USA oder in anderen Ländern so eher oberflächlich ist. Aber es kann eben doch",
+      "zh": "马马虎虎吧。”这样一来我就把球抛给你了，你可以选择继续追问（nachhaken），也可以只说一句“好的，知道了”。所以话题究竟要展开多远、聊得多深，其实是在对话过程中自然决定的。如果不想多说，完全没必要把事情大肆展开（breittreten）；但如果时机合适、时间充裕、彼此又熟悉信任，聊得深入一点也完全没问题。说得对。不过 Jeff 提的观点确实很棒，这既涉及语言本身，也涉及跨文化理解：这句话背后究竟承载着什么含义？就像 Jeff 说的，在许多国家它更多只是打招呼、向对方致意而已。在德国它有时也可以是这样，而且经常如此——所以我同样觉得，去吐槽美国或其他国家这种问候“太肤浅”其实挺没道理的。只不过在德国，确实也",
+      "en": "so-so.\" That leaves you the option either to follow up (nachhaken) or to just say, \"Okay, good to know.\" So how far the conversation goes or how deep you get is really decided in the conversation itself. You don't have to drag it all out (breittreten) if you don't want to. But you can go into detail. If the moment is right, if you have time, if you trust each other, then that's completely fine, I think. True. Yeah. Still, Jeff makes a great point. That belongs to both linguistic and intercultural understanding: what is the meaning behind this question, and realizing that in many countries it's really just, as Jeff said, an acknowledgment of the person, a greeting. And in Germany it can be that—and often is—which is why I also think it's nonsense to get annoyed that it's more surface-level in the US or other countries. Yet at the same time it can"
+    },
+    {
+      "type": "question",
+      "start_sec": 1792,
+      "time": "29:52",
+      "de": "Frage 6 & Ausdruck der Woche: Was bedeutet die Redewendung „außen hui, innen pfui“?",
+      "zh": "问题六与本周地道表达：“außen hui, innen pfui” 是什么意思？",
+      "en": "Question 6 & Expression of the Week: What does the idiom \"außen hui, innen pfui\" mean?"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1792,
+      "time": "29:52",
+      "de": "auch passieren, dass jemand dann auch ins Detail geht. Genau. Und manchmal ist es einfach auch erwünscht und nett. Eine letzte Frage für heute kommt von Sofian, und Sofian hat uns eine Sprachnachricht geschickt: „Hallo Cari und Janusz, wie geht’s Ihnen? Ich hoffe, dass bei Ihnen alles in Ordnung ist. Also, ich habe eine Redewendung im Radio gehört, sie heißt ‚außen hui, innen pfui‘. Und ich bin sehr verwirrt: Wie heißt das und was bedeutet das? Ich hoffe, von Ihnen bald zu hören. Tschüss!“ Na, das ist doch eigentlich ein perfekter Ausdruck der Woche! Ja: „außen hui",
+      "zh": "有可能真的碰上对方细说起来。没错，而且有时候这种真诚交流反倒是大家乐意看到的、让人觉得很暖心。今天最后一个问题来自 Sofian，Sofian 给我们发来了一段语音：“Cari 和 Janusz 您好，你们近来好吗？希望您二位一切安好。我在广播里听到一句成语，叫作‘außen hui, innen pfui’，我听得一头雾水：这话到底是怎么念的、是什么意思呀？期待很快收到您的回复，再见！”哎呀，这简直是绝佳的“本周地道表达（Ausdruck der Woche）”啊！没错：„außen hui",
+      "en": "still happen that someone actually goes into detail. Exactly. And sometimes that's actually welcome and nice. One last question for today comes from Sofian, and Sofian sent us a voice message: \"Hello Cari and Janusz, how are you? I hope everything is alright with you. So, I heard an idiom on the radio called 'außen hui, innen pfui.' And I'm very confused: how is it said and what does it mean? I hope to hear from you soon. Bye!\" Well, that's basically a perfect Expression of the Week! Yes: \"außen hui,"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1848,
+      "time": "30:48",
+      "de": "und innen pfui.“ Diese Redewendung hat Sofian im Radio gehört. Was bedeutet sie? Schöne Redewendung! Lass uns kurz schauen, was „hui“ bedeutet und was „pfui“ bedeutet, und dann können wir uns das ableiten. Das sind beides Lautmalereien. Also das sind so kleine Wörter, die ja irgendwie ein Geräusch imitieren sollen. Wenn jemand sagt „hui“, dann ist das vielleicht so ein Ausdruck von Überraschung, von positiver Überraschung oder ja, irgendwas Cooles, das passiert. „Hui!“ Manchmal sagt man es auch dreimal: „Hui, hui, hui!“, oder? Kann sein. Genau, also eher was Positives, wenn man das sagt. Und „pfui“, das ist was Negatives, wenn man sich vor etwas ekelt. Weiß ich nicht, da ist auf der Straße irgendwie … Hundekacke. Hundekacke, pfui!",
+      "zh": "und innen pfui.“ Sofian 在广播里听到的就是这句惯用语。它是什么意思呢？真是一句精彩的习语！我们先拆开来看看 „hui“ 是什么意思、„pfui“ 又是什么意思，就能推导出整句话的含义了。这两个词都是拟声词（Lautmalereien），也就是模拟某种感叹声音的小词。当人发出 „hui“ 的时候，通常表达一种惊喜、赞叹，或者发生了什么很酷的事——“哇塞！（Hui!）”有时还会连说三遍：“Hui, hui, hui!”，对吧？有可能。总之说这个词偏正面、带赞许。而 „pfui“ 则是负面的，表示对某样东西感到恶心厌恶。比方说，走在街上突然看到……狗屎！狗屎，呸（pfui）！",
+      "en": "und innen pfui.\" Sofian heard this idiom on the radio. What does it mean? Great idiom! Let's briefly look at what \"hui\" means and what \"pfui\" means, and then we can deduce the whole thing. Both of them are onomatopoeias (Lautmalereien)—little words meant to imitate a sound. When someone says \"hui,\" that's maybe an expression of surprise, positive surprise, or something cool happening. \"Hui!\" Sometimes people even say it three times: \"Hui, hui, hui!\" right? Could be. Exactly, so it's something rather positive when you say that. And \"pfui\" is something negative, when you're disgusted by something. I don't know, there's like... dog poop on the street. Dog poop, yuck (pfui)!"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1904,
+      "time": "31:44",
+      "de": "Das heißt, wenn wir das noch mal anschauen als ganzen Satz: „außen hui, innen pfui“, dann ist das etwas, was toll aussieht, was aber, wenn man genauer hinschaut, gar nicht mal so toll ist. Ja, also dieses Außen und Innen bezieht sich meistens auf: Es scheint äußerlich erst mal gut – außen hui –, aber in Wirklichkeit – innen pfui. Hast du mal ein spezifisches Beispiel? Genau: Du kaufst dir ein gebrauchtes Auto,",
+      "zh": "也就是说，如果我们把整句话连起来看——„außen hui, innen pfui“——它形容的就是表面光鲜亮丽、可凑近细看却根本不咋样的东西（金玉其外，败絮其中）。没错，这里的“外”和“内”通常指：乍一看外观挺不错（außen hui），可实际情况却糟糕透顶（innen pfui）。你能举个具体例子吗？好啊：比如你买了一辆二手车，",
+      "en": "That means if we look at it again as a whole phrase—\"außen hui, innen pfui\"—it describes something that looks great, but when you take a closer look, isn't so great at all. Yes, so this \"outside\" and \"inside\" mostly refers to: superficially it seems good at first—außen hui—but in reality—innen pfui. Do you have a specific example? Sure: you buy yourself a used car,"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1932,
+      "time": "32:12",
+      "de": "sieht super aus von außen, aber nach wenigen Kilometern bleibt es stehen, weil es kaputt ist und eigentlich Schrott ist. Ja, „außen hui, innen pfui“, okay. Genau. Ja, oder auch, weiß ich nicht: Ein Haus sieht toll aus von außen, aber drin ist das totale Chaos und es muss dringend renoviert werden oder so. Ja, auch Menschen – man kann es vielleicht auch über Menschen sagen. Ja, die so tun, als wären sie ganz nett, aber in Wirklichkeit dann nicht. Ja genau, im übertragenen Sinne dann.",
+      "zh": "从外面看帅极了，结果没开出几公里就抛锚了，因为里头全是毛病、根本就是堆废铁。哈哈，没错，典型的 „außen hui, innen pfui“！对。或者比如一栋房子外墙特别气派，走进去却一团糟，急需彻底翻修之类的。对了，好像也能用来形容人吧？对，形容那些表面装得特别和善、骨子里却根本不是那么回事的人。没错，那就是比喻义上的用法了。",
+      "en": "it looks fantastic from the outside, but after just a few kilometers it breaks down because it's broken and basically a piece of junk. Yeah, \"außen hui, innen pfui,\" okay. Exactly. Yeah, or I don't know: a house looks amazing from the outside, but inside it's total chaos and urgently needs to be renovated or something. Oh, and people too—maybe you can say it about people as well. Yes, people who pretend to be really nice, but in reality aren't. Yes, exactly—in a figurative sense then."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1960,
+      "time": "32:40",
+      "de": "Ähm, genau, das wären so Kontexte. Spannend! Erik, da haben wir heute mal viele, viele Fragen mit und dank dir beantwortet. Wenn ihr noch weitere Fragen habt, dann schickt sie uns auf easygerman.fm. Immer gerne. Und wir beiden quatschen noch ein bisschen weiter in unserer Aftershow. Da werde ich dich fragen, wie es dir geht. Oh! Du kannst ganz oberflächlich bleiben oder sehr ins Detail gehen. Mal schauen, wie ich das handhabe. Bis bald, Erik!",
+      "zh": "嗯，大概就是这些使用场景。太有意思了！Erik，多亏有你，我们今天一口气解答了好多好多问题。如果大家还有更多疑问，欢迎去 easygerman.fm 发给我们！随时欢迎。接下来咱俩还要在会员加长版 Aftershow 里继续聊一会儿，到时候我要问你“最近怎么样（Wie geht’s dir?）”哦！哟！你可以只敷衍几句表面话，也可以非常深入地敞开心扉。那到时候看我怎么处理（handhabe）吧！回头见，Erik！",
+      "en": "Um, yeah, those would be some contexts. Fascinating! Erik, we answered so many questions today with—and thanks to—you. If you all have more questions, send them to us at easygerman.fm. Anytime! And the two of us are going to keep chatting a bit more in our Aftershow. There I'm going to ask you how you're doing. Oh! You can stay completely superficial or go into great detail. Let's see how I handle that. See you soon, Erik!"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Erik",
+      "start_sec": 1988,
+      "time": "33:08",
+      "de": "Tschüss!",
+      "zh": "拜拜！",
+      "en": "Bye!"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "außen hui, innen pfui",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas wirkt äußerlich sehr attraktiv oder gepflegt, ist aber bei näherem Hinsehen mangelhaft, schmutzig oder schlecht (Ausdruck der Woche)",
+      "meaning_zh": "金玉其外，败絮其中；表面光鲜，内里糟糕（本期每周地道表达）",
+      "meaning_en": "shiny on the outside, rotten on the inside; looks great superficially but is terrible underneath",
+      "quote_de": "[31:44] Das heißt, wenn wir das noch mal anschauen als ganzen Satz: „außen hui, innen pfui“, dann ist das etwas, was toll aussieht, was aber, wenn man genauer hinschaut, gar nicht mal so toll ist.",
+      "example_de": "Das Hotel sah auf den Fotos luxuriös aus, aber in Wirklichkeit waren die Zimmer schmutzig – typisch außen hui, innen pfui!",
+      "example_zh": "这家酒店照片里看着豪华极了，实际上房间脏得很——典型的金玉其外，败絮其中！",
+      "example_en": "The hotel looked luxurious in the photos, but in reality the rooms were dirty—classic \"außen hui, innen pfui\"!",
+      "audio_url": "audio/vocab/aussen_hui_innen_pfui_f01c10.m4a",
+      "audio_source": "tts",
+      "context_sec": 1902,
+      "context_time": "31:42"
+    },
+    {
+      "word": "die Schleichwerbung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "versteckte, nicht als solche gekennzeichnete Werbung für eine Marke oder ein Produkt in Medien",
+      "meaning_zh": "软广告，植入式广告，隐蔽广告",
+      "meaning_en": "surreptitious advertising, hidden product placement",
+      "quote_de": "[00:00] Tempo, das ist ja ein Markenname. Ist das hier Schleichwerbung? Ist nicht als solche intendiert.",
+      "example_de": "Influencer müssen bezahlte Kooperationen deutlich kennzeichnen, sonst gilt der Beitrag als verbotene Schleichwerbung.",
+      "example_zh": "网红必须明确标明付费合作，否则该帖子就会被视为违规的隐蔽广告。",
+      "example_en": "Influencers must clearly label paid collaborations, otherwise the post counts as prohibited surreptitious advertising.",
+      "ipa": "ˈʃlaɪ̯çvɛʁbʊŋ",
+      "audio_url": "https://www.dwds.de/audio/026/die_Schleichwerbung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 0,
+      "context_time": "00:00"
+    },
+    {
+      "word": "auf den letzten Drücker",
+      "pos": "Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "im allerletzten Augenblick, kurz vor Ablauf einer Frist",
+      "meaning_zh": "在最后一刻，临近截止前，火烧眉毛时",
+      "meaning_en": "at the very last minute, in the nick of time",
+      "quote_de": "[00:56] Das wird immer wieder kurz vor knapp, auf den letzten Drücker wird das gemacht.",
+      "example_de": "Ich habe meine Steuererklärung leider mal wieder auf den letzten Drücker abgeschickt.",
+      "example_zh": "唉，我这次又拖到最后一刻才提交报税表。",
+      "example_en": "Unfortunately, I once again submitted my tax return at the very last minute.",
+      "audio_url": "audio/vocab/auf_den_letzten_druecker_c84178.m4a",
+      "audio_source": "tts",
+      "context_sec": 54,
+      "context_time": "00:54"
+    },
+    {
+      "word": "die Anteilnahme",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "- (meist Sg.)",
+      "meaning_de": "das aufrichtige Mitgefühl und die innere Beteiligung am Schmerz oder Leid einer anderen Person",
+      "meaning_zh": "同情，慰问，哀悼，关切",
+      "meaning_en": "sympathy, compassion, condolences",
+      "quote_de": "[04:40] Auch Muttersprachler machen sich Gedanken darüber, wie sie ihre Anteilnahme an der Situation des anderen zeigen.",
+      "example_de": "Die Familie bedankte sich herzlich für die große Anteilnahme nach dem Tod ihres Vaters.",
+      "example_zh": "这家人对父亲去世后各界给予的深切慰问表示衷心感谢。",
+      "example_en": "The family expressed their heartfelt thanks for the great outpouring of sympathy after their father's death.",
+      "ipa": "ˈantaɪ̯lˌnaːmə",
+      "audio_url": "https://www.dwds.de/audio/007/die_Anteilnahme.mp3",
+      "audio_source": "dwds",
+      "context_sec": 278,
+      "context_time": "04:38"
+    },
+    {
+      "word": "das Beileid",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "- (Sg.)",
+      "meaning_de": "das ausgesprochene Mitgefühl bei einem Todesfall (häufig in der Formel „Mein herzliches Beileid“)",
+      "meaning_zh": "哀悼，吊唁，悼念",
+      "meaning_en": "condolences, sympathy (upon a bereavement)",
+      "quote_de": "[04:40] Ich finde das Wort eigentlich ganz interessant: Beileid. Weil es bedeutet, da ist Leid, jemand leidet.",
+      "example_de": "Ich möchte dir und deiner Familie mein aufrichtiges Beileid zum Verlust eurer Großmutter aussprechen.",
+      "example_zh": "谨向你和你的家人对祖母离世致以诚挚的哀悼。",
+      "example_en": "I would like to express my sincere condolences to you and your family on the loss of your grandmother.",
+      "ipa": "ˈbaɪ̯laɪ̯t",
+      "audio_url": "https://www.dwds.de/audio/017/das_Beileid.mp3",
+      "audio_source": "dwds",
+      "context_sec": 278,
+      "context_time": "04:38"
+    },
+    {
+      "word": "die Phrase",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "eine abgegriffene, inhaltsleere Redensart ohne echte persönliche Bedeutung",
+      "meaning_zh": "空洞的套话，陈词滥调",
+      "meaning_en": "empty phrase, cliché, platitude",
+      "quote_de": "[04:40] Trotzdem ist das für mich eine totale Phrase. Die ist einfach leer, die ist so wie „Mit freundlichen Grüßen“.",
+      "example_de": "Statt leerer Phrasen wünschten sich die Mitarbeiter konkrete Vorschläge von der Geschäftsleitung.",
+      "example_zh": "员工们希望管理层拿出切实可行的方案，而不是说些空洞的套话。",
+      "example_en": "Instead of empty platitudes, the employees wanted concrete proposals from management.",
+      "ipa": "ˈfʀaːzə",
+      "audio_url": "https://www.dwds.de/audio/012/die_Phrase.mp3",
+      "audio_source": "dwds",
+      "context_sec": 278,
+      "context_time": "04:38"
+    },
+    {
+      "word": "jemandem etwas zumuten",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "von jemandem etwas Schwieriges, Unangenehmes oder Belastendes verlangen oder erwarten",
+      "meaning_zh": "苛求某人做某事，让某人承受（额外负担或麻烦）",
+      "meaning_en": "to expect someone to put up with something, to ask too much of someone",
+      "quote_de": "[06:04] Was ist jetzt der Bereich, in dem ich Hilfe brauchen könnte, und kann ich der Person das zumuten?",
+      "example_de": "Ich wollte meinen Eltern die lange Autofahrt mitten in der Nacht nicht zumuten.",
+      "example_zh": "我不想让父母大晚上开那么远的车受累。",
+      "example_en": "I didn't want to put my parents through that long drive in the middle of the night.",
+      "audio_url": "audio/vocab/jemandem_etwas_zumuten_71bcd4.m4a",
+      "audio_source": "tts",
+      "context_sec": 362,
+      "context_time": "06:02"
+    },
+    {
+      "word": "jemanden unter Druck setzen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "auf jemanden psychischen oder zeitlichen Zwang ausüben, damit er schnell reagiert oder etwas Bestimmtes tut",
+      "meaning_zh": "向某人施压，给某人造成压力",
+      "meaning_en": "to put someone under pressure, to pressure someone",
+      "quote_de": "[07:00] Beispielsweise „Sag mir Bescheid, wenn du mal sprechen willst“ oder so – damit setzt du die Person nicht unter Druck.",
+      "example_de": "Du brauchst dich nicht sofort zu entscheiden – ich möchte dich keinesfalls unter Druck setzen.",
+      "example_zh": "你不用马上做决定——我绝不想给你施加压力。",
+      "example_en": "You don't need to decide right away—I definitely don't want to put you under pressure.",
+      "audio_url": "audio/vocab/jemanden_unter_druck_setzen_7d1f34.m4a",
+      "audio_source": "tts",
+      "context_sec": 418,
+      "context_time": "06:58"
+    },
+    {
+      "word": "sich gesehen fühlen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "das Gefühl haben, mit den eigenen Emotionen und Bedürfnissen wahrgenommen und ernst genommen zu werden",
+      "meaning_zh": "感到自己被看见、被理解、被重视",
+      "meaning_en": "to feel seen, to feel acknowledged and understood",
+      "quote_de": "[07:56] Man fühlt sich gesehen in der Situation, das ist ja auch dann sehr viel wert, denke ich.",
+      "example_de": "Durch ihr aufmerksames Zuhören habe ich mich zum ersten Mal wirklich verstanden und gesehen gefühlt.",
+      "example_zh": "她专注的倾听让我第一次真正感到被理解和被看见。",
+      "example_en": "Thanks to her attentive listening, I felt truly understood and seen for the first time.",
+      "audio_url": "audio/vocab/sich_gesehen_fuehlen_78f398.m4a",
+      "audio_source": "tts",
+      "context_sec": 474,
+      "context_time": "07:54"
+    },
+    {
+      "word": "die Bedeutungsnuance",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "ein sehr feiner, subtiler Unterschied in der Bedeutung zweier ähnlicher Wörter",
+      "meaning_zh": "词义的细微差别，语义层次",
+      "meaning_en": "nuance of meaning, subtle semantic distinction",
+      "quote_de": "[10:44] Es gibt aber je nach Kontext dann doch Bedeutungsnuancen oder Unterschiede, die wir uns anschauen können.",
+      "example_de": "Auf dem Sprachniveau C1 lernt man, auch feine Bedeutungsnuancen zwischen Synonymen gezielt einzusetzen.",
+      "example_zh": "到了 C1 水平，学习者就要学会精准运用同义词之间细微的语义差别。",
+      "example_en": "At the C1 language level, you learn to deliberately use even subtle nuances of meaning between synonyms.",
+      "audio_url": "audio/vocab/die_bedeutungsnuance_09721e.m4a",
+      "audio_source": "tts",
+      "context_sec": 642,
+      "context_time": "10:42"
+    },
+    {
+      "word": "austauschbar",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "so ähnlich, dass ein Wort oder Element problemlos durch ein anderes ersetzt werden kann",
+      "meaning_zh": "可互换的，可替代的",
+      "meaning_en": "interchangeable, replaceable",
+      "quote_de": "[11:12] Okay, das heißt, die sind nicht immer exakt synonym, nicht immer exakt austauschbar.",
+      "example_de": "In vielen Alltagssätzen sind die Verben „benutzen“ und „verwenden“ weitgehend austauschbar.",
+      "example_zh": "在很多日常句子里，动词 „benutzen“ 和 „verwenden“ 在很大程度上是可以互换的。",
+      "example_en": "In many everyday sentences, the verbs \"benutzen\" and \"verwenden\" are largely interchangeable.",
+      "ipa": "ˈaʊ̯staʊ̯ʃbaːɐ̯",
+      "audio_url": "https://www.dwds.de/audio/119/austauschbar.mp3",
+      "audio_source": "dwds",
+      "context_sec": 670,
+      "context_time": "11:10"
+    },
+    {
+      "word": "schwammig",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ungenau, vage, nicht klar abgegrenzt oder definiert",
+      "meaning_zh": "模糊的，含糊不清的，缺乏明确界限的",
+      "meaning_en": "vague, fuzzy, imprecise",
+      "quote_de": "[13:04] Und ja, ihr seht, das ist manchmal ein bisschen schwammig und schwierig.",
+      "example_de": "Die Formulierung im Vertrag war mir zu schwammig, deshalb habe ich um eine präzisere Fassung gebeten.",
+      "example_zh": "合同里的措辞对我来说太含糊了，所以我请他们改得更精确些。",
+      "example_en": "The wording in the contract was too vague for me, so I asked for a more precise version.",
+      "ipa": "ˈʃvamɪç",
+      "audio_url": "https://www.dwds.de/audio/020/schwammig.mp3",
+      "audio_source": "dwds",
+      "context_sec": 782,
+      "context_time": "13:02"
+    },
+    {
+      "word": "verpfeifen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich) jemanden bei einer Autoritätsperson verraten oder anzeigen",
+      "meaning_zh": "（口语）告密，打小报告，出卖某人",
+      "meaning_en": "to snitch on, to rat out, to tell on someone",
+      "quote_de": "[16:20] Welche dieser vier Optionen ist ein Synonym für „verraten“? Das dürfte „verpfeifen“ sein.",
+      "example_de": "Mein kleiner Bruder hat mich bei unseren Eltern verpfiffen, als ich zu spät nach Hause kam.",
+      "example_zh": "我回家晚了，结果我弟弟向爸妈告了我的密。",
+      "example_en": "My little brother snitched on me to our parents when I came home too late.",
+      "ipa": "fɛɐ̯ˈpfaɪ̯fn̩",
+      "audio_url": "https://www.dwds.de/audio/047/verpfeifen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 978,
+      "context_time": "16:18"
+    },
+    {
+      "word": "ausgelutscht",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "(umgangssprachlich) durch zu häufigen Gebrauch abgenutzt, langweilig und nicht mehr wirkungsvoll",
+      "meaning_zh": "（口语）用烂了的，老套乏味的，失去新鲜感的",
+      "meaning_en": "overused, worn out, hackneyed",
+      "quote_de": "[19:36] Also weil „super“ nicht mehr reicht, sagen wir ja dann irgendwann: „Das ist so ausgelutscht.“",
+      "example_de": "Dieser Werbespruch klingt inzwischen ziemlich ausgelutscht – wir brauchen eine frischere Idee.",
+      "example_zh": "这句广告词如今听起来已经用烂了，我们需要一个更有新意的点子。",
+      "example_en": "That advertising slogan sounds pretty worn out by now—we need a fresher idea.",
+      "ipa": "ˈaʊ̯sɡəˌlʊt͡ʃt",
+      "audio_url": "https://www.dwds.de/audio/127/ausgelutscht.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1174,
+      "context_time": "19:34"
+    },
+    {
+      "word": "die Durchsage",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "eine mündliche Information oder Ankündigung über Lautsprecher, z. B. am Bahnhof oder Flughafen",
+      "meaning_zh": "广播通知，扬声器播报（如车站、机场广播）",
+      "meaning_en": "public announcement (over a loudspeaker)",
+      "quote_de": "[21:28] Aber das stimmt: die Durchsagen bei der Bahn, da kommt manchmal „Vorsicht auf Gleis zwo“.",
+      "example_de": "Wegen des Lärms auf dem Bahnsteig konnte ich die Durchsage über die Gleisänderung kaum verstehen.",
+      "example_zh": "站台上太吵了，我几乎没听清关于变更站台的广播通知。",
+      "example_en": "Because of the noise on the platform, I could barely understand the announcement about the platform change.",
+      "ipa": "ˈdʊʁçˌzaːɡə",
+      "audio_url": "https://www.dwds.de/audio/113/die_Durchsage.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1286,
+      "context_time": "21:26"
+    },
+    {
+      "word": "auseinanderhalten",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "zwei sehr ähnliche Dinge, Wörter oder Personen klar voneinander unterscheiden können",
+      "meaning_zh": "把……区分开，分辨清楚",
+      "meaning_en": "to tell apart, to distinguish between",
+      "quote_de": "[22:52] Und so hält man das auseinander, damit man nicht Juni und Juli verwechselt.",
+      "example_de": "Die Zwillinge sehen sich so ähnlich, dass selbst ihre Lehrer sie kaum auseinanderhalten können.",
+      "example_zh": "这对双胞胎长得太像了，连他们的老师都几乎分不清谁是谁。",
+      "example_en": "The twins look so alike that even their teachers can barely tell them apart.",
+      "ipa": "aʊ̯sʔaɪ̯ˈnandɐˌhaltn̩",
+      "audio_url": "https://www.dwds.de/audio/031/auseinanderhalten.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1370,
+      "context_time": "22:50"
+    },
+    {
+      "word": "abgrenzen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas klar von etwas anderem unterscheiden oder trennen (auch reflexiv: sich von jemandem/etwas abgrenzen)",
+      "meaning_zh": "划清界限，将……与……明确区分开",
+      "meaning_en": "to distinguish from, to demarcate, to set apart",
+      "quote_de": "[24:44] Und man benutzt die [Form „zwo“] nur noch eben um die von der Drei abzugrenzen.",
+      "example_de": "In der Einleitung der Arbeit grenzt die Autorin ihr Thema klar von verwandten Forschungsgebieten ab.",
+      "example_zh": "在论文引言中，作者将自己的研究主题与相关学术领域明确区分开来。",
+      "example_en": "In the introduction to the paper, the author clearly demarcates her topic from related fields of research.",
+      "ipa": "ˈapgʀɛnʦn̩",
+      "audio_url": "https://www.dwds.de/audio/014/abgrenzen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1482,
+      "context_time": "24:42"
+    },
+    {
+      "word": "oberflächlich",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "nur an der Oberfläche bleibend, ohne echtes Interesse oder Tiefe; nicht gründlich",
+      "meaning_zh": "肤浅的，浮于表面的，流于形式的",
+      "meaning_en": "superficial, shallow, surface-level",
+      "quote_de": "[24:44] Ich höre häufig, wie Deutsche kritisieren, dass Amerikaner oberflächlich sind, weil wir eigentlich keine detaillierte Antwort erwarten.",
+      "example_de": "Auf der Konferenz hatten wir leider nur Zeit für ein oberflächliches Gespräch über das neue Projekt.",
+      "example_zh": "在会议上，我们遗憾地只来得及就新项目浅聊了几句。",
+      "example_en": "At the conference, we unfortunately only had time for a superficial chat about the new project.",
+      "ipa": "ˈoːbɐˌflɛçlɪç",
+      "audio_url": "https://www.dwds.de/audio/008/oberflaechlich.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1482,
+      "context_time": "24:42"
+    },
+    {
+      "word": "urlaubsreif",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "durch lange Arbeit so erschöpft und überarbeitet, dass man dringend Urlaub und Erholung braucht",
+      "meaning_zh": "累得急需休假的，身心俱疲、该放假了的",
+      "meaning_en": "desperately in need of a vacation, worn out from work",
+      "quote_de": "[26:36] Und die Person fühlt sich ja doch so ein bisschen urlaubsreif gerade und überarbeitet.",
+      "example_de": "Nach drei stressigen Projektmonaten ohne freies Wochenende bin ich wirklich total urlaubsreif.",
+      "example_zh": "经历了连续三个高压项目月、连周末都没休过之后，我真是累得急需放假了。",
+      "example_en": "After three stressful project months without a single free weekend, I am truly desperate for a vacation.",
+      "ipa": "ˈuːɐ̯laʊ̯psˌʁaɪ̯f",
+      "audio_url": "https://www.dwds.de/audio/114/urlaubsreif.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1594,
+      "context_time": "26:34"
+    },
+    {
+      "word": "die Vertrauensbasis",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-basen",
+      "meaning_de": "das gewachsene gegenseitige Vertrauen als Grundlage einer beruflichen oder privaten Beziehung",
+      "meaning_zh": "信任基础，互信前提",
+      "meaning_en": "basis of trust, foundation of trust",
+      "quote_de": "[27:04] Wir kennen uns schon seit vielen Jahren und wir sind auch per du. Also es ist schon eine Vertrauensbasis da.",
+      "example_de": "Eine stabile Vertrauensbasis ist für jede langfristige Zusammenarbeit unverzichtbar.",
+      "example_zh": "稳固的信任基础对于任何长期合作来说都是不可或缺的。",
+      "example_en": "A solid foundation of trust is indispensable for any long-term collaboration.",
+      "audio_url": "audio/vocab/die_vertrauensbasis_bb2c4d.m4a",
+      "audio_source": "tts",
+      "context_sec": 1622,
+      "context_time": "27:02"
+    },
+    {
+      "word": "die Floskel",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "eine formelhafte, meist nur aus Höflichkeit verwendete Redewendung ohne tieferen Inhalt",
+      "meaning_zh": "客套话，礼节性套语，寒暄语",
+      "meaning_en": "empty phrase, polite formula, platitude",
+      "quote_de": "[28:00] Also dieses, dass es nur eine Floskel ist und nur so eine Konvention, das stimmt in Deutschland einfach nicht.",
+      "example_de": "„Wir bleiben in Kontakt“ ist am Ende eines kurzen Treffens oft nicht mehr als eine höfliche Floskel.",
+      "example_zh": "短暂会面结束时说的“咱们保持联系”，往往不过是一句礼貌的客套话。",
+      "example_en": "\"Let's stay in touch\" at the end of a brief meeting is often nothing more than a polite formula.",
+      "ipa": "ˈflɔskl̩",
+      "audio_url": "https://www.dwds.de/audio/014/die_Floskel.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1678,
+      "context_time": "27:58"
+    },
+    {
+      "word": "nachhaken",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "gezielt noch einmal nachfragen, um genauere Informationen oder Hintergründe zu erfahren",
+      "meaning_zh": "追问，刨根问底，进一步打听",
+      "meaning_en": "to follow up, to probe further, to press for more details",
+      "quote_de": "[28:56] Damit lass ich dir dann auch noch die Möglichkeit, entweder nachzuhaken oder zu sagen: „Okay, gut zu wissen.“",
+      "example_de": "Als der Sprecher der Frage auswich, hakte die Journalistin sofort hartnäckig nach.",
+      "example_zh": "当发言人回避问题时，这位女记者立刻紧追不舍地继续追问。",
+      "example_en": "When the spokesperson dodged the question, the journalist immediately pressed further.",
+      "ipa": "ˈnaːχhaːkn̩",
+      "audio_url": "https://www.dwds.de/audio/121/nachhaken.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1734,
+      "context_time": "28:54"
+    },
+    {
+      "word": "etwas breittreten",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein Thema oder ein Problem unnötig ausführlich und immer wieder besprechen",
+      "meaning_zh": "把某事大肆展开、反复絮叨、越扯越长",
+      "meaning_en": "to harp on about something, to drag out a topic endlessly",
+      "quote_de": "[28:56] Man muss dann nicht unbedingt, wenn man nicht möchte, das noch breittreten.",
+      "example_de": "Der Fehler ist längst behoben – wir müssen die Sache im Meeting jetzt nicht noch weiter breittreten.",
+      "example_zh": "那个错误早就修复好了，咱们现在没必要在会上继续把这事翻来覆去地扯了。",
+      "example_en": "The mistake was fixed long ago—we don't need to keep harping on about it in the meeting.",
+      "ipa": "ˈbʁaɪ̯tˌtʁeːtn̩",
+      "audio_url": "audio/vocab/etwas_breittreten_76c8e7.m4a",
+      "audio_source": "tts",
+      "context_sec": 1734,
+      "context_time": "28:54"
+    },
+    {
+      "word": "die Lautmalerei",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "ein Wort oder sprachlicher Ausdruck, der ein natürliches Geräusch oder einen Ausruf klanglich nachahmt (Onomatopoesie)",
+      "meaning_zh": "拟声词，象声法",
+      "meaning_en": "onomatopoeia",
+      "quote_de": "[30:48] Das sind beides Lautmalereien. Also das sind so kleine Wörter, die ja irgendwie ein Geräusch imitieren sollen.",
+      "example_de": "Comics leben oft von kreativen Lautmalereien wie „Peng!“, „Zack!“ oder „Platsch!“.",
+      "example_zh": "漫画常常离不开各种富有创意的拟声词，比如“砰！”、“唰！”或“扑通！”。",
+      "example_en": "Comic books often thrive on creative onomatopoeias like \"Bang!,\" \"Zap!,\" or \"Splash!\"",
+      "ipa": "ˌlaʊ̯tmaːləˈʁaɪ̯",
+      "audio_url": "https://www.dwds.de/audio/041/die_Lautmalerei.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1846,
+      "context_time": "30:46"
+    }
+  ],
+  "exercises": {
+    "source_note": "精选自测练习（基于 Easy German 第 713 期音频与转写）",
+    "sections": [
+      {
+        "title_de": "I. Hörverständnis: Was wird im Podcast gesagt? Kreuzen Sie die richtige Antwort an.",
+        "title_zh": "一、听力理解：请根据播客内容选择正确答案",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum ist laut Manuel ein konkretes Hilfsangebot (z. B. kochen oder einkaufen) oft besser als „Sag mir, wenn du irgendwas brauchst“?",
+            "prompt_zh": "在 Manuel 看来，为什么提出具体的帮助（如做饭或买菜）往往比笼统地说“需要什么跟我说”更好？",
+            "options": [
+              "Weil „Sag mir, wenn du irgendwas brauchst“ grammatikalisch veraltet ist.",
+              "Weil es Menschen in einer Krise oder tiefen Trauer sehr viel Energie kostet, selbst zu überlegen, welche Hilfe sie anderen zumuten können.",
+              "Weil man in Deutschland bei einem Trauerfall grundsätzlich nur schriftlich per Trauerkarte helfen darf."
+            ],
+            "answer": "Weil es Menschen in einer Krise oder tiefen Trauer sehr viel Energie kostet, selbst zu überlegen, welche Hilfe sie anderen zumuten können.",
+            "explanation_zh": "Manuel 提到，身处深切悲痛或危机中的人很难再耗费心力去思考自己具体需要什么帮助、拜托对方是否过分；直接提出做饭、买菜、打扫卫生等具体提议，能让对方更容易接受关怀。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Welchen praktischen Tipp gibt Erik zum Unterschied zwischen „nutzen“, „benutzen“ und „verwenden“?",
+            "prompt_zh": "关于 „nutzen“、„benutzen“ 和 „verwenden“ 的区别，Erik 给出了怎样的实用建议？",
+            "options": [
+              "Man darf die drei Verben niemals austauschbar verwenden, da sie völlig gegensätzliche Bedeutungen haben.",
+              "„Verwenden“ benutzt man ausschließlich für abstrakte Konzepte wie „eine Chance“ oder „gutes Wetter“.",
+              "Man sollte sich vor allem feste Verbindungen wie „eine Chance nutzen“ merken; ansonsten gibt es Tendenzen, aber im Alltag sind die Verben oft flexibel austauschbar."
+            ],
+            "answer": "Man sollte sich vor allem feste Verbindungen wie „eine Chance nutzen“ merken; ansonsten gibt es Tendenzen, aber im Alltag sind die Verben oft flexibel austauschbar.",
+            "explanation_zh": "Erik 总结道，这三个词的区别多为使用倾向（nutzen 偏重获益/抽象事物、benutzen 偏重当下具体使用工具物品、verwenden 偏重特定用途或较正式语体），只需牢记固定搭配（如 eine Chance / das gute Wetter nutzen），其余很多场合可灵活互换。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Wie erklärt Erik die Entwicklung des Wortes „mega“ zu einem umgangssprachlichen Synonym für „sehr gut“?",
+            "prompt_zh": "Erik 如何解释 „mega“ 演变为口语中“非常好”的同义词这一现象？",
+            "options": [
+              "Es stammt aus dem Altgriechischen („groß“), wurde über Einheiten wie „Megawatt“ und Wörter wie „Megastar“ bekannt und dient heute dazu, Begeisterung noch stärker zu steigern, wenn ältere Wörter wie „super“ ausgelutscht wirken.",
+              "Es wurde erst letztes Jahr als offizielles Jugendwort des Jahres in Südkorea erfunden.",
+              "Es darf grammatikalisch nur allein am Satzende stehen und niemals mit anderen Adjektiven kombiniert werden."
+            ],
+            "answer": "Es stammt aus dem Altgriechischen („groß“), wurde über Einheiten wie „Megawatt“ und Wörter wie „Megastar“ bekannt und dient heute dazu, Begeisterung noch stärker zu steigern, wenn ältere Wörter wie „super“ ausgelutscht wirken.",
+            "explanation_zh": "Erik 解释 „mega“ 源自古希腊语“大”，经由 Megawatt（一百万瓦）、Megastar 等词进入德语，当人们觉得 super 等词用烂了时，就需要更有冲击力的新词来升级赞叹语气。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Was ist der Hauptgrund, warum heute bei Bahnhofsdurchsagen oder beim Militär noch „zwo“ statt „zwei“ gesagt wird?",
+            "prompt_zh": "如今火车站广播或军队中仍常把 „zwei“ 念作 „zwo“ 的主要原因是什么？",
+            "options": [
+              "Weil „zwo“ ausschließlich im Berliner Dialekt vorkommt.",
+              "Um die Zahl Zwei akustisch eindeutig von der ähnlich klingenden Drei abzugrenzen, besonders bei Lärm.",
+              "Weil man im modernen Standarddeutsch weibliche und männliche Zahlen weiterhin strikt trennen muss."
+            ],
+            "answer": "Um die Zahl Zwei akustisch eindeutig von der ähnlich klingenden Drei abzugrenzen, besonders bei Lärm.",
+            "explanation_zh": "在嘈杂环境或通话中，zwei 和 drei 极易听混；因为不存在 „dro“，用 „zwo“ 就能凭元音 O 明确区分 2 和 3（尽管它历史上的确源自高地德语方言中表示阴性的数词形式 „zwo Frauen“）。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Zu welchem Schluss kommen Manuel und Erik bei Jeffs Frage zur deutschen Antwort auf „Wie geht’s?“",
+            "prompt_zh": "针对美国听众 Jeff 关于德国人如何回答 „Wie geht’s?“ 的问题，Manuel 和 Erik 得出了怎样的结论？",
+            "options": [
+              "In Deutschland muss man selbst völlig Fremden immer sofort alle gesundheitlichen Probleme erzählen.",
+              "„Wie geht’s?“ kann auch in Deutschland eine kurze Begrüßung sein, aber im Gegensatz zu den USA ist es keine reine Floskel – selbst im Arbeitskontext kann manchmal eine ehrliche, persönliche Antwort folgen.",
+              "Deutsche halten Menschen aus den USA, Frankreich und Spanien grundsätzlich für unhöflich."
+            ],
+            "answer": "„Wie geht’s?“ kann auch in Deutschland eine kurze Begrüßung sein, aber im Gegensatz zu den USA ist es keine reine Floskel – selbst im Arbeitskontext kann manchmal eine ehrliche, persönliche Antwort folgen.",
+            "explanation_zh": "Manuel 以当天早上与熟悉顾问的工作会谈为例说明，德国人在具备一定信任基础的职场中也可能如实回答近况；不过具体聊多深仍视双方关系与对话节奏而定，不必把美国的礼节性问候简单批为“肤浅”。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Lückentext: Ergänzen Sie die Sätze mit den passenden Ausdrücken aus dem Wortkasten!",
+        "title_zh": "二、选词填空：请从词库中选出合适词汇填入空白处",
+        "type": "cloze",
+        "word_bank": [
+          "auf den letzten Drücker",
+          "auseinanderhalten",
+          "außen hui, innen pfui",
+          "Floskel",
+          "nachhaken",
+          "urlaubsreif"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Manuel gesteht zu Beginn des Podcasts, dass er Weihnachtsgeschenke meistens erst _______ besorgt.",
+            "answer": "auf den letzten Drücker",
+            "explanation_zh": "auf den letzten Drücker 意为“在最后一刻 / 临近截止前”，契合开场聊圣诞礼物的语境。"
+          },
+          {
+            "number": 2,
+            "text_de": "Am Telefon sagt man manchmal „Juno“ statt „Juni“, damit man Juni und Juli besser _______ kann.",
+            "answer": "auseinanderhalten",
+            "explanation_zh": "auseinanderhalten 意为“将……区分开、分辨清楚”，与情态动词 kann 搭配用不定式。"
+          },
+          {
+            "number": 3,
+            "text_de": "Weil der Berater seit Monaten überarbeitet ist und seinen Urlaub verschieben musste, fühlt er sich langsam ziemlich _______.",
+            "answer": "urlaubsreif",
+            "explanation_zh": "urlaubsreif 形容因工作劳累而“急需休假的”。"
+          },
+          {
+            "number": 4,
+            "text_de": "Während „How are you?“ in den USA meistens als höfliche _______ gilt, bekommt man in Deutschland manchmal eine unerwartet ehrliche Antwort.",
+            "answer": "Floskel",
+            "explanation_zh": "die Floskel 指“礼节性的客套话、寒暄套语”。"
+          },
+          {
+            "number": 5,
+            "text_de": "Wenn jemand auf „Wie geht’s?“ nur „Geht so“ antwortet, kann das Gegenüber selbst entscheiden, ob es interessiert _______ möchte.",
+            "answer": "nachhaken",
+            "explanation_zh": "nachhaken 意为“继续追问、进一步打听”。"
+          },
+          {
+            "number": 6,
+            "text_de": "Der Gebrauchtwagen glänzte wie neu, blieb aber schon nach fünf Kilometern mit Motorschaden liegen – wirklich _______!",
+            "answer": "außen hui, innen pfui",
+            "explanation_zh": "außen hui, innen pfui 是本期标题与每周表达，意为“金玉其外，败絮其中”。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Redewendungen zuordnen: Verbinden Sie jeden Ausdruck aus der Episode mit der passenden Erklärung.",
+        "title_zh": "三、表达匹配：将本期播客中的地道表达与正确德语释义连线",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "außen hui, innen pfui",
+            "match": "c. etwas macht äußerlich einen hervorragenden Eindruck, entpuppt sich aber bei genauem Hinsehen als mangelhaft oder schlecht.",
+            "meaning_zh": "金玉其外，败絮其中",
+            "answer": "1 c",
+            "explanation_zh": "由两个拟声词 hui（赞叹惊喜）与 pfui（嫌恶呸声）构成，既可形容物件（二手车、房子），也可引申形容表里不一的人。"
+          },
+          {
+            "number": 2,
+            "term": "auf den letzten Drücker",
+            "match": "e. erst im allerletzten Moment, kurz bevor die Zeit abläuft.",
+            "meaning_zh": "在最后一刻，火烧眉毛时",
+            "answer": "2 e",
+            "explanation_zh": "口语高频表达，与 in letzter Minute 同义，常用来形容赶截止日期或临近节日才买礼物。"
+          },
+          {
+            "number": 3,
+            "term": "jemanden unter Druck setzen",
+            "match": "a. durch Erwartungen oder Drängen bei einer anderen Person Stress und Zwang erzeugen.",
+            "meaning_zh": "给某人施加压力",
+            "answer": "3 a",
+            "explanation_zh": "Erik 提到说 „Sag mir Bescheid, wenn du mal sprechen willst“ 可以让哀伤中的朋友自由选择，而不会给对方施压。"
+          },
+          {
+            "number": 4,
+            "term": "etwas breittreten",
+            "match": "d. ein Thema oder eine persönliche Angelegenheit unnötig lang und ausführlich auswalzen.",
+            "meaning_zh": "把某事反复絮叨、大肆展开",
+            "answer": "4 d",
+            "explanation_zh": "在讨论 „Wie geht’s?“ 的回答分寸时用到，指不想多谈时不必把话题扯得没完没了。"
+          },
+          {
+            "number": 5,
+            "term": "jemandem etwas zumuten",
+            "match": "b. von jemandem etwas Belastendes oder Mühsames erwarten und ihn damit möglicherweise überfordern.",
+            "meaning_zh": "让某人承受（麻烦或负担），苛求某人",
+            "answer": "5 b",
+            "explanation_zh": "动词 zumuten 接第三格人 + 第四格物（jdm. etw. zumuten），常用于表达担心给别人添太大麻烦。"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1115 @@
+{
+  "id": "eg-710",
+  "number": 710,
+  "channel": "easygerman",
+  "title_de": "710: Warum lebt Manuel so ordentlich?",
+  "title_zh": "第 710 期：Manuel 为什么生活得如此井井有条？",
+  "title_en": "710: Why Does Manuel Live So Tidily?",
+  "host": "Cari & Manuel",
+  "guest": "",
+  "duration": "30:59",
+  "pub_date": "2026-11-14",
+  "audio_url": "https://easy-german.cdn.svmaudio.com/secure/af6cfb97-64a0-421a-aeab-b7531633e485/egp710.mp3?dest-id=3776181",
+  "episode_link": "https://www.easygerman.fm/710",
+  "source_pdf": "ASR 转写（Easy German 官方免费音频）",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-13",
+  "summary_zh": "本期 Easy German 播客由 Cari 和 Manuel 搭档主持。开场两人先聊起各自偶遇听众的趣事：Cari 坐出租车时遇到正在收听播客的司机 Issam，意外发现 Apple Podcasts 竟然把第一期排在最前面；Manuel 则在咖啡馆偶遇一位因为播客太多而“脱坑”的老听众。随后进入“Das nervt（真烦人）”环节，Cari 吐槽自己 2016 年为了看热闹报名了唐纳德·特朗普的竞选集会，结果十年来退订十几次仍不停收到垃圾邮件，Manuel 于是化身技术支持，支招用 Gmail 过滤器规则彻底清净收件箱。接着来到本期核心“听众提问”环节：来自伊朗的听众 Amirhossein 发来语音，好奇 Manuel 为什么能把生活打理得如此井井有条。Manuel 结合自己近期深入研究的 ADHS（注意缺陷多动障碍）与“神经多样性（Neurodiversität）”概念，坦诚分享自己对秩序、清单和系统的热爱纯粹出于发自内心的乐趣，并非被迫应对混乱；Cari 也笑称两人每月固定的“日历爱好者会议（Calendar Lovers Meeting）”已成最爱，同时两人还聊到听众偶尔发来的“隔空诊断（Ferndiagnosen）”以及如何在爱整洁与保持弹性之间做好平衡。在介绍德国特色的带薪教育假（Bildungsurlaub）及合作语言学校柏林 GLS 后，进入“本周推荐”环节：Cari 推荐了探讨人性与神经可塑性的 ARTE 纪录片《我们能改变自己吗？》，还顺便解释了自己笔记本电脑上“Courage is a Muscle”贴纸的由来；Manuel 则力荐德国左翼政治家、现联邦议院年长主席 Gregor Gysi 对喜剧大师 Helge Schneider 长达两小时的深度访谈，并强烈安利结尾五分钟堪称天才的钢琴串烧片段。",
+  "summary_en": "In this episode of the Easy German Podcast, hosts Cari and Manuel open with two fun listener encounters: Cari's taxi driver Issam pulls up the podcast on Apple Podcasts and mysteriously lands on Episode 1, while Manuel runs into a former listener at a café who fell behind because of content overload. Moving into \"Das nervt\" (What's annoying), Cari vents about still getting Donald Trump campaign emails ten years after signing up for a 2016 rally out of curiosity—despite unsubscribing a dozen times—and Manuel steps in as tech support with a Gmail filter rule solution. The main segment answers a voice message from Amirhossein from Iran asking why Manuel lives so tidily. Drawing on his recent deep dive into ADHD and neurodiversity, Manuel explains that every brain sits on a spectrum and his simply gets genuine joy from tinkering with systems and lists; Cari chimes in about her own year-end organizing rituals and their favorite monthly \"Calendar Lovers Meeting,\" while both reflect on occasional armchair \"remote diagnoses\" from listeners and finding a healthy balance between structure and flexibility. After explaining Germany's paid educational leave (Bildungsurlaub) and sponsor GLS Berlin, they wrap up with Recommendations of the Week: Cari recommends the ARTE documentary \"Können wir uns ändern?\" on neuroplasticity and personality change (and explains her \"Courage is a Muscle\" laptop sticker), while Manuel recommends politician Gregor Gysi's candid two-hour interview with German comedian Helge Schneider—especially the brilliant five-minute piano medley at the very end.",
+  "blocks": [
+    {
+      "type": "question",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Einleitung: Taxifahrt mit Issam & ein ehemaliger Hörer im Café",
+      "zh": "开场闲聊：和司机 Issam 的出租车之旅与在咖啡馆偶遇老听众",
+      "en": "Intro: Taxi Ride with Issam & Meeting a Former Listener at a Café"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Halli hallo. Halli hallo. Willkommen zurück im Easy German Podcast. Heute mit meiner Wenigkeit Cari Safari und ... Ich bin Manuel. Wir haben viele Themen für euch vorbereitet. Wir sprechen hier über unser Leben, das Leben in Deutschland, die deutsche Sprache, immer mit dem Ziel und Zweck, euch zu entertainen und eventuell nebenbei noch ein bisschen euer Hörverständnis zu verbessern. Falls ihr neu seid in diesem Podcast – gibt's ja manchmal Leute, die jetzt erst einschalten. Ja, wobei ich saß eben im Taxifahrer ... mit meinem Taxifahrer.",
+      "zh": "哈喽哈喽！哈喽哈喽！欢迎回到 Easy German 播客。今天由鄙人 Cari Safari 以及……我是 Manuel 为大家主持。我们为大家准备了好多话题。我们在这里聊我们的生活、德国的日常生活还有德语本身，目标和宗旨始终如一：逗大家开心，顺便可能还能稍微提高一点大家的听力理解能力。如果你们是刚入坑这档播客的新听众——毕竟总有人是现在才开始收听的。对，不过我刚才正坐在出租车司机里面……啊不对，是跟我的出租车司机坐在一起。",
+      "en": "Hello there! Hello there! Welcome back to the Easy German Podcast. Today with yours truly, Cari Safari, and... I'm Manuel. We've prepared lots of topics for you. Here we talk about our lives, life in Germany, and the German language, always with the aim and purpose of entertaining you and maybe improving your listening comprehension a bit along the way. In case you're new to this podcast—sometimes there are people tuning in for the very first time. Yeah, though I was just sitting in the taxi driver... with my taxi driver."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 56,
+      "time": "00:56",
+      "de": "Da saßt du im Taxi, da bin ich ja beruhigt, dass das noch kein selbstfahrendes Taxi war. Genau, also das gibt's ja bei uns noch nicht. Liebe Grüße an Issam, das war eine sehr schöne Fahrt mit dir. Und der hat mir gezeigt, er hat dann unseren Podcast gesucht und meinte, er hört die ganze Zeit den Podcast. Da hat er aber neu auf den Podcast geklickt und als Erstes kam die erste Episode. Ist das so, wenn du jetzt Easy German Podcast suchst? Eigentlich nicht.",
+      "zh": "你是坐在出租车里呀，那我就放心了，还好那还不是辆无人驾驶出租车。没错，咱们这儿现在还没有那种车呢。向 Issam 致以亲切问候，和你同乘的那一程非常愉快！他给我看他手机，当时他搜了咱们的播客，说自己一直在听。可他重新点进播客主页时，排在第一个的居然是第一期！现在搜 Easy German Podcast 会是这样吗？按理说不应该啊。",
+      "en": "You were sitting in a taxi—well, I'm relieved it wasn't a self-driving taxi yet. Right, we don't have those here yet. Shout-out to Issam, that was a lovely ride with you. And he showed me—he searched for our podcast and said he listens to it all the time. But when he clicked on the podcast anew, the very first episode came up first. Is that what happens when you search for the Easy German Podcast right now? Not normally."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 84,
+      "time": "01:24",
+      "de": "Welche App war das? Apple Podcasts. Oh, da muss ich mal investigieren. Okay. Vielleicht hatte er gerade zufällig die erste Episode auf, aber ich kann es mir nicht vorstellen. Es gibt so eine Einstellung: Sind wir seriell, wo es quasi eine Geschichte ist und man soll vorne anfangen? Oder sind wir episodisch? Wir sind eigentlich als episodisch eingestellt. Man fängt mit dem Aktuellen an. Ich werde mir das anschauen. Ich habe gestern im Café ...",
+      "zh": "那是哪个应用啊？Apple Podcasts。哦，那我得去调查一下了。好吧。说不定他刚好碰巧打开了第一期，但我觉得不太可能。后台其实有个设置：我们属于“连续剧式（seriell）”——也就是按剧情连贯、得从头听起的那种，还是属于“单集式（episodisch）”？我们本来设的是单集式，应该从最新一期开始听才对。我回头去看看。我昨天在咖啡馆里……",
+      "en": "Which app was it? Apple Podcasts. Oh, I'll have to investigate that. Okay. Maybe he just happened to have the first episode open, though I can't imagine it. There's a setting: are we serial, where it's basically one story and you're supposed to start at the beginning? Or are we episodic? We're actually set to episodic, so you start with the latest one. I'll look into it. Yesterday at a café, I..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 112,
+      "time": "01:52",
+      "de": "einen ehemaligen Hörer getroffen. Der meinte: „Du bist doch Manuel vom Easy German Podcast. Den habe ich früher gehört.“ So alt sind wir schon. Und dann habe ich ihn gefragt, wieso er ihn nicht mehr hört. Er sagt, er hat zu viele Podcasts, zu viel Content. Habe ich gesagt: „Das Problem kenne ich.“ Aber ich habe doch – ich habe versprochen, dass wir jetzt noch lustiger werden und er uns wieder eine Chance geben soll. Aber also wäre nicht eine Lösung, dass wir we...",
+      "zh": "遇到了一位以前的老听众。他说：“你就是 Easy German 播客的 Manuel 吧？我以前听过你们节目。”瞧瞧，咱俩都已经资历老到这种程度了。然后我就问他为什么现在不听了。他说他订阅的播客太多、内容太多看不过来。我说：“这烦恼我也懂。”但我还是向他保证，我们现在会变得更搞笑，让他再给我们一次机会！不过话说回来，难道解决办法不应该是我们少……",
+      "en": "ran into a former listener. He said, \"You're Manuel from the Easy German Podcast, right? I used to listen to it.\" That's how old we are already. And then I asked him why he doesn't listen anymore. He said he has too many podcasts, too much content. I told him, \"I know that problem.\" Still, I promised him that we're going to be even funnier now and that he should give us another chance. Wait, wouldn't a solution be for us to make le..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 140,
+      "time": "02:20",
+      "de": "weniger Content machen? Ja, sagst du hier immer wieder. Und dann kommt die große Beschwerdewelle von unseren Zuhörerinnen. Vielleicht ist das die Lösung. Was auf jeden Fall nicht die Lösung ist, Manuel, ist immer wieder E-Mails zu schreiben, weil man nicht mitmacht. Also stell dir vor, jemand würde sich bei unserem Podcast abmelden und dann schreibe ich dir wieder eine E-Mail und sag: „Hey, willst du nicht doch noch mal den ...",
+      "zh": "少做一点内容吗？对呀，你在这儿反复提这个。结果一说就会迎来听众朋友们排山倒海的投诉潮！也许少做点才是正解呢。不过 Manuel，绝对算不上解决办法的做法是：因为别人不参与了，就不停给人家发邮件。你想想看，假如有人退订了咱们的播客，然后我又给你发邮件说：“嘿，你真的不想再听听咱们的……",
+      "en": "less content? Yeah, you keep saying that here. And then comes the massive wave of complaints from our listeners. Maybe that is the solution. What definitely isn't the solution, Manuel, is sending emails over and over again because someone isn't participating. Just imagine someone unsubscribed from our podcast, and then I wrote you another email saying, \"Hey, don't you want to listen to the..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 168,
+      "time": "02:48",
+      "de": "Podcast zu hören?“ Und dann melde ich mich von der E-Mail ab und dann kriege ich wieder eine E-Mail. Und dann schreibst du: „Ey, willst du nicht doch noch mal unseren Newsletter abonnieren oder uns Geld spenden?“ Und dann unsubscribe ich noch mal und dann stell dir vor, sechs Monate später kriege ich wieder eine E-Mail. Ja, das wär doof. Das wär doof, richtig. Ich sehe gerade zum ersten Mal, dass du einen Sticker auf deinem Laptop hast, aber okay, das ist ein anderes, anderes ...",
+      "zh": "播客吗？”接着我退订了这封邮件，结果又收到一封。然后你又发：“喂，你真不再订阅一下我们的电子报，或者给我们捐点钱吗？”于是我又点了一次退订（unsubscribe），然后想象一下，六个月后我竟然又收到了邮件！是啊，那可太讨厌了。太讨厌了，没错。哎我头一回注意到你笔记本电脑上贴了张贴纸啊，不过好吧，那是另一个、另一个……",
+      "en": "podcast again?\" And then I unsubscribe from the email, and I get another email anyway. And then you write, \"Hey, don't you want to subscribe to our newsletter again or donate money to us?\" So I unsubscribe again, and imagine—six months later I get another email. Yeah, that would be lame. That would be lame, right. I'm just noticing for the first time that you have a sticker on your laptop, but okay, that's a whole other..."
+    },
+    {
+      "type": "question",
+      "start_sec": 196,
+      "time": "03:16",
+      "de": "Das nervt: Spam-E-Mails von Donald Trump & Manuels Filter-Tipp",
+      "zh": "吐槽环节（Das nervt）：唐纳德·特朗普的垃圾邮件与 Manuel 的过滤器妙招",
+      "en": "What's Annoying: Spam Emails from Donald Trump & Manuel's Filter Tip"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 196,
+      "time": "03:16",
+      "de": "Zurück zu den E-Mails. Wie würdest du das nennen, wenn man trotz mehrfachen Unsubscribe und Unfollow immer noch Nachrichten bekommt? Spam. Spam, ne? Und ich glaube, es wäre auch illegal in Deutschland, oder? Ja. Ja, weil in Deutschland gibt es irgendwie so Datenschutzregeln. Da muss man sich abmelden können und das muss auch wirksam umgesetzt werden. Ja, das ist die Datenschutz-Grundverordnung. Die gilt EU-weit.",
+      "zh": "言归正传，说回邮件。如果一个人明明多次取消订阅（Unsubscribe）和取消关注（Unfollow）了，却还是不停收到消息，你会管这叫什么？垃圾邮件（Spam）。没错，垃圾邮件对吧？而且我觉得这在德国也是违法的吧？是的。因为德国有数据保护法规，必须允许用户退订，而且退订必须切实生效。对，那就是《通用数据保护条例》，在整个欧盟范围内都适用。",
+      "en": "Back to the emails. What would you call it when you still get messages despite unsubscribing and unfollowing multiple times? Spam. Spam, right? And I think it would also be illegal in Germany, wouldn't it? Yes. Because in Germany there are data protection rules. You have to be able to unsubscribe and it actually has to be enforced effectively. Yeah, that's the General Data Protection Regulation. It applies EU-wide."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 224,
+      "time": "03:44",
+      "de": "DSGVO, nennen wir die auch kurz. Ist ja auch ein Fluch und ein Segen zugleich, aber ja, es gibt Regeln. Also man darf nicht einfach Leute zuballern mit E-Mails. Ja. Mit Werbung. Weißt du, wer mich seit Jahren zuballert mit Werbung? Donald Trump. Woher weißt du das? Hast du schon öfter erzählt. Hast du letztes Jahr schon erzählt oder bei der letzten Wahl? Das Schlimme ist, jetzt war ja wieder Wahl und ich gucke neulich meine E-Mails durch.",
+      "zh": "我们也简称它 DSGVO（欧盟《通用数据保护条例》）。它确实既是祸也是福、像把双刃剑，但确实有规矩可循。总之不能随随便便拿邮件去狂轰滥炸别人。对，尤其是广告邮件。你知道谁多年来一直拿广告邮件狂轰滥炸我吗？唐纳德·特朗普。你怎么知道的？你以前讲过好几次啦！你去年还是上次大选的时候就讲过吧？最要命的是，最近不是又选举了吗，我前几天翻了翻自己的邮箱。",
+      "en": "DSGVO, as we call it for short. It's a curse and a blessing at the same time, sure, but yes, there are rules. You can't just bombard people with emails. Yeah. With ads. Do you know who's been bombarding me with ads for years? Donald Trump. How do you know that? You've mentioned it several times before! You told us last year or during the last election, didn't you? The worst part is, there was just an election again and I checked my emails the other day."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 252,
+      "time": "04:12",
+      "de": "Ich hatte da wieder 50 E-Mails drin. Also das ist ein alter Account, den ich nicht mehr so oft gucke. Und ich sehe, mein guter Freund, President Trump, hat mir schon wieder die ganze Inbox zugespamt, obwohl ich bestimmt schon zehnmal auf „Unsubscribe“ gedrückt habe. Wie kann das sein? Kriegst du auch SMS und Anrufe? Gott sei Dank haben die nicht meine Nummer. Also du wirst dich vielleicht fragen – oder Leute, die jetzt zuhören –, wieso sie überhaupt meine E-Mail-Adresse haben. Weil du dich da damals angemeldet hast.",
+      "zh": "结果里头又躺着 50 封邮件！那是我一个旧邮箱，平时不太常看。我一看，我的“老朋友”特朗普总统又把我的整个收件箱用垃圾邮件塞满了，尽管我肯定已经点了不下十次“退订（Unsubscribe）”。怎么会这样呢？你会不会还收到短信和电话？谢天谢地，他们没有我的手机号。你可能会纳闷——或者正在收听的听众会纳闷——他们当初到底怎么拿到我邮箱地址的。因为你当年自己去注册了呀。",
+      "en": "I had 50 emails in there again. It's an old account that I don't check very often anymore. And I see that my good friend, President Trump, has spammed my entire inbox all over again, even though I've definitely clicked \"Unsubscribe\" ten times already. How is that possible? Do you also get text messages and calls? Thank goodness they don't have my phone number. So you might be wondering—or people listening right now might wonder—how they even got my email address in the first place. Because you signed up back then."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 280,
+      "time": "04:40",
+      "de": "Ich glaube, weil das dich interessiert hat. Genau. Bevor er zum ersten Mal Präsident wurde, das war 2016, da wollten wir auf eine Wahlkampfveranstaltung gehen, aus Entertainmentgründen. Ja. Und da habe ich mich dann angemeldet bei dieser Wahlkampfveranstaltung und seitdem – ist zehn Jahre her – bekomme ich E-Mails. Willst du mal die E-Mail vorlesen, die er mir geschrieben hat? Kann ich machen, aber dann würde ich dir gerne eine Lösung ...",
+      "zh": "我猜是因为你当时挺感兴趣的。没错。在他第一次当总统之前，也就是 2016 年，我们当时纯粹抱着看热闹找乐子的心态，想去参加一场竞选集会。对。于是我就报名了那场竞选活动，从那以后——转眼都十年过去了——我就一直收到邮件。你想不想念念他发给我的那封邮件？我可以念，但念完我想给你一个解决办法……",
+      "en": "I think because you were interested in it. Exactly. Before he became president the first time, back in 2016, we wanted to go to a campaign rally for entertainment reasons. Yeah. So I registered for that campaign rally, and ever since—ten years ago now—I've been getting emails. Do you want to read out the email he wrote to me? I can do that, and then I'd love to give you a solution..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 308,
+      "time": "05:08",
+      "de": "Wenn du das lösen kannst, würde ich mich sehr freuen, Manuel. Also, die E-Mail, ich soll sie vorlesen, sie kommt von President Trump. Betreff: „Alert for Friend“. Ist das korrektes Englisch? Ich glaube nicht. Ja, da hab ich mich gefragt, ist das überhaupt noch Spam oder ist das schon ... Ist das überhaupt noch Donald Trump? Kann man dem noch trauen, dieser E-Mail? Nein, natürlich nicht. Wobei, also ... Na ja, also, er postet ja auf seinem persönlichen Blog ... Truth Social. Da postet er ja auch wirklich selbst. Und ... Auch mit Typos, oder was? Ja, also, ich hab hier mal ... Ein ... Ein so ein ... Wie soll man das nennen?",
+      "zh": "Manuel，要是你能解决这事儿，我会超级开心的。好，这封邮件，让我来念一下，发件人是 President Trump，主题写着“Alert for Friend（致朋友的提醒）”。这英语对吗？我觉得不对吧。是啊，我当时就在想，这到底还算垃圾邮件呢，还是已经……这到底是不是唐纳德·特朗普发的啊？这封邮件还能信吗？那当然不能信啦！不过话说回来……嗯，他确实会在自己私人的博客平台……Truth Social 上发帖。那上面倒真是他本人发的。而且……也会带拼写错误之类的？对呀，我这儿刚好看到一条……一个那种……该怎么称呼来着？",
+      "en": "If you can solve this, I'd be thrilled, Manuel. Okay, the email—I'm supposed to read it aloud—it's from President Trump. Subject: \"Alert for Friend.\" Is that correct English? I don't think so. Yeah, that made me wonder, is this even spam anymore or is it already... Is this even still Donald Trump? Can you even trust this email? No, of course not. Although, well... I mean, he does post on his personal blog... Truth Social. He really does post there himself. And... With typos too, or what? Yeah, well, I have one right here... one of those... what do you even call it?"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 392,
+      "time": "06:32",
+      "de": "So ein „Truth“ heißt das ja. Also, er hat ja so einen Twitter-Klon selbst, wo nur er selbst quasi postet, Truth Social. Und da hat er vor Kurzem gepostet: „The White House considers anyone that uses the term artificial intelligence as opposed to the highly accepted new and more accurate term super intelligence, the enemy. President Donald J. Trump.“ Und das hat er unterschrieben, also ich glaube, das hat er wirklich selbst gepostet. Also, wenn wir jetzt ...",
+      "zh": "在上面发的帖子就叫一条“Truth（真相）”嘛。他自己弄了个类似推特的仿版平台叫 Truth Social，几乎就他一个人在上面发声。他前不久就在那儿发了一条：“白宫将任何使用‘人工智能（artificial intelligence）’而非广受认可、更新更准确的‘超级智能（super intelligence）’一词的人视为敌人。唐纳德·J·特朗普总统。”而且他还落了款，所以我相信这确实是他亲自发的。好吧，要是咱们现在……",
+      "en": "It's called a \"Truth,\" right. He basically has his own Twitter clone where pretty much only he posts, Truth Social. And recently he posted there: \"The White House considers anyone that uses the term artificial intelligence as opposed to the highly accepted new and more accurate term super intelligence, the enemy. President Donald J. Trump.\" And he signed it, so I think he really posted that himself. Well, if we now..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 420,
+      "time": "07:00",
+      "de": "eine Episode machen wollen über die Dinge, die Donald Trump ins Internet schreibt, dann sind wir lange beschäftigt. Nee, das will ich auch nicht machen. Also es hat mich einfach nur genervt, dass ... Also ich hab jahrelang keine E-Mails von ihm bekommen. Und jetzt ging's wieder los und was kann ich dagegen machen? Vielleicht haben andere Leute ja auch das Problem, dass sie sich aus Versehen mal vor zehn Jahren irgendwo angemeldet haben und da nicht rauskommen. Immer dann, wenn „Unsubscribe“ nicht ...",
+      "zh": "想专门做一期播客聊唐纳德·特朗普在网上发的东西，那咱可要聊到天荒地老了。不不，我也没打算做那个。我单纯就是烦死了……我好几年都没收到过他的邮件了，结果现在又卷土重来，我到底该怎么办？说不定别人也有同样的烦恼：十年前不小心在哪儿注册了个东西，结果怎么都脱不了身。每当“退订（Unsubscribe）”不管用……",
+      "en": "wanted to do an episode about the things Donald Trump posts on the internet, we'd be busy for a long time. No, I don't want to do that either. It just really annoyed me that... I hadn't gotten any emails from him for years. And now it started up again, so what can I do about it? Maybe other people also have the problem of having accidentally signed up somewhere ten years ago and not being able to get out. Whenever \"Unsubscribe\" doesn't..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 448,
+      "time": "07:28",
+      "de": "funktioniert. Wenn der Abmeldelink nicht funktioniert, dann muss man auf die guten alten Filterregeln – Filterregeln – zurückfallen. Rules. Insbesondere bei Gmail ist das sehr einfach. Du kannst nämlich einfach oben irgendwo auf drei Punkte oder so klicken und sagen: „Filter messages like these.“ Also einfach Nachrichten wie diese filtern, und dann geht das in der Regel nach der Absenderadresse, oder wenn die sich zum Beispiel immer ändert, kannst du auch sagen, wenn der Name des Absenders „President Trump“ ist oder „Trump“ beinhaltet, dann einfach direkt in den Trash. Also die E-Mail kam von contact@secure.winred.com. Ja, die Adresse wird sich wahrscheinlich immer ändern. Wahrscheinlich machst du einfach einen Filter: Sobald „Trump“ im Absender steht, ab in den Müll. Okay, das ist ein guter Tipp. Tech-Support mit Manuel Salmann. Danke, dann können wir das direkt jetzt in Manuels Seg-",
+      "zh": "起作用的时候——当退订链接失效时，就得退回到经典老办法：过滤器规则（Filterregeln）了。也就是 Rules。尤其在 Gmail 里这操作特别简单。你只需要点开邮件右上角那三个点，选择“Filter messages like these（过滤类似邮件）”。一般它会按发件人邮箱地址来过滤；如果对方邮箱地址老是变，你还可以设置规则：只要发件人名字是“President Trump”或者包含“Trump”，就直接扔进垃圾箱（Trash）。嗯，这封邮件是从 contact@secure.winred.com 发来的。对，那地址估计会一直换。所以你干脆设个过滤器：只要发件人里出现“Trump”，直接进回收站！好嘞，这招真管用！“Manuel Salmann 技术支持热线”！谢谢，那我们现在就可以直接过渡到 Manuel 的板——",
+      "en": "work. When the unsubscribe link doesn't work, you have to fall back on good old filter rules. Rules. Especially in Gmail, it's super easy. You can just click the three dots somewhere at the top and select \"Filter messages like these.\" Normally it filters by the sender's email address, or if that keeps changing, you can also specify that if the sender's name is \"President Trump\" or contains \"Trump,\" it goes straight to the Trash. Well, the email came from contact@secure.winred.com. Yeah, that address probably changes all the time. You'll probably just want to make a filter: as soon as \"Trump\" is in the sender, straight to the trash. Okay, that's a good tip. Tech support with Manuel Salmann. Thanks, then we can transition straight into Manuel's seg-"
+    },
+    {
+      "type": "question",
+      "start_sec": 504,
+      "time": "08:24",
+      "de": "Eure Fragen: Warum lebt Manuel so ordentlich? Über Ordnungsliebe, ADHS und Neurodiversität",
+      "zh": "听众提问：Manuel 为什么生活得如此井井有条？聊聊爱整洁、ADHS 与神经多样性",
+      "en": "Your Questions: Why Does Manuel Live So Tidily? Tidiness, ADHD & Neurodiversity"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 504,
+      "time": "08:24",
+      "de": "eigentlich übergehen. Ja, die Rechnung wird dir wie immer postalisch zugeschickt. Eure Fragen! Ihr könnt uns Fragen stellen: Auf easygerman.fm könnt ihr uns schreiben oder eine Sprachnachricht schicken in einer Sprache eurer Wahl. Stimmt das so? Nein, also Deutsch oder Englisch. Ja, oder Spanisch – Spanisch kannst du noch – und Polnisch kann Janusz, aber der guckt nie in die E-Mails, also schreibt es besser auf ... Ich will damit nur sagen, ihr müsst keine Angst haben. Wenn euer Deutsch nicht perfekt ist, dann ist das okay. Oder in einer anderen Sprache ist auch okay. Das ist absolut in Ordnung. Das hat auch Amirhossein aus dem Iran gemacht und er hat uns eine Sprachnachricht geschickt. [Sprachnachricht:] „Hallo Manuel, hallo Cari. Ich bin Amirhossein und komme ursprünglich aus dem Iran. Seit zwei Tagen beschäftigt ein Thema ...",
+      "zh": "其实就是直接过渡过去啦。好的，账单照例邮寄给你！“听众提问”环节！大家可以在 easygerman.fm 给我们写信，或者发一段语音消息，用你们任选的语言都行。真的吗？呃，不对，还是德语或英语吧。对，或者西班牙语——你还会西班牙语呢——波兰语的话 Janusz 会，不过他从来不看邮件，所以还是最好用……我的意思其实是，大家完全不用害怕。就算德语不够完美也没关系，或者用别的语言也行，完全没问题。来自伊朗的 Amirhossein 就是这么做的，他给我们发来了一条语音消息。[语音消息：]“你好 Manuel，你好 Cari。我叫 Amirhossein，来自伊朗。这两天一直有个问题萦绕着……",
+      "en": "actually move on. Yes, the invoice will be sent to you by mail as always. \"Your Questions!\" You can ask us questions: on easygerman.fm you can write to us or send a voice message in a language of your choice. Is that really true? No, well, German or English. Yeah, or Spanish—you still speak Spanish—and Janusz speaks Polish, though he never checks emails, so better write in... All I mean is, you don't need to be afraid. If your German isn't perfect, that's okay. Or in another language is okay too. That's totally fine. That's also what Amirhossein from Iran did, and he sent us a voice message. [Voice message:] \"Hello Manuel, hello Cari. I'm Amirhossein and I'm originally from Iran. For two days now, a topic has been occupying..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 560,
+      "time": "09:20",
+      "de": "mein Gehirn und ich möchte so wissen, warum Manuel so ordentlich lebt. Liebe Grüße, Amirhossein.“ Manuel, das will ich auch wissen. Ich finde diese Frage schön, denn tatsächlich denke ich in letzter Zeit auch oft über die unterschiedlichen Bedürfnisse, die wir Menschen haben, in Bezug auf Ordnung, Organisation und so weiter nach. Es ist ein Thema, was mich generell beschäftigt. Deswegen habe ich mich über diese Frage gefreut. Hast du vielleicht schon mal nachgedacht, ein bisschen mehr Chaos in dein Leben zu lassen? Also ich komme gleich zu mir. Ich möchte erst mal sagen, dass ich mich in letzter Zeit, in den letzten Monaten ziemlich intensiv mit dem Thema ADHS beschäftigt habe. Das ist ja auch ein Thema ...",
+      "zh": "我的大脑，我特别想知道，为什么 Manuel 生活得这么井井有条？致以诚挚问候，Amirhossein。”Manuel，这个问题我也想知道！我觉得这个问题特别棒，因为最近我也经常思考：在秩序、条理、规划这些方面，人与人之间的需求其实大不相同。这本来就是个我平时一直在琢磨的话题，所以看到这个问题我很开心。那你有没有想过，给自己的生活多添一点点混乱呢？我待会儿再说到我自己。我先想提一下，最近这几个月，我相当深入地研究了 ADHS（注意缺陷多动障碍）这个主题。这也是一个……",
+      "en": "my brain, and I'd really like to know why Manuel lives so tidily. Best regards, Amirhossein.\" Manuel, I want to know that too! I think that's a lovely question, because lately I've actually been thinking a lot about the different needs we humans have regarding order, organization, and so on. It's a topic that occupies me in general. That's why I was happy about this question. Have you maybe ever thought about letting a little more chaos into your life? Well, I'll get to myself in a second. First I want to say that lately, over the past few months, I've been looking quite intensively into the topic of ADHD. That's also a topic..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 616,
+      "time": "10:16",
+      "de": "was Janusz beschäftigt. Ja. Janusz wurde da nie diagnostiziert, aber mittlerweile sind wir uns, glaube ich, alle einig, dass alle Zeichen dafür stehen, dass er so eine Diagnose bekommen würde. Ja, das können wir natürlich nicht abschließend sagen, aber ... Doch. Doch, ja. Das kann man bei ihm einfach ziemlich klar sagen. Also je mehr ich über dieses Thema lerne – es gibt einfach super viel so ...",
+      "zh": "跟 Janusz 息息相关的话题。是的。Janusz 虽然从来没做过正式诊断，但我想现在咱们大家基本都达成共识了：所有迹象都表明，他要是去查肯定会拿到这个诊断。嗯，我们当然不能下定论啦，不过……可以下！真的可以，在他身上表现得实在太明显了。反正我越深入学习这个领域——关于它有超级多……",
+      "en": "that concerns Janusz. Yes. Janusz has never been diagnosed with it, but by now I think we all agree that every sign points to him getting such a diagnosis. Yeah, of course we can't say that conclusively, but... Yes we can. Really, yeah. With him you can pretty clearly tell. Anyway, the more I learn about this topic—there's just so much..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 644,
+      "time": "10:44",
+      "de": "Also wenn man sich mal wirklich mit dem Thema beschäftigt, dann lernt man viele Dinge, die man sonst vielleicht nicht so hört oder die veraltetes Wissen sind. Also viele Symptome von ADHS. Was ist denn ADHS oder ADS überhaupt, für die Leute, die das jetzt noch nie gehört haben? Genau, also es wird tatsächlich nicht mehr unterschieden. Also der offizielle Name ist ADHS – Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung –, wobei es nicht immer mit Hyperaktivität verbunden ist. Deswegen ist dieser Name sehr irreführend, aber es ist der Name, der heutzutage offiziell gilt. Und das ist eine Störung der neuronalen Entwicklung, so sagt es Wikipedia. Ich glaube, wenn wir das jetzt versuchen zu erklären und zu beschreiben, das führt zu weit und viele Menschen kennen sich damit wahrscheinlich auch schon ganz gut aus. Aber was mir einfach klar wird ...",
+      "zh": "怎么说呢，当你真正去钻研这个话题时，会了解到许多平时不太听得到、或者打破了陈旧认知的东西，比如 ADHS 的各种症状。给以前从来没听过这个词的朋友解释一下，ADHS 或 ADS 到底是什么呀？没错，其实医学上现在不再区分这两者了。官方名称统一叫 ADHS，即“注意缺陷/多动障碍”，虽然它并不一定伴有“多动”表现。所以这个名称其实很有误导性，但它就是如今通用的官方叫法。按维基百科的说法，它是一种神经发育障碍。我觉得如果咱们现在展开详细解释和科普，可能就扯太远了，而且很多听众大概也已经挺了解的。但让我越来越清楚的一点是……",
+      "en": "When you really dive into the topic, you learn a lot of things you don't normally hear about, or where common knowledge is outdated—like many symptoms of ADHD. Wait, what actually is ADHD or ADD, for people who have never heard of it before? Right, they actually don't distinguish between the two anymore. The official German name is ADHS—Attention-Deficit/Hyperactivity Disorder—even though it isn't always linked to hyperactivity. That's why the name is very misleading, though it's the official term used today. And it's a neurodevelopmental disorder, as Wikipedia puts it. I think trying to explain and describe it all right now would take us too far afield, and many people are probably already quite familiar with it. But what simply becomes clear to me..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 700,
+      "time": "11:40",
+      "de": "je mehr ich darüber lerne, ist einfach, dass, wie wichtig einem Ordnung ist oder wie man sein Leben sortiert und ordnet – das hängt einfach ganz stark damit zusammen, wie das eigene Gehirn funktioniert. Also wir können von Neurodiversität sprechen, das beinhaltet ja dann so etwas, was man dann klinisch eine Störung nennt. Aber ich mag diesen Begriff „Neurodiversität“, denn das beschreibt ja einfach nur, dass unsere Gehirne unterschiedlich funktionieren. Da gibt es ein Spektrum unter uns Menschen. Genau, es gibt nicht „normal“ und „nicht normal“, sondern es gibt ein Spektrum, und bei dem einen kann das eine besser funktionieren, bei dem anderen das andere. Ja, und wenn man das lernt und versteht, hilft es total, finde ich, zu akzeptieren, dass andere Menschen die Dinge anders handhaben ...",
+      "zh": "我了解得越多，就越明白：秩序对一个人有多重要、一个人如何整理和安排自己的生活，很大程度上取决于他自己的大脑是如何运转的。我们可以称之为“神经多样性（Neurodiversität）”，这个大概念也涵盖了临床上被称为“障碍”的那些类型。但我很喜欢“神经多样性”这个词，因为它单纯只是描述了一个事实：我们每个人的大脑运作方式各不相同。人类群体中存在一个连续的光谱。没错，并不存在绝对的“正常”与“不正常”，而是有一个光谱，对有的人来说这种方法更奏效，对另一些人则是另一种更好用。是的，我觉得当你学会并理解了这一点，就特别有助于接纳别人用不同方式处理事情……",
+      "en": "the more I learn about it, is simply that how important order is to you, or how you sort and organize your life, is strongly tied to how your own brain works. So we can talk about neurodiversity, which also encompasses things clinically called a disorder. I really like the term \"neurodiversity,\" because it simply describes that our brains function differently. There's a spectrum among us humans. Exactly, there isn't \"normal\" and \"not normal,\" rather there's a spectrum, and one thing might work better for one person while something else works better for another. Yes, and learning and understanding that really helps, I think, to accept that other people handle things differently..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 756,
+      "time": "12:36",
+      "de": "und aber auch zu akzeptieren und herauszufinden, wie man es selbst handhaben will. Mhm. Genau. Und jetzt zu der Frage: Warum lebe ich so ordentlich? Weil ich herausgefunden habe über die Jahre ... Dass du ADHS hast? Nee, ich hab, glaub ich, kein ADHS, aber ich bin vielleicht auch neurodivers. Ich glaube nicht, dass es dafür eine Klassifizierung gibt, aber ich weiche viel- ...",
+      "zh": "同时也帮助你接纳自己，弄清楚自己想怎样处理生活。嗯哼。没错。现在回到正题：我为什么生活得如此井井有条呢？因为这些年来我逐渐发现……发现你有 ADHS？不不，我觉得我没有 ADHS，但我或许也属于神经多样性群体。我不觉得我这种状态有什么官方分类，但我可能……",
+      "en": "and also to accept and figure out how you want to handle them yourself. Mhm. Exactly. And now to the question: why do I live so tidily? Because over the years I've found out... That you have ADHD? Nah, I don't think I have ADHD, though maybe I'm neurodivergent too. I don't think there's a classification for it, but I maybe..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 784,
+      "time": "13:04",
+      "de": "vielleicht vom Durchschnitt ab, in dem Sinne, dass ich mich am wohlsten fühle und dass mein Gehirn so einen Kick bekommt, wenn die Dinge gut sortiert sind. Und das hab ich jetzt einfach gelernt, dass das so ist. Und das ist auch schön, ist auch okay. Das ist grundsätzlich schön. Ich will ja auch gar nicht „aber“ sagen und vor allem bin ich auch gar ... Ja, „aber“! ... bin ich auch gar kein Experte darin. Aber ich würd sagen, wenn du die Sachen gut ordnest ...",
+      "zh": "偏离了一点平均值——意思就是，当东西整理得井井有条时，我感觉最舒服，我的大脑会收获一种莫名的爽感（Kick）。我现在就是坦然接受了自己本来就是这样。这挺好的呀，完全没问题。这本质上是好事。我也压根不想说“但是”，而且更重要的是我也完全……来吧，“但是”！……我也完全不是这方面的专家。不过我觉得，当你把事情安排得很有条理……",
+      "en": "deviate from the average in the sense that I feel most comfortable and my brain gets a kind of kick when things are well sorted. And I've simply learned by now that that's just how it is. And that's nice, that's okay. That's fundamentally nice. I don't even want to say \"but,\" and above all I'm not even... Go on, \"but\"! ...I'm not even an expert on this. Still, I'd say when you organize things well..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 812,
+      "time": "13:32",
+      "de": "und dir gute Systeme überlegst, kann das sowohl ein Zeichen dafür sein, dass du ADHS hast, als auch, dass du es nicht hast. Weil Menschen, die Schwierigkeiten haben, Sachen zu ordnen, die sind auch – also da ist das ja gerade auch ein Mechanismus, dann möglichst viel zu ordnen. Also Janusz zum Beispiel lebt zwar sein Leben ein bisschen chaotischer, so sag ich mal aus unserer Sicht, aber er hat extrem viel Ordnung.",
+      "zh": "并想出各种好用的系统时，这既可能是你有 ADHS 的表现，也可能是你没有的表现。因为那些在整理事物上有困难的人，恰恰也会发展出一种应对机制，就是拼命去整理尽可能多的东西。比如 Janusz，从我们的视角看他生活得似乎比较混乱随性，但他其实有着极其庞大的“秩序体系”。",
+      "en": "and come up with good systems, that can be a sign that you have ADHD just as much as a sign that you don't. Because people who struggle to organize things—for them it's actually a coping mechanism to organize as much as possible. Take Janusz, for example: he may live his life a bit more chaotically from our perspective, so to speak, yet he has an extreme amount of order."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 840,
+      "time": "14:00",
+      "de": "Also er hat extrem viele Listen und er ist den ganzen Tag eigentlich damit beschäftigt, zu ordnen, zu sortieren, aufzuräumen. Ja, ich weiß, was du meinst. Nee, klar. Also die Welt ist nicht gemacht oder nicht ausgerichtet für Menschen mit ADHS, und deswegen brauchen Menschen, die ADHS haben, Systeme oder schaffen sich Systeme, um dann trotzdem zu funktionieren in dieser Gesellschaft. Und das kann dann ein ähnliches – also sich ...",
+      "zh": "我是说他有巨多的清单，他其实一整天都在忙着整理、归类、收拾。对，我明白你的意思。没错，确实如此。这个世界本来就不是为 ADHS 人群量身打造的，因此有 ADHS 的人需要借助系统，或者自己搭建系统，才能依然在这个社会里顺利运转。所以外在表现可能会很像……",
+      "en": "I mean, he has an extreme number of lists and he's actually busy all day organizing, sorting, tidying up. Yes, I know what you mean. Right, of course. The world isn't made or set up for people with ADHD, so people with ADHD need systems—or create systems for themselves—in order to function in this society anyway. And that can show up in a similar..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 868,
+      "time": "14:28",
+      "de": "ähnlich zeigen mit Listen und so weiter. Aber bei mir ist es – bin ich mir ziemlich sicher – was anderes. Ich mach das nicht, weil ich sozusagen dazu gezwungen werde, weil ich sonst im Chaos versinken würde. Sondern aus purem Spaß. Sondern aus purem Spaß und Freude. Und weil ich sozusagen, wenn ich zwei Stunden Freizeit habe, mich darauf freue, an meinen Systemen zu werkeln. Ja. Mir geht es ganz ähnlich und ich habe ja, glaube ich, schon ein paar Mal gesagt, dass du mich da ...",
+      "zh": "表现出类似的清单习惯等等。但对我来说——我相当确定——情况不太一样。我这么做不是出于被迫，不是怕自己否则就会沉沦在混乱里。而是出于纯粹的乐趣！对，就是出于纯粹的乐趣和喜悦。哪怕我有两小时空闲时间，我也会满心欢喜地去折腾、打磨我的各种系统。是啊，我其实也挺像的，我记得我以前说过好几次了，你在这方面……",
+      "en": "way with lists and so on. With me, though—I'm pretty sure—it's something different. I don't do it because I'm forced to, so to speak, or because I'd drown in chaos otherwise. Instead, out of pure fun. Out of pure fun and joy. And because when I have two hours of free time, I genuinely look forward to tinkering with my systems. Yeah. I feel very similar, and I think I've already said a few times that you..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 896,
+      "time": "14:56",
+      "de": "... ermutigt hast, Manuel, meine Ordnungsliebe noch weiter auszuleben. Und ich hab jetzt schon – also ich hab auch mittlerweile so Routinen entwickelt, wo ich mich drauf freue. Also ich freue mich jetzt schon auf Silvester und auf das neue Jahr, weil für mich ist das die wichtigste Zeit, alles neu zu ordnen. Ich hab mir jetzt schon mehrere Tage geblockt, um meine Ordner aufzuräumen, meine ganzen Dokumente zu digitalisieren.",
+      "zh": "鼓励了我，Manuel，让我把自己的爱整洁天性（Ordnungsliebe）发挥得更淋漓尽致！我现在也已经养成了一些让自己满心期待的固定习惯。比如我现在就已经开始期待跨年和新年了，因为对我来说那是重新整理一切的最重要时刻。我甚至已经在日程表里提前留出了好几天，专门用来整理文件夹、把所有纸质文件全部数字化。",
+      "en": "...encouraged me, Manuel, to indulge my love of order even further. And by now I've also developed routines that I really look forward to. Like, I'm already excited for New Year's Eve and the new year, because for me that's the most important time to reorganize everything. I've already blocked out several days to clean up my folders and digitize all my documents."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 924,
+      "time": "15:24",
+      "de": "Und ich werde wieder zwei Tage blocken für meine Reflexionsübungen, wo ich zurückblicke auf das letzte Jahr und Pläne mache fürs neue Jahr, und ich liebe das. Wir beide haben mittlerweile ein Meeting, das heißt „Calendar Lovers Meeting“. Da treffen wir uns einmal im Monat und gehen zu zweit unsere Kalender durch und sortieren und planen alles. Und ich glaube, das ist auch mittlerweile unser beider Lieblings-Meeting. Also wir sind schon ein bisschen obsessiv mit dem Ordnen.",
+      "zh": "而且我还会再留出两天做年度复盘练习，回顾过去一年、制定新年计划，我超爱做这些！咱们俩现在甚至有一个固定会议，叫“日历爱好者会议（Calendar Lovers Meeting）”。我们每个月碰一次头，两个人一起把各自的日程表过一遍，把所有安排归类、规划妥当。而且我觉得这现在已经成了咱俩共同的最爱会议！看来咱们在整理规划这件事上确实都有点着魔了。",
+      "en": "And I'll block out two days again for my reflection exercises, where I look back on the past year and make plans for the new year, and I love it. The two of us even have a meeting now called the \"Calendar Lovers Meeting.\" We meet once a month and go through our calendars together, sorting and planning everything. And I think by now it's become both of our favorite meeting. So yeah, we are a bit obsessive about organizing."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 952,
+      "time": "15:52",
+      "de": "Ich wollte das gerade noch einbringen, denn wir bekommen manchmal Ferndiagnosen von Hörerinnen. Und mir hat mal jemand geschrieben, dass es doch sein könnte, dass ich schon eine frühe Form von OCD habe. Also so einer Zwangsstörung, Zwangserkrankung. Ich glaube nicht, dass das der Fall ist. Am Ende ist es vielleicht auch egal. Also die E-Mail damals war so ein bisschen in Richtung: „Pass auf, dass du da nicht abrutschst ...",
+      "zh": "我正想顺便提一句呢，因为我们偶尔会收到听众发来的“隔空诊断（Ferndiagnosen）”。曾经就有人给我写信说，我搞不好已经有了早期强迫症（OCD）的倾向，也就是强迫障碍、强迫性疾病。我觉得应该不是那么回事啦，而且归根结底也许也无所谓。当时那封邮件的意思大概是在提醒我：“小心别滑进深渊里去了……",
+      "en": "I was just about to bring that up, because we sometimes get remote diagnoses from listeners. Someone once wrote to me saying it could be that I already have an early form of OCD—meaning an obsessive-compulsive disorder. I don't think that's the case. In the end, maybe it doesn't even matter. The email back then was sort of along the lines of, \"Be careful not to slip down that slope..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 980,
+      "time": "16:20",
+      "de": "dass das nicht überhandnimmt“, weil man muss natürlich auch flexibel sein im Leben. Ich selbst glaube, dass ich die Flexibilität trotzdem wahre, trotz sozusagen Ordnungsliebe. Aber ja, das muss jeder für sich selbst herausfinden, was da das gesunde Maß ist und wie man diesen Balanceakt schafft zwischen: So bin ich und das brauche ich und so funktioniert mein Gehirn – und so funktioniert die Gesellschaft und mein Job und meine Familie und so ...",
+      "zh": "别让它变得一发不可收拾（überhandnimmt）”，因为人活着当然也得保持灵活变通嘛。我自己觉得，尽管我这么爱整洁，但我还是保持了足够的灵活性。不过没错，每个人都得自己摸索出一个健康的度，看看该如何完成这个走钢丝般的平衡之举（Balanceakt）：一边是“我就是这样的人、我需要这样、我的大脑是这么运作的”，另一边则是“社会、工作和家庭是那样运作的，我该怎么……",
+      "en": "so it doesn't get out of hand,\" because of course you also have to be flexible in life. Personally, I believe I still maintain my flexibility despite my love of order, so to speak. Still, yes, everyone has to figure out for themselves what a healthy measure is and how to pull off that balancing act between \"this is who I am, what I need, and how my brain works\" and \"this is how society, my job, and my family work, and so...\""
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1008,
+      "time": "16:48",
+      "de": "muss ich mich irgendwie anpassen. Und wenn man das als Spiel betrachtet – ich weiß, dass das für viele Leute nicht einfach ist. Aber ja, hoffentlich kann man da einfach die ... also diese Erkenntnis, dass mein Weg nicht der einzig richtige ist. Und jeder andere Weg aber auch nicht der einzig richtige ist – ist, glaube ich, eine gute, die vielleicht bei mir erst vor einiger Zeit so richtig gekommen ist. Ach so, vorher hast du gedacht, alle sollten so ordentlich sein wie du? Und wenn sie das nicht sind, dann ...",
+      "zh": "我得设法做出某种适应”。如果能把这看成一场游戏——当然我知道这对很多人来说并不容易——但但愿大家能获得这样一种顿悟：我的方式并不是唯一正确的方式，同样地，其他任何一种方式也不是唯一正确的。我觉得这是个很棒的领悟，对我自己而言也是不久前才真正想通的。哦？那你以前一直觉得所有人都该像你一样井井有条，如果不是的话就……",
+      "en": "I have to adapt somehow. And if you treat it like a game—I know that's not easy for a lot of people—hopefully you can arrive at that realization: that my way isn't the only right way, and any other way isn't the only right way either. I think that's a good insight, one that maybe only really clicked for me not too long ago. Oh really, before that you thought everyone should be as tidy as you? And if they aren't, then..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1036,
+      "time": "17:16",
+      "de": "Jetzt vielleicht nicht ganz so, so hätte ich es nicht formuliert, aber so ein bisschen dachte ich schon so: „Ist doch klar, dass man das so machen sollte.“ Aber das stimmt, glaube ich, nur für mich und vielleicht für manche andere Menschen, aber definitiv nicht für alle Menschen. Das ist eine schöne Erkenntnis, Manuel. Und wenn du jetzt zuhörst und ausgebildete Psychiaterin oder ausgebildeter Psychiater bist und denkst, wir haben jetzt hier Quatsch geredet, schick uns gerne eine Nachricht auf easygerman.fm.",
+      "zh": "倒也没绝对到那种程度，我不会那么表述，但以前心里多少确实会想：“这不明摆着就应该这么做吗？”不过现在我觉得，那只适用于我自己，或许也适用于其他一部分人，但绝不适用于所有人。这真是个美好的领悟，Manuel！另外，如果你此刻正在收听节目，恰好是一位受过专业训练的精神科医生，觉得我们刚才在这里瞎胡扯，欢迎上 easygerman.fm 给我们发消息哦！",
+      "en": "Maybe not quite like that, I wouldn't have phrased it that way, though a little bit I did think, \"Isn't it obvious that you should do it this way?\" Yet I believe that's only true for me and maybe some other people, definitely not for everyone. That's a lovely realization, Manuel. And if you're listening right now and you're a trained psychiatrist thinking we just talked total nonsense here, feel free to send us a message on easygerman.fm."
+    },
+    {
+      "type": "question",
+      "start_sec": 1064,
+      "time": "17:44",
+      "de": "Sponsor-Tipp: Bildungsurlaub in Deutschland & Deutschkurs bei der GLS Berlin",
+      "zh": "赞助与德国知识：什么是德国的带薪教育假（Bildungsurlaub）？以及柏林 GLS 德语课程",
+      "en": "Sponsor Tip: Educational Leave (Bildungsurlaub) in Germany & German Courses at GLS Berlin"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1064,
+      "time": "17:44",
+      "de": "Wir freuen uns auf unsere nächsten Ferndiagnosen. Ja, oder Korrekturen. Geht auch. Cari, hast du schon mal den Begriff „Bildungsurlaub“ gehört? Habe ich tatsächlich. Und das ist tatsächlich etwas, was jeder in Deutschland machen kann. Und zwar kann das Urlaub sein, den man zusätzlich bekommt. Regulären Urlaub gibt es bei uns in der Firma sechs Wochen im Jahr. Genau, das ist schon, glaube ich, ganz gut für deutsche Verhältnisse. Und man kann aber tatsächlich bis zu fünf Tage zusätzlich pro Jahr Bildungsurlaub nehmen, wenn man in dieser Zeit sich fortbildet. Aha, was bedeutet das denn? Ja, man muss in dieser Zeit etwas machen, was irgendwie etwas mit Bildung zu tun hat. Da gibt es auch ein paar Regeln. Ich will das jetzt nicht zu genau erklären ...",
+      "zh": "我们期待收到下一批“隔空诊断”！对，或者指正纠错，也可以！Cari，你听说过“带薪教育假（Bildungsurlaub）”这个词吗？我还真听说过。这确实是德国职场人几乎都可以享有的福利，而且是额外多出来的带薪假期。像咱们公司，正常的年假是一年六周。没错，这按德国标准来说已经算相当不错了。但在此之外，你实际上每年还可以额外申请最多五天的带薪教育假，只要你在这段时间里参加进修学习就行。哦，具体是什么意思呢？就是你在休假期间必须做跟教育培训相关的事情。这里面当然有一些具体规定，我现在就不展开讲太细了……",
+      "en": "We look forward to our next remote diagnoses! Yes, or corrections—that works too. Cari, have you ever heard the term \"Bildungsurlaub\" (educational leave)? I actually have. And it's genuinely something almost anyone in Germany can take. Specifically, it's extra vacation time you get on top of your regular leave. At our company, regular vacation is six weeks a year. Right, which I think is already pretty good by German standards. Yet you can actually take up to five additional days of educational leave per year if you spend that time on continuing education. Aha, what does that mean? Well, during that time you have to do something connected to education. There are a few rules around it; I won't explain them in too much detail right now..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1120,
+      "time": "18:40",
+      "de": "weil das tatsächlich von Bundesland zu Bundesland unterschiedlich ist. Aber wir wollten euch mal das Konzept vorstellen und gleichzeitig dafür werben, euren Bildungsurlaub oder vielleicht auch euren regulären Urlaub dafür zu nutzen, einen Deutschkurs zu machen. Denn wenn ihr in Deutschland arbeitet oder studiert und vielleicht während eures Alltags nicht so viel Zeit habt dafür, dann ist der Urlaub oder vor allem auch dieser Bildungsurlaub einfach eine hervorragende Gelegenheit, einen Deutschkurs zu machen. Und dafür haben wir gleich eine Idee. Wo könnte man das machen, Manuel? Bei unserer Partnerschule, der GLS – German Language School – hier im Herzen von Berlin, im Prenzlauer Berg, eine tolle Schule mit tollem Campus. Und dort gibt es jede Woche Kurse für alle Levels, alle Niveaus. Das heißt, wenn ihr jetzt eine oder zwei Wochen Bildungs-",
+      "zh": "因为各联邦州的规定确实有所不同。但我们想先给大家介绍一下这个概念，同时推荐大家可以利用自己的带薪教育假——或者常规年假——去上个德语课。因为如果你在德国工作或留学，平时日常生活里可能抽不出那么多时间学德语，那么假期、尤其是这种带薪教育假，就是报一个德语强化班的绝佳机会。我们刚好有个好去处推荐！Manuel，去哪儿上呢？就在我们的合作语言学校 GLS（German Language School），坐落于柏林市中心的普伦茨劳贝格区（Prenzlauer Berg），一所超棒的学校，校园环境也很赞。那里每周都有面向各个级别、各个水平的课程。也就是说，如果你现在休一两周带薪教育……",
+      "en": "because it actually varies from federal state to federal state. Still, we wanted to introduce the concept to you and at the same time encourage you to use your educational leave—or maybe even your regular vacation—to take a German course. Because if you work or study in Germany and maybe don't have much time for it in your daily routine, your vacation, and especially educational leave, is simply a fantastic opportunity to take a German course. And we have an idea for that right away. Where could you do that, Manuel? At our partner school, GLS—German Language School—right here in the heart of Berlin, in Prenzlauer Berg, a wonderful school with a great campus. They offer courses every week for all levels. That means if you take one or two weeks of educational..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1176,
+      "time": "19:36",
+      "de": "urlaub nehmt, habt ihr eine oder zwei Wochen zusätzlich Urlaub, das heißt ihr verzichtet nicht auf euren regulären Urlaub und könnt in dieser Zeit nach Berlin kommen, Deutsch lernen an der Schule und abends und nachmittags die Stadt erkunden. Genau. Ihr könnt euch da mal informieren, googelt einfach mal „Bildungsurlaub Berlin“ oder „Bildungsurlaub Nordrhein-Westfalen“. Da findet ihr dann ein bisschen mehr raus über die Bedingungen. In den meisten Bundesländern sind das fünf Tage pro Jahr ...",
+      "zh": "假，就相当于额外多了一两周假期，也就是说你完全不需要动用自己的常规年假，就可以借此机会来柏林，在学校学德语，下午和晚上还能四处探索这座城市！没错。大家可以自己查一下资料，直接谷歌搜一下“Bildungsurlaub Berlin”或“Bildungsurlaub Nordrhein-Westfalen”，就能了解更多具体条件。在大多数联邦州，标准是每年五天……",
+      "en": "leave, you have one or two extra weeks off, meaning you don't give up your regular vacation and can come to Berlin during that time, learn German at the school, and explore the city in the afternoons and evenings. Exactly. You can look into it—just Google \"Bildungsurlaub Berlin\" or \"Bildungsurlaub Nordrhein-Westfalen.\" You'll find out more about the requirements there. In most federal states it's five days per year..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1204,
+      "time": "20:04",
+      "de": "oder man kann auch zehn Tage in zwei Jahren nehmen. Und in den meisten Bundesländern ist es tatsächlich auch verpflichtend, dass der Arbeitgeber zustimmt, sofern man die Bedingungen erfüllt. Unsere Partnerschule GLS ist so eine Schule, die zertifiziert ist, wo man dann Bildungsurlaub offiziell machen kann. Und wenn ihr euch jetzt anmeldet für einen Kurs bei der GLS – jeden Montag starten neue Kurse –, könnt ihr sogar noch die Anmeldegebühr von 35 Euro sparen.",
+      "zh": "或者也可以两年合起来休十天。而且在大多数联邦州，只要你符合条件，雇主在法律上其实是必须批准的。我们的合作学校 GLS 就是经过官方认证的机构，可以正式用来休带薪教育假。而且如果你现在报名 GLS 的课程——每周一都有新班开课——甚至还能省下 35 欧元的注册费。",
+      "en": "or you can also take ten days over two years. And in most federal states, it's actually mandatory for your employer to approve it as long as you meet the requirements. Our partner school GLS is a certified school where you can officially take Bildungsurlaub. And if you sign up for a course at GLS now—new courses start every Monday—you can even save the 35-euro registration fee."
+    },
+    {
+      "type": "question",
+      "start_sec": 1232,
+      "time": "20:32",
+      "de": "Empfehlungen der Woche: ARTE-Doku „Können wir uns ändern?“ & Helge Schneider bei Gregor Gysi",
+      "zh": "本周推荐：ARTE 纪录片《我们能改变自己吗？》与 Gregor Gysi 专访喜剧大师 Helge Schneider",
+      "en": "Recommendations of the Week: ARTE Documentary 'Can We Change?' & Helge Schneider with Gregor Gysi"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1232,
+      "time": "20:32",
+      "de": "Wie geht das, Manuel? Mit dem Code EASYGERMAN bei der Anmeldung, und diese Infos findet ihr auch auf easygerman.org. Manuel, ich finde meine Empfehlung heute, die passt ganz hervorragend zu dem Thema, was wir eben besprochen haben, nämlich unsere Persönlichkeiten und wie wir so sind. Und vor allem hat mich die Frage beschäftigt: Können wir uns eigentlich ändern? Also wenn du ein sehr unordentlicher Mensch bist, denkst du, du kannst lernen, ordentlich zu sein? Oder auch umgekehrt, kann man das verlernen? Oder wenn du zum Beispiel ein sehr ängstlicher Mensch bist, kannst du dann lernen, mutig zu sein? Was glaubst du? Ich glaube ja, denn es gibt ja die sogenannte Neuroplastizität. Was? Unser Gehirn kann sich verändern ...",
+      "zh": "具体怎么省呀，Manuel？报名时使用优惠码 EASYGERMAN 就行，相关信息也可以在 easygerman.org 上找到。Manuel，我觉得我今天的本周推荐，跟咱们刚才聊的话题简直完美契合——也就是我们的性格和为人处世。最让我着迷的问题是：我们究竟能不能改变自己？比如说，如果你是个特别邋遢混乱的人，你觉得你能学会变得井井有条吗？或者反过来，爱整洁也能“退化忘掉（verlernen）”吗？又或者你天生非常胆小焦虑，你能学会变得勇敢吗？你怎么看？我觉得可以，因为存在所谓的“神经可塑性（Neuroplastizität）”。啥？就是我们的大脑是可以发生改变的……",
+      "en": "How does that work, Manuel? With the code EASYGERMAN when registering, and you can also find all this info on easygerman.org. Manuel, I think my recommendation today fits brilliantly with the topic we just discussed—namely our personalities and how we are. Above all, I've been thinking about the question: can we actually change? Like, if you're a very messy person, do you think you can learn to be tidy? Or the other way around, can you unlearn it? Or if you're a very anxious person, can you learn to be brave? What do you think? I believe so, because there's something called neuroplasticity. What? Our brain can change..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1288,
+      "time": "21:28",
+      "de": "das ganze Leben lang bis ins hohe Alter. Es wird vielleicht immer schwieriger. Als Kind kann man sich natürlich schnell weiterentwickeln, lernen. Als älterer Mensch wird es vielleicht schwieriger, aber es geht. Deswegen glaube ich, dass man diese Beispiele – wenn man Angst vor Spinnen hat, kann man sich ändern und sich dann die Angst abtrainieren. Genau, Angst vor Spinnen ist ein gutes Beispiel. Denn die hast du! Die habe ich, aber die habe ich mir nicht abtrainiert. Ich glaube ...",
+      "zh": "终其一生直到暮年都在不断改变。也许年纪越大越困难：小时候自然成长得快、学得快，年纪大了可能会难一些，但依然是可以做到的。所以我相信你举的这些例子——比如怕蜘蛛，人是可以改变、通过训练把这种恐惧克服掉（abtrainieren）的。没错，怕蜘蛛是个绝佳的例子。因为你自己就怕呀！我是怕，但我没去刻意克服它。我相信……",
+      "en": "throughout our entire lives, right into old age. It may get harder and harder. As a child, of course you can develop and learn quickly. As an older person it may get more difficult, but it's possible. That's why I think with those examples—if you're afraid of spiders, you can change and train yourself out of that fear. Right, fear of spiders is a great example. Because you have it! I do, though I haven't trained myself out of it. I believe..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1316,
+      "time": "21:56",
+      "de": "daran, dass das geht. Aber ich lebe jetzt nicht in einem Land, wo ich das machen muss. Deswegen lebe ich einfach gerne ... Du lebst mit Janusz, der transportiert die dann nach draußen. Genau. Aber die Antwort ist eigentlich Ja und Nein. Also es gibt Sachen, die kann man ändern. Ja, ja, genau. Es gibt Sachen, die kann man ändern. Aber es gibt auch Persönlichkeitsmerkmale oder Eigenschaften an dir, die sind teilweise halt auch genetisch. Du kannst nicht alles kom-",
+      "zh": "这是能做到的，只不过我又没住在一个非得克服怕蜘蛛不可的国家，所以我干脆乐得顺其自然……再说你跟 Janusz 住一块儿，每次都是他把蜘蛛请到屋外去！没错。不过这个问题的答案其实既是“能”也是“不能”。确实有些东西是可以改变的。对对，没错。有些地方能改，但你身上也有一些人格特质或属性，部分是基因决定的，你不可能把一切全……",
+      "en": "that it's possible. But I don't live in a country where I have to do that, so I'm just happy living... You live with Janusz, and he escorts them outside for you. Exactly. Actually, the answer is both yes and no. There are things you can change. Yes, yes, right. There are things you can change. But there are also personality traits or characteristics in you that are partly genetic. You can't com-"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1344,
+      "time": "22:24",
+      "de": "komplett ändern, ne? Klar. ADHS zum Beispiel ist einfach ein ... also da sieht das Gehirn wirklich anders aus. Das kann man auch im MRI – heißt das so? MRT? MRT mittlerweile sehen. Das kann man, glaube ich, nicht verändern einfach durch Willensstärke oder so, das ist dann so. Genau. Und das Thema hat mich einfach interessiert und da gibt es eine wunderschöne ARTE-Doku dazu, die heißt „Können wir uns ändern?“ von der Reihe „42 – Die Antwort auf fast alles“, die verlinke ich euch mal. Eine Referenz? Ja, eine Referenz, aber so heißt auch die Serie. ARTE – sowieso ein wunderschöner Kanal, wie du weißt, empfehle ich immer wieder Dokus von meinem Lieblingsfernsehsender ARTE. Also eine Doku zum Thema Psychologie? Ja, kann man so sagen, gucke ich gerne. Und was hast du daraus mitgenommen? Was ist – also was ist, wenn ich sie nicht schaue, was ist die wichtigste Erkenntnis?",
+      "zh": "彻底改变，对吧？当然啦。比如 ADHS，它的大脑构造本身看起来确实就不一样，现在甚至在核磁共振（MRI——德语叫 MRT 对吧？对，MRT）上都能看出来。我觉得那不是光靠意志力就能改变的，它本来就是那样。没错。我就是对这个话题特别感兴趣，刚好有一部超赞的 ARTE 纪录片讲这个，片名叫《我们能改变自己吗？（Können wir uns ändern?）》，出自《42——几乎一切问题的答案》系列，我把链接放进节目简介里。这名字是个梗吧（注：致敬《银河系漫游指南》）？对，是个致敬梗，不过这个系列本身就叫这名儿。ARTE 本来就是个特别棒的频道，你也知道，我老是推荐我最爱的电视台 ARTE 的纪录片。所以这是一部心理学题材的纪录片？嗯，可以这么说，我很爱看。那你看完有什么收获？如果我不看的话，最核心的结论是啥？",
+      "en": "completely change everything, right? Sure. ADHD, for example, is simply—the brain genuinely looks different there. You can even see it on an MRI—is that what it's called? MRT?—on an MRT scan these days. I don't think you can change that simply through willpower or anything, it just is what it is. Exactly. Anyway, the topic really fascinated me, and there's a wonderful ARTE documentary about it called \"Können wir uns ändern?\" (Can We Change?) from the series \"42 – Die Antwort auf fast alles\" (42 – The Answer to Almost Everything), which I'll link for you. A reference? Yes, a reference, though that's also the name of the series. ARTE is a wonderful channel anyway—as you know, I keep recommending documentaries from my favorite TV channel, ARTE. So a documentary on psychology? Yeah, you could say that, I love watching them. And what was your takeaway from it? If I don't watch it, what's the biggest insight?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1400,
+      "time": "23:20",
+      "de": "Das habe ich ja gerade schon gesagt: dass wir uns in manchen Bereichen ändern können. Genau. Also ich zum Beispiel will weniger ängstlich sein und daran arbeite ich jeden Tag. Deswegen auch der neue Sticker auf meinem Laptop. Was steht denn jetzt auf deinem Laptop? Was steht denn da? Du kannst das nicht lesen? „Courage is a Muscle.“ Ja. Ich habe eigentlich noch einen anderen Sticker da draufkleben wollen, aber der passt nicht so gut wie der hier. Der ist von meinem Lieblings-YouTube-Kanal „Yes Theory“. Hab ich auch schon ein paar Mal empfohlen.",
+      "zh": "我刚才其实已经说啦：我们在某些领域是可以改变自己的。没错。比如我自己就想变得不那么胆小焦虑，而且我每天都在为此努力。这也是我笔记本电脑上新贴了那张贴纸的原因。你电脑上到底写着啥呀？写了啥？你看不清吗？“Courage is a Muscle（勇气如肌肉，越练越强）。”对。我本来还想贴另一张贴纸的，但那张没这张贴切。这张来自我最爱的 YouTube 频道“Yes Theory”，我以前也推荐过好几次了。",
+      "en": "I actually just said it: that we can change in certain areas. Exactly. Like me, for instance—I want to be less anxious, and I work on that every single day. That's also why I have the new sticker on my laptop. What does it say on your laptop anyway? What's written there? Can't you read it? \"Courage is a Muscle.\" Yeah. I actually wanted to put another sticker on there too, but it didn't fit as well as this one. It's from my favorite YouTube channel, \"Yes Theory.\" I've recommended them a few times before too."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1428,
+      "time": "23:48",
+      "de": "Da geht es immer darum, die Komfortzone zu verlassen und ein bisschen zu wachsen dadurch. Interessant. Also ich glaube, du bist erst die Erste oder Zweite in unserer Firma, die jetzt anfängt mit Stickern auf dem Laptop. Ist doch völlig egal, ob man einen Sticker auf dem Laptop hat, oder? Ja, weiß ich nicht. Das ist auch so ein Thema, was mich beschäftigt. Geht das gegen deinen Ordnungsstil? Soll ich damit auch anfangen? Wieso? Ist das doch kein Wettbewerb, oder?",
+      "zh": "他们频道讲的一直都是走出舒适圈、借此获得一点成长。有意思。我觉得你大概是咱们公司第一个或者第二个开始往笔记本上贴贴纸的人吧。电脑上贴不贴贴纸完全无所谓吧，不是吗？嗯，我也不知道，这也是个挺让我纠结的话题。这违背你的整洁美学啦？还是说我也该开始贴？干嘛呀，这又不是比赛对吧？",
+      "en": "They're always all about leaving your comfort zone and growing a bit through it. Interesting. I think you're only the first or second person at our company to start putting stickers on your laptop. Does it really matter at all whether you have a sticker on your laptop? Yeah, I don't know. That's also a topic on my mind. Does it go against your tidy aesthetic? Should I start doing it too? Why? It's not a competition, is it?"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1456,
+      "time": "24:16",
+      "de": "Also außerdem haben wir ständig unsere Laptops irgendwo in einem Video, und ich dachte, bevor wir ständig Werbung für Apple machen, mache ich doch lieber Werbung für meinen Lieblings-YouTube-Kanal. „Courage is a Muscle“ ist ein YouTube-Kanal? Nein, das ist ein Spruch von denen. Ach so, das kommt von denen? Ja. Ah, okay. Ich habe letztens da bei denen was eingekauft und da gab es umsonst einen Sticker dazu.",
+      "zh": "而且再说，咱们的笔记本电脑老是在视频里出镜，我就想，与其一直免费给苹果打广告，我还不如给我最爱的 YouTube 频道打打广告呢。“Courage is a Muscle”是个 YouTube 频道？不是，那是他们的一句口号。哦，原来是他们那儿来的？对呀。啊，懂了。我最近在他们店里买了点东西，就免费附赠了这张贴纸。",
+      "en": "Besides, our laptops are constantly showing up in videos somewhere, and I thought, rather than constantly advertising Apple, I'd rather advertise my favorite YouTube channel. \"Courage is a Muscle\" is a YouTube channel? No, it's one of their slogans. Oh, so it comes from them? Yes. Ah, okay. I bought something from them recently and they threw in a sticker for free."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1484,
+      "time": "24:44",
+      "de": "Ich habe auch eine Empfehlung mitgebracht. Und zwar haben wir hier schon öfter über deutschen Humor gesprochen, zuletzt mit einem deutsch-amerikanischen Comedian. Erinnerst du dich? Ja, das ist gut angekommen. Viele Leute haben uns geschrieben, dass sie ihn schon kannten oder uns schon kannten und sie das eine Top-Collab fanden. Genau, Episode 699 „Pipi-Kaka-Humor“, und da haben wir, glaube ich, erst in der Aftershow für unsere Mitglieder über den Comedian Helge Schneider gesprochen. Wir haben aber auch in einer früheren Episode schon mal über Helge Schneider gesprochen. Das ist ein Komiker aus Deutschland und ...",
+      "zh": "我也带了一个本周推荐。我们之前在这里聊过好多次德国幽默，最近一次还是跟一位德裔美籍脱口秀演员聊的，你还记得吗？记得呀，那期反响特别好！好多听众写信说他们本来就认识他或者认识我们，觉得那次联动太棒了。没错，就是第 699 期《屎尿屁幽默（Pipi-Kaka-Humor）》，那期我们好像是在会员专属的 Aftershow 里才聊到喜剧演员 Helge Schneider 的。不过我们在更早的一期播客里也提过 Helge Schneider。他是德国的一位喜剧大师，而且……",
+      "en": "I brought a recommendation too. We've talked about German humor quite a few times here, most recently with a German-American comedian. Remember? Yes, that went down really well. Lots of people wrote to us saying they already knew him or already knew us and thought it was a top collab. Exactly, Episode 699 \"Pipi-Kaka-Humor,\" and I think it wasn't until the Aftershow for our members that we talked about the comedian Helge Schneider. We've also talked about Helge Schneider in an earlier episode, though. He's a comedian from Germany and..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1540,
+      "time": "25:40",
+      "de": "Portnoy hat das, glaube ich, so beschrieben, dass das halt wirklich ein Humor auf hohem Niveau ist. Also, man muss ... Ja, es ist Humor, der sich an Gesellschaftskritik auch anlehnt. Man muss vielleicht Deutschland gut kennen dafür? Also, es ist vielleicht das Gegenteil von Pipi-Kaka-Humor. Es ist nicht so flacher Humor, sondern es ist auf jeden Fall sehr albern, aber es ist auch sehr intelligent, mal ganz grob zusammengefasst. Okay.",
+      "zh": "我觉得（Drew）Portnoy 当时形容得很贴切，说他的幽默真是高水准的幽默。也就是说，你得……对，他的幽默也带有一点社会批判的底色。是不是还得非常了解德国才能懂呀？这么说吧，他也许正好是“屎尿屁幽默”的反面——不是那种浅薄低俗的笑料，虽然绝对非常无厘头、很疯癫搞怪，但同时又充满大智慧，粗略概括就是这样。明白了。",
+      "en": "I think (Drew) Portnoy described it as genuinely high-level humor. So you have to... Yeah, it's humor that also leans on social criticism. Do you maybe have to know Germany really well for it? Well, it's perhaps the opposite of toilet humor. It's not shallow humor—it's definitely very silly, yet it's also very intelligent, to sum it up roughly. Okay."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1568,
+      "time": "26:08",
+      "de": "Helge Schneider. Und es gibt ein Interview mit Helge Schneider, ein sehr langes. Das führt der ehemalige Politiker Gregor Gysi, der hat jetzt so eine Interviewshow. Wieso ehemalig? Der ist doch noch Politiker! Ist er noch aktiv in der Politik? Ja, klar. Ah, das wusste ich gar nicht. Okay. Nicht in der ersten Reihe, aber ... Okay. Gregor Gysi, der hat eben so ein Talkshow-Format. Und da hat er Helge Schneider zwei Stunden lang interviewt.",
+      "zh": "就是 Helge Schneider。网上有一段对 Helge Schneider 的超长专访，主持人是前政治家 Gregor Gysi，他现在办了一档人物访谈节目。啥叫“前”政治家呀？人家现在还是政治家呢！他还活跃在政坛吗？那当然啦！啊，我还真不知道。好吧。虽然不在最前线冲锋了，但……好吧。总之 Gregor Gysi 有一档脱口秀访谈节目，在节目里他对 Helge Schneider 进行了整整两小时的专访。",
+      "en": "Helge Schneider. And there's an interview with Helge Schneider, a very long one. It's hosted by the former politician Gregor Gysi, who now has an interview show. Why \"former\"? He's still a politician! Is he still active in politics? Yes, of course. Oh, I didn't even know that. Okay. Not in the front row anymore, but... Okay. Anyway, Gregor Gysi has this talk-show format, and he interviewed Helge Schneider for two full hours."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1596,
+      "time": "26:36",
+      "de": "Und das Besondere an diesem Interview ist, dass ich Helge Schneider noch nie so ehrlich erlebt hab. Also, man hat das Gefühl, er spricht wirklich über sein Leben. Er beantwortet die Fragen zu seinem Leben. Und es ist zwar die ganze Zeit lustig, aber man merkt schon, er gibt auch ... Also, er erzählt wirklich, was ihm in seinem Leben alles so widerfahren ist. Und das kann ich sehr empfehlen. Also, die gesamten zwei Stunden sind total lus-",
+      "zh": "这场访谈最特别的地方在于，我从没见过 Helge Schneider 如此坦诚真诚。你会觉得他真的在敞开心扉谈论自己的人生，认真回答关于自己生平的问题。虽然全程笑料不断，但你能明显感受到他也流露出了真情……他真的讲述了自己这一辈子经历过的种种际遇（widerfahren）。我强烈推荐！整整两个小时全都特别有……",
+      "en": "And what's special about this interview is that I've never seen Helge Schneider so candid. You really feel like he's genuinely talking about his life, answering questions about his own story. Even though it's funny the whole time, you can tell he also opens up... he genuinely shares everything that has happened to him in his life. And I can highly recommend it. The entire two hours are super fun-"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1624,
+      "time": "27:04",
+      "de": "lustig und interessant. Aber wenn einem das zu lang ist oder vom deutschen Niveau zu hoch ist, dann empfehle ich einfach die letzten fünf Minuten ab Stunde eins – wie sagt man das? Ab einer Stunde 55. Ja. Verlinke ich mit Timestamp in den Shownotes. Da spielt Helge Schneider ein Klavier-Medley von verschiedenen Songs. Ja. Und macht dabei Gesichtsausdrücke. Also man muss unbedingt das Video schauen, weil da, finde ich, seine ganze Komik, sein ganzes Genie steckt in diesen fünf Minuten, wo er dieses Medley auf dem Klavier spielt. Guck, Manuel. Ich habe diesen Link schon in unserer Vorbereitung gesehen und habe gedacht: „Toller Tipp, ich freue mich darauf! Das lade ich jetzt runter und gucke – ich fliege nachher nach England –, ich dachte, das gucke ich heute auf dem Flug, das ist ja perfekt.“ Und jetzt habe ich gerade da draufgeklickt und guck mal, bis wohin ich das Video schon geguckt habe!",
+      "zh": "有趣又精彩！不过要是觉得两小时太长，或者德语难度太高，那我就单推最后五分钟，从一小时——这怎么说来着？从 1 小时 55 分开始。对。我会把带时间戳的链接放到节目简介（Shownotes）里。在那段里，Helge Schneider 在钢琴上演奏了一段由多首曲子组成的串烧（Medley），一边弹还一边挤眉弄眼做各种表情。所以一定要看视频画面，因为我觉得他全部的喜剧天赋和才华都浓缩在了这五分钟的钢琴串烧里！Manuel 你看！我刚才在咱们录前准备文档里就已经看到这个链接了，心里还想：“好棒的推荐，太期待了！我这就下载下来——我一会儿要飞英国——正好今天在飞机上看，太完美了！”结果刚才我一点开，你瞧瞧进度条，我居然已经看到这儿了！",
+      "en": "funny and interesting. Still, if that's too long for someone or the German level is too high, then I simply recommend the last five minutes starting at hour one—how do you say that? Starting at one hour fifty-five. Yes. I'll link it with a timestamp in the show notes. There, Helge Schneider plays a piano medley of different songs and pulls facial expressions while doing it. So you really have to watch the video, because I think his entire comedy, his whole genius is packed into those five minutes where he plays that medley on the piano. Look, Manuel! I already saw this link in our prep notes and thought, \"Great tip, I'm excited for this! I'll download it now—I'm flying to England later—I thought I'd watch it on the flight today, that's perfect.\" And just now I clicked on it, and look how far I've already watched the video!"
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1680,
+      "time": "28:00",
+      "de": "Nee, du hast das nicht geguckt bis dahin. Ich hab einen Link mit Timestamp in die Shownotes gestellt. Bist du sicher? Ja, das ist genau der Link. Ist das denn neu? Aber das ist von 2022. Ja, aber das ist ja genau der Timestamp, den ich in den Link eingebettet habe, damit man bei dem Klavier-Medley landet. Meinst du, ich hab's noch nicht geguckt? Weiß ich nicht. Aber das ist jedenfalls der Timestamp, den ich da reinkopiert habe.",
+      "zh": "不对啦，你可没看到那儿！是我往简介里放了个带时间戳的链接。你确定？确定呀，就是那个链接。这视频是新的吗？这是 2022 年的呀。对，但进度条停在那里，正是因为我在链接里嵌了时间戳，好让大家一点开就直接跳到钢琴串烧！你是说我其实还没看过？我不知道你看过没，反正那个时间点确实是我复制粘贴进去的。",
+      "en": "No, you haven't watched it up to there! I put a link with a timestamp in the show notes. Are you sure? Yes, that's the exact link. Is it new, though? It's from 2022. Yeah, but that's literally the timestamp I embedded in the link so you land right at the piano medley. You think I haven't watched it yet? I don't know. Either way, that's definitely the timestamp I copied into it."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1708,
+      "time": "28:28",
+      "de": "Ich habe es mal runtergeladen, ich gucke es mir gleich an und ich hoffe, ich habe es noch nicht geguckt. Aber wenn doch, ist auch egal, weil wenn ich mich jetzt schon nicht mehr erinnere, ob ich es geguckt habe oder nicht. Soll ich den Link ändern, dass der von Anfang an startet? Ja, damit die Leute von Anfang an gucken. Den Timestamp hast du ja jetzt schon hier zur Genüge erzählt: Klavier-Medley ganz am Ende, aber schaut das ganze Ding! Ich freue mich. Und Gregor Gysi ist übrigens immer noch Abgeordneter im Deutschen Bundestag und ist mittlerweile der Alters-",
+      "zh": "我先下载下来了，一会儿就看，希望我真的还没看过。不过就算看过也无所谓啦，反正我现在连自己到底看过没有都想不起来了。那我要不要把链接改成从头开始播？改吧，让大家从头看起。那个时间戳你刚刚在这儿已经说得够充分了（zur Genüge）：钢琴串烧就在最末尾，但大家把整期都看了吧！我好期待。对了，顺便一提，Gregor Gysi 现在依然是德国联邦议院议员，而且如今还是联邦议院的年长——",
+      "en": "I went ahead and downloaded it, I'll watch it shortly, and I hope I haven't seen it yet. Even if I have, it doesn't matter, because if I can't even remember whether I've watched it or not... Should I change the link so it starts from the beginning? Yes, so people watch from the start. You've already mentioned the timestamp plenty of times here: piano medley right at the end, but watch the whole thing! I'm looking forward to it. And by the way, Gregor Gysi is still a member of the German Bundestag and by now is the Father of the House (Alters-"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Manuel",
+      "start_sec": 1736,
+      "time": "28:56",
+      "de": "präsident. Denn das ist der, wenn du der Älteste im Bundestag bist. Wie alt ist Gregor Gysi? Lass mich raten – 73? 78! Und er ist immer noch topfit. Und ich bin eigentlich dagegen, dass Menschen in diesem Alter noch im Bundestag sitzen, aber bei dem ist es wirklich cool. Also ist das unser Bernie, oder? Das ist unser Bernie! Ja, kann man schon sagen. Gregor Gysi ist jetzt nicht so ganz – wie nennt man das? – ist jetzt nicht so ein kämpferischer Typ, ne? Der ist nicht jeden Tag bei TikTok und sagt den Leuten: „Jetzt kämpfen!“ Aber, ähm, ja, von der Idee her ist er unser Bernie, ja. Er ist auch nicht witzig – das ist ganz interessant in diesem Interview. Doch, der ist witzig, Gregor Gysi! Also im Vergleich zu Helge Schneider wirkt er wirklich sehr trocken, aber trotzdem funktioniert das. Und er lässt vor allem Helge Schneider ausreden. Weißt du, er ist ein angenehmer ...",
+      "zh": "主席（Alterspräsident）。如果你是联邦议院里最年长的议员，就会担任这个职务。Gregor Gysi 多大岁数啦？让我猜猜——73？78 岁！而且他至今依然精神矍铄、状态极佳。其实我平时是反对这么大年纪的人还待在议会里的，但搁在他身上就觉得挺酷的。这么说他算咱们德国的“伯尼·桑德斯（Bernie）”咯？没错，就是咱们的 Bernie！嗯，可以这么说。不过 Gregor Gysi 没那么——怎么形容呢——没那么斗志昂扬、极具战斗性对吧？他不会天天泡在 TikTok 上号召大家“现在起来战斗吧！”。但从定位和气质来讲，他确实就是咱们的 Bernie。而且他也不算搞笑——这点在访谈里挺有意思的。不不，Gregor Gysi 挺幽默的呀！好吧，跟 Helge Schneider 一比，他显得确实很一本正经、冷幽默，但两人搭起来化学反应特别好。最难得的是他会让 Helge Schneider 把话说完。你知道吗，他是一位让人非常舒服的……",
+      "en": "präsident). Because that's who you are when you're the oldest member in the Bundestag. How old is Gregor Gysi? Let me guess—73? 78! And he's still in top shape. Normally I'm against people at that age still sitting in the Bundestag, yet with him it's actually cool. So is he our Bernie [Sanders], or what? He's our Bernie! Yeah, you could say that. Gregor Gysi isn't quite—what do you call it?—not as combative a type, right? He's not on TikTok every day telling people, \"Fight now!\" Still, conceptually speaking, he's our Bernie, yes. He's also not funny—which is quite interesting in this interview. Oh yes he is, Gregor Gysi is funny! Well, compared to Helge Schneider he comes across very dry, yet it still works. And above all, he lets Helge Schneider finish speaking. You know, he's a pleasant..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1792,
+      "time": "29:52",
+      "de": "Moderator, er stellt eine Frage. Ja. Und dann kann Helge Schneider zehn Minuten seine Geschichte erzählen. Das fand ich angenehm an dem Interview. Genau. Aber die sind beide – also Gregor Gysi, finde ich, ist auch einer der sympathischsten Politiker. Ja. Cari, diese Episode war ... Lang? Lang und ein bisschen chaotisch. Und ich glaube, es war meine Schuld. Dafür möchte ich mich entschuldigen. Ich liebe ja eigentlich die Ordnung, wie du weißt. Aber du sagst auch immer, wenn ich ...",
+      "zh": "主持人，他抛一个问题出来，对，然后就放手让 Helge Schneider 畅所欲言讲上十分钟故事。我觉得这场访谈这点让人特别舒服。没错。而且他俩都——我是说我觉得 Gregor Gysi 也是最有亲和力的政治家之一。是的。Cari，今天这期节目有点……长？又长又有点乱哄哄的。而且我觉得都是我的锅，我得为此道个歉！你也知道，我本来是热爱秩序的。不过你平时也总说，每当我……",
+      "en": "host—he asks a question, yeah, and then Helge Schneider gets to tell his story for ten minutes. I found that really pleasant about the interview. Exactly. Still, both of them—I mean, I think Gregor Gysi is also one of the most likable politicians. Yes. Cari, this episode was... Long? Long and a bit chaotic. And I think it was my fault. I'd like to apologize for that. As you know, I normally love order. Yet you also always say, whenever I..."
+    },
+    {
+      "type": "host",
+      "speaker": "Manuel & Cari",
+      "start_sec": 1820,
+      "time": "30:20",
+      "de": "wenn du zum Beispiel im Urlaub bist und dann sag ich: „Heute war es wieder eine chaotische Episode“, dann sagst du immer: „Toll, chaotische Episoden sind die lustigsten!“ Oder sagst du das nur, weil du einfach zu mir nett sein willst? Das ist wieder die Balance, weil zu viel Ordnung und zu viel ... man muss auch flexibel bleiben. Ja, genau. Das ist schon ganz gut, wenn wir mal ein bisschen chaotisch sind. Jawoll. Gut. Dann – ich fahr jetzt zum Flughafen. Tschüss! Ciao, Cari.",
+      "zh": "比如你去度假的时候，我回来跟你说“今天录的这期又乱成一锅粥了”，你每次都会说：“太棒啦，乱糟糟的节目才最搞笑呢！”你到底是真的这么觉得，还是纯粹为了安慰我、对我客气呀？这又回到平衡（Balance）的问题上啦，因为太井井有条、太……人也得保持灵活随性嘛。对呀，没错。咱们偶尔稍微乱腾一点挺好的。没错（Jawoll）！好嘞，那我现在出发去机场啦。拜拜！拜拜，Cari！",
+      "en": "for instance when you're on vacation and I say, \"Today's episode was chaotic again,\" you always reply, \"Awesome, chaotic episodes are the funniest ones!\" Or do you only say that because you just want to be nice to me? That's the balance again, because too much order and too much... you also have to stay flexible. Yes, exactly. It's actually pretty good when we're a little chaotic from time to time. You bet! Alright, then—I'm heading to the airport now. Bye! Ciao, Cari."
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "meine Wenigkeit",
+      "pos": "Redewendung (scherzhaft)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "bescheidene oder humorvoll-ironische Umschreibung für „ich selbst“",
+      "meaning_zh": "鄙人，区区在下（幽默或自谦地指代“我自己”）",
+      "meaning_en": "yours truly, humble old me (playful/modest way to refer to oneself)",
+      "quote_de": "[00:00] Heute mit meiner Wenigkeit Cari Safari und ... Ich bin Manuel.",
+      "example_de": "Neben zwei bekannten Professorinnen darf heute auch meine Wenigkeit einen kurzen Vortrag halten.",
+      "example_zh": "除了两位知名女教授之外，今天鄙人也有幸作一场简短的报告。",
+      "example_en": "Alongside two well-known professors, yours truly also gets to give a short talk today.",
+      "audio_url": "audio/vocab/meine_wenigkeit_f85ca4.m4a",
+      "audio_source": "tts",
+      "context_sec": 0,
+      "context_time": "00:00"
+    },
+    {
+      "word": "das Hörverständnis",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "ohne Plural",
+      "meaning_de": "die Fähigkeit, gesprochene Sprache (z. B. in einer Fremdsprache) genau zu erfassen und zu verstehen",
+      "meaning_zh": "听力理解能力",
+      "meaning_en": "listening comprehension",
+      "quote_de": "[00:00] immer mit dem Ziel und Zweck, euch zu entertainen und eventuell nebenbei noch ein bisschen euer Hörverständnis zu verbessern.",
+      "example_de": "Durch tägliches Hören von deutschsprachigen Podcasts lässt sich das Hörverständnis erstaunlich schnell verbessern.",
+      "example_zh": "通过每天收听德语播客，听力理解能力能够以惊人的速度得到提升。",
+      "example_en": "By listening to German-language podcasts every day, your listening comprehension can improve astonishingly fast.",
+      "audio_url": "audio/vocab/das_hoerverstaendnis_1194f6.m4a",
+      "audio_source": "tts",
+      "context_sec": 0,
+      "context_time": "00:00"
+    },
+    {
+      "word": "die Beschwerdewelle",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "eine plötzliche, sehr große Anzahl von Protesten, Beschwerden oder kritischen Rückmeldungen",
+      "meaning_zh": "投诉潮，抱怨浪潮，抗议潮",
+      "meaning_en": "wave of complaints",
+      "quote_de": "[02:20] Und dann kommt die große Beschwerdewelle von unseren Zuhörerinnen.",
+      "example_de": "Nach der plötzlichen Preiserhöhung rollte eine riesige Beschwerdewelle auf den Kundenservice zu.",
+      "example_zh": "突然涨价之后，客服部门迎来了排山倒海般的投诉潮。",
+      "example_en": "After the sudden price hike, a huge wave of complaints hit customer service.",
+      "audio_url": "audio/vocab/die_beschwerdewelle_2b49d5.m4a",
+      "audio_source": "tts",
+      "context_sec": 138,
+      "context_time": "02:18"
+    },
+    {
+      "word": "die Datenschutz-Grundverordnung (DSGVO)",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "das EU-weite Gesetz zum Schutz personenbezogener Daten (englisch: GDPR)",
+      "meaning_zh": "《通用数据保护条例》（欧盟 GDPR，德国常简称 DSGVO）",
+      "meaning_en": "General Data Protection Regulation (GDPR)",
+      "quote_de": "[03:16] Ja, das ist die Datenschutz-Grundverordnung. Die gilt EU-weit.",
+      "example_de": "Gemäß der Datenschutz-Grundverordnung müssen Unternehmen klar angeben, wofür sie persönliche Daten speichern.",
+      "example_zh": "根据《通用数据保护条例》，企业必须明确说明保存个人数据的用途。",
+      "example_en": "Under the General Data Protection Regulation, companies must clearly state why they store personal data.",
+      "ipa": "ˌdaːtn̩ʃʊt͡sˈɡʁʊntfɛɐ̯ʔɔʁdnʊŋ",
+      "audio_url": "audio/vocab/die_datenschutz_grundverordnung_f7f9f6.m4a",
+      "audio_source": "tts",
+      "context_sec": 194,
+      "context_time": "03:14"
+    },
+    {
+      "word": "ein Fluch und ein Segen zugleich sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "gleichzeitig große Vorteile und deutliche Nachteile mit sich bringen",
+      "meaning_zh": "既是祸也是福，是一把双刃剑",
+      "meaning_en": "to be both a curse and a blessing at the same time",
+      "quote_de": "[03:44] DSGVO, nennen wir die auch kurz. Ist ja auch ein Fluch und ein Segen zugleich, aber ja, es gibt Regeln.",
+      "example_de": "Ständig über das Smartphone erreichbar zu sein, ist im Berufsleben oft ein Fluch und ein Segen zugleich.",
+      "example_zh": "在职场中随时通过智能手机保持在线，往往既是便利也是负担。",
+      "example_en": "Being constantly reachable via smartphone is often both a curse and a blessing in professional life.",
+      "audio_url": "audio/vocab/ein_fluch_und_ein_segen_zugleich_sei_c54b68.m4a",
+      "audio_source": "tts",
+      "context_sec": 222,
+      "context_time": "03:42"
+    },
+    {
+      "word": "jemanden mit etwas zuballern",
+      "pos": "Verb (trennbar, umgangssprachlich)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemanden pausenlos und in übertriebener Menge mit Nachrichten, Werbung oder Informationen überschütten",
+      "meaning_zh": "用（邮件、广告、信息等）狂轰滥炸某人（口语）",
+      "meaning_en": "to bombard / spam someone nonstop with something (colloquial)",
+      "quote_de": "[03:44] Also man darf nicht einfach Leute zuballern mit E-Mails.",
+      "example_de": "Seit ich einmal in dem Onlineshop bestellt habe, ballern sie mich jeden Tag mit Rabattaktionen zu.",
+      "example_zh": "自从我在那家网店下过一次单后，他们每天都拿打折促销信息对我狂轰滥炸。",
+      "example_en": "Ever since I ordered from that online shop once, they've been bombarding me with discount promos every single day.",
+      "audio_url": "audio/vocab/jemanden_mit_etwas_zuballern_257335.m4a",
+      "audio_source": "tts",
+      "context_sec": 222,
+      "context_time": "03:42"
+    },
+    {
+      "word": "zuspammen",
+      "pos": "Verb (trennbar, umgangssprachlich)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein E-Mail-Postfach oder einen Chat mit massenhaften unerwünschten Nachrichten überfluten",
+      "meaning_zh": "用垃圾邮件/刷屏消息塞满（邮箱、群聊等）",
+      "meaning_en": "to spam full, to flood with junk messages",
+      "quote_de": "[04:12] hat mir schon wieder die ganze Inbox zugespamt, obwohl ich bestimmt schon zehnmal auf „Unsubscribe“ gedrückt habe.",
+      "example_de": "Bitte spammt die gemeinsame Arbeitsgruppe nicht mit privaten Fotos zu.",
+      "example_zh": "请不要在大家共用的工作群里用私人照片刷屏。",
+      "example_en": "Please don't spam the shared work group with personal photos.",
+      "ipa": "ʦuːˈzamən",
+      "audio_url": "https://www.dwds.de/audio/001/zusammen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 250,
+      "context_time": "04:10"
+    },
+    {
+      "word": "die Wahlkampfveranstaltung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "ein öffentliches Treffen oder eine Kundgebung, bei der Politiker vor einer Wahl für Stimmen werben",
+      "meaning_zh": "竞选集会，竞选造势活动",
+      "meaning_en": "election campaign rally / event",
+      "quote_de": "[04:40] Bevor er zum ersten Mal Präsident wurde, das war 2016, da wollten wir auf eine Wahlkampfveranstaltung gehen, aus Entertainmentgründen.",
+      "example_de": "Auf der Wahlkampfveranstaltung auf dem Marktplatz versammelten sich mehrere tausend interessierte Bürgerinnen und Bürger.",
+      "example_zh": "数千名关心的市民聚集在集市广场上参加这场竞选集会。",
+      "example_en": "Several thousand interested citizens gathered in the market square for the campaign rally.",
+      "ipa": "ˈvaːlkamp͡ffɛɐ̯ˌʔanʃtaltʊŋ",
+      "audio_url": "https://www.dwds.de/audio/110/die_Wahlkampfveranstaltung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 278,
+      "context_time": "04:38"
+    },
+    {
+      "word": "auf etwas zurückfallen",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine ältere, bewährte Methode oder Notlösung anwenden, wenn der normale Weg nicht funktioniert",
+      "meaning_zh": "退回到、重新依赖（某种备用或老办法）",
+      "meaning_en": "to fall back on (a tried-and-true method or backup option)",
+      "quote_de": "[07:28] Wenn der Abmeldelink nicht funktioniert, dann muss man auf die guten alten Filterregeln zurückfallen.",
+      "example_de": "Als die neue Präsentationssoftware abstürzte, mussten wir kurzfristig auf unsere ausgedruckten Notizen zurückfallen.",
+      "example_zh": "当新演示软件崩溃时，我们只得临时退回到打印好的纸质笔记上。",
+      "example_en": "When the new presentation software crashed, we had to fall back on our printed notes at short notice.",
+      "audio_url": "audio/vocab/auf_etwas_zurueckfallen_fc1850.m4a",
+      "audio_source": "tts",
+      "context_sec": 446,
+      "context_time": "07:26"
+    },
+    {
+      "word": "die Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung (ADHS)",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "eine Störung der neuronalen Entwicklung, die sich unter anderem in Konzentrationsschwierigkeiten, Impulsivität und manchmal Hyperaktivität äußert",
+      "meaning_zh": "注意缺陷与多动障碍（英语 ADHD，德语简称 ADHS）",
+      "meaning_en": "Attention-Deficit/Hyperactivity Disorder (ADHD)",
+      "quote_de": "[10:44] Also der offizielle Name ist ADHS – Aufmerksamkeitsdefizit-/Hyperaktivitätsstörung –, wobei es nicht immer mit Hyperaktivität verbunden ist.",
+      "example_de": "Viele Erwachsene erhalten erst spät im Leben die Diagnose ADHS und verstehen danach viele eigene Verhaltensmuster besser.",
+      "example_zh": "许多成年人到了人生较晚阶段才确诊 ADHS，之后才更好地理解了自己许多长久以来的行为模式。",
+      "example_en": "Many adults only receive an ADHD diagnosis later in life and afterward understand many of their own behavioral patterns much better.",
+      "ipa": "ˈaʊ̯fmɛʁkzaːmkaɪ̯t͡sˌdeːfit͡sɪt",
+      "audio_url": "audio/vocab/die_aufmerksamkeitsdefizit_hyperakti_02ae78.m4a",
+      "audio_source": "tts",
+      "context_sec": 642,
+      "context_time": "10:42"
+    },
+    {
+      "word": "irreführend",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "so formuliert oder dargestellt, dass man leicht einen falschen Eindruck bekommt",
+      "meaning_zh": "令人误解的，有误导性的",
+      "meaning_en": "misleading",
+      "quote_de": "[10:44] Deswegen ist dieser Name sehr irreführend, aber es ist der Name, der heutzutage offiziell gilt.",
+      "example_de": "Die Überschrift des Artikels war ziemlich irreführend, denn im Text selbst stand etwas ganz anderes.",
+      "example_zh": "这篇文章的标题相当具有误导性，因为正文里写的完全是另一回事。",
+      "example_en": "The article's headline was quite misleading, because the text itself said something completely different.",
+      "ipa": "ˈɪʁəˌfyːʁənt",
+      "audio_url": "https://www.dwds.de/audio/121/irrefuehrend.mp3",
+      "audio_source": "dwds",
+      "context_sec": 642,
+      "context_time": "10:42"
+    },
+    {
+      "word": "die Neurodiversität",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "das Konzept, dass neurologische Unterschiede (wie ADHS oder Autismus) natürliche Variationen menschlicher Gehirne auf einem Spektrum darstellen",
+      "meaning_zh": "神经多样性",
+      "meaning_en": "neurodiversity",
+      "quote_de": "[11:40] Aber ich mag diesen Begriff „Neurodiversität“, denn das beschreibt ja einfach nur, dass unsere Gehirne unterschiedlich funktionieren.",
+      "example_de": "In modernen Unternehmen gewinnt das Thema Neurodiversität an Bedeutung, um vielfältige Arbeitsweisen besser zu unterstützen.",
+      "example_zh": "在现代企业中，“神经多样性”议题日益受到重视，以便更好地支持多元化的工作方式。",
+      "example_en": "In modern companies, the topic of neurodiversity is gaining importance in order to better support diverse ways of working.",
+      "ipa": "ˈnɔɪ̯ʀodivɛʁziˌtɛːt",
+      "audio_url": "audio/vocab/die_neurodiversitaet_2cb601.m4a",
+      "audio_source": "tts",
+      "context_sec": 698,
+      "context_time": "11:38"
+    },
+    {
+      "word": "etwas handhaben",
+      "pos": "Verb (untrennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit einer Sache, Regel oder Situation auf eine bestimmte Art umgehen; etwas praktisch regeln oder bedienen",
+      "meaning_zh": "处理，应对，操作（某事）",
+      "meaning_en": "to handle, to manage, to deal with something",
+      "quote_de": "[11:40] hilft es total, finde ich, zu akzeptieren, dass andere Menschen die Dinge anders handhaben.",
+      "example_de": "Jede Familie handhabt die Aufteilung der Hausarbeit auf ihre eigene Weise.",
+      "example_zh": "每个家庭处理家务分工的方式各不相同。",
+      "example_en": "Every family handles the division of household chores in its own way.",
+      "ipa": "ˈhanthaːbn̩",
+      "audio_url": "https://www.dwds.de/audio/011/handhaben.mp3",
+      "audio_source": "dwds",
+      "context_sec": 698,
+      "context_time": "11:38"
+    },
+    {
+      "word": "vom Durchschnitt abweichen",
+      "pos": "Verb (trennbar) / Wendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich deutlich vom üblichen Mittelwert oder von der Mehrheit der Menschen unterscheiden",
+      "meaning_zh": "偏离平均水平，与常人/常规有所不同",
+      "meaning_en": "to deviate from the average",
+      "quote_de": "[13:04] aber ich weiche vielleicht vom Durchschnitt ab, in dem Sinne, dass ich mich am wohlsten fühle und dass mein Gehirn so einen Kick bekommt, wenn die Dinge gut sortiert sind.",
+      "example_de": "Die gemessenen Temperaturen wichen in diesem Sommer deutlich vom langjährigen Durchschnitt ab.",
+      "example_zh": "今年夏天的实测气温明显偏离了多年平均值。",
+      "example_en": "The recorded temperatures this summer deviated significantly from the long-term average.",
+      "audio_url": "audio/vocab/vom_durchschnitt_abweichen_647977.m4a",
+      "audio_source": "tts",
+      "context_sec": 782,
+      "context_time": "13:02"
+    },
+    {
+      "word": "an etwas werkeln",
+      "pos": "Verb (umgangssprachlich)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit Freude, Geduld und Liebe zum Detail an einem Projekt, System oder handwerklichen Gegenstand basteln und tüfteln",
+      "meaning_zh": "折腾、捣鼓、精心打磨（某个系统、项目或手作）",
+      "meaning_en": "to tinker with, to potter around working on something",
+      "quote_de": "[14:28] wenn ich zwei Stunden Freizeit habe, mich darauf freue, an meinen Systemen zu werkeln.",
+      "example_de": "Am Wochenende werkelt mein Vater stundenlang in der Garage an seinem alten Fahrrad.",
+      "example_zh": "周末的时候，我爸爸总会在车库里花好几个小时捣鼓他那辆旧自行车。",
+      "example_en": "On weekends my father spends hours tinkering with his old bicycle in the garage.",
+      "audio_url": "audio/vocab/an_etwas_werkeln_64d9ad.m4a",
+      "audio_source": "tts",
+      "context_sec": 866,
+      "context_time": "14:26"
+    },
+    {
+      "word": "die Ordnungsliebe",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "eine ausgeprägte Freude und Neigung dazu, Dinge strukturiert, sauber und aufgeräumt zu halten",
+      "meaning_zh": "爱整洁的天性，对秩序的热爱",
+      "meaning_en": "love of order / tidiness",
+      "quote_de": "[14:56] ermutigt hast, Manuel, meine Ordnungsliebe noch weiter auszuleben.",
+      "example_de": "Seine ausgeprägte Ordnungsliebe zeigt sich nicht nur am Schreibtisch, sondern auch in perfekt sortierten Urlaubsordnern.",
+      "example_zh": "他对整洁的酷爱不仅体现在书桌上，也体现在整理得一丝不苟的旅行文件夹里。",
+      "example_en": "His pronounced love of order shows not only at his desk, but also in perfectly sorted vacation folders.",
+      "ipa": "ˈɔʁdnʊŋsˌliːbə",
+      "audio_url": "https://www.dwds.de/audio/035/die_Ordnungsliebe.mp3",
+      "audio_source": "dwds",
+      "context_sec": 894,
+      "context_time": "14:54"
+    },
+    {
+      "word": "die Ferndiagnose",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "eine (oft unzulässige oder spekulative) Einschätzung des Gesundheits- oder Geisteszustands einer Person ohne direkte Untersuchung",
+      "meaning_zh": "远程诊断，隔空下诊断（常指未经面诊仅凭观察给人贴标签）",
+      "meaning_en": "remote / armchair diagnosis",
+      "quote_de": "[15:52] Ich wollte das gerade noch einbringen, denn wir bekommen manchmal Ferndiagnosen von Hörerinnen.",
+      "example_de": "Seriöse Ärztinnen stellen grundsätzlich keine Ferndiagnosen anhand weniger Sätze im Internet.",
+      "example_zh": "严谨的医生原则上绝不会仅凭网上寥寥数语就隔空下诊断。",
+      "example_en": "Reputable doctors generally never make remote diagnoses based on just a few sentences online.",
+      "ipa": "ˈfɛʁndiaˌgnoːzə",
+      "audio_url": "audio/vocab/die_ferndiagnose_dbd9ef.m4a",
+      "audio_source": "tts",
+      "context_sec": 950,
+      "context_time": "15:50"
+    },
+    {
+      "word": "überhandnehmen",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein übermäßiges, nicht mehr kontrollierbares oder ungesundes Ausmaß annehmen",
+      "meaning_zh": "变得过头，泛滥失控，占据上风",
+      "meaning_en": "to get out of hand, to get out of control, to become excessive",
+      "quote_de": "[16:20] Pass auf, dass du da nicht abrutschst, dass das nicht überhandnimmt, weil man muss natürlich auch flexibel sein im Leben.",
+      "example_de": "Wenn die Überstunden im Team überhandnehmen, muss die Projektleitung rechtzeitig gegensteuern.",
+      "example_zh": "如果团队里的加班情况变得失控过头，项目负责人就必须及时采取措施纠正。",
+      "example_en": "When overtime on the team gets out of hand, project management needs to step in early.",
+      "ipa": "yːbɐˈhantˌneːmən",
+      "audio_url": "https://www.dwds.de/audio/040/ueberhandnehmen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 978,
+      "context_time": "16:18"
+    },
+    {
+      "word": "der Balanceakt",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "der schwierige Versuch, zwei oder mehr gegensätzliche Anforderungen oder Bedürfnisse im Gleichgewicht zu halten",
+      "meaning_zh": "平衡之举，走钢丝般的拿捏与权衡",
+      "meaning_en": "balancing act",
+      "quote_de": "[16:20] wie man diesen Balanceakt schafft zwischen: So bin ich und das brauche ich – und so funktioniert die Gesellschaft.",
+      "example_de": "Beruf, Familie und eigene Hobbys unter einen Hut zu bringen, ist für viele Eltern ein täglicher Balanceakt.",
+      "example_zh": "兼顾工作、家庭和个人爱好，对许多父母来说都是每天都要面对的平衡难题。",
+      "example_en": "Juggling career, family, and personal hobbies is a daily balancing act for many parents.",
+      "ipa": "baˈlɔ̃ːsʔakt",
+      "audio_url": "https://www.dwds.de/audio/015/der_Balanceakt.mp3",
+      "audio_source": "dwds",
+      "context_sec": 978,
+      "context_time": "16:18"
+    },
+    {
+      "word": "der Bildungsurlaub",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-e",
+      "meaning_de": "zusätzlicher, bezahlter Urlaub in Deutschland (meist 5 Tage pro Jahr), der für anerkannte Weiterbildungen oder Sprachkurse genutzt werden kann",
+      "meaning_zh": "（德国特有的）带薪教育假，进修假",
+      "meaning_en": "paid educational leave (a legal entitlement in most German states)",
+      "quote_de": "[17:44] Cari, hast du schon mal den Begriff „Bildungsurlaub“ gehört? Und man kann aber tatsächlich bis zu fünf Tage zusätzlich pro Jahr Bildungsurlaub nehmen.",
+      "example_de": "Nächsten Herbst möchte ich meinen Bildungsurlaub nutzen, um eine Woche lang einen Intensivkurs in Berlin zu besuchen.",
+      "example_zh": "明年秋天我想利用自己的带薪教育假，去柏林参加一周的强化课程。",
+      "example_en": "Next fall I'd like to use my paid educational leave to attend a one-week intensive course in Berlin.",
+      "ipa": "ˈbɪldʊŋsˌʔuːɐ̯laʊ̯p",
+      "audio_url": "audio/vocab/der_bildungsurlaub_cf8e70.m4a",
+      "audio_source": "tts",
+      "context_sec": 1062,
+      "context_time": "17:42"
+    },
+    {
+      "word": "die Neuroplastizität",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "die Fähigkeit des menschlichen Gehirns, sich lebenslang durch Lernen und Erfahrungen strukturell und funktionell zu verändern",
+      "meaning_zh": "神经可塑性（大脑终生自我重塑与适应的能力）",
+      "meaning_en": "neuroplasticity",
+      "quote_de": "[20:32] Ich glaube ja, denn es gibt ja die sogenannte Neuroplastizität. Unser Gehirn kann sich verändern das ganze Leben lang.",
+      "example_de": "Dank der Neuroplastizität können Menschen auch im höheren Erwachsenenalter noch eine neue Sprache oder ein Instrument erlernen.",
+      "example_zh": "得益于神经可塑性，人们即使到了中老年依然能够学会一门新语言或一种乐器。",
+      "example_en": "Thanks to neuroplasticity, people can still learn a new language or an instrument even in older adulthood.",
+      "audio_url": "audio/vocab/die_neuroplastizitaet_a6789c.m4a",
+      "audio_source": "tts",
+      "context_sec": 1230,
+      "context_time": "20:30"
+    },
+    {
+      "word": "sich etwas abtrainieren",
+      "pos": "Verb (reflexiv, trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine unerwünschte Angewohnheit, Reaktion oder Angst durch gezieltes Üben nach und nach wieder loswerden",
+      "meaning_zh": "通过训练戒掉、克服（某种习惯或恐惧，sich 为第三格 Dativ）",
+      "meaning_en": "to train oneself out of (a habit or fear), to unlearn through practice",
+      "quote_de": "[21:28] wenn man Angst vor Spinnen hat, kann man sich ändern und sich dann die Angst abtrainieren.",
+      "example_de": "Mit regelmäßigem Üben vor Freunden habe ich mir meine Nervosität bei Vorträgen weitgehend abtrainiert.",
+      "example_zh": "通过在朋友面前经常练习，我基本克服了自己做演讲时的紧张毛病。",
+      "example_en": "With regular practice in front of friends, I largely trained myself out of getting nervous during presentations.",
+      "audio_url": "audio/vocab/sich_etwas_abtrainieren_0aaba5.m4a",
+      "audio_source": "tts",
+      "context_sec": 1286,
+      "context_time": "21:26"
+    },
+    {
+      "word": "jemandem widerfahren",
+      "pos": "Verb (untrennbar, gehoben)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "jemandem im Leben begegnen oder zustoßen (oft für prägende, unerwartete oder schicksalhafte Ereignisse)",
+      "meaning_zh": "降临到某人身上，某人经历/遭遇（多用于书面或较正式表达，支配第三格 Dativ）",
+      "meaning_en": "to happen to someone, to befall someone (formal/elevated)",
+      "quote_de": "[26:36] Also, er erzählt wirklich, was ihm in seinem Leben alles so widerfahren ist.",
+      "example_de": "In ihrer Autobiografie schildert die Schriftstellerin offen, welches Glück und welche Rückschläge ihr auf ihrem Weg widerfahren sind.",
+      "example_zh": "这位女作家在自传中坦诚记述了自己人生道路上所遭遇的种种幸运与挫折。",
+      "example_en": "In her autobiography, the author candidly describes both the good fortune and the setbacks that befell her along her path.",
+      "ipa": "ˌvidɐˈfaːʁən",
+      "audio_url": "https://www.dwds.de/audio/009/widerfahren.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1594,
+      "context_time": "26:34"
+    },
+    {
+      "word": "der Alterspräsident",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "-en",
+      "meaning_de": "der dienstälteste bzw. älteste Abgeordnete eines Parlaments, der die erste Sitzung nach einer Wahl eröffnet",
+      "meaning_zh": "（议会的）年长主席 / 资深议员主席",
+      "meaning_en": "Father of the House, seniority president of a parliament",
+      "quote_de": "[28:28] Und Gregor Gysi ist übrigens immer noch Abgeordneter im Deutschen Bundestag und ist mittlerweile der Alterspräsident.",
+      "example_de": "Zu Beginn der neuen Legislaturperiode hielt der Alterspräsident die Eröffnungsrede im Bundestag.",
+      "example_zh": "在新一届议会任期伊始，年长主席在联邦议院发表了开幕演讲。",
+      "example_en": "At the start of the new legislative term, the seniority president delivered the opening speech in the Bundestag.",
+      "ipa": "ˈaltɐspʁɛziˌdɛnt",
+      "audio_url": "https://www.dwds.de/audio/024/der_Alterspraesident.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1706,
+      "context_time": "28:26"
+    }
+  ],
+  "exercises": {
+    "source_note": "精选自测练习（基于 Easy German 第 710 期音频与转写）",
+    "sections": [
+      {
+        "title_de": "I. Hörverständnis: Was wird im Podcast gesagt? Kreuzen Sie die richtige Antwort an.",
+        "title_zh": "一、听力理解：请根据播客内容选择正确答案",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum bekommt Cari seit rund zehn Jahren immer noch E-Mails von Donald Trump – und welche Lösung schlägt Manuel vor?",
+            "prompt_zh": "为什么 Cari 近十年来一直还会收到唐纳德·特朗普的邮件？Manuel 给出了什么解决方案？",
+            "options": [
+              "Sie hat sich 2016 aus Entertainmentgründen für eine Wahlkampfveranstaltung angemeldet; da „Unsubscribe“ nicht hilft, rät Manuel zu einer Filterregel in Gmail, die E-Mails mit „Trump“ im Absender direkt in den Müll schiebt.",
+              "Jemand hat ihre E-Mail-Adresse ohne ihr Wissen weiterverkauft; Manuel empfiehlt ihr, sofort Anzeige nach der DSGVO zu erstatten.",
+              "Sie abonniert freiwillig Truth Social; Manuel schlägt vor, den gesamten alten E-Mail-Account zu löschen."
+            ],
+            "answer": "Sie hat sich 2016 aus Entertainmentgründen für eine Wahlkampfveranstaltung angemeldet; da „Unsubscribe“ nicht hilft, rät Manuel zu einer Filterregel in Gmail, die E-Mails mit „Trump“ im Absender direkt in den Müll schiebt.",
+            "explanation_zh": "Cari 2016 年为了看热闹报名了特朗普的竞选集会，此后点了十来次“Unsubscribe”依旧收到垃圾邮件；由于对方邮箱地址会变，Manuel 建议直接在 Gmail 设置过滤规则，只要发件人含“Trump”就直接送入垃圾箱。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wie erklärt Manuel auf Amirhosseins Frage hin, warum er selbst so ordentlich lebt?",
+            "prompt_zh": "针对伊朗听众 Amirhossein 的提问，Manuel 如何解释自己为什么生活得如此井井有条？",
+            "options": [
+              "Er wurde offiziell mit ADHS diagnostiziert und zwingt sich jeden Tag zu Listen, um nicht im Chaos zu versinken.",
+              "Er sieht menschliche Gehirne auf einem Spektrum der Neurodiversität: Sein Gehirn bekommt einfach einen positiven Kick und pure Freude, wenn Dinge gut sortiert sind und er an seinen Systemen werkeln kann.",
+              "Er hält seinen eigenen ordentlichen Lebensstil nach wie vor für den einzig richtigen Weg für alle Menschen."
+            ],
+            "answer": "Er sieht menschliche Gehirne auf einem Spektrum der Neurodiversität: Sein Gehirn bekommt einfach einen positiven Kick und pure Freude, wenn Dinge gut sortiert sind und er an seinen Systemen werkeln kann.",
+            "explanation_zh": "Manuel 认为人类大脑存在神经多样性光谱；他并不认为自己有 ADHS，也不像被迫用清单对抗混乱的人那样，而是纯粹享受整理和打磨系统的乐趣（aus purem Spaß und Freude），并且他已经领悟到自己的方式并非人人适用。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Was machen Cari und Manuel in ihrem gemeinsamen „Calendar Lovers Meeting“?",
+            "prompt_zh": "Cari 和 Manuel 在他们共同的“Calendar Lovers Meeting（日历爱好者会议）”里做什么？",
+            "options": [
+              "Sie entwerfen einmal im Jahr einen gedruckten Wandkalender für Easy-German-Mitglieder.",
+              "Sie treffen sich einmal im Monat zu zweit, gehen ihre Kalender durch, sortieren und planen alles – und es ist inzwischen ihr gemeinsames Lieblings-Meeting.",
+              "Sie diskutieren über Ferndiagnosen von Psychiatern und beantworten Hörerfragen zu ADHS."
+            ],
+            "answer": "Sie treffen sich einmal im Monat zu zweit, gehen ihre Kalender durch, sortieren und planen alles – und es ist inzwischen ihr gemeinsames Lieblings-Meeting.",
+            "explanation_zh": "Cari 笑着分享，受 Manuel 影响她也愈发享受整理规划，两人每月碰头一次开“日历爱好者会议”，一起核对日程、归类规划，这如今已成了两人的最爱会议。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Was erklärt Manuel über den sogenannten „Bildungsurlaub“ in Deutschland?",
+            "prompt_zh": "关于德国的“带薪教育假（Bildungsurlaub）”，Manuel 介绍了什么？",
+            "options": [
+              "Man muss dafür auf seinen regulären Jahresurlaub verzichten und darf den Kurs nur online absolvieren.",
+              "In den meisten Bundesländern hat man Anspruch auf bis zu fünf zusätzliche bezahlte Urlaubstage pro Jahr (oder zehn Tage in zwei Jahren) für zertifizierte Weiterbildungen – wie einen Deutschkurs bei der GLS in Berlin.",
+              "Nur Selbstständige und Studierende können in Deutschland Bildungsurlaub beantragen."
+            ],
+            "answer": "In den meisten Bundesländern hat man Anspruch auf bis zu fünf zusätzliche bezahlte Urlaubstage pro Jahr (oder zehn Tage in zwei Jahren) für zertifizierte Weiterbildungen – wie einen Deutschkurs bei der GLS in Berlin.",
+            "explanation_zh": "在德国大多数联邦州，员工每年除了常规年假外还可额外申请最多 5 天（或两年合休 10 天）带薪教育假用于经认证的课程（如柏林 GLS 的德语课），且只要符合条件雇主通常必须批准。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Welche zwei Empfehlungen der Woche stellen Cari und Manuel am Ende der Episode vor?",
+            "prompt_zh": "节目尾声，Cari 和 Manuel 分别带来了哪两项“本周推荐”？",
+            "options": [
+              "Cari empfiehlt eine ARTE-Doku aus der Reihe „42 – Die Antwort auf fast alles“ zum Thema „Können wir uns ändern?“, und Manuel empfiehlt ein zweistündiges Interview von Gregor Gysi mit dem Komiker Helge Schneider (inklusive Klavier-Medley am Ende).",
+              "Cari empfiehlt ein Buch über die DSGVO, und Manuel empfiehlt eine Stand-up-Show von Drew Portnoy.",
+              "Cari empfiehlt einen YouTube-Kanal über Minimalismus, und Manuel empfiehlt eine Dokumentation über den Deutschen Bundestag."
+            ],
+            "answer": "Cari empfiehlt eine ARTE-Doku aus der Reihe „42 – Die Antwort auf fast alles“ zum Thema „Können wir uns ändern?“, und Manuel empfiehlt ein zweistündiges Interview von Gregor Gysi mit dem Komiker Helge Schneider (inklusive Klavier-Medley am Ende).",
+            "explanation_zh": "Cari 推荐了 ARTE《42——几乎一切问题的答案》系列纪录片《我们能改变自己吗？》；Manuel 则推荐了 Gregor Gysi 专访喜剧演员 Helge Schneider 的两小时视频，尤其力荐最后五分钟的钢琴串烧片段。"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Lückentext: Ergänzen Sie die Sätze mit den passenden Ausdrücken aus dem Wortkasten!",
+        "title_zh": "二、选词填空：请从词库中选出合适词汇填入空白处",
+        "type": "cloze",
+        "word_bank": [
+          "Balanceakt",
+          "Bildungsurlaub",
+          "Ferndiagnosen",
+          "Neurodiversität",
+          "überhandnimmt",
+          "zuballern"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Nach der europäischen Datenschutz-Grundverordnung dürfen Firmen niemanden ohne Zustimmung ständig mit Werbe-E-Mails _______.",
+            "answer": "zuballern",
+            "explanation_zh": "jemanden mit etwas zuballern 意为“用……狂轰滥炸某人”，与情态动词 dürfen 搭配用不定式。"
+          },
+          {
+            "number": 2,
+            "text_de": "Manuel mag den Begriff _______, weil er wertfrei beschreibt, dass unsere Gehirne auf einem Spektrum sehr unterschiedlich funktionieren.",
+            "answer": "Neurodiversität",
+            "explanation_zh": "die Neurodiversität 指“神经多样性”，是 Manuel 解释不同人对秩序需求差异的核心概念。"
+          },
+          {
+            "number": 3,
+            "text_de": "Hin und wieder schicken Hörerinnen dem Podcast-Team ungefragt _______, zum Beispiel die Vermutung, Manuel könne eine frühe Form von OCD haben.",
+            "answer": "Ferndiagnosen",
+            "explanation_zh": "die Ferndiagnose（复数 Ferndiagnosen）指“远程诊断 / 隔空下诊断”，此处指听众隔空给主持人贴心理标签。"
+          },
+          {
+            "number": 4,
+            "text_de": "Ein Hörer schrieb Manuel, er solle aufpassen, dass seine Vorliebe für Listen und Systeme nicht _______ und er im Alltag flexibel bleibt.",
+            "answer": "überhandnimmt",
+            "explanation_zh": "überhandnehmen 意为“变得过头、失控”，在 dass 从句中动词置于句末，第三人称单数合写为 überhandnimmt。"
+          },
+          {
+            "number": 5,
+            "text_de": "Den gesunden Mittelweg zwischen den eigenen Bedürfnissen und den Erwartungen von Job, Familie und Gesellschaft zu finden, ist oft ein schwieriger _______.",
+            "answer": "Balanceakt",
+            "explanation_zh": "der Balanceakt 意为“平衡之举、走钢丝般的权衡”，对应 Manuel 谈到的兼顾自我需求与社会适应的挑战。"
+          },
+          {
+            "number": 6,
+            "text_de": "Wer in Deutschland angestellt ist, kann in den meisten Bundesländern fünf Tage bezahlten _______ pro Jahr für einen anerkannten Deutschkurs beantragen.",
+            "answer": "Bildungsurlaub",
+            "explanation_zh": "der Bildungsurlaub 是德国特有的“带薪教育假”，可在不消耗常规年假的情况下用于进修或语言课程。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Redewendungen zuordnen: Verbinden Sie jede Redewendung aus der Episode mit der passenden Erklärung.",
+        "title_zh": "三、表达匹配：将本期播客中的地道惯用语与正确德语释义连线",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "ein Fluch und ein Segen zugleich sein",
+            "match": "c. sowohl deutliche Nachteile als auch große Vorteile mit sich bringen.",
+            "meaning_zh": "既是祸也是福，是一把双刃剑",
+            "answer": "1 c",
+            "explanation_zh": "Manuel 用这句话评价欧盟 DSGVO 数据保护法规：虽然有时显得繁琐，但又能有效保护用户免受垃圾邮件轰炸。"
+          },
+          {
+            "number": 2,
+            "term": "auf etwas zurückfallen",
+            "match": "e. eine bewährte Methode oder Alternative nutzen, wenn andere Wege nicht funktionieren.",
+            "meaning_zh": "退回到、重新依赖某种备用老办法",
+            "answer": "2 e",
+            "explanation_zh": "当退订链接失效时，Manuel 建议退回到经典好用的邮件过滤器规则（auf die guten alten Filterregeln zurückfallen）。"
+          },
+          {
+            "number": 3,
+            "term": "vom Durchschnitt abweichen",
+            "match": "a. anders denken, fühlen oder handeln als die statistische Mehrheit der Menschen.",
+            "meaning_zh": "偏离平均水平，与常人有所不同",
+            "answer": "3 a",
+            "explanation_zh": "Manuel 形容自己在极度热爱整理、从中获得愉悦感这一点上，可能比一般人的平均水平更突出。"
+          },
+          {
+            "number": 4,
+            "term": "überhandnehmen",
+            "match": "d. ein so starkes Ausmaß annehmen, dass etwas nicht mehr gesund oder kontrollierbar ist.",
+            "meaning_zh": "失控，泛滥，变得过头",
+            "answer": "4 d",
+            "explanation_zh": "指某种倾向发展到失衡的程度，例如过度追求秩序而丧失生活弹性。"
+          },
+          {
+            "number": 5,
+            "term": "sich etwas abtrainieren",
+            "match": "b. eine unerwünschte Gewohnheit oder Angst durch gezielte Übung schrittweise wieder verlernen.",
+            "meaning_zh": "通过训练戒掉或克服（某种习惯或恐惧）",
+            "answer": "5 b",
+            "explanation_zh": "在讨论神经可塑性时，Manuel 举例说人可以通过练习克服怕蜘蛛的恐惧（sich die Angst abtrainieren）。"
+          }
+        ]
+      }
+    ]
+  }
+}

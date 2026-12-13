@@ -1,0 +1,1072 @@
+{
+  "id": "eg-711",
+  "number": 711,
+  "channel": "easygerman",
+  "title_de": "711: In Fahrt kommen",
+  "title_zh": "第 711 期：进入状态 / 渐入佳境",
+  "title_en": "711: Getting Up to Speed (In Fahrt kommen)",
+  "host": "Cari & Janusz",
+  "guest": "",
+  "duration": "32:34",
+  "pub_date": "2026-11-17",
+  "audio_url": "https://easy-german.cdn.svmaudio.com/secure/af6cfb97-64a0-421a-aeab-b7531633e485/egp711.mp3?dest-id=3776181",
+  "episode_link": "https://www.easygerman.fm/711",
+  "source_pdf": "ASR 转写（Easy German 官方免费音频）",
+  "vocab_source": "curated",
+  "worksheet_source": "curated",
+  "added_at": "2026-12-13",
+  "summary_zh": "本期 Easy German 播客由 Cari 和 Janusz 搭档主持——Manuel 刚刚结束假期，却又因为掷硬币输给了 Cari 而去参加长达八小时的职场安全培训。开场两人插科打诨、吐槽节目慢热，由此引出本周地道表达“in Fahrt kommen”（进入状态 / 渐入佳境）。随后两人集中回答了三位全球听众的来信：波兰听众 Kamila 询问两人如何看待俄罗斯的无人机事件与安全威胁，两人就“关注时政还是守护日常精力”展开了一番坦诚交锋；新西兰听众 Alex 问起最令人印象深刻的旅行国家和梦想目的地，Janusz 深情怀念新西兰奥克兰与未能实现的街头合唱梦，Cari 则盛赞纳米比亚的辽阔与幽默热情；在简短介绍 Easy German 初学者挑战赛后，南苏丹听众 David 分享了自己在德国重读中学并备考 B2 的励志经历，并询问如何保持语言学习动力。Janusz 由此讲述了自己年少时在波兰抵制俄语而被退学、靠唱片和上百本教材自学英语、如今用 ChatGPT 编搞笑对话学法语的传奇故事，并总结道：坚持学语言的关键在于找到真正令自己着迷的乐趣。",
+  "summary_en": "In this episode of the Easy German Podcast, Cari and Janusz host as a duo while Manuel attends an eight-hour workplace safety training after losing a coin toss. After some playful banter about bakery snacks and a slow start, they introduce the Expression of the Week, \"in Fahrt kommen\" (to get up to speed / gain momentum). They then answer three listener questions from around the world: Kamila from Poland asks about Russian drone incidents and security threats, sparking an honest debate between Cari and Janusz on political news versus protecting one's personal energy; Alex from New Zealand asks about the most impressive countries they have visited and their bucket-list destinations, prompting Janusz to reminisce about Auckland and Cari to rave about Namibia; and after a brief promo for the Easy German Beginner Challenge, David from South Sudan asks what keeps them motivated in language learning. Janusz shares how he boycotted Russian at school, taught himself English with a vinyl record and piles of textbooks, and now learns French by creating funny dialogues with ChatGPT—concluding that real fascination is the secret to sticking with a language.",
+  "blocks": [
+    {
+      "type": "question",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Thema 1: Manuel bei der Arbeitsschutzschulung & Ausdruck der Woche „in Fahrt kommen“",
+      "zh": "话题一：Manuel 参加职场安全培训与本周表达“in Fahrt kommen”",
+      "en": "Topic 1: Manuel at Workplace Safety Training & Expression of the Week \"in Fahrt kommen\""
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 0,
+      "time": "00:00",
+      "de": "Janusz ist wieder da. Hallo. Janusz ist wieder da. Hast du gerade gesungen? Ja. Tatsächlich sind wir heute zu zweit, Janusz und Cari. Und Manuel ist nach seinem Urlaub schon wieder weg, aber wichtig: Er ist heute nicht im Urlaub, sondern ... Er macht eine Schulung mit. Er macht eine Schulung mit. Zu welchem Thema? Sicherheit am Arbeitsplatz. Sehr gut, Janusz, du weißt Bescheid. Da stellt sich natürlich die Frage: Warum macht Manuel die Schulung und wir nicht? Wir sind ja auch am Arbeitsplatz. Genau. Und ich frage mich, warum ich ...",
+      "zh": "Janusz 又回来啦！大家好！Janusz 又回来啦！你刚才是在唱歌吗？对呀。今天确实只有我们两个人，Janusz 和 Cari。Manuel 刚休完假回来怎么又不在了呢？但要说明一下：他今天不是去度假，而是……他在参加一个培训。他在参加培训。什么主题的培训？职场安全。非常好，Janusz，你门儿清嘛！那问题自然就来了：为什么是 Manuel 去参加培训而不是我们？我们不也在工作场所吗？没错，我也在纳闷为什么我……",
+      "en": "Janusz is back! Hello. Janusz is back! Were you just singing? Yes. Indeed, it's just the two of us today—Janusz and Cari. And Manuel is gone again right after his vacation, but importantly: he's not on vacation today, instead... He's attending a training course. He's attending a training course. On what topic? Workplace safety. Very good, Janusz, you know your stuff. Of course that raises the question: why is Manuel doing the training and not us? We're at the workplace too, after all. Exactly. And I'm wondering why I..."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 56,
+      "time": "00:56",
+      "de": "bei dieser Schulung nicht mitmache. Ja, und ehrlich gesagt ist das einfach der Nettigkeit von Manuel und Cari zu verdanken, dass Janusz' Teilnahme gar keine Option war. Also es muss einer von den Geschäftsführern bei der Schulung dabei sein. Ich habe sogar vorgeschlagen, wir gehen beide dahin. Manuel meinte: „Nee, einer reicht.“ Und dann haben wir eine Münze geworfen, Janusz. Und die Münze haben wir nicht geworfen zwischen dir, mir und ihm,",
+      "zh": "没有去参加这个培训。嗯，老实说，这全靠 Manuel 和 Cari 心善，压根就没把让 Janusz 参加当成选项。规定是必须有一位公司总经理去参加这个培训。我甚至提议要不咱俩一块去算了，Manuel 说：“不用，去一个就够了。”于是我们就掷硬币决定，Janusz。而且我们掷硬币的时候，可不是在你、我、他三个人之间掷的，",
+      "en": "am not taking part in this training. Well, to be honest, it's simply thanks to Manuel's and Cari's kindness that Janusz's participation wasn't even an option. Basically, one of the managing directors has to attend the training. I even suggested we both go. Manuel said, \"Nah, one is enough.\" And then we flipped a coin, Janusz. And we didn't flip the coin between you, me, and him,"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 84,
+      "time": "01:24",
+      "de": "sondern nur zwischen uns beiden, also zwischen Manuel und mir. Lass uns ehrlich sein, also ich wäre da echt fehl am Platz, würde alle zuschnarchen und ich wäre ständig dagegen. Zuschnarchen, das heißt, du würdest einschlafen und schnarchen? Ja. Janusz, ich bitte dich, das Essen zu unterlassen, wenn wir hier schon für Manuel sitzen, während er acht ...",
+      "zh": "而只是在我们俩之间，也就是 Manuel 和我之间掷的。说句实在话，我去那儿可真是格格不入，准会把大家吵得全听我打呼噜，而且我还会一直唱反调。“Zuschnarchen”（用呼噜轰炸），意思是你会睡着然后打呼噜？对呀。Janusz，我拜托你别吃东西了好吗，咱们好歹是在这儿替 Manuel 顶班，他现在正在那儿上八个……",
+      "en": "but only between the two of us, meaning between Manuel and me. Let's be honest, I would really be out of place there—I'd snore everyone's ears off and I'd constantly be arguing against everything. \"Zuschnarchen\"—meaning you'd fall asleep and snore? Yes. Janusz, I'm asking you to refrain from eating; since we're already sitting in for Manuel here while he's doing an eight..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 112,
+      "time": "01:52",
+      "de": "Stunden lang eine Arbeitsschutzschulung macht, sollten wir uns hier wenigstens so gut benehmen, dass er auch stolz ist auf unser Ergebnis. Erzähl zumindest, was ich gerade gemampft habe. Wieso soll ich das erzählen? Ja, weil das einfacher für dich ist. Also das ist ein Stück Keks oder Kuchen mit Zimt einfach. Und das ist so lecker. Und zu kaufen bei Zeit für Brot.",
+      "zh": "小时的职场安全培训，我们在这儿至少得表现得像样点，好让他对我们录出来的成果感到骄傲呀。那你至少跟大家说说我刚才大口嚼的是啥吧。凭什么让我说？哎呀，因为你形容起来比较顺口嘛。好吧，其实就是一块肉桂饼干或者肉桂蛋糕。而且超级好吃。在 Zeit für Brot 面包店就能买到。",
+      "en": "hour workplace safety training, we should at least behave well enough here that he's proud of our result. At least tell everyone what I was just munching on. Why should I tell them? Well, because it's easier for you to describe. Okay, it's simply a piece of cookie or cake with cinnamon. And it's so delicious. And you can buy it at Zeit für Brot."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 140,
+      "time": "02:20",
+      "de": "Keine Werbung. Es gibt aber andere Bäckereien. Sonst bist du tot. Zum Beispiel, was gibt es noch? Welche anderen Bäckereiketten gibt es? Äh, sonst äh, gar keine Ahnung. Die größten Bäckereiketten Deutschlands. Bitte. Janusz, wir dürfen hier keine Werbung machen. Wenn wir eine Marke erwähnen, müssen wir auch andere Marken erwähnen, sonst wird das als Schlei...",
+      "zh": "这不是广告哦！不过德国还有别的面包店呢。不然你可就完了。比如说，还有哪些？还有哪些连锁面包店呀？呃，别的……完全不知道。德国最大的连锁面包店有哪些，请说。Janusz，咱们在这儿不能随便打广告。如果提了一个品牌，我们就得把别的品牌也提一下，不然会被算成隐……",
+      "en": "Not an ad. There are other bakeries too, though. Otherwise you're toast. For example, what else is there? What other bakery chains exist? Uh, otherwise, uh, no idea at all. The biggest bakery chains in Germany. Go ahead. Janusz, we're not allowed to advertise here. If we mention one brand, we also have to mention other brands, otherwise it counts as surrep..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 168,
+      "time": "02:48",
+      "de": "Schleichwerbung. Ist mir egal, ich sage, was ich will. Es gibt noch Steinecke, Kamps, Panarium, Backstube Wünsche, Haus der Bäcker. Okay, also Janusz hat sich gerade ein Stück Kuchen gekauft – oder sagen wir, ich habe es für Janusz gekauft. Ja. Und ich habe mir vorgenommen, dass diese Episode richtig gut wird, sodass Manuel weiß, er ist nicht umsonst gegangen, sondern er wird hier ...",
+      "zh": "隐性广告（软广）。我才不管呢，我想说啥就说啥。另外还有 Steinecke、Kamps、Panarium、Backstube Wünsche、Haus der Bäcker。好了，总之 Janusz 刚才给自己买了块蛋糕——或者说，是我给 Janusz 买的。对。而且我暗下决心，今天这期播客一定要录得特别精彩，让 Manuel 知道他没白去培训，他在这里的……",
+      "en": "Surreptitious advertising. I don't care, I'll say whatever I want. There's also Steinecke, Kamps, Panarium, Backstube Wünsche, Haus der Bäcker. Okay, so Janusz just bought himself a piece of cake—or let's say I bought it for Janusz. Yes. And I've set myself the goal of making this episode really great, so Manuel knows he didn't leave in vain, but that his..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 196,
+      "time": "03:16",
+      "de": "Job gut getan. Dann lass uns Witze erzählen oder so, damit es zumindest lustig ist. Hast du einen Witz? Nein. Am besten so Kinderwitze. Als ich Deutsch gelernt habe, habe ich massiv Kinderwitze gelesen. Ich habe mir aus der Bücherei so einen Stapel Bücher geholt, in denen Kinderwitze standen. Kinderwitzbücher. Und du kannst keinen einzigen mehr? Nein. Schade. Aber das hat es so an sich mit Witzen, dass man sie sehr schnell vergisst, oder? Es gibt Leute, die sich das merken, aber die meisten Leute vergessen Witze sofort. Ich glaube, das ist ein natürlicher Vorgang. Langweilig! So, wie würdest du sagen bisher? Wie war die Episode jetzt auf einer Skala von 1 bis 10? Die kommt nicht ins Fahrt, also.",
+      "zh": "岗位被我们顶得漂漂亮亮。那咱们讲讲笑话啥的吧，至少得有趣一点。你有笑话吗？没有。最好是那种儿童笑话。我学德语那会儿，疯狂读儿童笑话。我从图书馆借了一大摞书，里面全是儿童笑话——儿童笑话书。结果你现在一个都不记得了？一个都不记得。真可惜。不过笑话就是这样，特别容易忘，对吧？有些人记得住，但大多数人听完笑话转头就忘。我觉得这是个很正常的现象。好无聊啊！那你觉得目前为止怎么样？从 1 到 10 分打分的话，这期节目现在怎么样？它根本没“上道”（kommt nicht ins Fahrt，口误），唉。",
+      "en": "job is well done. Then let's tell jokes or something, so it's at least funny. Do you have a joke? No. Ideally kids' jokes. When I was learning German, I read tons of kids' jokes. I got a whole stack of books from the library that had kids' jokes in them. Kids' joke books. And you can't remember a single one? No. What a pity. Still, that's just how it is with jokes—you forget them really quickly, right? Some people remember them, but most people forget jokes right away. I think that's a natural process. Boring! So, how would you rate it so far? How has the episode been on a scale from 1 to 10? It's not getting up to speed (\"kommt nicht ins Fahrt\"), honestly."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 252,
+      "time": "04:12",
+      "de": "Warte, das war doch super. Und da würde ich dich direkt ein bisschen korrigieren. Du hast gesagt: „die kommt nicht ins Fahrt“. Man sagt aber: „die kommt nicht in Fahrt“. Und der Ausdruck der Woche ist „in Fahrt kommen“. Ich muss jetzt die ganze Zeit an das englische „fart“ denken. Aber ihr kennt das deutsche Wort: Ein Auto fährt, ein Zug fährt, ein Fahrrad fährt. Und wenn man in Fahrt kommt, das ist der Prozess, dass es langsam losgeht und dass es dann rollt. Also dieser Prozess zwischen Stehen und Rollen, das ist „in Fahrt kommen“, und man benutzt das metaphorisch für Dinge, die schlecht starten, oder? Also man kann sagen: „Das kommt nicht in Fahrt“ oder „Wir sind gut in Fahrt gekommen“.",
+      "zh": "等等，这衔接太棒了！而且我要顺便立刻纠正你一下。你刚才说的是 „die kommt nicht ins Fahrt“，但正确的说法是 „die kommt nicht in Fahrt“（不加 s）。而我们本周的地道表达就是 „in Fahrt kommen“（进入状态 / 渐入佳境）。我现在满脑子都在想英语里的那个词 „fart“（放屁）呢！不过大家都认识这个德语词：汽车行驶（fährt）、火车行驶、自行车骑行。所谓 „in Fahrt kommen“，指的就是慢慢起步、随后顺畅滚起来的过程。也就是从静止到运转起来的过程，这就是 „in Fahrt kommen“，而且人们常把它用作比喻，形容起步不太顺的事情，对吧？所以可以说：“Das kommt nicht in Fahrt”（这事儿一直没进入状态），或者“Wir sind gut in Fahrt gekommen”（我们顺利渐入佳境了）。",
+      "en": "Wait, that was awesome! And I'd like to gently correct you right away. You said \"die kommt nicht ins Fahrt,\" but you actually say \"die kommt nicht in Fahrt.\" And the Expression of the Week is \"in Fahrt kommen.\" Now I keep thinking of the English word \"fart\" the whole time. But you all know the German word: a car drives (fährt), a train runs, a bicycle rides. And when you \"in Fahrt kommen,\" that's the process of slowly getting going and then rolling smoothly. So this transition between standing still and rolling is \"in Fahrt kommen,\" and you use it metaphorically for things that have a rough start, right? So you can say \"Das kommt nicht in Fahrt\" (It's not getting off the ground) or \"Wir sind gut in Fahrt gekommen\" (We really got into a groove)."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 308,
+      "time": "05:08",
+      "de": "Und du würdest sagen, unsere Episode ... Ja, offensichtlich nicht. Die kommt nicht in Fahrt. Cari versucht irgendwas zu drücken, das kommt auch nicht in Fahrt. Ja, ich muss sagen, Manuel ist da deutlich schneller. Ich sitze jetzt hier wieder. Ich muss sagen, es ist entspannter, wenn Manuel sich um die Technik kümmert. Ja, aber wir könnten jemanden einladen. Robert zum Beispiel, der für uns diese Regie macht und ständig irgendwelche Knöpfe drückt.",
+      "zh": "那你是觉得咱们这期节目……对呀，显然没进入状态。一直热不起来。Cari 正在那儿试图按什么按钮，结果那个也没进入状态。唉，我得承认，Manuel 操作起来可快多了。我现在又得自己坐这儿兼顾。老实说，有 Manuel 负责技术设备的时候确实轻松多了。是啊，不过我们可以请个人来呀，比如让 Robert 当咱们的导播，不停按各种音效按钮。",
+      "en": "And you'd say our episode... Yeah, obviously not. It's not picking up momentum. Cari is trying to press something over there, and that's not getting going either. Yeah, I have to admit Manuel is way faster at this. Here I am sitting at the controls again. I must say, it's much more relaxing when Manuel takes care of the tech. True, though we could invite someone in—Robert, for example—to be our director and constantly press random buttons."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 336,
+      "time": "05:36",
+      "de": "Das ist eine gute ... Ich glaube, Profis haben einen Regieassistenten oder so. Ja, und der drückt nur dreimal pro Stunde einen Knopf. Dreimal pro Minute, damit das in Fahrt kommt. Eure Fragen. Janusz, wir werden jetzt noch ganz schnell in Fahrt kommen. Ich habe nämlich einige Fragen rausgesucht. Das liebe ich am meisten, die Fragen zu beantworten. Liebst du es, Fragen zu beantworten? Absolut, weil ich habe dann das Gefühl, ich habe einen Kontakt mit den Menschen, die uns oder die euch zuhören. Okay, pass auf. Also, ich lass dich mal nach dem Thema auswählen, ja? Ähm, Thema – also du hast jetzt erst mal zwei Auswahlmöglichkeiten. Thema ... Ey, das ist langweilig, mach mal. Soll ich einfach irgendwas machen? Ja, schnell. Okay, dann fangen wir an. Wir haben keine Zeit. Mit einer politischen Frage.",
+      "zh": "这倒是个好……我觉得专业节目都有个导播助理啥的。对，而且他一小时就只按三次按钮。应该一分钟按三次，好让节目赶紧热起来！“听众提问”环节！Janusz，咱们马上就会迅速进入状态了，因为我挑了好几个听众问题。我最喜欢的就是回答听众提问！你很喜欢答疑吗？那当然，因为那样我会有一种感觉，仿佛真的和正在收听我们——或者收听你们——的听众建立了联系。好了，听好，我让你按主题来选，行吧？呃，主题嘛，你现在先有两个选项，主题……哎呀，这样太无聊了，快直接开始吧。那我就随便挑一个？对，快点！行，那咱们开始，时间紧迫。先来一个政治问题。",
+      "en": "That's a good... I think pros have an assistant director or something. Yeah, and they only press a button three times an hour. Three times a minute, so it picks up momentum! \"Your Questions.\" Janusz, we're going to get up to speed really fast now, because I picked out a few listener questions. Answering questions is my favorite part. Do you love answering questions? Absolutely, because then I feel like I'm in direct contact with the people listening to us—or to you guys. Okay, listen up. I'll let you choose by topic, alright? Um, topic—so first you have two choices. Topic... Ugh, that's boring, just go ahead. Should I just pick anything? Yes, quickly! Okay, let's get started. We don't have time to waste. Starting with a political question."
+    },
+    {
+      "type": "question",
+      "start_sec": 392,
+      "time": "06:32",
+      "de": "Thema 2: Eure Fragen – Kamila aus Polen über Russland, die NATO und politische Sorgen",
+      "zh": "话题二：听众提问——波兰听众 Kamila 问及俄罗斯威胁、北约与如何应对政治忧虑",
+      "en": "Topic 2: Listener Questions – Kamila from Poland on Russia, NATO, and Dealing with Political Worries"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Kamila (Hörerin)",
+      "start_sec": 392,
+      "time": "06:32",
+      "de": "Kamila aus Polen hat uns eine Nachricht geschickt. „Hallo, liebes Easy German Team. Ich habe eine Frage nach die Situation zwischen NATO und Russland. Und für sicher wissen Sie, dass Russland hat die Drohnen nach Polen geschickt. Und ich als eine Polin, ich fühle mich sehr unsicher jetzt. Und meine Frage lautet: Was denken Sie",
+      "zh": "来自波兰的 Kamila 给我们发来了一条语音留言：“亲爱的 Easy German 团队你们好！我有一个关于北约和俄罗斯局势的问题。你们肯定知道，俄罗斯把无人机派到了波兰。作为一名波兰人，我现在感到非常不安。我的问题是：你们怎么看",
+      "en": "Kamila from Poland sent us a message. \"Hello, dear Easy German Team. I have a question about the situation between NATO and Russia. And I'm sure you know that Russia sent drones into Poland. And as a Polish woman, I feel very insecure right now. And my question is: What do you think"
+    },
+    {
+      "type": "host",
+      "speaker": "Kamila (Hörerin) & Cari",
+      "start_sec": 420,
+      "time": "07:00",
+      "de": "nach dieser Situation? Was sind eure Meinungen? Und vielleicht könnt ihr auch Janusz etwas sagen lassen, weil ich weiß, dass er auch ein Pole ist. Viele Grüße und tschüss.“ Man muss dazu sagen, diese Nachricht ist schon ein Jahr alt. Tut uns leid, dass wir die so spät beantworten, Kamila. Aber vielleicht umso interessanter, mit dem Abstand jetzt drauf zu gucken.",
+      "zh": "这种局势？你们有什么看法？也许还可以请 Janusz 说几句，因为我知道他也是波兰人。祝好，再见！”需要说明一下，这条留言其实已经是一年前发来的了。非常抱歉，Kamila，这么晚才回复你。不过隔了一段时间再回头看这个问题，也许反而更有意思。",
+      "en": "about this situation? What are your opinions? And maybe you could also let Janusz say something, because I know he's Polish too. Best regards and bye!\" We should add that this message is already a year old. We're sorry for answering it so late, Kamila. But maybe it's all the more interesting to look at it now with some distance."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 448,
+      "time": "07:28",
+      "de": "Also es passiert immer mal wieder. Es gibt immer mal wieder Zwischenfälle mit Drohnen und auch andere Zwischenfälle, auch in der Baltischen See, in der Ostsee. Also es kommt immer wieder zu Zwischenfällen mit, sag ich jetzt mal, russischem Militär oder auch sogar – es gibt ja in der Ostsee auch so eine Schattenflotte, die dem Militär aus Russland zugerechnet wird.",
+      "zh": "其实这类事情隔三差五就会发生。不断会有涉及无人机的摩擦事件，还有其他各类事件，波罗的海那边也时有发生。也就是说，不断发生涉及——姑且这么说吧——俄罗斯军方的事件，甚至波罗的海里还有所谓的“影子舰队”，被归到俄罗斯军方名下。",
+      "en": "Well, it keeps happening every now and then. There are repeated incidents with drones as well as other incidents, including in the Baltic Sea. So incidents keep occurring involving, let's say, the Russian military, or even—in the Baltic Sea there's also a so-called shadow fleet that is attributed to the Russian military."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 476,
+      "time": "07:56",
+      "de": "Wie siehst du das als Pole, Janusz? Ich weiß zu wenig. Sie hat gesagt, dass die Russen Drohnen geschickt nach Bonn haben? Nein, nach Polen. Es gab russische Drohnen auf polnischem Gebiet. Es gab ja schon viele Zwischenfälle. Jetzt aktuell, diese Woche oder letzte Woche gab es einen Vorfall in Estland, wo mutmaßlich russische Agenten versucht haben, eine Fabrik anzuzünden, die Waffen herstellt, also in einen NATO-Staat eingedrungen sind. Ja, was sagst du denn generell zu der Bedrohung Europas durch Russland? Also ich würde sagen, die Polen sehen das schon noch mal stärker als die Deutschen, oder? Das ist vielleicht so die Frage: Wie nimmt man die Bedrohung wahr in Polen,",
+      "zh": "作为波兰人，你怎么看这件事，Janusz？我了解得太少了。她刚才说俄罗斯人把无人机派到了波恩（Bonn）？不是，是波兰（Polen）！有俄罗斯无人机进入波兰领土。这类事件其实已经发生很多次了。就在最近，这周或上周，爱沙尼亚又发生了一起事件，疑似俄罗斯特工试图纵火焚烧一家军工厂，也就是说渗透进了北约国家。那你总体上怎么看俄罗斯对欧洲的威胁？我觉得波兰人的感受应该比德国人强烈得多吧？也许问题就在这里：波兰人是如何看待这种威胁的，",
+      "en": "How do you see this as a Pole, Janusz? I know too little about it. Did she say the Russians sent drones to Bonn? No, to Poland! There were Russian drones on Polish territory. There have already been many incidents. Just recently, this week or last week, there was an incident in Estonia where suspected Russian agents tried to set fire to a factory that manufactures weapons—so they infiltrated a NATO country. Yeah, what do you say in general about the threat to Europe from Russia? I'd say Poles perceive it even more strongly than Germans, right? Maybe that's the question: how is the threat perceived in Poland,"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 532,
+      "time": "08:52",
+      "de": "in Deutschland? Es gibt ganz klar eine sehr gefährliche Situation und es ist berechtigt, dass Menschen denken: Wenn die Situation so angespannt ist, reicht manchmal ein kleiner Vorfall, und wenn die Menschen den Druck nicht aushalten, kann es schnell passieren, dass es zu einem Zwischenfall kommt – und wer weiß, wie sich das dann weiterentwickelt. Ich persönlich glaube nicht, dass Russland vorhätte, Polen oder die baltischen Staaten anzugreifen. Das glaube ich einfach nicht. Russland ist geschwächt, auch militärisch geschwächt, und Russland würde mit Sicherheit zuerst die Ukraine annehmen ...",
+      "zh": "而在德国又是如何看待的？很明显，目前的局势非常危险，人们有这种担忧也是合情合理的：当局势如此紧绷时，有时候只需一件小小的突发事件，如果各方承受不住压力，就很容易擦枪走火引发冲突，而事态之后会如何演变更无从预料。我个人并不认为俄罗斯打算进攻波兰或波罗的海国家，我实在不这么认为。俄罗斯已经被削弱了，军事上也元气大伤，而且俄罗斯肯定会先试图“接受（口误：占领）”乌克兰……",
+      "en": "and in Germany? There is clearly a very dangerous situation, and it's justified for people to think that when things are this tense, sometimes one small incident is enough—and if people can't withstand the pressure, an escalation can quickly happen, and who knows how it develops from there. Personally, I don't believe Russia intends to attack Poland or the Baltic states. I just don't believe that. Russia is weakened, including militarily weakened, and Russia would certainly first try to \"accept\" [slip for conquer] Ukraine..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 588,
+      "time": "09:48",
+      "de": "einnehmen, und das schaffen sie ja auch schon nicht. Genau, das schaffen sie lange genug nicht. Es ist sehr schrecklich, dass sie trotzdem nicht davon lassen, und ich finde es schrecklich, dass es immer mehr Stimmen gibt, dass die Ukraine womöglich verliert, weil offensichtlich wollen die Russen die Ukraine durch Ausdauer bezwingen. Es ist einfach schrecklich. Es ist so schrecklich, dass ich mir keine Szenarien ausmale. Ich weiß es nicht. Ich kann darüber hinaus nichts sagen. Sonst glaube ich auch nicht, dass ...",
+      "zh": "是“占领（einnehmen）”，而且他们连这也一直没做到。对，他们拖了这么久也没能得逞。但他们依然不肯罢手，这太可怕了；而且现在越来越多声音说乌克兰可能会落败，因为俄罗斯显然想靠消耗战拖垮乌克兰，我觉得这太残酷了。实在是太可怕了，所以我根本不敢去设想各种糟糕的情景。我不知道，除此之外我说不出更多了。另外我也不觉得……",
+      "en": "conquer (\"einnehmen\"), and they haven't even managed to do that. Exactly, they haven't managed that for a long time now. It's terrible that they still won't let go, and I find it awful that more and more voices are saying Ukraine might lose, because the Russians obviously want to wear Ukraine down through endurance. It's just awful. It's so terrible that I don't even picture any scenarios in my head. I don't know. I can't say anything beyond that. Otherwise I also don't think that..."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 644,
+      "time": "10:44",
+      "de": "dass diese Zwischenfälle irgendwo geplant wurden. Also wenn die Russen die Fabrik anzünden wollten, das wahrscheinlich schon. Das wahrscheinlich schon. Also da muss ich sagen, Janusz, da beschäftige ich mich, glaube ich, deutlich mehr mit Nachrichten. Ja, aber ich sage ganz deutlich: Ich spare mir die Politik. Es ist nicht so, dass ich dafür kein Interesse habe. Aber ich entscheide mich ...",
+      "zh": "这些摩擦事件都是精心策划的。嗯，要是俄罗斯特工想去放火烧那家工厂，那大概率是策划好的吧。那倒是很可能。这么说吧 Janusz，我觉得在新闻方面我关注得比你多得多。对，但我说得很明白：我刻意回避政治。并不是我对政治毫无兴趣，而是我主动选择……",
+      "en": "that these incidents were planned somewhere. Well, if the Russians wanted to set fire to that factory, that probably was planned. That probably was. Well, I have to say, Janusz, I think I follow the news a lot more closely than you do. Yes, but I say very clearly: I spare myself politics. It's not that I have no interest in it. Rather, I make a choice..."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 672,
+      "time": "11:12",
+      "de": "mich dafür, dass ich mich nicht informiere, weil ich keine Zeit dafür habe, und ich bin 66 und muss rational mit meiner Zeit auskommen. Ich will singen, ich will Gitarre spielen, ich will tanzen, ich will Sport machen, und es gelingt mir nicht jeden Tag zu machen. Und wenn ich mich dann noch mit dieser ausweglosen, schrecklichen, traurigen, depressiven Politik beschäftige, dann wo bleibt meine Zeit noch, mich mit der Kultur zu beschäftigen? Gut, also das ist ein Thema, wo wir beide sehr gut drüber streiten können und regelmäßig tun, weil ich sehe das ganz anders als du. Ja, aber du bist nicht geflohen. Ja, aber ...",
+      "zh": "选择不去追这些新闻，因为我没那么多时间。我都 66 岁了，必须理性地分配自己有限的时间。我想唱歌、想弹吉他、想跳舞、想运动，而且我连每天都做到这些都还不够时间呢。如果我还要把精力花在这令人绝望、可怕、悲伤又压抑的政治上，那我哪还有时间去享受文化生活呢？好吧，这正是咱俩特别容易争论、而且经常争论的话题，因为我的看法跟你完全不同。是啊，但你没当过逃亡者。话是这么说，可是……",
+      "en": "to not keep up with it, because I don't have time for it, and I'm 66 and have to manage my time rationally. I want to sing, I want to play guitar, I want to dance, I want to work out, and I don't even manage to do that every day. And if on top of that I occupy myself with this hopeless, horrible, sad, depressing politics, then where is my time left for culture? Alright, well, this is a topic the two of us can argue about really well—and regularly do—because I see it very differently from you. Yes, but you didn't flee... Yeah, but..."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 728,
+      "time": "12:08",
+      "de": "aus einem kommunistischen Land. Du kannst nicht ... Es ist keine Wahl zu sagen ... Also im Prinzip beantwortest du die Frage von Kamila auch so, dass du die Bedrohung nicht so stark wahrnimmst, als dass du dich nicht mit anderen Sachen lieber beschäftigen kannst. Also so eine Wahl hat jemand in der Ukraine gar nicht. Der kann nicht sagen: „Ich beschäftige mich jetzt den ganzen Tag mit Singen und Kultur.“ Diese Leute werden auch gebraucht. Es ist nicht so, dass jeder Mensch, der sich nicht mit Politik auseinandersetzt, ein Verräter ist. Nein, das habe ich auch nicht gesagt. Aber es hat sich so angehört. Ja, aber du – Janusz zwinkert mir jetzt zu. Wir streiten nie ernsthaft, aber so ein bisschen streiten wir schon. Ich sehe da eine ganz immanente Bedrohung, die wir nicht nur durch – also Russland ist jetzt der augenscheinlichste Aggressor, den wir haben, aber ich finde es auch ganz schlimm, die Bedrohung durch Desinformationen, die",
+      "zh": "从一个共产主义国家逃出来。你不能……这并不是一种可以随便说的选择……其实说到底，你回答 Kamila 问题的方式也说明，你感受到的威胁还没有强烈到让你无法专心去做别的事情。可身在乌克兰的人根本没有这种选择，他们不可能说“我现在整天专心唱歌搞文化好了”。不过搞艺术文化的人也是被需要的呀，并不是说每个不研究政治的人就是叛徒。不，我可没那么说。可你刚才听起来就像那个意思。哎呀你这家伙——Janusz 现在正朝我眨眼呢！我们从来不会真的吵架，不过小拌嘴还是有的。我觉得这里存在一种切近而内在的威胁，不仅来自——当然俄罗斯是目前最显而易见的侵略者——而且我觉得虚假信息（Desinformationen）带来的威胁同样非常严峻，",
+      "en": "from a communist country. You can't... It's not a choice to say... Well, basically you're also answering Kamila's question in a way that shows you don't perceive the threat so acutely that you couldn't rather focus on other things. Someone in Ukraine doesn't have that choice at all. They can't say, \"I'm just going to spend all day singing and enjoying culture.\" Those people are needed too, though. It's not like everyone who doesn't engage with politics is a traitor. No, I didn't say that either. Well, it sounded like it. Yeah, well—Janusz is winking at me right now. We never seriously fight, though we do bicker a bit. I see a very real, ever-present threat there—not just from, well, Russia is the most obvious aggressor we have right now, but I also find the threat of disinformation really awful, which"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 784,
+      "time": "13:04",
+      "de": "wir haben in der Welt, und dass jetzt in Deutschland schon relativ viele Menschen denken, dass Russland keine Bedrohung ist, obwohl sie ständig die Grenzen testen, nicht nur in der Ukraine, sondern auch bei allen NATO-Staaten. Ja, in Polen massiv, massiv. In Polen massiv, in den baltischen Staaten, in Finnland bereiten sich die Leute auch auf einen russischen Angriff vor. In der Ostsee sind sie ständig aktiv. Also sie sind eigentlich auf jedem Gebiet – auch in unseren Informationsmedien ist russische Propaganda und Desinformation aktiv. Ich würde vorschlagen, dass die Frage beantwortet wurde und wir zu anderen Fragen gehen, weil ich schlafe hier gleich ein. Okay, super, Janusz. Ich freue mich, dass du da bist. Ich freue mich, dass wir die Frage von Kamila beantwortet haben. Kurze Antwort ist: Ja, also ich mache mir massiv Sorgen. Du machst dir auch Sorgen, und wir haben vielleicht",
+      "zh": "如今充斥在世界各地；而且现在德国已经有相当一部分人觉得俄罗斯不是威胁，尽管他们一直在不断试探底线，不仅在乌克兰，也在所有北约国家。是的，在波兰非常严重，非常严重。在波兰非常严重，在波罗的海国家也是，芬兰民众也都在为可能发生的俄罗斯袭击做准备。在波罗的海海域他们更是动作不断。所以他们几乎在各个领域——包括我们的信息媒体里，俄罗斯的宣传与虚假信息都很活跃。我提议这个问题就算回答完了，咱们换下一个问题吧，不然我在这儿马上要睡着了。行，太棒了 Janusz！真高兴你今天能来。也很高兴我们回答了 Kamila 的问题。简短的回答就是：是的，我非常非常担忧。你其实也担忧，只是我们俩或许有",
+      "en": "we have in the world—and the fact that quite a lot of people in Germany now think Russia isn't a threat, even though they're constantly testing boundaries, not just in Ukraine but across all NATO countries. Yes, massively in Poland, massively. Massively in Poland, in the Baltic states, and in Finland people are also preparing for a Russian attack. In the Baltic Sea they're constantly active. So they're active in basically every arena—including in our news media, with Russian propaganda and disinformation. I'd suggest this question has been answered and we move on to other questions, because I'm about to fall asleep here. Okay, great, Janusz. I'm glad you're here. I'm glad we answered Kamila's question. The short answer is: yes, I am massively worried. You're worried too, and we perhaps have"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari, Janusz & Alex (Hörer)",
+      "start_sec": 840,
+      "time": "14:00",
+      "de": "unterschiedliche Arten und Weisen, damit umzugehen. Können wir das so festhalten? Ich vertraue, dass es irgendwann ... Mittlerweile, es kann nicht gut ausgehen. Es ist zu viel Leiden passiert. Aber oh Gott, okay, weiter bitte. Okay. Jetzt kommen wir zu einer Frage von Alex. „Hallo, Cari, Manuel und das ganze Easy German Team. Hier spricht Alex aus Neuseeland. Ich habe zwei Fragen an euch. Erstens: Ich habe mich oft gefragt, da Sie gern reisen, welches Land von denjenigen, die Sie besucht haben, hat Sie am meisten beeindruckt? Und gibt es ein Land, das Sie gerne besuchen würden, in dem Sie aber noch nie waren?“ Super. Das sind zwei Fragen von Alex.",
+      "zh": "不同的应对方式。咱们可以这样总结吧？我希望有朝一日……但事到如今，恐怕很难善终了，已经发生了太多苦难。哎呀天哪，好了，继续下一个吧。行！接下来是一位叫 Alex 的听众的提问：“Cari、Manuel 还有整个 Easy German 团队你们好！我是来自新西兰的 Alex。我有两个问题想问你们。第一，因为你们很喜欢旅行，我一直很好奇，在你们去过的国家里，哪一个最让你们印象深刻？第二，有没有哪个国家是你们很想去、却还从来没去过的？”太棒了，这就是 Alex 提出的两个问题。",
+      "en": "different ways of coping with it. Can we leave it at that? I hope that someday... At this point, it can't end well. Too much suffering has already happened. Oh god, okay, let's move on. Okay. Now we come to a question from Alex. \"Hello, Cari, Manuel, and the whole Easy German team. This is Alex speaking from New Zealand. I have two questions for you. First: Since you love to travel, I've often wondered which country among those you've visited impressed you the most? And is there a country you would love to visit that you've never been to?\" Awesome. Those are two questions from Alex."
+    },
+    {
+      "type": "question",
+      "start_sec": 896,
+      "time": "14:56",
+      "de": "Thema 3: Eure Fragen – Alex aus Neuseeland über beeindruckende Länder & Traumziele",
+      "zh": "话题三：听众提问——新西兰听众 Alex 问及最难忘的国家与梦想旅行地",
+      "en": "Topic 3: Listener Questions – Alex from New Zealand on Impressive Countries & Dream Destinations"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 896,
+      "time": "14:56",
+      "de": "Erste Frage: Gibt es ein Land, was dich am meisten beeindruckt hat? Aber ja, und zwar Neuseeland. Wirklich? Ja, wirklich. Aber im Sinne von – die Frage müsste lauten: In welchem Land hast du dich am besten gefühlt? Und das war Neuseeland. Kam mir so richtig paradiesisch vor, weil es so hübsch war, weil wir durch die Natur gefahren sind, weil ich eine Stadt richtig ins Herz geschlossen habe, und zwar ... Orgburn. Auk-land. Auckland. Entschuldigung. Die Stadt, wo du nicht mehr weißt, wie die heißt, die hast du richtig ins Herz geschlossen. Ja, und Cari hat diese Stadt nicht gemocht, soll sie sich jetzt erklären. Ja, ist eine durchschnittliche Stadt für mich. Ja, aber die Menschen – ich bin da spazieren gegangen jeden Tag",
+      "zh": "第一个问题：有没有哪个国家最让你印象深刻？当然有啊，就是新西兰！真的吗？千真万确！不过准确地说，问题应该换作“你在哪个国家感觉最舒心？”那就是新西兰。它让我觉得简直像天堂一样，风景美极了，我们开车穿行在大自然里，而且我还深深爱上了一座城市，就是……奥克本？奥克……奥克兰（Auckland）！不好意思。你连名字都快想不起来的城市，居然说自己深深爱上了它！哈哈，而且 Cari 还不喜欢这座城，你现在得给大家解释解释。对我来说那也就是一座普普通通的城市嘛。可那里的人们很好呀，我每天都在那儿散步，",
+      "en": "First question: Is there a country that impressed you the most? Oh yes, namely New Zealand. Really? Yes, really. Though in the sense of—the question would have to be: In which country did you feel the best? And that was New Zealand. It felt truly like paradise to me, because it was so pretty, because we drove through nature, and because I really took one city to my heart, namely... Orgburn. Auk-land. Auckland. Sorry. The city whose name you can't even remember anymore—that's the one you took to your heart! Yeah, and Cari didn't like that city, so she should explain herself now. Yeah, it's an average city to me. Yeah, but the people—I went for walks there every single day"
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 952,
+      "time": "15:52",
+      "de": "und hab's genossen. Und ich hab die Natur genossen und ich hab diese kleinen Hügel oder Berge, auf denen die Schafe standen – das war so süß, und hinter jeder Ecke gab es irgendwas Wunderschönes. Und ich mochte das. Und wir haben dort gewohnt in einer ... in einer ... in einer ... In einer Wohnung? In einer Wohnung. In der schönsten Wohnung, in der wir je gewohnt haben. Es war einfach alles toll. Und ich hab dadurch ganz viele Erinnerungen. Okay. Ich hab auch einen Fehler gemacht und den bedauere ich bis heute. Und deshalb will ich noch mal zurück nach Neuseeland.",
+      "zh": "特别享受。我很享受那里的自然风光，还有那些站着羊群的小山丘或小山坡，可爱极了，而且每转过一个拐角都有绝美的风景。我特别喜欢那里。而且我们当时住在……住在一个……住在一个……公寓里？对，公寓里！那是我们住过最漂亮的一套公寓。总之那儿的一切都太棒了，给我留下了数不清的美好回忆。不过我当时也犯了个错，直到今天我都非常后悔，所以我还想再回一次新西兰。",
+      "en": "and enjoyed it. And I enjoyed the nature and those little hills or mountains with the sheep standing on them—that was so cute, and around every corner there was something gorgeous. I really loved that. And we stayed there in a... in a... in a... In an apartment? In an apartment. The most beautiful apartment we've ever stayed in. Everything was just wonderful, and I have so many memories from it. Okay. I also made one mistake there that I regret to this day, and that's why I want to go back to New Zealand."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1008,
+      "time": "16:48",
+      "de": "Der Fehler war, die Wohnung nicht zu verlassen. Nein, das ist der Unterschied: Ich bin richtig gerne von alleine spazieren gegangen. Und in der neuseeländischen Kultur, auch in Australien, sind die Straßenmusiker sehr populär. Und ich hatte vor, jemandem 50 Dollar zu geben, ihn aber dafür zu bitten, dass er mich begleitet und ich würde singen. Ja? Ja. Und das wäre so ein Abenteuer für mich, und irgendwie habe ich es nie – ich habe es nicht geschafft, Geld auszuzahlen. Ja. Und mittlerweile bedauere ich das so sehr, weil das wäre bestimmt lustig und vor allen Dingen so ein, so ein ...",
+      "zh": "那个错就是你压根没出过公寓门吧。才不是呢，区别就在这儿：我特别喜欢一个人出去溜达。而且在新西兰文化里——澳大利亚也一样——街头艺人非常流行。我本来打算给哪位街头艺人 50 美元，请他帮我伴奏、然后我来唱歌。真的呀？真的！对我来说那会是一场超棒的冒险，可不知怎么的我一直没——一直没去取出现金来。是啊。现在我越想越后悔，因为那肯定特别好玩，最重要的是，那会是一件……一件……",
+      "en": "The mistake was never leaving the apartment. No, that's the difference: I really loved going for walks on my own. And in New Zealand culture, and in Australia too, street musicians are very popular. And I was planning to give someone 50 dollars and ask them in return to accompany me while I sang. Really? Yes. And that would have been such an adventure for me, and somehow I never—I never managed to take out the cash. Yeah. And by now I regret it so much, because that would definitely have been fun and above all such a, such a..."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1064,
+      "time": "17:44",
+      "de": "Ein andauerndes Mitbringsel, sagt man das so auf Deutsch? Ja, ein nachhaltiges Mitbringsel. Du wolltest mit dem Straßenmusiker zusammen spielen. Ja, also das Land, was mich am meisten beeindruckt hat, habe ich bestimmt hier schon mal erzählt, aber es ist immer noch ganz nachhaltig Namibia. Das war das erste Land außerhalb Europas, das ich besucht habe.",
+      "zh": "“持久的伴手礼（ein andauerndes Mitbringsel）”，德语里是这么说的吗？嗯，可以说“历久弥新的纪念品（ein nachhaltiges Mitbringsel）”。你当时是想跟街头艺人合作演出一把呀。好吧，至于最让我印象深刻的国家，我以前在节目里肯定讲过，但直到现在依然给我留下深远影响的还是纳米比亚。那是我去的第一个欧洲以外的国家。",
+      "en": "An enduring souvenir (\"andauerndes Mitbringsel\")—do you say that in German? Yes, a lasting souvenir (\"nachhaltiges Mitbringsel\"). You wanted to jam together with the street musician. Well, the country that impressed me the most—I'm sure I've mentioned it here before, but it still leaves a lasting impression on me—is Namibia. It was the first country outside Europe that I ever visited."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 1092,
+      "time": "18:12",
+      "de": "Vielleicht hätte mich in dem Alter vieles beeindruckt. Aber ich muss sagen, Namibia hat mich sehr stark beeindruckt und auch eigentlich mein Leben verändert, weil ich danach so viel Interesse entwickelt habe zu reisen, und ich war danach ganz oft noch in Namibia. Und wir haben dann auch Austausche organisiert mit Namibia. Und ich muss sagen, an dem Land beeindruckt mich wirklich alles: von der Landschaft, von den Menschen,",
+      "zh": "也许在那个年纪，很多地方都会让我震撼吧。但我必须说，纳米比亚给我的冲击非常大，甚至真正改变了我的生活，因为从那以后我萌生了无比浓厚的旅行兴趣，之后还去过纳米比亚好多次。我们还组织过与纳米比亚的交流项目。我得说，那个国家的一切都让我着迷：无论是地貌风光、那里的人，",
+      "en": "Maybe a lot of things would have impressed me at that age. But I have to say, Namibia impressed me deeply and actually changed my life, because afterwards I developed such a strong passion for traveling, and I went back to Namibia many times after that. We also organized exchange programs with Namibia. And I have to say, literally everything about that country impresses me: the landscape, the people,"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari",
+      "start_sec": 1120,
+      "time": "18:40",
+      "de": "der Vegetation, Nachthimmel. Also das Land mit der zweitgeringsten Bevölkerungsdichte nach der Mongolei. Es gibt wirklich unfassbar weite Landschaften, wo wenig Menschen sind. Es gibt ganz viele tolle Tiere. Es gibt Wüste, es gibt Gebirge, Steinwüste, es gibt Savanne. Es gibt eine riesige touristische Infrastruktur. Das heißt, die Touristen fühlen sich da ...",
+      "zh": "植被，还是夜空。它是仅次于蒙古国、世界人口密度第二低的国家。那里有着令人难以置信的广袤风光，人烟稀少；有数不清的精彩野生动物；有沙漠、山脉、戈壁石漠，还有热带稀树草原。而且那里的旅游基础设施非常完善，这意味着游客在那里会感到……",
+      "en": "the vegetation, the night sky. It's the country with the second-lowest population density in the world after Mongolia. There are truly unbelievably vast landscapes with very few people. There are so many amazing animals. There's desert, mountains, rocky desert, savannah. And there's a huge tourism infrastructure. That means tourists feel..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1148,
+      "time": "19:08",
+      "de": "absolut sicher und absolut gut aufgehoben. Genau, man kann sehr viel machen. Und die Menschen sind auch unfassbar witzig. Man kann mit jedem auf der Straße irgendwie einen Scherz machen, sogar mit den Polizisten, die an der Polizeikontrolle stehen. Ja, ja, ja. Sie sind freundlich, aber auch nicht irgendwie vorgespielt freundlich, sondern sie sind einfach freundlich.",
+      "zh": "无比安全、无比踏实舒心。没错，能玩的东西特别多。而且当地人幽默得不得了！在街上随便遇到谁都能开上几句玩笑，甚至跟守在检查站的警察都能开玩笑。对对对！他们非常友善，而且不是那种装出来的客套友善，而是发自内心的友善。",
+      "en": "completely safe and completely in good hands. Exactly, there's so much you can do. And the people are also unbelievably funny. You can joke around with literally anyone on the street—even with the police officers standing at a checkpoint. Yes, yes, yes. They're friendly, and not in a fake or put-on way—they're just genuinely friendly."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1176,
+      "time": "19:36",
+      "de": "Das ist toll, toll, toll. Und es gibt sehr wenig Insekten. Weil es trocken ist. So keine Moskitos. Keine Moskitos, keine Fliegen, keine gar nichts. Ah, das ist toll. Ja, „gar nichts“ stimmt nicht. Und dann war die Frage noch von Alex: Welches Land – wo wollen wir noch unbedingt hin, wo wir noch nie waren? Hast du da was, Janusz? Ja, Südkorea, ganz klar, unbedingt. Warum?",
+      "zh": "那太棒太棒太棒了！而且那儿几乎没什么虫子，因为气候干燥，所以没有蚊子。没蚊子、没苍蝇、啥都没有。哇，那太赞了。好吧，说“啥都没有”也不太准确。然后 Alex 的第二个问题是：哪个国家是我们从未去过、却无论如何都想去的？你心里有目标吗，Janusz？有啊，韩国，毫无疑问，一定得去！为什么呢？",
+      "en": "That's awesome, awesome, awesome. And there are very few insects, because it's dry. So no mosquitoes. No mosquitoes, no flies, nothing at all. Oh, that's great. Well, \"nothing at all\" isn't quite true. And then Alex's other question was: Which country do we definitely still want to visit that we've never been to? Do you have one, Janusz? Yes, South Korea—clearly, definitely. Why?"
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1204,
+      "time": "20:04",
+      "de": "Weil ich schon so viele Menschen kennengelernt habe aus Südkorea. Vielleicht fahren wir dann im Februar nach Südkorea. Das ist keine gute Reisezeit. Aber wir sind schon in der Ecke. Ja, und ich freue mich schon. Ja, aber dann wollen wir in Japan bleiben auch. Ich möchte jetzt – wir planen eine Reise, aber wir nehmen uns dieses Mal etwas mehr Zeit, sodass wir mehrere Tage an einem Platz bleiben. Weil wenn man dann irgendwie fünf Tage an",
+      "zh": "因为我已经认识了好多来自韩国的朋友。也许我们明年二月就会去韩国。二月可不是什么好旅游季节啊。不过我们到时候正好就在那一片嘛。对，我已经开始期待了。嗯，但我们也想在日本多待一会儿。我现在想的是——我们正在计划一趟旅行，但这次要留出更充裕的时间，好让我们在一个地方多待几天。因为如果在一个地方只待五天左右的话，",
+      "en": "Because I've already met so many people from South Korea. Maybe we'll go to South Korea in February then. That's not a great time to travel there. Still, we'll already be in that part of the world. Yeah, and I'm already looking forward to it. Yes, though we want to stay in Japan too. Right now I'd like—we're planning a trip, and this time we're taking a bit more time so we can stay several days in one place. Because if you only spend like five days in"
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1232,
+      "time": "20:32",
+      "de": "einem Platz ist, das ist zu wenig. Ich war zum Beispiel in Melbourne, und ich weiß es nicht, wie viele Tage waren wir in Melbourne? Fünf. Und es war natürlich zu wenig. Wir sind einmal ins Museum gegangen und das war's. Okay, ich gehe mal ganz kurz meine Liste durch – Länder, wo ich noch nicht war und unbedingt hin will. Die ist nämlich länger als deine. Mongolei,",
+      "zh": "那实在太短了。比如我之前去墨尔本——我都不记得我们在墨尔本待了几天来着？五天。那当然太少了，我们就去了一次博物馆，然后就结束了。好了，我来快速过一遍我的清单——那些我还没去过但特别想去的国家，我的清单可比你的长多了：蒙古国、",
+      "en": "one place, that's too little. For example, I was in Melbourne, and I don't even remember how many days we spent in Melbourne? Five. And of course that was way too short. We went to a museum once and that was it. Okay, let me quickly run through my list of countries I haven't been to yet and really want to visit—because mine is longer than yours. Mongolia,"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1260,
+      "time": "21:00",
+      "de": "China, Iran, Südkorea – Marokko mache ich nächste Woche übrigens. Da werde ich zum ersten Mal nach Marokko fahren. Ich freue mich schon total. Ich werde dort einige von euch treffen und ich werde auch berichten hier im Podcast. Ja, voll toll. Brasilien, Kolumbien. Das sind so die Länder, die ganz oben auf der Liste stehen. Island auch noch dazu. Nach Island komme ich mit. Super. Die anderen nicht? Noch nicht.",
+      "zh": "中国、伊朗、韩国——顺便说一句，我下周就要去摩洛哥了！这是我第一次去摩洛哥，我已经超级兴奋了。我会在那里见到你们当中的几位听众，回来也会在播客里跟大家分享。哇，太棒了！还有巴西、哥伦比亚，这些都是排在我清单最前面的国家，另外再加上冰岛。去冰岛我跟你一起去！太好了！其他那些地方你不去吗？暂时还不去。",
+      "en": "China, Iran, South Korea—I'm doing Morocco next week, by the way. It'll be my first time going to Morocco. I'm super excited already. I'll be meeting some of you there and I'll report back here on the podcast too. Yeah, awesome! Brazil, Colombia. Those are the countries at the very top of my list. Iceland as well. I'll come with you to Iceland. Great! Not the other ones? Not yet."
+    },
+    {
+      "type": "question",
+      "start_sec": 1288,
+      "time": "21:28",
+      "de": "Thema 4: Easy German Beginner Challenge & Hörerfrage von David aus Südsudan (Motivation beim Sprachenlernen)",
+      "zh": "话题四：Easy German 初学者挑战赛与南苏丹听众 David 的提问（学语言的动力）",
+      "en": "Topic 4: Easy German Beginner Challenge & Listener Question from David from South Sudan (Language-Learning Motivation)"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1288,
+      "time": "21:28",
+      "de": "Toll, danke schön, Alex, für deine Frage. Werbung. Janusz, wir machen eine kleine Werbung für uns und du mampfst schon wieder Kuchen. Ich dachte, du spielst die ab oder so. Wir müssen schon selber reden bei der Werbung. Und zwar: Wusstest du, dass nächste Woche am 23. November die nächste Easy German Challenge startet? Wir machen mehrmals pro Jahr Challenges für unsere Mitglieder. Und was machen wir da in den Challenges? Janusz guckt jetzt mit großen Augen. Ich weiß es nicht. Ich weiß, was am 21. passiert. Am 21. November ist dein Namenstag. Ja. Genau. Und wenn ihr Janusz ein Geschenk machen wollt zum Namenstag, dann werdet Mitglied von Easy German. Oh, das ist jetzt fies, ja.",
+      "zh": "太棒了，非常感谢 Alex 的提问！下面插播一条广告。Janusz，咱们要给自己打个小广告，你怎么又在大口嚼蛋糕啦！我还以为你是直接播放广告录音呢。这广告咱们得自己开口说呀！你知道吗，下周 11 月 23 日，新一期 Easy German 挑战赛就要开始了？我们每年都会为会员举办好几次挑战赛。那我们在挑战赛里都做些什么呢？Janusz 现在瞪大了眼睛看着我。我不知道呀，我只知道 11 月 21 日是什么日子。11 月 21 日是你的命名日（Namenstag）！对。没错！所以如果大家想给 Janusz 送一份命名日礼物，就快来加入 Easy German 会员吧！哈哈，这招也太狡猾了！",
+      "en": "Awesome, thank you so much, Alex, for your question. Ad break! Janusz, we're doing a little ad for ourselves and you're munching on cake again. I thought you were just going to play a recording or something. We actually have to talk ourselves for the ad. Specifically: did you know that next week, on November 23rd, the next Easy German Challenge kicks off? Several times a year we run challenges for our members. And what do we do in those challenges? Janusz is staring wide-eyed right now. I have no idea. I know what happens on the 21st. November 21st is your name day. Yes! Exactly. And if you want to give Janusz a name-day gift, then become an Easy German member. Oh, now that's sneaky!"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1344,
+      "time": "22:24",
+      "de": "Gleichzeitig aber ein Geschenk für euch, denn wir haben eine richtig tolle Community. Ihr könnt mit uns Deutsch lernen. Ihr bekommt Zugang zu unserer Lernplattform mit allen Videos, Podcast-Episoden und Übungen. Und das Tolle ist: Mehrmals im Jahr machen wir gemeinsam Challenges, wo wir konzentriert Deutsch lernen, wo wir also jeden Tag eine Aufgabe beantworten. Dieses Mal ist es eine Challenge speziell für Anfänger. Wenn ihr schon ein bisschen fortgeschritten seid, könnt ihr auch mitmachen. Aber das Wichtigste ist, dass wir wirklich einfache Fragen haben. Jeden Tag gibt es eine Frage oder eine Aufgabe, die ihr beantworten müsst, zu den vier Fertigkeiten: Lesen, Hören, Schreiben und Sprechen. Und was ist mit der Aussprache? Genau, einmal pro Woche werden wir auch zusammen sprechen. Das Ganze geht zehn Tage lang über zwei Wochen, also immer Montag, Dienstag, Mittwoch, Donnerstag, Freitag.",
+      "zh": "但同时这也是送给你们自己的一份礼物，因为我们有一个超级棒的社区。大家可以跟着我们一起学德语，还能访问我们的学习平台，使用所有视频、播客节目和配套练习。更棒的是，我们每年会一起开展好几次挑战赛，集中精力学习德语，也就是每天完成一道任务。这一次是专门面向初学者的挑战赛；当然如果你已经有点进阶基础，也同样可以参加。最重要的是，我们的题目都非常友好易懂。每天都会有一道问题或任务，涵盖听说读写四项技能：阅读、听力、写作和口语。那发音呢？没错，每周我们还会一起连线练口语。整个挑战持续两周共十天，也就是每周一、周二、周三、周四、周五。",
+      "en": "At the same time, it's a gift for yourselves, because we have a really great community. You can learn German with us and get access to our learning platform with all videos, podcast episodes, and exercises. And the great thing is, several times a year we do challenges together where we focus intensively on German and answer one task every day. This time it's a challenge specifically for beginners. If you're already a bit more advanced, you can still join in too. The main thing is that we have truly simple questions. Every day there is a question or task to complete covering the four skills: reading, listening, writing, and speaking. And what about pronunciation? Exactly—once a week we'll also speak together. The whole thing runs for ten days over two weeks, always Monday, Tuesday, Wednesday, Thursday, and Friday."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1400,
+      "time": "23:20",
+      "de": "Am Wochenende ist frei und dann in der zweiten Woche geht's weiter. Und bin ich dabei? Du bist auch dabei, ja. Ich freue mich. Genau, wir alle sind dabei. Es gibt jeden Tag eine Aufgabe, und wenn ihr Lust habt und sagt: „Ich möchte jetzt mit ein bisschen Motivation starten und jeden Tag eine Kleinigkeit machen, die mich motiviert zum Deutschlernen“, dann macht mit in unserer Easy German Beginner Challenge. Los geht's am 23. November und ihr könnt euch ...",
+      "zh": "周末休息，然后第二周接着进行。那我也会参加吗？你也会参加呀。太期待了！没错，我们全员都会参与。每天都有一个小任务，如果你有兴趣、想着“我想现在带着一点动力起步，每天做件小事激励自己学德语”，那就快来参加我们的 Easy German 初学者挑战赛吧！11 月 23 日正式开跑，大家现在就可以……",
+      "en": "Weekends are off, and then in the second week we keep going. And am I taking part? You're taking part too, yes. I'm excited. Exactly, all of us are joining in. There's a task every day, and if you feel like saying, \"I want to kick things off with a boost of motivation and do one little thing each day that keeps me excited to learn German,\" then join our Easy German Beginner Challenge. It starts on November 23rd, and you can..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1428,
+      "time": "23:48",
+      "de": "jetzt anmelden bei easygerman.org/beginner-challenge. Da findet ihr auch alle Infos. Janusz, wir haben noch eine Frage. Was hältst du davon? Bitte noch mehr! Lass uns heute verlängern auf eine Stunde oder so. Auf eine Stunde verlängern? Ja, und alle Fragen beantworten. Okay, das wird schwierig. Warte mal. Dann werden wir als Nächstes die Frage von David auswählen. David schreibt: „Hallo Manuel, Cari und Janusz. Ich heiße David, bin 22 Jahre alt und komme aus Südsudan. Meine Frage ist: Was inspiriert und motiviert euch, am Ball zu bleiben, besonders beim Sprachenlernen? Ich habe Deutsch angefangen mit 19 zu lernen. Es war sehr schwierig und ich hatte sogar viel Stress dabei. Aber dann habe ich euren Podcast entdeckt und seitdem ist das Leben für mich sehr einfach.",
+      "zh": "立刻前往 easygerman.org/beginner-challenge 报名，上面也有全部详情。Janusz，咱们还有最后一个问题，你觉得怎么样？再来多几个嘛！咱们今天干脆加长到一小时左右吧！加长到一小时？对呀，把所有听众问题都回答完！好吧，那恐怕有点难。等一下，那我们接下来选 David 的问题。David 写道：“Manuel、Cari 和 Janusz 你们好！我叫 David，今年 22 岁，来自南苏丹。我想问的是：是什么在激励和鼓舞着你们坚持下去、不半途而废，尤其是在学语言的时候？我是 19 岁开始学德语的，一开始特别难，我甚至压力很大。但后来我发现了你们的播客，从那以后生活对我来说轻松了许多。",
+      "en": "sign up right now at easygerman.org/beginner-challenge. You'll find all the info there too. Janusz, we have one more question. What do you think? Please even more! Let's extend today to an hour or so. Extend it to an hour? Yes, and answer all the questions! Okay, that'll be tricky. Hang on. Let's pick David's question next. David writes: \"Hello Manuel, Cari, and Janusz. My name is David, I'm 22 years old, and I come from South Sudan. My question is: What inspires and motivates you to stay on the ball, especially when learning languages? I started learning German at 19. It was very difficult and I even had a lot of stress with it. But then I discovered your podcast, and ever since then life has been very easy for me."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1484,
+      "time": "24:44",
+      "de": "Ja. Da ich als Flüchtlingskind sehr viel unterwegs war und in drei Ländern aufgewachsen und zur Schule gegangen bin, habe ich kein Abschlusszeugnis und muss in Deutschland die Schule wiederholen. Nach meinem Integrationskurs habe ich mit der 9. Klasse angefangen und zurzeit mache ich meine 10. Klasse, den Hauptschulabschluss. Vor kurzem habe ich die B2-Prüfung gemacht und warte auf die Ergebnisse. Danach möchte ich eine Pflegeausbildung beginnen. Eure Arbeit hat mein Leben verändert und seitdem geht es mir immer besser dank eurer Hilfe.“ Oh, wie süß! Und David schreibt noch: „Diese Nachricht wurde ohne Hilfe von KI geschrieben.“ Ja, was motiviert dich denn, am Ball zu bleiben, Janusz? Sprachenlernen ist ja auch ein Thema für dich, das dich seit Jahren beschäftigt. Wann hast du denn deine erste Sprache gelernt? David ist jetzt 22 und hat mit 19 angefangen. Wann hast du angefangen? Ich habe ...",
+      "zh": "因为我小时候作为难民四处漂泊，在三个国家成长并上学，所以我没有毕业证书，到了德国不得不重新读中学。上完融入课程之后，我从九年级开始读起，目前正在读十年级，准备拿主体中学毕业证（Hauptschulabschluss）。前不久我刚考完 B2 德语考试，正在等成绩。之后我想开始接受护理职业培训。你们的工作改变了我的生活，多亏你们的帮助，我的日子越来越好了。”天哪，太暖心了！而且 David 最后还特意注明：“这封信是在没有借助人工智能的情况下写的。”那么 Janusz，是什么激励你一直坚持下去的呢？学语言也是多年来一直伴随着你的话题。你是几岁开始学第一门外语的？David 现在 22 岁，19 岁开始学德语。你是啥时候开始的？我呢……",
+      "en": "Since I was on the move a lot as a refugee child and grew up and went to school in three countries, I don't have a school-leaving certificate and have to repeat school in Germany. After my integration course I started in 9th grade, and right now I'm doing 10th grade for my Hauptschulabschluss. Recently I took the B2 exam and am waiting for the results. After that I want to start a nursing apprenticeship. Your work has changed my life, and things have been getting better and better for me thanks to your help.\" Oh, how sweet! And David even adds: \"This message was written without the help of AI.\" So what motivates you to stay on the ball, Janusz? Language learning has been a big topic for you for years too. When did you learn your first foreign language? David is 22 now and started at 19. When did you start? I..."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1540,
+      "time": "25:40",
+      "de": "Ich glaube in der sechsten Klasse oder so, da bekamen wir in der Grundschule Russisch. Das war so mit zehn ungefähr. Ja, Russisch als eine Fremdsprache. Und wolltest du Russisch lernen? Unbedingt, ja. Und hat das geklappt? Nein. Also am Anfang, ich fand das toll: „Eto traktor.“ Ja, am Anfang, aber später, als ich etwas älter wurde, ist mir klar geworden,",
+      "zh": "我记得好像是六年级左右，我们在小学开始学俄语，大概十岁吧。对，把俄语当外语来学。那你当时想学俄语吗？特别想啊！结果学成了吗？没成。一开始我觉得可有趣了，“Eto traktor”（俄语：这是一台拖拉机）。嗯，一开始挺喜欢，但后来稍微长大了一点，我明白了……",
+      "en": "I think in sixth grade or so, we got Russian in elementary school. That was around age ten. Yes, Russian as a foreign language. And did you want to learn Russian? Definitely, yes. And did it work out? No. Well, at first I thought it was great: \"Eto traktor\" [\"This is a tractor\"]. Yeah, at first—but later, as I got a bit older, I realized"
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1568,
+      "time": "26:08",
+      "de": "dass diese russische Sprache in der Schule, dass es ein Politikum ist sozusagen. Wir waren ein Land in dieser kommunistischen Ländersammlung und alle sollten untereinander sich auf Russisch verständigen können. Und ich fand das nicht richtig als junger Mann und habe dann Russisch boykottiert. So wirksam, dass ich bis heute weder Russisch spreche noch die Buchstaben kann. Und das war auch der Grund, warum ich dann später aus einem Gymnasium rausgeschmissen wurde. Das ist eigentlich meine Geschichte zum Erzählen. Die ist leider nicht so inspirierend für David, aber du hast tatsächlich Russisch boykottiert und hast deshalb deinen Schulabschluss nicht geschafft.",
+      "zh": "学校里教俄语这件事，说白了其实是个政治问题。我们当时属于那个共产主义国家阵营，要求所有国家之间都得用俄语沟通。我年轻气盛，觉得这不对劲，于是就开始抵制俄语。抵制得那叫一个彻底，直到今天我既不会说俄语，连西里尔字母都不认识。而这也成了后来我被文理中学开除的原因。其实这就是我能讲的故事啦。这故事对 David 来说恐怕不太励志吧——不过你真的因为抵制俄语而没能拿到高中毕业证啊！",
+      "en": "that having the Russian language in school was a political issue, so to speak. We were one country in that communist bloc, and everyone was supposed to communicate with each other in Russian. As a young man I didn't think that was right, so I boycotted Russian. So effectively that to this day I neither speak Russian nor know the letters. And that was also the reason I later got kicked out of a Gymnasium. That's basically my story to tell. That's unfortunately not super inspiring for David, though—you actually boycotted Russian and didn't finish your high school diploma because of it!"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1624,
+      "time": "27:04",
+      "de": "War es wirklich so, dass du nicht lernen wolltest oder nicht konntest? Nicht lernen wollte. Also du hast damals schon ... Aber ich wollte auch nicht ... Ich war kein guter Schüler, muss man sagen. Ich war als Kind nicht so sehr interessiert an manchen Fächern. Und dann war Russisch an der letzten Stelle sozusagen, gar nicht. Und die polnischen Russischlehrer ...",
+      "zh": "那当时真是你不想学，还是学不会？是不想学。也就是说你那时候就已经……不过我也确实不想……老实说我本来就不是个好学生。小时候我对不少科目都没什么兴趣，而俄语简直排在倒数第一，完全不感兴趣。而且波兰本地的俄语老师……",
+      "en": "Was it really that you didn't want to learn, or that you couldn't? Didn't want to learn. So even back then you... Well, I also just didn't want to... I wasn't a good student, I have to admit. As a kid I wasn't very interested in some subjects, and Russian was dead last, so to speak—zero interest. And the Polish Russian teachers..."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1652,
+      "time": "27:32",
+      "de": "tolerierten das. Das heißt, es hat gereicht, dass ich Polnisch gesprochen habe mit russischem Akzent, und dann war das so gerade okay – weiter. Dann aber hast du eigentlich bewiesen, dass du nicht ganz untalentiert bist, denn du hast dir dann selber Englisch beigebracht, weil du wolltest weg aus Polen. Das war dir schon recht früh klar. Ja, aber so ging es mir mit allen Fächern und mit allem",
+      "zh": "对此也都睁一只眼闭一只眼。也就是说，我只要操着一口俄语口音说波兰语就够混过去了，老师觉得勉强过关就放我走。不过后来你其实证明了自己并不是没有语言天赋，因为你自己自学了英语——当时你想离开波兰，你很早就打定了这个主意。对，其实我对待所有科目、对待所有事情都是这样，",
+      "en": "tolerated it. Meaning it was enough for me to speak Polish with a Russian accent, and that was barely okay—pass. Later, though, you actually proved you're not untalented at all, because you taught yourself English since you wanted to leave Poland. You knew that pretty early on. Yeah, but that's how it was for me with every subject and everything"
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1680,
+      "time": "28:00",
+      "de": "überhaupt. Wir beide glauben mittlerweile, dass ich heftiges ADHD hatte. ADHS. Ja, er kann sich das nicht merken. Ein Aufmerksamkeitsdefizitsyndrom. Genau. Und das heißt, für Sachen, für die ich mich interessiert habe, habe ich sehr viel getan und sehr viel gelernt. Und Fächer oder Sachen, für die ich mich nicht interessiert habe, die habe ich nicht angefasst, es war mir egal. Aber Englisch hast du doch selbstständig gelernt, ohne Schule. Absolut, ja. Das heißt, wie, was hast du da gemacht? Gelesen, gehört? Ich hab angefangen – ich hatte zu Hause, oder mein Vater hatte zu Hause, so ein Buch mit einer LP, also ja, mit den aufgenommenen Texten. Schallplatte. Schallplatte, ja.",
+      "zh": "全都是这样。我们俩现在都觉得我那时候大概有很严重的 ADHD。德语叫 ADHS！哈哈，他老是记不住。就是注意力缺陷多动障碍。没错！也就是说，凡是我感兴趣的东西，我就肯下大功夫、学得特别多；而我不感兴趣的学科或事情，我碰都不碰，爱咋咋地。不过英语你确实是完全没靠学校自学的呀。绝对是！那你是怎么学的，都做了些什么？靠读还是靠听？我一开始——我家里，或者说我爸爸家里有一本配着黑胶唱片（LP）的教材，里面录了课文朗读。黑胶唱片（Schallplatte）。对，黑胶唱片！",
+      "en": "in general. Both of us believe by now that I had severe ADHD. \"ADHS\" [in German]! Yeah, he can never remember it. Attention-deficit hyperactivity disorder. Exactly. And that meant for things I was interested in, I put in tons of effort and learned a huge amount. And for subjects or things I wasn't interested in, I didn't touch them—I couldn't care less. Yet you learned English completely on your own, without school. Absolutely, yes. So how—what did you do? Reading, listening? I started because I had at home—or my father had at home—this book with an LP, you know, with recorded texts. A vinyl record (\"Schallplatte\"). A vinyl record, yes."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1736,
+      "time": "28:56",
+      "de": "Und ich erinnere mich, mein erster Satz war: „This is a glass.“ Genau so, mit heftig britischem Akzent. Voll fantastisch. Und dann, als ich mich entschieden habe: „Okay, jetzt musst du aber Englisch lernen, du willst ja fliehen aus deinem Land“, dann habe ich angefangen, englische Lernbücher einzukaufen. Und ich hatte – keine Ahnung, vielleicht 100 Stück davon. Und dann habe ich mir vorgenommen: „Okay, ich fange jedes Buch an, so lange, bis ich dann nicht mehr mit Einfachheit weitergehen kann. Und dann nehme ich ein zweites Buch und fange wieder neu an. Und dann nehme ich das dritte Buch.“ Und das hat",
+      "zh": "我还记得我学会的第一句话是：“This is a glass.”（这是一个玻璃杯。）就是那样，带着浓浓的英伦腔！太赞了！后来当我下定决心“行，这下你非学英语不可了，你不是想逃离自己的国家吗”，我就开始四处买英语教材，我也不知道具体有多少，大概买了一百本吧！然后我给自己定了条规矩：“每本书我都从头开始读，一直读到我觉得不再轻松顺畅为止；然后我就换第二本书重新从头学，接着再换第三本。”结果这个方法……",
+      "en": "And I remember my very first sentence was, \"This is a glass.\" Just like that, with a heavy British accent. Totally fantastic! And then when I made up my mind—\"Okay, now you really have to learn English, because you want to flee your country\"—I started buying English textbooks. And I had, I don't know, maybe 100 of them. And I set myself a plan: \"Okay, I'll start each book and keep going until I can no longer move forward with ease. Then I'll grab a second book and start over again. And then I'll take the third book.\" And that"
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1792,
+      "time": "29:52",
+      "de": "voll funktioniert! Und dann irgendwann war ich so weit, dass ich schon ein ganzes Buch durchgearbeitet habe, und dann habe ich angefangen, die Übungen schriftlich zu schreiben, fertig zu machen. Also das waren richtige Lehrbücher mit Übungen drin? Ja, ja, genau. Das heißt, du hast eigentlich die Schule nachgeholt mit einem anderen Fach. Die Schule ja nicht, aber ich habe Englisch gelernt. Und später habe ich Deutsch gelernt und jetzt lerne ich Französisch. Und leider haben wir keine Zeit, damit ich euch erzählen würde, wie ich Französisch lerne, weil das ist nämlich eine sehr interessante Geschichte. Das müssen wir noch mal in einer anderen Episode machen. Oh ja. Du erstellst tatsächlich Songs zum Französischlernen? Das auch. Aber vor allem lasse ich mir jeden Tag einen Dialog schreiben durch ChatGPT.",
+      "zh": "特别管用！后来不知不觉间，我就到了能把一整本教材从头到尾学完的程度，而且开始动手把书里的书面练习都写完。也就是说那些都是带练习题的正规教材？对对，没错！那你其实等于换了门学科把功课补回来了呀。学校课程倒没补，但我把英语学会了。后来我又学了德语，现在我正在学法语。可惜今天没时间跟大家讲我是怎么学法语的，因为那真是个特别有意思的故事。那咱们以后一定要另找一期节目聊聊！好呀！你真的在自己创作歌曲来学法语吗？那只是其中之一，但最主要的是我每天让 ChatGPT 帮我写一段对话。",
+      "en": "worked like a charm! And eventually I got to the point where I worked all the way through an entire book, and then I started doing the exercises in writing and finishing them. So those were proper textbooks with exercises in them? Yes, yes, exactly. So you basically made up for school using a different subject. Well, not school itself, but I learned English. And later I learned German, and now I'm learning French. Unfortunately we don't have time for me to tell you how I'm learning French, because that's a really interesting story. We'll have to do that in another episode. Oh yes! Are you really creating songs to learn French? That too. But above all, I have ChatGPT write me a dialogue every day."
+    },
+    {
+      "type": "host",
+      "speaker": "Janusz & Cari",
+      "start_sec": 1848,
+      "time": "30:48",
+      "de": "Und dann versuche ich, das so witzig zu machen, dass Michał, ein Freund von mir, darüber lacht quasi. Es ist faszinierend da. Ich brauche diese Faszination. Bei mir darf es nicht langweilig sein, und bei euch ja auch nicht. Und deshalb, die ganze Kunst besteht darin, sich etwas auszudenken, was dich fasziniert. Das war wunderschön, Janusz. Danke, dass du uns diese Geschichte erzählt hast. Also unsere Motivation, unser Tipp zum Sprachenlernen ist: Denkt euch etwas aus oder findet etwas, was euch wirklich interessiert, wo ihr wirklich sagt: „Boah, da habe ich Bock drauf.“ Ja, interessiert – oder was ihr genießen könntet. Das Ganze zum Beispiel einfach etwas Lustiges machen. Was ich mit Michał mache, das ist einfach nur lustig. Sag mal jetzt was auf Französisch!",
+      "zh": "然后我会想方设法把对话编得特别搞笑，好让我的朋友 Michał 看了忍俊不禁。这过程特别有意思，我需要的就是这种着迷的感觉！对我来说绝不能无聊，对大家肯定也一样。所以全部的秘诀就在于：想出某种能让你真正着迷的方法。讲得太棒了，Janusz，谢谢你跟大家分享这段经历！所以我们的动力源泉、我们给学语言的建议就是：想出或者找到一件让你真正感兴趣的事，让你忍不住感叹“哇，这我太想干了（da habe ich Bock drauf）！”没错，要么让你感兴趣，要么让你乐在其中——比如干脆把整个过程变得好玩一点。我跟 Michał 一起玩的法语对话就纯粹特别逗。快现在说句法语听听！",
+      "en": "And then I try to make it so funny that Michał, a friend of mine, laughs about it. It's fascinating. I need that fascination. For me it can't be boring, and for you guys it shouldn't be either. And therefore the whole art lies in coming up with something that truly fascinates you. That was wonderful, Janusz. Thank you for telling us that story. So our motivation, our tip for language learning is: come up with something or find something that genuinely interests you, where you really say, \"Whoa, I'm totally up for that!\" Yes, interests you—or something you can enjoy. Simply turning the whole thing into something fun, for instance. What I do with Michał is just plain hilarious. Come on, say something in French right now!"
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1904,
+      "time": "31:44",
+      "de": "Wir wollen hören, ob das schon geklappt hat. Äh, je ne sais pas. Je ne comprends pas. Ja, Janusz! Ich muss sagen, das ist schon besser als das, was du vor einem Jahr konntest. Auf jeden Fall. Da konntest du nicht mal ein Wort richtig aussprechen. Merci. Au revoir, mon ami. Au revoir. Mes amis. Mes amis. Und bis zum nächsten Mal. War auch richtig schön, Janusz, mit dir. Ich freue mich. Und ...",
+      "zh": "我们要听听你学得有没有成效啦。呃，Je ne sais pas. Je ne comprends pas.（法语：我不知道。我听不懂。）哎呀，不错嘛 Janusz！我得说，这已经比你一年前强多了！绝对强多了，一年前你连一个词都发不准音呢。Merci. Au revoir, mon ami. Au revoir. Mes amis. Mes amis.（法语：谢谢。再见，我的朋友。再见。我的朋友们。）那咱们下期再见！Janusz，今天跟你搭档也特别开心。我也好开心！而且……",
+      "en": "We want to hear if it's already working. Uh, \"Je ne sais pas. Je ne comprends pas.\" [I don't know. I don't understand.] Yes, Janusz! I have to say, that's already better than what you could do a year ago. Definitely. Back then you couldn't even pronounce a single word properly. Merci. Au revoir, mon ami. Au revoir. Mes amis. Mes amis. And until next time! It was really lovely with you too, Janusz. I'm glad. And..."
+    },
+    {
+      "type": "host",
+      "speaker": "Cari & Janusz",
+      "start_sec": 1932,
+      "time": "32:12",
+      "de": "Auch unser Podcast ist in Fahrt gekommen. Fünf Minuten vor dem Ende. Ciao!",
+      "zh": "就连咱们这期播客也终于渐入佳境（in Fahrt gekommen）啦！就在结束前五分钟！拜拜！",
+      "en": "Even our podcast finally got up to speed! Five minutes before the end. Ciao!"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "die Arbeitsschutzschulung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "eine verpflichtende Weiterbildung oder Unterweisung über Sicherheits- und Gesundheitsregeln am Arbeitsplatz",
+      "meaning_zh": "职场安全培训，劳动保护培训",
+      "meaning_en": "workplace safety training, occupational safety course",
+      "quote_de": "[01:52] während er acht Stunden lang eine Arbeitsschutzschulung macht, sollten wir uns hier wenigstens so gut benehmen",
+      "example_de": "Alle neuen Mitarbeitenden müssen im ersten Monat eine Arbeitsschutzschulung absolvieren.",
+      "example_zh": "所有新员工在入职第一个月都必须完成一次职场安全培训。",
+      "example_en": "All new employees must complete a workplace safety training course during their first month.",
+      "audio_url": "audio/vocab/die_arbeitsschutzschulung_ca0e8f.m4a",
+      "audio_source": "tts",
+      "context_sec": 110,
+      "context_time": "01:50"
+    },
+    {
+      "word": "eine Münze werfen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine Entscheidung dem Zufall überlassen, indem man ein Geldstück in die Luft schnippt (Kopf oder Zahl)",
+      "meaning_zh": "掷硬币（决定某事）",
+      "meaning_en": "to flip / toss a coin",
+      "quote_de": "[00:56] Und dann haben wir eine Münze geworfen, Janusz.",
+      "example_de": "Weil wir uns nicht einigen konnten, welches Restaurant wir nehmen, haben wir einfach eine Münze geworfen.",
+      "example_zh": "因为我们商量不出到底去哪家餐厅，索性就掷硬币决定了。",
+      "example_en": "Because we couldn't agree on which restaurant to pick, we simply flipped a coin.",
+      "audio_url": "audio/vocab/eine_muenze_werfen_f80740.m4a",
+      "audio_source": "tts",
+      "context_sec": 54,
+      "context_time": "00:54"
+    },
+    {
+      "word": "fehl am Platz sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "an einem bestimmten Ort, in einer Rolle oder Situation völlig ungeeignet oder unpassend sein",
+      "meaning_zh": "格格不入，不合时宜，不适合某个位置或场合",
+      "meaning_en": "to be out of place, to be completely unsuited for a role or situation",
+      "quote_de": "[01:24] Lass uns ehrlich sein, also ich wäre da echt fehl am Platz, würde alle zuschnarchen und ich wäre ständig dagegen.",
+      "example_de": "Bei so einem streng formellen Empfang fühlte er sich in seinen Jeans völlig fehl am Platz.",
+      "example_zh": "在如此庄重正式的招待会上，穿着牛仔裤的他觉得自己格格不入。",
+      "example_en": "At such a strictly formal reception, he felt completely out of place in his jeans.",
+      "audio_url": "audio/vocab/fehl_am_platz_sein_96f848.m4a",
+      "audio_source": "tts",
+      "context_sec": 82,
+      "context_time": "01:22"
+    },
+    {
+      "word": "unterlassen",
+      "pos": "Verb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "etwas (oft nach einer Aufforderung oder aus Rücksicht) bewusst nicht tun; etwas bleiben lassen",
+      "meaning_zh": "停止做某事，克制不做，避免（较正式或带幽默严肃语气）",
+      "meaning_en": "to refrain from, to desist from, to omit doing",
+      "quote_de": "[01:24] Janusz, ich bitte dich, das Essen zu unterlassen, wenn wir hier schon für Manuel sitzen",
+      "example_de": "Bitte unterlassen Sie es, während der Vorstellung Fotos mit Blitz zu machen.",
+      "example_zh": "演出期间请勿使用闪光灯拍照。",
+      "example_en": "Please refrain from taking flash photographs during the performance.",
+      "ipa": "ˌʊntɐˈlasn̩",
+      "audio_url": "https://www.dwds.de/audio/006/unterlassen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 82,
+      "context_time": "01:22"
+    },
+    {
+      "word": "mampfen",
+      "pos": "Verb (umgangssprachlich)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "mit vollem Mund, hörbar und genüsslich essen",
+      "meaning_zh": "大口嚼，津津有味地大吃（口语）",
+      "meaning_en": "to munch, to chomp away (colloquial)",
+      "quote_de": "[01:52] Erzähl zumindest, was ich gerade gemampft habe.",
+      "example_de": "Die Kinder saßen auf dem Sofa und mampften zufrieden ihre frisch gebackenen Zimtschnecken.",
+      "example_zh": "孩子们坐在沙发上，心满意足地大口嚼着刚出炉的肉桂卷。",
+      "example_en": "The children sat on the sofa happily munching on their freshly baked cinnamon rolls.",
+      "ipa": "ˈmampfn̩",
+      "audio_url": "https://www.dwds.de/audio/044/mampfen.mp3",
+      "audio_source": "dwds",
+      "context_sec": 110,
+      "context_time": "01:50"
+    },
+    {
+      "word": "die Schleichwerbung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "ohne Plural",
+      "meaning_de": "versteckte, nicht als solche gekennzeichnete Werbung in Medien, Podcasts oder Filmen",
+      "meaning_zh": "隐性广告，软广告，变相广告",
+      "meaning_en": "surreptitious advertising, stealth marketing, undisclosed product placement",
+      "quote_de": "[02:48] Wenn wir eine Marke erwähnen, müssen wir auch andere Marken erwähnen, sonst wird das als Schleichwerbung gewertet.",
+      "example_de": "Influencer müssen bezahlte Kooperationen klar kennzeichnen, damit kein Vorwurf der Schleichwerbung entsteht.",
+      "example_zh": "网红必须明确标明付费合作内容，以免招致隐性广告的指控。",
+      "example_en": "Influencers have to clearly label paid partnerships so they aren't accused of stealth advertising.",
+      "ipa": "ˈʃlaɪ̯çvɛʁbʊŋ",
+      "audio_url": "https://www.dwds.de/audio/026/die_Schleichwerbung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 166,
+      "context_time": "02:46"
+    },
+    {
+      "word": "sich etwas vornehmen",
+      "pos": "Verb (reflexiv, trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "den festen Entschluss fassen, etwas Bestimmtes zu tun oder ein Ziel zu erreichen",
+      "meaning_zh": "下定决心做某事，计划打算做某事（sich 为第三格 Dativ）",
+      "meaning_en": "to resolve to do something, to set oneself a goal",
+      "quote_de": "[02:48] Und ich habe mir vorgenommen, dass diese Episode richtig gut wird",
+      "example_de": "Ich habe mir für dieses Jahr vorgenommen, jeden Tag mindestens fünfzehn Minuten Deutsch zu lesen.",
+      "example_zh": "我今年给自己定了个目标：每天至少读十五分钟德语。",
+      "example_en": "I've resolved for this year to read German for at least fifteen minutes every day.",
+      "audio_url": "audio/vocab/sich_etwas_vornehmen_799d4b.m4a",
+      "audio_source": "tts",
+      "context_sec": 166,
+      "context_time": "02:46"
+    },
+    {
+      "word": "in Fahrt kommen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "Ausdruck der Woche: nach einem langsamen oder zähen Start allmählich Schwung aufnehmen, lebhaft werden und gut laufen",
+      "meaning_zh": "（本周地道表达）进入状态，渐入佳境，活跃起来，步入正轨",
+      "meaning_en": "to get up to speed, to pick up momentum, to get into a groove",
+      "quote_de": "[04:12] Und der Ausdruck der Woche ist „in Fahrt kommen“.",
+      "example_de": "Anfangs war die Diskussion ziemlich steif, aber nach der ersten Pause kam das Gespräch richtig in Fahrt.",
+      "example_zh": "一开始讨论气氛相当拘谨，但第一次茶歇过后，大家聊得渐入佳境。",
+      "example_en": "At first the discussion was pretty stiff, but after the first break the conversation really picked up momentum.",
+      "audio_url": "audio/vocab/in_fahrt_kommen_50eedb.m4a",
+      "audio_source": "tts",
+      "context_sec": 250,
+      "context_time": "04:10"
+    },
+    {
+      "word": "der Zwischenfall",
+      "pos": "Nomen (m.)",
+      "article": "der",
+      "plural": "¨-e",
+      "meaning_de": "ein unerwartetes, meist unangenehmes oder gefährliches Ereignis, das einen normalen Ablauf stört",
+      "meaning_zh": "突发事件，意外插曲，摩擦事件",
+      "meaning_en": "incident, untoward occurrence",
+      "quote_de": "[07:28] Es gibt immer mal wieder Zwischenfälle mit Drohnen und auch andere Zwischenfälle, auch in der Ostsee.",
+      "example_de": "Die Demonstration verlief zum Glück friedlich und ohne größere Zwischenfälle.",
+      "example_zh": "所幸这场游行示威和平进行，没有发生大的意外事件。",
+      "example_en": "Fortunately, the demonstration took place peacefully and without any major incidents.",
+      "ipa": "ˈt͡svɪʃn̩ˌfal",
+      "audio_url": "https://www.dwds.de/audio/006/der_Zwischenfall.mp3",
+      "audio_source": "dwds",
+      "context_sec": 446,
+      "context_time": "07:26"
+    },
+    {
+      "word": "die Schattenflotte",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "eine Gruppe von Schiffen (oft ältere Tanker) mit verschleierten Eigentümerstrukturen, die Sanktionen umgehen oder verdeckt operieren",
+      "meaning_zh": "影子舰队（常用于地缘政治新闻，指隐匿所有权以规避制裁或秘密行动的船队）",
+      "meaning_en": "shadow fleet",
+      "quote_de": "[07:28] es gibt ja in der Ostsee auch so eine Schattenflotte, die dem Militär aus Russland zugerechnet wird.",
+      "example_de": "Europäische Behörden beobachten die Bewegungen der sogenannten Schattenflotte in der Ostsee sehr genau.",
+      "example_zh": "欧洲各国主管部门正密切监视波罗的海中所谓“影子舰队”的动向。",
+      "example_en": "European authorities are closely monitoring the movements of the so-called shadow fleet in the Baltic Sea.",
+      "ipa": "ˈʃatn̩ˌflɔtə",
+      "audio_url": "audio/vocab/die_schattenflotte_107336.m4a",
+      "audio_source": "tts",
+      "context_sec": 446,
+      "context_time": "07:26"
+    },
+    {
+      "word": "mutmaßlich",
+      "pos": "Adjektiv / Adverb",
+      "article": "",
+      "plural": "",
+      "meaning_de": "nach bisherigen Erkenntnissen wahrscheinlich, aber noch nicht abschließend bewiesen (häufig in Nachrichten)",
+      "meaning_zh": "涉嫌的，疑似的，据推测的（新闻高频词）",
+      "meaning_en": "alleged, suspected, presumed",
+      "quote_de": "[07:56] gab es einen Vorfall in Estland, wo mutmaßlich russische Agenten versucht haben, eine Fabrik anzuzünden",
+      "example_de": "Die Polizei hat den mutmaßlichen Täter noch am selben Abend festgenommen.",
+      "example_zh": "警方就在当天晚上逮捕了这名嫌疑人。",
+      "example_en": "The police arrested the suspected perpetrator that very same evening.",
+      "ipa": "ˈmuːtˌmaːslɪç",
+      "audio_url": "https://www.dwds.de/audio/010/mutmasslich.mp3",
+      "audio_source": "dwds",
+      "context_sec": 474,
+      "context_time": "07:54"
+    },
+    {
+      "word": "die Bedrohung",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "eine ernsthafte Gefahr für die Sicherheit, Existenz oder Stabilität von Menschen oder Staaten",
+      "meaning_zh": "威胁，危险，恐吓",
+      "meaning_en": "threat, menace",
+      "quote_de": "[07:56] Ja, was sagst du denn generell zu der Bedrohung Europas durch Russland?",
+      "example_de": "Viele Fachleute sehen Cyberangriffe als eine wachsende Bedrohung für die kritische Infrastruktur.",
+      "example_zh": "许多专家将网络攻击视为对关键基础设施日益严峻的威胁。",
+      "example_en": "Many experts view cyberattacks as a growing threat to critical infrastructure.",
+      "ipa": "bəˈdʁoːʊŋ",
+      "audio_url": "https://www.dwds.de/audio/002/die_Bedrohung.mp3",
+      "audio_source": "dwds",
+      "context_sec": 474,
+      "context_time": "07:54"
+    },
+    {
+      "word": "berechtigt",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "gut begründet, nachvollziehbar und zu Recht bestehend",
+      "meaning_zh": "合情合理的，有正当理由的，有资格的",
+      "meaning_en": "justified, legitimate, warranted",
+      "quote_de": "[08:52] Es gibt ganz klar eine sehr gefährliche Situation und es ist berechtigt, dass Menschen denken ...",
+      "example_de": "Deine Sorge wegen der knappen Frist ist absolut berechtigt; wir sollten das Projekt besser planen.",
+      "example_zh": "你对截止日期太紧的担忧完全合情合理，我们应该更妥善地规划这个项目。",
+      "example_en": "Your concern about the tight deadline is completely justified; we should plan the project better.",
+      "ipa": "bəˈʀɛçtɪçt",
+      "audio_url": "https://www.dwds.de/audio/004/berechtigt.mp3",
+      "audio_source": "dwds",
+      "context_sec": 530,
+      "context_time": "08:50"
+    },
+    {
+      "word": "sich etwas ausmalen",
+      "pos": "Verb (reflexiv, trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich eine Situation, Zukunft oder ein Szenario lebhaft in der Fantasie vorstellen",
+      "meaning_zh": "在脑海中勾勒、设想、想象（常指美好的幻想或可怕的后果）",
+      "meaning_en": "to picture, to imagine vividly (scenarios or outcomes)",
+      "quote_de": "[09:48] Es ist so schrecklich, dass ich mir keine Szenarien ausmale.",
+      "example_de": "Ich will mir gar nicht ausmalen, was passiert wäre, wenn wir den letzten Zug verpasst hätten.",
+      "example_zh": "我简直不敢想象，要是我们错过了末班火车会怎么样。",
+      "example_en": "I don't even want to imagine what would have happened if we had missed the last train.",
+      "audio_url": "audio/vocab/sich_etwas_ausmalen_11c695.m4a",
+      "audio_source": "tts",
+      "context_sec": 586,
+      "context_time": "09:46"
+    },
+    {
+      "word": "die Desinformation",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-en",
+      "meaning_de": "absichtlich verbreitete falsche oder irreführende Informationen, um die öffentliche Meinung zu manipulieren",
+      "meaning_zh": "虚假信息，蓄意造谣的误导信息",
+      "meaning_en": "disinformation",
+      "quote_de": "[12:08] aber ich finde es auch ganz schlimm, die Bedrohung durch Desinformationen, die wir haben in der Welt",
+      "example_de": "In sozialen Netzwerken verbreitet sich gezielte Desinformation oft deutlich schneller als überprüfte Fakten.",
+      "example_zh": "在社交网络上，蓄意散布的虚假信息往往比经过核实的事实传播得快得多。",
+      "example_en": "On social media, targeted disinformation often spreads much faster than verified facts.",
+      "ipa": "ˈdɛsˌʔɪnfɔʁmaˈt͡si̯oːn",
+      "audio_url": "https://www.dwds.de/audio/101/die_Desinformation.mp3",
+      "audio_source": "dwds",
+      "context_sec": 726,
+      "context_time": "12:06"
+    },
+    {
+      "word": "jemanden / etwas ins Herz schließen",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "eine Person, einen Ort oder eine Sache sehr lieb gewinnen und eine tiefe Zuneigung entwickeln",
+      "meaning_zh": "深深爱上某人/某地，把……记挂在心底，特别喜爱",
+      "meaning_en": "to take someone/something to one's heart, to grow very fond of",
+      "quote_de": "[14:56] weil ich eine Stadt richtig ins Herz geschlossen habe, und zwar Auckland.",
+      "example_de": "Schon nach wenigen Tagen hatten wir das kleine Bergdorf und seine herzlichen Bewohner ins Herz geschlossen.",
+      "example_zh": "才待了短短几天，我们就深深爱上了这座小山村和热情淳朴的村民们。",
+      "example_en": "After just a few days, we had taken the little mountain village and its warm-hearted residents to our hearts.",
+      "ipa": "ˈjeːmant",
+      "audio_url": "https://www.dwds.de/audio/001/jemand.mp3",
+      "audio_source": "dwds",
+      "context_sec": 894,
+      "context_time": "14:54"
+    },
+    {
+      "word": "das Mitbringsel",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "-",
+      "meaning_de": "ein kleines Geschenk oder Andenken, das man von einer Reise oder bei einem Besuch mitbringt",
+      "meaning_zh": "伴手礼，纪念品，随手带的小礼物",
+      "meaning_en": "souvenir, small gift brought back from a trip or for a host",
+      "quote_de": "[17:44] Ein andauerndes Mitbringsel, sagt man das so auf Deutsch? Ja, ein nachhaltiges Mitbringsel.",
+      "example_de": "Aus unserem Urlaub in Portugal haben wir Olivenöl und Keramik als Mitbringsel für unsere Freunde mitgebracht.",
+      "example_zh": "我们从葡萄牙度假回来时，给朋友们带了橄榄油和陶器作为伴手礼。",
+      "example_en": "From our vacation in Portugal, we brought back olive oil and ceramics as little gifts for our friends.",
+      "ipa": "ˈmɪtbʀɪŋzl̩",
+      "audio_url": "https://www.dwds.de/audio/019/das_Mitbringsel.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1062,
+      "context_time": "17:42"
+    },
+    {
+      "word": "nachhaltig",
+      "pos": "Adjektiv",
+      "article": "",
+      "plural": "",
+      "meaning_de": "1. über lange Zeit hinweg wirkend und bleibend; 2. umweltschonend und ressourcensparend",
+      "meaning_zh": "1. 深远的，持久的，历久弥新的；2. 可持续的，环保的",
+      "meaning_en": "1. lasting, enduring; 2. sustainable",
+      "quote_de": "[17:44] das Land, was mich am meisten beeindruckt hat, ist immer noch ganz nachhaltig Namibia.",
+      "example_de": "Das Auslandssemester hat meinen Blick auf andere Kulturen nachhaltig geprägt.",
+      "example_zh": "在国外交换学习的那个学期，对我观察其他文化的视角产生了深远影响。",
+      "example_en": "The semester abroad had a lasting impact on my perspective on other cultures.",
+      "ipa": "ˈnaːχhaltɪç",
+      "audio_url": "https://www.dwds.de/audio/003/nachhaltig.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1062,
+      "context_time": "17:42"
+    },
+    {
+      "word": "die Bevölkerungsdichte",
+      "pos": "Nomen (f.)",
+      "article": "die",
+      "plural": "-n",
+      "meaning_de": "die durchschnittliche Anzahl der Einwohner pro Quadratkilometer in einem Gebiet oder Land",
+      "meaning_zh": "人口密度",
+      "meaning_en": "population density",
+      "quote_de": "[18:40] Also das Land mit der zweitgeringsten Bevölkerungsdichte nach der Mongolei.",
+      "example_de": "Während Großstädte eine sehr hohe Bevölkerungsdichte aufweisen, leben auf dem Land nur wenige Menschen pro Quadratkilometer.",
+      "example_zh": "大城市人口密度极高，而在乡村地区每平方公里只住着寥寥数人。",
+      "example_en": "While major cities have a very high population density, only a few people per square kilometer live in rural areas.",
+      "ipa": "bəˈfœlkəʀʊŋsˌdɪçtə",
+      "audio_url": "https://www.dwds.de/audio/020/die_Bevoelkerungsdichte.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1118,
+      "context_time": "18:38"
+    },
+    {
+      "word": "gut aufgehoben sein",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "sich an einem Ort oder bei jemandem sicher, wohl und bestens betreut fühlen",
+      "meaning_zh": "得到妥善照顾，让人放心、有安全感，处于可靠之手",
+      "meaning_en": "to be in good hands, to feel safe and well cared for",
+      "quote_de": "[19:08] Die Touristen fühlen sich da absolut sicher und absolut gut aufgehoben.",
+      "example_de": "In dieser Kinderarztpraxis fühlen sich sowohl die Kinder als auch die Eltern immer gut aufgehoben.",
+      "example_zh": "在这家儿科诊所里，无论是孩子还是家长总能感到非常踏实放心。",
+      "example_en": "At this pediatric clinic, both the children and the parents always feel in good hands.",
+      "audio_url": "audio/vocab/gut_aufgehoben_sein_e658b2.m4a",
+      "audio_source": "tts",
+      "context_sec": 1146,
+      "context_time": "19:06"
+    },
+    {
+      "word": "am Ball bleiben",
+      "pos": "Verb / Redewendung",
+      "article": "",
+      "plural": "",
+      "meaning_de": "konsequent weitermachen, nicht aufgeben und eine Aufgabe oder ein Ziel dauerhaft verfolgen",
+      "meaning_zh": "持之以恒，紧跟不放，坚持下去不半途而废",
+      "meaning_en": "to stay on the ball, to stick with it, to keep at it",
+      "quote_de": "[23:48] Meine Frage ist: Was inspiriert und motiviert euch, am Ball zu bleiben, besonders beim Sprachenlernen?",
+      "example_de": "Beim Lernen einer Fremdsprache ist es wichtiger, täglich zehn Minuten am Ball zu bleiben, als einmal im Monat stundenlang zu pauken.",
+      "example_zh": "学外语时，每天坚持学十分钟比一个月突击死记硬背好几个小时重要得多。",
+      "example_en": "When learning a foreign language, sticking with it for ten minutes a day is more important than cramming for hours once a month.",
+      "audio_url": "audio/vocab/am_ball_bleiben_76be99.m4a",
+      "audio_source": "tts",
+      "context_sec": 1426,
+      "context_time": "23:46"
+    },
+    {
+      "word": "das Politikum",
+      "pos": "Nomen (n.)",
+      "article": "das",
+      "plural": "Politika",
+      "meaning_de": "ein Sachverhalt oder eine Angelegenheit von großer politischer Brisanz und Bedeutung",
+      "meaning_zh": "政治问题，具有高度政治敏感性的事件",
+      "meaning_en": "political issue, politically charged matter",
+      "quote_de": "[26:08] dass diese russische Sprache in der Schule, dass es ein Politikum ist sozusagen.",
+      "example_de": "Die Schließung des örtlichen Krankenhauses entwickelte sich kurz vor der Wahl zu einem großen Politikum.",
+      "example_zh": "在选举前夕，当地医院关停一事演变成了一个重大的政治议题。",
+      "example_en": "The closure of the local hospital turned into a major political issue shortly before the election.",
+      "ipa": "poˈliːtikʊm",
+      "audio_url": "https://www.dwds.de/audio/012/das_Politikum.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1566,
+      "context_time": "26:06"
+    },
+    {
+      "word": "durcharbeiten",
+      "pos": "Verb (trennbar)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "ein Buch, Material oder eine Aufgabe gründlich von Anfang bis Ende bearbeiten und vollständig erledigen",
+      "meaning_zh": "从头到尾彻底学完/处理完（教材、资料等）；也可指连续工作不休息",
+      "meaning_en": "to work thoroughly through (a book or material) from start to finish",
+      "quote_de": "[29:52] und dann irgendwann war ich so weit, dass ich schon ein ganzes Buch durchgearbeitet habe",
+      "example_de": "Vor der Prüfung habe ich das gesamte Grammatikheft Kapitel für Kapitel durchgearbeitet.",
+      "example_zh": "考试前，我把整本语法练习册一章一章彻底刷完了。",
+      "example_en": "Before the exam, I worked through the entire grammar workbook chapter by chapter.",
+      "ipa": "ˈdʊʁçʔaʁˌbaɪ̯tn̩",
+      "audio_url": "https://www.dwds.de/audio/029/durcharbeiten_1.mp3",
+      "audio_source": "dwds",
+      "context_sec": 1790,
+      "context_time": "29:50"
+    },
+    {
+      "word": "auf etwas Bock haben",
+      "pos": "Verb / Redewendung (umgangssprachlich)",
+      "article": "",
+      "plural": "",
+      "meaning_de": "große Lust, Begeisterung und Motivation auf eine bestimmte Sache oder Aktivität haben",
+      "meaning_zh": "对某事超有兴致、特别想做（地道口语，常作 „da habe ich Bock drauf“）",
+      "meaning_en": "to be really up for / keen on something (colloquial)",
+      "quote_de": "[30:48] findet etwas, was euch wirklich interessiert, wo ihr wirklich sagt: „Boah, da habe ich Bock drauf.“",
+      "example_de": "Hast du am Samstag Bock auf eine lange Radtour an den See?",
+      "example_zh": "这周六你有没有兴致来一场去湖边的长途骑行？",
+      "example_en": "Are you up for a long bike ride to the lake on Saturday?",
+      "audio_url": "audio/vocab/auf_etwas_bock_haben_7a315d.m4a",
+      "audio_source": "tts",
+      "context_sec": 1846,
+      "context_time": "30:46"
+    }
+  ],
+  "exercises": {
+    "source_note": "精选自测练习（基于 Easy German 第 711 期音频与转写）",
+    "sections": [
+      {
+        "title_de": "I. Hörverständnis: Was wird im Podcast gesagt? Kreuzen Sie die richtige Antwort an.",
+        "title_zh": "一、听力理解：请根据播客内容选择正确答案",
+        "type": "mcq",
+        "items": [
+          {
+            "number": 1,
+            "prompt_de": "Warum ist Manuel in dieser Episode nicht dabei?",
+            "prompt_zh": "为什么 Manuel 没有参与录制本期播客？",
+            "options": [
+              "Er hat seinen Urlaub um eine weitere Woche verlängert.",
+              "Er nimmt an einer achtstündigen Arbeitsschutzschulung teil, weil er beim Münzwurf gegen Cari verloren hat.",
+              "Er organisiert im Hintergrund als Regieassistent die Technik."
+            ],
+            "answer": "Er nimmt an einer achtstündigen Arbeitsschutzschulung teil, weil er beim Münzwurf gegen Cari verloren hat.",
+            "explanation_zh": "公司必须有一位总经理参加长达八小时的职场安全培训（Arbeitsschutzschulung）。Cari 和 Manuel 两人掷硬币决定由谁去，结果 Manuel 输了；而两人出于善意根本没把 Janusz 纳入掷硬币范围。"
+          },
+          {
+            "number": 2,
+            "prompt_de": "Wie entsteht in der Episode die Erklärung zum Ausdruck der Woche „in Fahrt kommen“?",
+            "prompt_zh": "本期“每周地道表达” in Fahrt kommen 是如何引出来的？",
+            "options": [
+              "Janusz sagt über die Episode „die kommt nicht ins Fahrt“, woraufhin Cari den Fehler korrigiert und die Redewendung erklärt.",
+              "Ein Hörer aus Polen schickt eine Sprachnachricht und fragt nach der Bedeutung des Ausdrucks.",
+              "Cari erzählt von einer Autofahrt in Namibia, bei der ihr Wagen nicht ansprang."
+            ],
+            "answer": "Janusz sagt über die Episode „die kommt nicht ins Fahrt“, woraufhin Cari den Fehler korrigiert und die Redewendung erklärt.",
+            "explanation_zh": "Janusz 调侃节目迟迟热不起来时说成了 „die kommt nicht ins Fahrt“，Cari 立刻纠正为 „in Fahrt kommen“，并解释其原指车船从静止到滚动加速的过程，常用来比喻起步缓慢但渐入佳境。"
+          },
+          {
+            "number": 3,
+            "prompt_de": "Worin unterscheiden sich Cari und Janusz bei ihrer Antwort auf Kamilas Frage zur russischen Bedrohung?",
+            "prompt_zh": "在回答波兰听众 Kamila 关于俄罗斯威胁的提问时，Cari 和 Janusz 的态度有何不同？",
+            "options": [
+              "Cari hält die Lage für völlig harmlos, während Janusz täglich stundenlang politische Nachrichten verfolgt.",
+              "Janusz meidet politische Nachrichten bewusst, um seine Zeit für Musik, Sport und Kultur zu nutzen, während Cari Nachrichten intensiv verfolgt und die Bedrohung durch Russland sowie Desinformation sehr akut sieht.",
+              "Beide sind sich einig, dass man sich überhaupt nicht über Politik informieren sollte."
+            ],
+            "answer": "Janusz meidet politische Nachrichten bewusst, um seine Zeit für Musik, Sport und Kultur zu nutzen, während Cari Nachrichten intensiv verfolgt und die Bedrohung durch Russland sowie Desinformation sehr akut sieht.",
+            "explanation_zh": "66 岁的 Janusz 表示自己必须理性分配时间给唱歌、弹吉他、运动和文化生活，刻意远离令人压抑的政治新闻；而 Cari 则认为俄罗斯的挑衅与虚假信息构成了紧迫威胁，乌克兰人根本没有“选择不关心政治”的余地。"
+          },
+          {
+            "number": 4,
+            "prompt_de": "Welche Länder haben Janusz und Cari auf ihren Reisen jeweils am meisten beeindruckt?",
+            "prompt_zh": "在回答 Alex 的问题时，Janusz 和 Cari 各自表示哪个国家给他们留下了最深印象？",
+            "options": [
+              "Janusz nennt Südkorea und Cari nennt Marokko.",
+              "Janusz nennt Neuseeland (besonders Auckland) und Cari nennt Namibia.",
+              "Beide nennen Australien, vor allem die Stadt Melbourne."
+            ],
+            "answer": "Janusz nennt Neuseeland (besonders Auckland) und Cari nennt Namibia.",
+            "explanation_zh": "Janusz 觉得新西兰宛如天堂，尤其喜爱奥克兰（还遗憾当时没请街头艺人伴奏唱歌）；Cari 则表示纳米比亚是她去的第一个欧洲以外的国家，辽阔的自然风光与热情幽默的人民改变了她的人生。"
+          },
+          {
+            "number": 5,
+            "prompt_de": "Wie hat sich Janusz nach seinem Russisch-Boykott in der Schule selbst Englisch beigebracht?",
+            "prompt_zh": "Janusz 在学校抵制俄语之后，是如何自学英语的？",
+            "options": [
+              "Er hat eine teure Sprachschule in London besucht.",
+              "Er begann mit einem Buch samt Schallplatte („This is a glass“) und kaufte rund 100 Lehrbücher, die er jeweils so weit las, wie es ihm leichtfiel, bis er schließlich ganze Bücher samt schriftlichen Übungen durcharbeiten konnte.",
+              "Er ließ sich schon damals jeden Tag Dialoge von ChatGPT schreiben."
+            ],
+            "answer": "Er begann mit einem Buch samt Schallplatte („This is a glass“) und kaufte rund 100 Lehrbücher, die er jeweils so weit las, wie es ihm leichtfiel, bis er schließlich ganze Bücher samt schriftlichen Übungen durcharbeiten konnte.",
+            "explanation_zh": "Janusz 先靠家里一本配黑胶唱片的书入门，接着买了上百本英语教材，每本读到不顺畅就换下一本重头再来，循序渐进直到能完整学完一整本教材并完成书面练习。（用 ChatGPT 编搞笑对话则是他现在学法语的方法。）"
+          }
+        ]
+      },
+      {
+        "title_de": "II. Lückentext: Ergänzen Sie die Sätze mit den passenden Ausdrücken aus dem Wortkasten!",
+        "title_zh": "二、选词填空：请从词库中选出合适词汇填入空白处",
+        "type": "cloze",
+        "word_bank": [
+          "am Ball bleiben",
+          "Bevölkerungsdichte",
+          "Desinformation",
+          "gut aufgehoben",
+          "in Fahrt kommen",
+          "ins Herz geschlossen"
+        ],
+        "items": [
+          {
+            "number": 1,
+            "text_de": "Am Anfang wirkte die Episode etwas zäh, doch durch die spannenden Hörerfragen konnte das Gespräch endlich richtig _______.",
+            "answer": "in Fahrt kommen",
+            "explanation_zh": "in Fahrt kommen 与情态动词 konnte 搭配用不定式，意为“进入状态、渐入佳境、活跃起来”，正是本期每周表达。"
+          },
+          {
+            "number": 2,
+            "text_de": "Cari betont, dass neben militärischen Provokationen auch gezielte _______ in den Medien eine ernste Gefahr darstellt.",
+            "answer": "Desinformation",
+            "explanation_zh": "die Desinformation 指“蓄意散布的虚假信息”，正对应 Cari 对媒体宣传战的担忧。"
+          },
+          {
+            "number": 3,
+            "text_de": "Obwohl er sich kaum noch an den Namen erinnern konnte, hat Janusz die neuseeländische Stadt Auckland richtig _______.",
+            "answer": "ins Herz geschlossen",
+            "explanation_zh": "etwas / jemanden ins Herz schließen 是固定搭配，意为“深深爱上、把……珍藏在心底”。"
+          },
+          {
+            "number": 4,
+            "text_de": "Namibia hat nach der Mongolei die zweitgeringste _______ der Welt, weshalb man dort endlose weite Landschaften erlebt.",
+            "answer": "Bevölkerungsdichte",
+            "explanation_zh": "die Bevölkerungsdichte 意为“人口密度”，与 zweitgeringste（第二低）搭配准确描述纳米比亚地广人稀的特点。"
+          },
+          {
+            "number": 5,
+            "text_de": "Dank der sehr guten touristischen Infrastruktur und der herzlichen Menschen fühlen sich Reisende in Namibia absolut sicher und _______.",
+            "answer": "gut aufgehoben",
+            "explanation_zh": "sich gut aufgehoben fühlen 意为“感到踏实放心、得到妥善照顾”。"
+          },
+          {
+            "number": 6,
+            "text_de": "David möchte wissen, wie man beim Deutschlernen trotz Stress und Rückschlägen motiviert _______ kann.",
+            "answer": "am Ball bleiben",
+            "explanation_zh": "am Ball bleiben 意为“坚持下去、不半途而废”，是 David 来信中的关键词。"
+          }
+        ]
+      },
+      {
+        "title_de": "III. Redewendungen zuordnen: Verbinden Sie jede Redewendung aus der Episode mit der passenden Erklärung.",
+        "title_zh": "三、表达匹配：将本期播客中的地道惯用语与正确德语释义连线",
+        "type": "matching",
+        "items": [
+          {
+            "number": 1,
+            "term": "in Fahrt kommen",
+            "match": "c. nach einem langsamen Start allmählich Schwung aufnehmen und richtig loslegen.",
+            "meaning_zh": "进入状态，渐入佳境，活跃起来",
+            "answer": "1 c",
+            "explanation_zh": "本期“Ausdruck der Woche”，比喻事情或对话从慢热逐渐变得顺畅热烈。"
+          },
+          {
+            "number": 2,
+            "term": "fehl am Platz sein",
+            "match": "e. für eine bestimmte Aufgabe, Rolle oder Situation völlig ungeeignet sein.",
+            "meaning_zh": "格格不入，不适合某个位置或场合",
+            "answer": "2 e",
+            "explanation_zh": "Janusz 坦言自己要是去参加八小时的职场安全培训，准会睡着打呼噜，完全是 „fehl am Platz“。"
+          },
+          {
+            "number": 3,
+            "term": "am Ball bleiben",
+            "match": "a. trotz Schwierigkeiten dranbleiben, nicht aufgeben und konsequent weiterüben.",
+            "meaning_zh": "持之以恒，坚持不懈，紧跟不放",
+            "answer": "3 a",
+            "explanation_zh": "来自球类运动比喻，学语言、做项目时形容长期坚持不放弃。"
+          },
+          {
+            "number": 4,
+            "term": "etwas ins Herz schließen",
+            "match": "d. eine Person, einen Ort oder eine Sache sehr lieb gewinnen.",
+            "meaning_zh": "深深爱上，特别喜爱",
+            "answer": "4 d",
+            "explanation_zh": "Janusz 用此语形容自己对新西兰奥克兰一见倾心的深厚感情。"
+          },
+          {
+            "number": 5,
+            "term": "auf etwas Bock haben",
+            "match": "b. (umgangssprachlich) große Lust und Motivation für eine Aktivität verspüren.",
+            "meaning_zh": "（口语）对某事超有兴致、特别想做",
+            "answer": "5 b",
+            "explanation_zh": "Cari 总结学语言秘诀时用到 „Boah, da habe ich Bock drauf“，是德国日常口语中表达热忱的高频用法。"
+          }
+        ]
+      }
+    ]
+  }
+}
