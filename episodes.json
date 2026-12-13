@@ -10,7 +10,7 @@
     "source_url": "https://www.goethe.de/en/spr/sbp/eur/pod.html",
     "rss_url": "https://goethe-institut.stationista.com/feeds/kurz-buendig",
     "episode_prefix": "Folge ",
-    "last_updated": "2026-12-08"
+    "last_updated": "2026-12-13"
   },
   "episodes": [
     {
@@ -13252,7 +13252,7 @@
       "source_url": "https://www.goethe.de/en/spr/sbp/eur/pod.html",
       "rss_url": "https://goethe-institut.stationista.com/feeds/kurz-buendig",
       "episode_prefix": "Folge ",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-13",
       "episodes": [
         {
           "id": "folge-1",
@@ -26493,7 +26493,7 @@
       "source_url": "https://www.easygerman.fm/",
       "rss_url": "https://proxyfeed.svmaudio.com/feeds/easygerman/feed.xml",
       "episode_prefix": "#",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-13",
       "episodes": [
         {
           "id": "eg-716",

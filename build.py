@@ -256,6 +256,47 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       text-overflow: ellipsis;
     }
 
+    .ep-progress-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      margin-top: 5px;
+      font-size: 11px;
+      color: var(--accent-dark);
+    }
+    .ep-progress-row.done { color: var(--ok-text); }
+    .ep-progress-track {
+      flex: 1;
+      height: 4px;
+      border-radius: 999px;
+      background: var(--border);
+      overflow: hidden;
+    }
+    .ep-progress-fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 999px;
+    }
+
+    .resume-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent);
+      color: var(--accent-dark);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .resume-pill:hover {
+      background: var(--accent);
+      color: #fff;
+    }
+
     .sidebar-footer {
       border-top: 1px solid var(--border);
       padding-top: 10px;
@@ -1026,21 +1067,59 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       ? DATA.channels
       : [{ id: "goethe", badge: "Goethe-Institut", short_name: "歌德 · kurz & bündig", ...DATA.podcast, episodes: DATA.episodes || [] }];
 
+    const PROGRESS_KEY = "de-podcast-progress-v1";
+    const LAST_EP_KEY = "de-podcast-last-ep-v1";
+
+    function loadAllProgress() {
+      try { return JSON.parse(localStorage.getItem(PROGRESS_KEY) || "{}"); }
+      catch { return {}; }
+    }
+    function saveAllProgress(map) {
+      try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(map)); } catch {}
+    }
+    function getEpProgress(epId) {
+      if (!epId) return null;
+      return loadAllProgress()[epId] || null;
+    }
+    function setEpProgress(epId, patch) {
+      if (!epId) return;
+      const map = loadAllProgress();
+      map[epId] = { ...(map[epId] || {}), ...patch, updatedAt: Date.now() };
+      saveAllProgress(map);
+    }
+    function loadLastEpMap() {
+      try { return JSON.parse(localStorage.getItem(LAST_EP_KEY) || "{}"); }
+      catch { return {}; }
+    }
+    function saveLastEp(channelId, epId) {
+      if (!channelId || !epId) return;
+      const map = loadLastEpMap();
+      map[channelId] = epId;
+      try { localStorage.setItem(LAST_EP_KEY, JSON.stringify(map)); } catch {}
+    }
+
     const savedCh = localStorage.getItem("goethe-pod-channel");
     const initChannel = CHANNELS.find(c => c.id === savedCh) || CHANNELS[0];
+    const savedEpId = loadLastEpMap()[initChannel?.id];
+    const initEp = (initChannel?.episodes || []).find(e => e.id === savedEpId) || initChannel?.episodes?.[0];
 
     const state = {
       channelId: initChannel?.id || "goethe",
-      episodeId: initChannel?.episodes?.[0]?.id || null,
+      episodeId: initEp?.id || null,
       langs: { de: true, zh: true, en: true },
       layout: "columns",
       showLines: true,
+      clickToSeek: localStorage.getItem("de-podcast-click-seek") !== "false",
       showAnswers: false,
       search: "",
       fontSize: 15.5,
-      playbackRate: 1.0,
+      playbackRate: parseFloat(localStorage.getItem("de-podcast-rate") || "1.0") || 1.0,
       theme: localStorage.getItem("goethe-pod-theme") || "light"
     };
+
+    let audioSession = { epId: null, resumeApplied: true, pendingSec: 0 };
+    let currentEpTimeline = [];
+    let pendingAutoPlayOnRender = false;
 
     function getActiveChannel() {
       return CHANNELS.find(c => c.id === state.channelId) || CHANNELS[0];
@@ -1105,7 +1184,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       });
     }
 
-    function highlightAligned(blockIdx, srcLang, startIdx, endIdx, shouldScroll) {
+    function highlightAligned(blockIdx, srcLang, startIdx, endIdx, shouldScroll, jumpedSec = null) {
       clearAlignmentHighlights();
       const card = document.querySelector(`.block-card[data-block-idx="${blockIdx}"]`);
       if (!card) return;
@@ -1159,8 +1238,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       if (srcLang === "de" && (matchedTexts.zh.length || matchedTexts.en.length)) {
         const toast = document.getElementById("match-toast");
+        const tsBadge = jumpedSec != null ? ` · ▶ ${formatMMSS(jumpedSec)}` : "";
         document.getElementById("match-toast-title").textContent =
-          `🎯 已定位对应译文（段落 #${blockIdx + 1}）`;
+          `🎯 已定位对应译文（段落 #${blockIdx + 1}${tsBadge}）`;
         document.getElementById("match-toast-zh").textContent = matchedTexts.zh.join(" ");
         document.getElementById("match-toast-en").textContent = matchedTexts.en.join(" ");
         toast.classList.add("visible");
@@ -1174,11 +1254,158 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       return 0;
     }
 
-    function jumpAudio(seconds) {
+    function formatMMSS(sec) {
+      const s = Math.max(0, Math.floor(sec || 0));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+    }
+
+    function computeEpisodeTimeline(ep) {
+      const blocks = ep?.blocks || [];
+      const totalDur = parseTimestampSeconds(ep?.duration) || 900;
+      const ranges = blocks.map(() => ({ startSec: null, endSec: null, sentTimes: [] }));
+
+      const hasAsrTimes = blocks.some(b => b.type !== "timestamp" && b.start_sec != null);
+
+      if (hasAsrTimes) {
+        // ASR episodes (e.g. Easy German): every block carries exact start_sec
+        for (let i = 0; i < blocks.length; i++) {
+          const b = blocks[i];
+          if (b.type === "timestamp" || b.type === "footnote") continue;
+          const st = b.start_sec != null ? Number(b.start_sec) : null;
+          if (st == null) continue;
+          let en = totalDur;
+          for (let j = i + 1; j < blocks.length; j++) {
+            const nb = blocks[j];
+            if (nb.type === "question" || nb.type === "timestamp" || nb.type === "footnote") continue;
+            if (nb.start_sec != null && Number(nb.start_sec) > st) {
+              en = Number(nb.start_sec);
+              break;
+            }
+          }
+          if (en <= st) en = Math.min(totalDur, st + 15);
+          ranges[i].startSec = st;
+          ranges[i].endSec = en;
+        }
+      } else {
+        // Script-anchored episodes (e.g. Goethe): interpolate by cumulative German char weight between [Zeit: MM:SS] anchors
+        const anchors = [{ idx: -1, sec: 0 }];
+        blocks.forEach((b, idx) => {
+          if (b.type === "timestamp" && b.time) {
+            const s = parseTimestampSeconds(b.time);
+            if (s > anchors[anchors.length - 1].sec) {
+              anchors.push({ idx, sec: s });
+            }
+          }
+        });
+        anchors.push({ idx: blocks.length, sec: Math.max(totalDur, anchors[anchors.length - 1].sec + 30) });
+
+        for (let a = 0; a < anchors.length - 1; a++) {
+          const startIdx = anchors[a].idx + 1;
+          const endIdx = anchors[a + 1].idx;
+          const t0 = anchors[a].sec;
+          const t1 = anchors[a + 1].sec;
+          const spokenIndices = [];
+          const weights = [];
+          for (let k = startIdx; k < endIdx; k++) {
+            const b = blocks[k];
+            if (!b || b.type === "timestamp" || b.type === "footnote") continue;
+            const w = b.type === "jingle" ? 80 : Math.max(20, (b.de || "").length);
+            spokenIndices.push(k);
+            weights.push(w);
+          }
+          const sumW = weights.reduce((acc, v) => acc + v, 0) || 1;
+          let cum = 0;
+          spokenIndices.forEach((blkIdx, pos) => {
+            const w = weights[pos];
+            const bStart = t0 + (t1 - t0) * (cum / sumW);
+            cum += w;
+            const bEnd = t0 + (t1 - t0) * (cum / sumW);
+            ranges[blkIdx].startSec = Number(bStart.toFixed(1));
+            ranges[blkIdx].endSec = Number(bEnd.toFixed(1));
+          });
+        }
+      }
+
+      // Compute exact sentence-start timestamps (splitting at each sentence boundary . ! ?)
+      blocks.forEach((b, i) => {
+        const r = ranges[i];
+        if (r.startSec == null || b.type === "timestamp" || b.type === "footnote") return;
+        const sents = splitSentences(b.de || "", "de");
+        if (!sents.length) return;
+        const totalChars = sents.reduce((acc, s) => acc + Math.max(1, s.length), 0) || 1;
+        const span = Math.max(0.5, (r.endSec ?? r.startSec) - r.startSec);
+        let offset = 0;
+        r.sentTimes = sents.map((s, sIdx) => {
+          const rawSec = r.startSec + span * (offset / totalChars);
+          offset += Math.max(1, s.length);
+          // Slight 0.3s lead-in for non-first sentences so the first syllable is never clipped
+          const sec = sIdx === 0 ? r.startSec : Math.max(r.startSec, rawSec - 0.3);
+          return Number(sec.toFixed(1));
+        });
+      });
+
+      return ranges;
+    }
+
+    function getSentenceAudioTime(blockIdx, lang, sentIdx) {
+      const info = currentEpTimeline[blockIdx];
+      if (!info || info.startSec == null) return null;
+      const times = info.sentTimes || [];
+      if (!times.length) return info.startSec;
+      if (lang === "de") {
+        return times[Math.min(times.length - 1, Math.max(0, sentIdx))];
+      }
+      // Map clicked ZH/EN sentence back to corresponding DE sentence start
+      const ep = getActiveEpisode();
+      const blk = ep?.blocks?.[blockIdx];
+      const srcLen = splitSentences(blk?.[lang] || "", lang).length || 1;
+      const [deStart] = mapSentenceRange(sentIdx, sentIdx, srcLen, times.length);
+      return times[Math.min(times.length - 1, Math.max(0, deStart))];
+    }
+
+    function saveCurrentAudioProgress(force = false) {
+      const audio = document.getElementById("ep-audio");
+      const epId = audioSession.epId;
+      if (!audio || !epId) return;
+      // Never overwrite saved progress with 0 before pending resume has been applied
+      if (!audioSession.resumeApplied && audio.currentTime < 0.5) return;
+      const dur = Number.isFinite(audio.duration) && audio.duration > 0
+        ? audio.duration
+        : (parseTimestampSeconds(getActiveEpisode()?.duration) || 0);
+      const t = audio.currentTime || 0;
+      if (dur > 10 && t >= dur - 3) {
+        setEpProgress(epId, { time: 0, duration: Math.round(dur), completed: true });
+      } else if (t >= 1 || force) {
+        setEpProgress(epId, {
+          time: Number(t.toFixed(1)),
+          duration: Math.round(dur),
+          completed: false
+        });
+      }
+    }
+
+    function jumpAudio(seconds, autoPlay = true) {
       const audio = document.getElementById("ep-audio");
       if (!audio) return;
-      audio.currentTime = Math.max(0, seconds);
-      audio.play().catch(() => {});
+      const target = Math.max(0, Number(seconds) || 0);
+      audioSession.pendingSec = target;
+      const applyAndPlay = () => {
+        try {
+          audio.currentTime = target;
+          audioSession.resumeApplied = true;
+        } catch {}
+        saveCurrentAudioProgress(true);
+        if (autoPlay) audio.play().catch(() => {});
+      };
+      if (audio.readyState >= 1) {
+        applyAndPlay();
+      } else {
+        audio.addEventListener("loadedmetadata", applyAndPlay, { once: true });
+        audio.load();
+        if (autoPlay) audio.play().catch(() => {});
+      }
     }
 
     let currentVocabAudio = null;
@@ -1252,6 +1479,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     function renderSidebar() {
       const ch = getActiveChannel();
+      const progressMap = loadAllProgress();
       const switcherEl = document.getElementById("channel-switcher");
       switcherEl.innerHTML = "";
       CHANNELS.forEach(c => {
@@ -1260,11 +1488,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         b.innerHTML = `${escapeHtml(c.short_name || c.title)}<span class="ch-cnt">${(c.episodes || []).length} 期</span>`;
         b.addEventListener("click", () => {
           if (state.channelId === c.id) return;
+          saveCurrentAudioProgress();
           stopVocabAudio();
           state.channelId = c.id;
-          state.episodeId = c.episodes?.[0]?.id || null;
+          const prevEpId = loadLastEpMap()[c.id];
+          const targetEp = (c.episodes || []).find(e => e.id === prevEpId) || c.episodes?.[0];
+          state.episodeId = targetEp?.id || null;
           state.showAnswers = false;
           localStorage.setItem("goethe-pod-channel", c.id);
+          if (state.episodeId) saveLastEp(c.id, state.episodeId);
+          const targetProg = getEpProgress(state.episodeId);
+          pendingAutoPlayOnRender = Boolean(targetProg && !targetProg.completed && targetProg.time >= 1);
           document.getElementById("match-toast").classList.remove("visible");
           renderSidebar();
           renderContent();
@@ -1285,6 +1519,21 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       listEl.innerHTML = "";
       const prefix = ch.episode_prefix || "Folge ";
       (ch.episodes || []).forEach(ep => {
+        const prog = progressMap[ep.id];
+        let progHtml = "";
+        if (prog?.completed) {
+          progHtml = `<div class="ep-progress-row done"><span>✓ 已听完</span></div>`;
+        } else if (prog && prog.time >= 1) {
+          const total = prog.duration || parseTimestampSeconds(ep.duration) || 1;
+          const pct = Math.min(100, Math.max(2, Math.round((prog.time / total) * 100)));
+          progHtml = `
+            <div class="ep-progress-row">
+              <span>⏸ ${formatMMSS(prog.time)}</span>
+              <div class="ep-progress-track"><div class="ep-progress-fill" style="width:${pct}%"></div></div>
+              <span>${pct}%</span>
+            </div>`;
+        }
+
         const btn = document.createElement("button");
         btn.className = "episode-item" + (ep.id === state.episodeId ? " active" : "");
         btn.innerHTML = `
@@ -1294,11 +1543,17 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           </div>
           <div class="ep-title">${escapeHtml(ep.title_zh)}</div>
           <div class="ep-sub">${escapeHtml(ep.title_de)}</div>
+          ${progHtml}
         `;
         btn.addEventListener("click", () => {
+          if (state.episodeId === ep.id) return;
+          saveCurrentAudioProgress();
           stopVocabAudio();
           state.episodeId = ep.id;
           state.showAnswers = false;
+          saveLastEp(state.channelId, ep.id);
+          const targetProg = getEpProgress(ep.id);
+          pendingAutoPlayOnRender = Boolean(targetProg && !targetProg.completed && targetProg.time >= 1);
           document.getElementById("match-toast").classList.remove("visible");
           renderSidebar();
           renderContent();
@@ -1320,18 +1575,32 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
     function renderSentenceHtml(text, lang, blockIdx, query) {
       const sents = splitSentences(text, lang);
-      return sents.map((s, idx) =>
-        `<span class="sent" data-block-idx="${blockIdx}" data-lang="${lang}" data-sent-idx="${idx}">${highlight(s, query)}</span>`
-      ).join(lang === "zh" ? "" : " ");
+      return sents.map((s, idx) => {
+        const sec = getSentenceAudioTime(blockIdx, lang, idx);
+        const titleAttr = sec != null
+          ? ` title="点击跳转音频至 ${formatMMSS(sec)} 并高亮对应译文"`
+          : "";
+        return `<span class="sent" data-block-idx="${blockIdx}" data-lang="${lang}" data-sent-idx="${idx}"${titleAttr}>${highlight(s, query)}</span>`;
+      }).join(lang === "zh" ? "" : " ");
     }
 
     function renderContent() {
+      // Preserve live playback progress if re-rendering the same episode (e.g. layout/lang/search change)
+      const prevAudio = document.getElementById("ep-audio");
+      const wasSameEp = prevAudio && audioSession.epId === state.episodeId;
+      const wasPlayingSameEp = wasSameEp && !prevAudio.paused;
+      if (wasSameEp) saveCurrentAudioProgress();
+
       const root = document.getElementById("content-root");
       const ep = getActiveEpisode();
       if (!ep) {
         root.innerHTML = '<div class="empty-state">暂无剧集数据。</div>';
         return;
       }
+      saveLastEp(state.channelId, ep.id);
+      currentEpTimeline = computeEpisodeTimeline(ep);
+      const savedProg = getEpProgress(ep.id);
+      const resumeSec = (savedProg && !savedProg.completed && savedProg.time >= 1) ? savedProg.time : 0;
 
       const activeLangs = ["de", "zh", "en"].filter(l => state.langs[l]);
       const colTemplate = `repeat(${Math.max(activeLangs.length, 1)}, minmax(0, 1fr))`;
@@ -1369,10 +1638,12 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         html += `
           <div class="audio-card">
             <span class="audio-label">🎧 边听边看</span>
-            <audio id="ep-audio" controls preload="none" src="${escapeHtml(ep.audio_url)}"></audio>
+            <audio id="ep-audio" controls preload="metadata" src="${escapeHtml(ep.audio_url)}"></audio>
             <div class="audio-controls">
+              ${resumeSec >= 1 ? `<button class="resume-pill" id="btn-resume-saved" title="从上次未听完的位置继续播放">▶ 继续 ${formatMMSS(resumeSec)}</button><button class="mini-btn" id="btn-restart-audio" title="清除进度并从 00:00 开始播放">↺ 重头</button>` : ""}
               <button class="mini-btn" id="btn-back-10" title="后退10秒">⏪ 10s</button>
               <button class="mini-btn" id="btn-fwd-10" title="前进10秒">10s ⏩</button>
+              <button class="mini-btn ${state.clickToSeek ? "active" : ""}" id="btn-click-seek" title="点击任意德语/译文句子，自动跳转到该句对应的音频位置">🎯 点句跳转</button>
               ${[0.75, 0.9, 1.0, 1.25].map(r =>
                 `<button class="mini-btn speed-btn ${state.playbackRate === r ? "active" : ""}" data-rate="${r}">${r}x</button>`
               ).join("")}
@@ -1391,7 +1662,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
             <a class="nav-pill" href="#sec-vocab">📖 本期词汇表 (${vocabList.length})</a>
             <a class="nav-pill" href="#sec-exercises">✏️ 配套练习与答案 (${exSections.length})</a>
           </div>
-          <div class="align-tip">💡 提示：点击或划选任意德语原文，即可自动高亮并定位对应中/英译文；点击时间戳可跳转音频</div>
+          <div class="align-tip">💡 提示：点击原文任意句子可自动按句首跳转音频并高亮对应译文；拖选文字仅定位译文；未听完的进度会自动记忆</div>
         </div>
       `;
 
@@ -1626,30 +1897,112 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       root.innerHTML = html;
 
-      // Bind audio controls
+      // Bind audio controls & persistent progress resume
       const audioEl = document.getElementById("ep-audio");
+      const shouldAutoPlay = pendingAutoPlayOnRender || wasPlayingSameEp;
+      pendingAutoPlayOnRender = false;
+
       if (audioEl) {
+        audioSession = {
+          epId: ep.id,
+          resumeApplied: resumeSec < 1,
+          pendingSec: resumeSec
+        };
         audioEl.playbackRate = state.playbackRate;
+
+        const applySavedResume = (triggerPlay = false) => {
+          if (audioSession.epId !== ep.id) return;
+          if (!audioSession.resumeApplied && audioSession.pendingSec >= 1) {
+            const dur = Number.isFinite(audioEl.duration) ? audioEl.duration : Infinity;
+            const target = Math.min(audioSession.pendingSec, Math.max(0, dur - 2));
+            try {
+              audioEl.currentTime = target;
+              audioSession.resumeApplied = true;
+            } catch {}
+          }
+          if (triggerPlay) {
+            audioEl.play().catch(() => {});
+          }
+        };
+
+        if (resumeSec >= 1) {
+          if (audioEl.readyState >= 1) {
+            applySavedResume(shouldAutoPlay);
+          } else {
+            audioEl.addEventListener("loadedmetadata", () => applySavedResume(shouldAutoPlay), { once: true });
+            audioEl.addEventListener("canplay", () => applySavedResume(false), { once: true });
+          }
+          // Safety net: if user hits native Play before metadata applied resume
+          audioEl.addEventListener("play", () => {
+            if (!audioSession.resumeApplied && audioSession.pendingSec >= 1) {
+              applySavedResume(false);
+            }
+          });
+        } else if (shouldAutoPlay) {
+          audioEl.play().catch(() => {});
+        }
+
+        let lastSaveTs = 0;
+        audioEl.addEventListener("timeupdate", () => {
+          const now = Date.now();
+          if (now - lastSaveTs >= 1500) {
+            lastSaveTs = now;
+            saveCurrentAudioProgress();
+          }
+        });
+        audioEl.addEventListener("pause", () => {
+          saveCurrentAudioProgress();
+          renderSidebar();
+        });
+        audioEl.addEventListener("seeked", () => {
+          saveCurrentAudioProgress();
+        });
+        audioEl.addEventListener("ended", () => {
+          const dur = Number.isFinite(audioEl.duration) ? Math.round(audioEl.duration) : parseTimestampSeconds(ep.duration);
+          setEpProgress(ep.id, { time: 0, duration: dur, completed: true });
+          renderSidebar();
+        });
+
+        document.getElementById("btn-resume-saved")?.addEventListener("click", () => {
+          stopVocabAudio();
+          jumpAudio(resumeSec, true);
+        });
+        document.getElementById("btn-restart-audio")?.addEventListener("click", () => {
+          stopVocabAudio();
+          setEpProgress(ep.id, { time: 0, duration: parseTimestampSeconds(ep.duration), completed: false });
+          jumpAudio(0, true);
+          renderSidebar();
+        });
+        document.getElementById("btn-click-seek")?.addEventListener("click", e => {
+          state.clickToSeek = !state.clickToSeek;
+          localStorage.setItem("de-podcast-click-seek", String(state.clickToSeek));
+          e.currentTarget.classList.toggle("active", state.clickToSeek);
+        });
         document.getElementById("btn-back-10")?.addEventListener("click", () => {
           audioEl.currentTime = Math.max(0, audioEl.currentTime - 10);
+          saveCurrentAudioProgress(true);
         });
         document.getElementById("btn-fwd-10")?.addEventListener("click", () => {
           audioEl.currentTime = Math.min(audioEl.duration || audioEl.currentTime + 10, audioEl.currentTime + 10);
+          saveCurrentAudioProgress(true);
         });
         document.querySelectorAll(".speed-btn").forEach(btn => {
           btn.addEventListener("click", () => {
             state.playbackRate = parseFloat(btn.dataset.rate);
+            localStorage.setItem("de-podcast-rate", String(state.playbackRate));
             audioEl.playbackRate = state.playbackRate;
             document.querySelectorAll(".speed-btn").forEach(b => b.classList.toggle("active", b === btn));
           });
         });
+      } else {
+        audioSession = { epId: null, resumeApplied: true, pendingSec: 0 };
       }
 
       // Bind timestamp jumps & vocab context jumps
       document.querySelectorAll(".ts-jump, .vocab-ctx-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           stopVocabAudio();
-          jumpAudio(parseFloat(btn.dataset.jumpSec || "0"));
+          jumpAudio(parseFloat(btn.dataset.jumpSec || "0"), true);
         });
       });
 
@@ -1679,14 +2032,24 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         }
       });
 
-      // Bind sentence click alignment
+      // Bind sentence click alignment + sentence-start audio jump!
       document.querySelectorAll(".sent").forEach(el => {
         el.addEventListener("click", () => {
           const sel = window.getSelection();
-          if (sel && sel.toString().trim().length > 0) return; // handled by mouseup selection
+          if (sel && sel.toString().trim().length > 0) return; // dragging selection only aligns text
           const bIdx = parseInt(el.dataset.blockIdx, 10);
           const sIdx = parseInt(el.dataset.sentIdx, 10);
-          highlightAligned(bIdx, el.dataset.lang, sIdx, sIdx, true);
+          const lang = el.dataset.lang;
+          let jumpedSec = null;
+          if (state.clickToSeek) {
+            const sec = getSentenceAudioTime(bIdx, lang, sIdx);
+            if (sec != null) {
+              jumpedSec = sec;
+              stopVocabAudio();
+              jumpAudio(sec, true);
+            }
+          }
+          highlightAligned(bIdx, lang, sIdx, sIdx, true, jumpedSec);
         });
       });
     }
@@ -1779,6 +2142,11 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
       themeBtn.textContent = state.theme === "dark" ? "☀️" : "🌙";
     });
 
+    window.addEventListener("beforeunload", () => saveCurrentAudioProgress());
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") saveCurrentAudioProgress();
+    });
+
     renderSidebar();
     renderContent();
   </script>
@@ -1788,7 +2156,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
 
 def merge_episodes():
-    today = "2026-12-08"
+    today = "2026-12-13"
     goethe_meta = {
         "id": "goethe",
         "badge": "Goethe-Institut",
